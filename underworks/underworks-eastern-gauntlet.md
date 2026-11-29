@@ -23,10 +23,10 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RA | Right-Arena | Right Entrance | Arena | Silk Soar OR Cling Grip OR Scuttlebrace OR Faydown Cloak |  | Verified | ✓ |  |
+| RA | Right-Arena | Right Entrance | Arena | Silk Soar  OR Cling Grip Either  OR Easy Scuttlebrace  OR Faydown Cloak |  | Verified | ✓ |  |
 | LA | Left-Arena | Left Entrance | Arena | Activate Gauntlet Exit Lever |  | Verified | ✓ |  |
 | LA | Left-Arena | Arena | Left Entrance | Clear Underworks Corridor Gauntlet AND Activate Gauntlet Exit Lever |  | Verified | ✓ |  |
-| RA | Right-Arena | Arena | Right Entrance | (Clear Underworks Corridor Gauntlet AND (Silk Soar OR Cling Grip OR Scuttlebrace OR Faydown Cloak OR Ledge Grab OR Clawline)) |  | Verified | ✓ |  |
+| RA | Right-Arena | Arena | Right Entrance | (Clear Underworks Corridor Gauntlet AND (Silk Soar  OR Cling Grip Either  OR Easy Scuttlebrace  OR Faydown Cloak  OR Ledge Grab Right  OR Easy Beast Needle Strike OR Easy Shaman Pogo OR (Easy Beast Pogo AND (Medium [Flea Brew, Air Bind] Stall OR (Elite Ball Knowledge AND Dash Either))))) OR (Elite Ball Knowledge AND Dash Either AND Medium [Flea Brew, Plasmium, Air Bind] Stall) |  | Verified | ✓ | EBK Dash marks usage of a Stepjump. - Cry 11/29 |
 
 ## Check Locations
 

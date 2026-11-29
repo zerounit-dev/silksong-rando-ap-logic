@@ -29,7 +29,7 @@
 | TS2 | Tall Shaft2 | Top | Bottom | None |  | Verified | ✓ |  |
 | TS2 | Tall Shaft2 | Bottom | Top | Cling Grip both AND ( Clawline Right OR Faydown Cloak OR ( Ledge Grab Either AND ( ( Drifters Cloak OR Dash Right ) OR ( easy Beast Crest pogo AND easy Needle Strike stall ) ) ) ) |  | Verified | ✓ |  |
 | TS3 | Tall Shaft3 | Top | Centre | None |  | Verified | ✓ |  |
-| TS3 | Tall Shaft3 | Centre | Top | Silk Soar AND Cling grip Right AND ( ( Dash Right OR Clawline Right OR Sharpdart OR Faydown Cloak OR Drifters Cloak ) OR ( easy Beast Crest pogo AND easy Needle Strike stall) ) |  | Verified | ✓ |  |
+| TS3 | Tall Shaft3 | Centre | Top | (Silk Soar AND Cling grip Right AND ( ( Dash Right OR Clawline Right OR Sharpdart OR Faydown Cloak OR Drifters Cloak ) OR ( easy Beast Crest pogo AND easy Needle Strike stall) )) |  | Verified | ✓ |  |
 
 ## Check Locations
 

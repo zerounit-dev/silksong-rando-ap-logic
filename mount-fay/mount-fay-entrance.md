@@ -86,6 +86,10 @@
 
 this room sucks so damn much and it still gets more reports than any other room i swear, fix the like 20 reports for this room
 
+Hi Pyxl, i believe you will love extra 2 reports, thank you! -Hutyrix, 11/28/26 (no logic changes from me)
+https://discord.com/channels/731205301247803413/1540758118361727056/1576418478431150182
+https://discord.com/channels/731205301247803413/1540758118361727056/1576420523749941329
+
 ## Room Images
 
 ### Connections

@@ -24,11 +24,11 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FP | Flower Pogos | Lower Entrance | Upper Entrance | silk soar  OR cling grip right OR easy scuttlebrace OR (easy [hunter,wanderer] Voltvessels Water Pogo x 2 AND faydown) |  | Verified | ✓ |  |
+| FP | Flower Pogos | Lower Entrance | Upper Entrance | silk soar  OR cling grip right OR easy scuttlebrace OR (easy [hunter,wanderer] Voltvessels Water Pogo x 2 AND faydown) OR (run AND faydown AND (clawline left OR sharpdart) AND easy pogo off phacia) |  | Verified | ✓ |  |
 | FP | Flower Pogos | Upper Entrance | Lower Entrance | None |  | Verified | ✓ |  |
 | LR | lower to rosaries | Lower Entrance | fucking rosary thing | (swim AND attack up) OR easy [rosary cannon,silkshot original,threefold pin, straight pin, throwing ring,curveclaw] use |  | Verified | ✓ | rosary snipe |
 | UR | upper to rosaries | Upper Entrance | fucking rosary thing | easy [beast,hunter, shaman,architect] pogo OR dash left OR clawline left OR easy naked pogo OR ledge grab left OR faydown OR easy wanderer charge OR easy [flea brew,rune rage,thread storm,parry,pale nails,air heal,plasmium, voltvessels,flintslate] stall |  | Verified | ✓ | rosary snipe |
-| LM | low <> middle | Lower Entrance | middle zone | (clawline left x 2 OR sharpdart x 2 OR swim OR (faydown AND (easy beast pogo OR drifters)) OR  (easy pogo off gahlia AND drifters AND easy shaman pogo) OR easy shaman scuttle slide) AND clear Shellwood - CG side room vine Wall |  | Verified | ✓ |  |
+| LM | low <> middle | Lower Entrance | middle zone | (clawline left x 2 OR sharpdart x 2 OR swim OR (faydown AND (easy beast pogo OR drifters)) OR  (easy pogo off gahlia AND drifters AND easy shaman pogo) OR easy shaman scuttle slide OR ((sharpdart OR clawline left) AND faydown AND run)) AND clear Shellwood - CG side room vine Wall |  | Verified | ✓ |  |
 | MU | middle <> top | middle zone | Upper Entrance | ((clawline both x 3 OR (easy [wanderer,reaper] pogo AND easy air heal stall AND hard pogo off gahlia AND (clawline right OR sharp dart OR dash right)) OR dash both OR (medium hunter pogo AND medium air heal stall AND medium damage boost off gahlia)) AND complete Shellwood - Vine walls gone) OR ((faydown  OR easy shaman pogo) AND clear  Shellwood - CG side room vine Wall 3 ) |  | Verified | ✓ |  |
 
 ## Check Locations

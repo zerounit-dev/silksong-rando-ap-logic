@@ -23,8 +23,9 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Choristor 1 |  | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 2 | Choristor 2 |  | Normal World Spawn |  | Verified | enemy | ✓ | FSM Boolean flags: marionettesBurned, marionettesMet |
+| 1 | Garmond and Zaza Meeting Choral Chambers |  | ACT 2 AND  complete Garmond and Zaza Meeting Sinner's Road IN Sinner's Road North Hall |  | Verified | event | ✓ | visit this room then time pass in another zone |
+| 2 | Choristor 1 |  | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 3 | Choristor 2 |  | Normal World Spawn |  | Verified | enemy | ✓ | FSM Boolean flags: marionettesBurned, marionettesMet |
 
 ## Room Images
 

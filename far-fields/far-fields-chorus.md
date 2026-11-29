@@ -48,9 +48,8 @@
 | G2 | gap 2 | drifter ledge | upper left alcove | clawline right x 3  OR (cling grip left AND (easy beast pogo AND sharpdart x 2)) OR (run AND sharpdart x 2 AND (dash right OR faydown cloak)) |  | Verified | ✓ | redundant inverse connection |
 | VHF | vertical half | bone bridge | drifter ledge | silk soar  OR drifter's cloak  OR (faydown cloak AND ((proficient movement AND (cling grip left OR ledge grab left))  OR ((cling grip left OR ledge grab left) AND medium [flea brew, rune rage, thread storm, air bind] stall))) |  | Verified | ✓ |  |
 | VHF | vertical half | drifter ledge | bone bridge | none (falling) |  | Verified | ✓ |  |
-| LRC | last rites cache | upper left alcove | last rites beads | none |  | Verified | ✓ |  |
-| LRC | last rites cache | last rites beads | upper left alcove | none |  | Verified | ✓ |  |
-| RBS | rites beads snipe | bone bridge | upper left alcove | easy curveclaw use OR (faydown cloak AND (easy threefold pin use OR easy pale nails use)) |  | Verified | ✓ | threefold pin also works |
+| LRC | last rites cache | upper left alcove | last rites beads | none |  | Verified | ✓ | One-way for consistency w/ Tool snipe connections. - Cry 11/29 |
+| RBS | rites beads snipe | bone bridge | last rites beads | easy curveclaw use OR (faydown cloak AND (easy threefold pin use OR easy pale nails use)) |  | Verified | ✓ | threefold pin also works |
 | DSG | drifter's sniper galley | drifter ledge | last rites beads | (run AND (easy straight pin use OR (faydown cloak AND medium conchcutter use) OR (faydown cloak AND dash right AND medium voltvessels use))) |  | Verified | ✓ | Connection for Tool Snipes. |
 
 ## Check Locations

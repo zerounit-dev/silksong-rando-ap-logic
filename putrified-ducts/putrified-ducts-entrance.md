@@ -58,6 +58,20 @@
 | 15 | Spit Squit 3 | Rosary String Ledge | None |  | Verified | enemy | ✓ |  |
 | 16 | Spit Squit 4 | Centre Platform | None |  | Verified | enemy | ✓ |  |
 
+## Notes
+
+LESS IMPORTANT
+Little comment here without any concrete ideas, but if you're going from right to the left, 
+i feel like splitting left platform to lower and upper would be helpful, because you can reach this
+in like, two diffrent ways? Could be wrong but i see potential 
+
+IMPORTANT
+Also, shell shards from upper right should be in logic with swim AND barnak elevator AND ledge grab left,
+so... new subroom transition from Rosary String to Shell Shards is probably required
+
+NOT IMPORTANT
+And lastly, intended pogo off barnaks should be replaced by barnak elevator, both works tho so not urgent ~Hutyrix, 11/28/26. No logic changes for me here.
+
 ## Room Images
 
 ### Connections

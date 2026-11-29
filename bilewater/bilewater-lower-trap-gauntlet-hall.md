@@ -59,6 +59,10 @@
 | 6 | Stilkin 3 | up left plat | none |  | Verified | enemy | ✓ |  |
 | 7 | Stilkin 4 | low hall | none |  | Verified | enemy | ✓ |  |
 
+## Notes
+
+https://discord.com/channels/731205301247803413/1540758118361727056/1572299374933971146 <-voltwater pogo skip, if you're reading this, feel free to upload this to jane silksong and remove this comment
+
 ## Room Images
 
 ### Connections

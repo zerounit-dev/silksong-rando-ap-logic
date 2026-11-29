@@ -39,7 +39,7 @@
 | CL | lower climb | Main Tunnel Spike Climb | plasmium alcove | silk soar OR (cling grip left AND ((run AND (medium [flea brew, rune rage, thread storm] stall OR clawline left)) OR faydown cloak)) OR ((run OR clawline left OR sharpdart) AND faydown cloak AND cling grip right) |  | Verified | ✓ |  |
 | CL | lower climb | plasmium alcove | Main Tunnel Spike Climb | none (falling) |  | Verified | ✓ |  |
 | MSL | main shaft lower | Main Tunnel Spike Climb | worm drop | spike pogo OR (easy naked pogo AND (cling grip right OR easy pogo off Grom))  OR ledge grab right  OR (proficient movement AND cling grip left)  OR run  OR dash right |  | Verified | ✓ |  |
-| MSL | main shaft lower | worm drop | Main Tunnel Spike Climb | none (falling) |  | Verified | ✓ |  |
+| MSL | main shaft lower | worm drop | Main Tunnel Spike Climb | easy naked pogo OR spike pogo OR dash left OR cling grip right |  | Verified | ✓ |  |
 | MSU | main shaft upper | worm drop | Main Tunnel Upper | ledge grab both OR (proficient movement AND (cling grip either OR easy scuttlebrace)) OR cling grip both OR faydown cloak OR (easy pogo off Grom AND (easy [shaman, hunter, wanderer, beast] pogo OR medium [witch, architect] pogo OR hard reaper pogo)) |  | Verified | ✓ |  |
 | MSU | main shaft upper | Main Tunnel Upper | worm drop | none (falling) |  | Verified | ✓ |  |
 | RA | right ascend | Main Tunnel Upper | right exit area | ledge grab left  OR (ledge grab right AND easy reaper pogo AND medium [flea brew, thread storm] stall ) OR faydown cloak  OR cling grip either  OR silk soar  OR easy shaman pogo  OR easy scuttlebrace |  | Verified | ✓ |  |
