@@ -25,11 +25,11 @@
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ML | middle to left | middle | left | none (fall) |  | Verified | ✓ |  |
-| ML | middle to left | left | middle | cling grip either  OR (faydown cloak AND easy scuttlebrace AND (ledge grab right OR (clawline right x 1 AND proficient movement)))  OR (faydown cloak AND medium scuttlebrace AND (drifters cloak OR clawline left x 1) AND (ledge grab right OR (clawline right x 1 AND proficient movement))) |  | Verified | ✓ |  |
+| ML | middle to left | left | middle | cling grip either  OR (faydown cloak AND easy scuttlebrace AND (ledge grab right OR (clawline right x 1 AND proficient movement)))  OR (faydown cloak AND medium scuttlebrace AND (drifters cloak OR clawline left x 1) AND (ledge grab right OR (clawline right x 1 AND proficient movement)))  OR hard scuttlebrace |  | Verified | ✓ |  |
 | MR | middle to right | middle | volt | none (fall) |  | Verified | ✓ |  |
-| MR | middle to right | volt | middle | cling grip either OR easy silk soar cancel OR (faydown AND ledge grab left)  OR (easy scuttlebrace AND (drifters cloak OR clawline right x 1) AND (ledge grab left OR faydown cloak)) |  | Verified | ✓ |  |
+| MR | middle to right | volt | middle | cling grip either OR easy silk soar cancel OR (faydown AND ledge grab left)  OR (easy scuttlebrace AND (drifters cloak OR clawline right x 1) AND (ledge grab left OR faydown cloak))  OR medium scuttlebrace |  | Verified | ✓ |  |
 | HF | huge flea | upper | middle | none (fall) |  | Verified | ✓ |  |
-| HF | huge flea | middle | upper | cling grip either OR ledge grab either OR faydown OR silk soar OR easy scuttlebrace OR easy [beast,shaman] pogo  OR easy [plasmium,flea brew] stall OR medium beast bind stall OR hard bind stall OR silksoar x 1 OR easy beast needle strike |  | Verified | ✓ | heric: someone listed a hard bind stall and im prob just bad but couldnt recreate |
+| HF | huge flea | middle | upper | cling grip either OR ledge grab either OR faydown OR silk soar OR easy scuttlebrace OR easy [beast,shaman] pogo  OR easy [plasmium,flea brew,voltvessels] stall OR medium beast bind stall OR easy beast needle strike |  | Verified | ✓ | heric: someone listed a hard bind stall and im prob just bad but couldnt recreate  Pilky: hmm i'm sure I did that but now I can't recreate it either, removing it for now ig |
 
 ## Check Locations
 

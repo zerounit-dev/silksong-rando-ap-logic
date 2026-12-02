@@ -80,8 +80,8 @@
 | 3 | Shell Shard Cache: Blasted Steps #2 | Shell Shards | proficient movement OR spike pogo OR ledge grab right OR easy beast needle strike OR easy beast pogo OR clawline right x 1 OR sharpdart x 1 OR run OR flea brew OR faydown cloak OR drifter's cloak |  | Verified | collectible | ✓ |  |
 | 4 | Shell Shard Cache: Blasted Steps #3 | Shell Shards | proficient movement OR spike pogo OR ledge grab right OR easy beast needle strike OR easy beast pogo OR clawline right x 1 OR sharpdart x 1 OR run OR flea brew OR faydown cloak OR drifter's cloak |  | Verified | collectible | ✓ |  |
 | 5 | Top Right Pit Lever | Switch | None |  | Verified | switch | ✓ |  |
-| 6 | Bench | Bottom Right | unlock bell_toll_machine |  | Verified | bench | ✓ |  |
-| 7 | bell_toll_machine | Bottom Right | spend 60 rosaries |  | Verified | lock | ✓ |  |
+| 6 | Blasted Steps Toll Bench | Bottom Right | unlock Blasted Steps Toll Bench Lock |  | Verified | bench | ✓ |  |
+| 7 | Blasted Steps Toll Bench Lock | Bottom Right | spend 60 rosaries |  | Verified | lock | ✓ |  |
 | 8 | Garmond Act 3 Encounter | Platform C | Act 3 |  | Verified | event | ✓ |  |
 | 9 | Judge 1 | Platform F | none |  | Verified | enemy | ✓ |  |
 | 10 | Judge 2 | Platform G | none |  | Verified | enemy | ✓ |  |

@@ -24,6 +24,12 @@
 | S14 | middle crossing lower platform | ✓ |
 | S15 | scaffold rosaries | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Midplat to Midcross &#40;MCP&#41; EBK Route](https://youtu.be/-5Ed8LygYSw) | MCP EBK Route | Most of the Crests are capable reaching Middle Crossing with Faydown and pogo off a small blast rock below the middle platform&#46; |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -82,7 +88,7 @@
 | L2M | l2 midplat jump | middle crossing lower platform | L2 area | none (jumping) |  | Verified | ✓ |  |
 | R5M | r5 midplat jump | R5 area | middle crossing lower platform | (faydown cloak  AND (cling grip right OR easy scuttlebrace)) |  | Verified | ✓ |  |
 | R5M | r5 midplat jump | middle crossing lower platform | R5 area | none (falling) |  | Verified | ✓ |  |
-| MCP | midplat to midcross | middle crossing lower platform | middle crossing | drifter's cloak OR silk soar OR (elite ball knowledge AND faydown cloak AND (medium [shaman, architect, beast, reaper] pogo OR (proficient movement AND medium flea brew stall AND medium hunter pogo) OR (medium wanderer pogo AND medium flea brew stall x 2))) |  | Verified | ✓ |  |
+| MCP | midplat to midcross | middle crossing lower platform | middle crossing | drifter&#39;s cloak OR silk soar OR &#40;elite ball knowledge AND faydown cloak AND &#40;medium &#91;shaman&#44; architect&#44; beast&#44; reaper&#93; pogo OR &#40;proficient movement AND medium flea brew stall AND medium hunter pogo&#41; OR &#40;medium wanderer pogo AND medium flea brew stall x 2&#41;&#41;&#41; (see [Midplat to Midcross &#40;MCP&#41; EBK Route](https://youtu.be/-5Ed8LygYSw)) |  | Verified | ✓ |  |
 | MCP | midplat to midcross | middle crossing | middle crossing lower platform | none (falling) |  | Verified | ✓ |  |
 | SR | stowaway rosaries | scaffold rosaries | rosary cache spot | none |  | Verified | ✓ |  |
 | SR | stowaway rosaries | rosary cache spot | scaffold rosaries | none |  | Verified | ✓ |  |

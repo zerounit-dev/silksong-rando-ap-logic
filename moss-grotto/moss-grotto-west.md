@@ -29,11 +29,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LG1 | first ledge grab | lower right exit area | the pond | ledge grab left OR cling grip left OR easy scuttlebrace  OR faydown cloak  OR silk soar OR ( easy shaman pogo AND easy enemy pogo off mossgrub ) |  | Verified | ✓ |  |
 | LG1 | first ledge grab | the pond | lower right exit area | none (falling) |  | Verified | ✓ |  |
-| SW1 | first swim | the pond | the backroom floor | swim |  | Verified | ✓ |  |
+| SW1 | first swim | the pond | the backroom floor | swim OR (clawline left x 3 AND easy flintslate stall x 2 AND (ledge grab left OR faydown OR cling grip left)) |  | Verified | ✓ |  |
 | SW1 | first swim | the backroom floor | the pond | swim |  | Verified | ✓ |  |
-| BG1 | back grab 1 | the backroom floor | the backroom exit | ledge grab left OR cling grip either OR faydown cloak  OR silk soar OR easy damage boost off mossgrub OR easy enemy pogo off mossgrub |  | Verified | ✓ |  |
+| BG1 | back grab 1 | the backroom floor | the backroom exit | ledge grab left OR cling grip either OR faydown cloak  OR silk soar OR easy damage boost off mossgrub OR easy enemy pogo off mossgrub OR (medium beast bind stall AND medium plasmium stall) OR (easy scuttlebrace AND dash left) |  | Verified | ✓ |  |
 | BG1 | back grab 1 | the backroom exit | the backroom floor | none (falling) |  | Verified | ✓ |  |
-| BG2 | back grab 2 | the backroom exit | the backroom cache | ledge grab right OR cling grip either OR faydown cloak OR silk soar OR easy shaman pogo OR easy scuttlebrace OR easy damage boost off mossgrub OR easy enemy pogo off mossgrub |  | Verified | ✓ |  |
+| BG2 | back grab 2 | the backroom exit | the backroom cache | ledge grab right OR cling grip either OR faydown cloak OR silk soar OR easy shaman pogo OR easy scuttlebrace OR easy damage boost off mossgrub OR easy enemy pogo off mossgrub OR easy beast bind stall OR (medium bind stall AND medium voltvessels stall)  OR easy voltvessels use OR medium conchcutter use OR easy pimpillo use |  | Verified | ✓ |  |
 | BG2 | back grab 2 | the backroom cache | the backroom exit | none (falling) |  | Verified | ✓ |  |
 | BW1 | breakable wall 1 | the backroom cache | the pond | clear one-way breakable wall |  | Verified | ✓ |  |
 | BW1 | breakable wall 1 | the pond | the backroom cache | clear one-way breakable wall |  | Verified | ✓ |  |

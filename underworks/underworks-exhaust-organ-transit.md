@@ -41,8 +41,8 @@
 | SP | Shard Pillars Center | Center | Shell Shard Cache #2 | Nothing. (Fall) |  | Verified | ✓ |  |
 | SSR | Shell Shard Rocks | Upper Left | Shell Shard Cache #1 | Nothing. |  | Verified | ✓ |  |
 | SPL | Shard Pillars Left | Lower Left | Shell Shard Cache #2 | Spike Pogo OR (Clawline AND Sharp Dart AND Ledge Grab) OR (Clawline AND (Faydown Cloak OR Drifter's Cloak)) |  | Verified | ✓ |  |
-| ET | Elevator Transit | Upper Left | Exhaust Organ Elevator | Activate Underworks Exhaust Organ Lever |  | Verified |  |  |
-| ET | Elevator Transit | Exhaust Organ Elevator | Upper Left | Nothing. |  | Verified |  |  |
+| ET | Elevator Transit | Upper Left | Exhaust Organ Elevator | Activate Underworks Exhaust Organ Lever | TODO | Verified | ✓ | please verify subroom connections are correct - hero, 11/29 |
+| ET | Elevator Transit | Exhaust Organ Elevator | Upper Left | Nothing. | TODO | Verified | ✓ | please verify subroom connections are correct - hero, 11/29 |
 | SSR | Shell Shard Rocks | Shell Shard Cache #1 | Upper Left | Nothing. |  | Verified | ✓ |  |
 | SPL | Shard Pillars Left | Shell Shard Cache #2 | Lower Left | Spike Pogo OR (Clawline AND Sharp Dart AND Ledge Grab) OR (Clawline AND (Faydown Cloak OR Drifter's Cloak)) |  | Verified | ✓ |  |
 | SP | Shard Pillars Center | Shell Shard Cache #2 | Center | Silk Soar OR (Faydown Cloak AND (Cling Grip OR Scuttlebrace)) |  | Verified | ✓ |  |
@@ -59,7 +59,12 @@
 | 6 | Underworks: Shell Shard Rock #1 | Shell Shard Cache #1 | Nothing. |  | Verified | collectible | ✓ |  |
 | 7 | Underworks Spool Room Upper Floor | Center | Break Wall Up |  | Verified | blockade | ✓ |  |
 | 8 | Underworks Exhaust Organ Lever | Exhaust Organ Elevator | Flip Switch Left |  | Verified | switch | ✓ |  |
-| 9 | import enemies |  |  | TODO | Needs verification |  |  |  |
+| 9 | Pharlid 1 |  |  |  |  | enemy | ✓ |  |
+| 10 | Pharlid 2 |  |  |  |  | enemy | ✓ |  |
+| 11 | Pharlid Diver 1 |  |  |  |  | enemy | ✓ |  |
+| 12 | Pharlid 3 |  |  |  |  | enemy | ✓ |  |
+| 13 | Pharlid Diver 2 |  |  |  |  | enemy | ✓ |  |
+| 14 | Pharlid Diver 3 |  |  |  |  | enemy | ✓ |  |
 
 ## Room Images
 

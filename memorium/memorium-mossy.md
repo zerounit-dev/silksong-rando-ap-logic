@@ -12,6 +12,12 @@
 | S2 | Fragment | ✓ |
 | S3 | Bottom | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [thorn jump](https://www.youtube.com/watch?v=Nh4Qq1tLJEU) | thorn jump |  |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -23,7 +29,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| tf | top/fragment | Top | Fragment | (Faydown cloak AND (easy scuttlebrace AND (clawline both x 3)))   OR  (Faydown cloak AND (cling grip right AND (elite ball knowledge OR(proficient movement AND  (run right OR clawline right x 1 ) AND (clawline left x 1 OR dash left))))) |  | Verified | ✓ |  |
+| tf | top/fragment | Top | Fragment | &#40;Faydown cloak AND &#40;easy scuttlebrace AND &#40;clawline both x 3&#41;&#41;&#41;   OR  &#40;Faydown cloak AND &#40;cling grip right AND &#40;elite ball knowledge (see [thorn jump](https://www.youtube.com/watch?v=Nh4Qq1tLJEU)) OR&#40;proficient movement AND  &#40;run right OR clawline right x 1 &#41; AND &#40;clawline left x 1 OR dash left&#41;&#41;&#41;&#41;&#41; |  | Verified | ✓ |  |
 | fb | fragment/bottom | Fragment | Bottom | nada |  | Verified | ✓ |  |
 | fb | fragment/bottom | Bottom | Fragment | silk soar OR cling grip left OR (faydown cloak AND ledge grab either AND easy shaman pogo) OR(easy scuttlebrace AND (faydown cloak OR ledge  grab either OR easy [reaper, shaman, wanderer,architect,witch,beast] pogo OR medium hunter pogo OR easy plasmium stall)) |  | Verified | ✓ | Room is blind unless dark stuff is removed |
 

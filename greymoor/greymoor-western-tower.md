@@ -55,7 +55,7 @@
 | D | drop | tower drop | whisp thicket entrance | cling grip left OR faydown cloak OR silk soar OR easy scuttlebrace |  | Verified | ✓ |  |
 | PG6 | platform gap 6 | first guarded platform | second guarded platform | faydown cloak OR easy scuttlebrace OR silk soar OR cling grip right OR ((ledge grab right OR easy pogo off Silk Snipper ) AND (ledge grab left OR cling grip left)) |  | Verified | ✓ |  |
 | PG6 | platform gap 6 | second guarded platform | first guarded platform | nothing |  | Verified | ✓ |  |
-| PG7 | platform gap 7 | tower middle entrance | lower spike wheel | proficient movement OR spike pogo OR progressive swift step 1 OR clawline left x 1 OR sharpdart x 1 OR ledge grab left OR cling grip left OR easy [beast, wanderer, architect] needle strike OR easy [reaper] needle strike stall OR faydown cloak OR silk soar |  | Verified | ✓ |  |
+| PG7 | platform gap 7 | tower middle entrance | lower spike wheel | proficient movement OR spike pogo OR progressive swift step 1 left OR clawline left x 1 OR sharpdart x 1 OR ledge grab left OR cling grip left OR easy [beast, wanderer, architect] needle strike OR easy [reaper] needle strike stall OR faydown cloak OR silk soar |  | Verified | ✓ |  |
 | PG7 | platform gap 7 | lower spike wheel | tower middle entrance | nothing |  | Verified | ✓ |  |
 
 ## Check Locations

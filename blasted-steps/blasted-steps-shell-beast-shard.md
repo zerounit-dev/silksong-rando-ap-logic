@@ -24,7 +24,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LS | LoreSquirm | Lore | Squirms | None (falling) |  | Verified | ✓ |  |
 | LS | LoreSquirm | Squirms | Lore | silk soar |  | Verified | ✓ | cannot cling to wall |
-| SB | SquirmBeast | Squirms | Beast | (silk soar OR cling grip left OR (faydown cloak AND (scuttlebrace OR (cling grip right AND spike pogo)))) AND (clawline left x 1 OR dash left OR spike pogo OR sharpdart x 1 OR faydown cloak) |  | Verified | ✓ |  |
+| SB | SquirmBeast | Squirms | Beast | ((silk soar OR cling grip left OR (easy scuttlebrace AND (faydown OR medium shaman pogo))) AND (clawline left x 1 OR dash left OR spike pogo OR sharpdart x 1 OR faydown))  OR (cling grip right AND (faydown OR (spike pogo AND (easy [shaman,architect] pogo OR medium [beast,reaper] pogo OR hard witch pogo)))) |  | Verified | ✓ |  |
 | SB | SquirmBeast | Beast | Squirms | None (falling) |  | Verified | ✓ |  |
 | BL | BeastLore | Beast | Lore | None (falling) |  | Verified | ✓ | one-way fall (cannot silk soar) |
 

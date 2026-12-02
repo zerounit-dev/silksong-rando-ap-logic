@@ -2,7 +2,7 @@
 
 **Game ID:** Library_05
 
-**Contributors:** Rebel
+**Contributors:** Rebel, Gallos
 
 ## Subrooms
 
@@ -26,11 +26,11 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| VL | Vertical Low | Bottom | Center | Activate Whispering Vaults Shard Ladder AND (Silk Soar OR Cling Grip OR (Faydown Cloak AND Ledge Grab)) |  | Verified | ✓ |  |
-| VH | Vertical High | Center | Top | Cling Grip OR Silk Soar |  | Verified | ✓ |  |
-| MS | Mask Shard | Top | Shard | Silk Soar OR (Activate Whispering Vaults Shard Box AND (Proficient Movement (Easy Box Pogo) OR Cling Grip OR Easy Scuttlebrace)) |  | Verified | ✓ |  |
+| VL | Vertical Low | Bottom | Center | Activate Whispering Vaults Shard Ladder AND (Silk Soar OR Cling Grip right OR (Faydown Cloak AND (easy shaman pogo OR Ledge Grab right)) OR (easy scuttlebrace AND (easy shaman pogo OR faydown))) |  | Verified | ✓ |  |
+| VH | Vertical High | Center | Top | easy scuttlebrace OR silk soar OR cling grip right OR (faydown AND cling grip left) |  | Verified | ✓ |  |
+| MS | Mask Shard | Top | Shard | Silk Soar OR (Activate Whispering Vaults Shard Box AND (Proficient movement OR Cling Grip left OR (Easy Scuttlebrace AND (faydown OR easy shaman pogo)))) |  | Verified | ✓ |  |
 | MS | Mask Shard | Shard | Top | Nothing. (Fall) |  | Verified | ✓ |  |
-| VH | Vertical High | Top | Center | Nothing. (Fall) |  | Verified | ✓ |  |
+| VH | Vertical High | Top | Center | activate Whispering Vaults Shard Box |  | Verified | ✓ |  |
 | VL | Vertical Low | Center | Bottom | Activate Whispering Vaults Shard Ladder |  | Verified | ✓ |  |
 
 ## Check Locations
@@ -38,8 +38,10 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Whispering Vaults: Mask Shard #1 | Shard | Nothing. |  | Verified | collectible | ✓ |  |
-| 2 | Whispering Vaults Shard Ladder | Bottom | Nothing. |  | Verified | switch | ✓ |  |
-| 3 | Whispering Vaults Shard Box | Center | Activate Whispering Vaults Shard Ladder AND Attack Up |  | Verified | logic-point |  | default state is down, activated state is up. |
+| 2 | Whispering Vaults Shard Ladder | Bottom | attack up |  | Verified | switch | ✓ |  |
+| 3 | Whispering Vaults Shard Box | Center | Activate Whispering Vaults Shard Ladder AND Attack Up |  | Verified | logic-point | ✓ | default state is down, activated state is up. |
+| 4 | Drapemite 1 | Center | Invalid |  | Verified | enemy | ✓ | Disabled; no activation found. |
+| 5 | Drapemite 2 | Center | Invalid |  | Verified | enemy | ✓ | Disabled; no activation found. |
 
 ## Room Images
 

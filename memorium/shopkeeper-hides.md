@@ -24,10 +24,10 @@
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | H | hidden area | Entrance | Main Area | silk soar OR (faydown cloak AND (cling grip either OR easy scuttlebrace)) |  | Verified | ✓ |  |
-| h2 | hidden area other way | Main Area | Entrance | cling grip left OR (faydown cloak AND (easy shaman pogo AND easy scuttlebrace)) |  | Verified | ✓ | enemy pogos can be done but its a weird rng so ima leave it untouched |
-| f | fall | Memorium exit | Main Area | nada |  | Verified | ✓ |  |
-| c | climb | Main Area | Memorium exit | silk soar OR ( faydown cloak AND cling grip right) |  | Verified | ✓ | enemy pogos can be done but its a weird rng so ima leave it untouched |
-| lc | long clawline spam | Memorium exit | Entrance | (drifter's cloak AND clawline left AND silkhearts x 1 AND (medium scuttlebrace OR (faydown cloak AND easy scuttlebrace)))  OR (proficient movement AND hard shaman scuttle slide) |  | Verified | ✓ |  |
+| H2 | hidden area other way | Main Area | Entrance | (cling grip left AND (proficient movement OR faydown cloak OR medium enemy pogo off drapemite))  OR (faydown cloak AND (medium pogo off drapemite OR easy scuttlebrace)) |  | Verified | ✓ | prob could do a scuttle and enemy pogo here |
+| F | fall | Memorium exit | Main Area | nada |  | Verified | ✓ |  |
+| C | climb | Main Area | Memorium exit | silk soar x 1 OR (cling grip  right AND (faydown OR hard pogo off drapemite)) |  | Verified | ✓ | this could use some improvements but im focusing on memorium karak rn and will come back later for this - heric |
+| LC | long clawline spam | Memorium exit | Entrance | (drifter's cloak AND clawline left AND silkhearts x 1 AND (medium scuttlebrace OR (faydown cloak AND easy scuttlebrace)))  OR (proficient movement AND hard shaman scuttle slide) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -43,18 +43,18 @@
 | 8 | Drapefly 4 | Main Area | can miss (shopkeeper rescue quest) |  |  | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
 | 9 | Drapelord 2 | Main Area | can miss (shopkeeper rescue quest) |  |  | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
 | 10 | Drapelord 3 | Main Area | can miss (shopkeeper rescue quest) |  |  | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
-| 11 | Drapefly 5 | Main Area |  |  |  | enemy | ✓ |  |
-| 12 | Drapefly 6 | Main Area |  |  |  | enemy | ✓ |  |
-| 13 | Drapefly 7 | Main Area |  |  |  | enemy | ✓ |  |
-| 14 | Drapefly 8 | Main Area |  |  |  | enemy | ✓ |  |
-| 15 | Drapelord 4 | Main Area |  |  |  | enemy | ✓ |  |
-| 16 | Drapelord 5 | Main Area |  |  |  | enemy | ✓ |  |
-| 17 | Drapefly 9 | Main Area |  |  |  | enemy | ✓ |  |
-| 18 | Drapefly 10 | Main Area |  |  |  | enemy | ✓ |  |
-| 19 | Drapefly 11 | Main Area |  |  |  | enemy | ✓ |  |
-| 20 | Drapefly 12 | Main Area |  |  |  | enemy | ✓ |  |
-| 21 | Drapelord 6 | Main Area |  |  |  | enemy | ✓ |  |
-| 22 | Drapelord 7 | Main Area |  |  |  | enemy | ✓ |  |
+| 11 | Drapefly 5 | Main Area |  |  |  | enemy | ✓ | One guaranteed Drapefly whenever the rescue encounter is inactive |
+| 12 | Drapefly 6 | Main Area |  |  |  | enemy | ✓ | Inactive |
+| 13 | Drapefly 7 | Main Area |  |  |  | enemy | ✓ | One guaranteed Drapefly whenever the rescue encounter is inactive |
+| 14 | Drapefly 8 | Main Area |  |  |  | enemy | ✓ | Inactive |
+| 15 | Drapelord 4 | Main Area |  |  |  | enemy | ✓ | Inactive |
+| 16 | Drapelord 5 | Main Area |  |  |  | enemy | ✓ | Inactive |
+| 17 | Drapefly 9 | Main Area |  |  |  | enemy | ✓ | One guaranteed Drapefly before the rescue quest is accepted |
+| 18 | Drapefly 10 | Main Area |  |  |  | enemy | ✓ | Inactive |
+| 19 | Drapefly 11 | Main Area |  |  |  | enemy | ✓ | One guaranteed Drapefly before the rescue quest is accepted |
+| 20 | Drapefly 12 | Main Area |  |  |  | enemy | ✓ | Inactive |
+| 21 | Drapelord 6 | Main Area |  |  |  | enemy | ✓ | One guaranteed Drapelord after the rescue quest is completed |
+| 22 | Drapelord 7 | Main Area |  |  |  | enemy | ✓ | One guaranteed Drapelord after the rescue quest is completed |
 
 ## Notes
 

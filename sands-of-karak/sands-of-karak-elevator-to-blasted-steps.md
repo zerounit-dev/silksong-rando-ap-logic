@@ -29,7 +29,7 @@
 | OE | Over Elevator | Right | Left | None |  | Verified | ✓ |  |
 | EL | Elevator | Right | Bottom | Activate Elevator switch Karak |  | Verified | ✓ |  |
 | EL | Elevator | Bottom | Right | Activate Elevator switch Karak |  | Verified | ✓ |  |
-| SH | Shaft | Bottom | Shardilard Ledge | Silk Soar OR ( Cling grip Both AND ( Faydown Cloak OR Drifters Cloak OR Clawline Right OR Sharpdart OR ( Dash RIght AND ( ( easy Beast Crest pogo OR easy Shaman Crest pogo ) OR ( easy Architect crest pogo AND easy Needle Strike stall ) ) ) OR ( Scuttlebrace AND Clawline Right AND ( Faydown Cloak OR Drifters Cloak ) ) ) ) |  | Verified | ✓ |  |
+| SH | Shaft | Bottom | Shardilard Ledge | Silk Soar OR ( Cling grip Both AND ( Faydown Cloak OR Drifters Cloak OR Clawline Right OR Sharpdart OR ( Dash RIght AND ( ( easy Beast Crest pogo OR easy Shaman Crest pogo ) OR ( easy Architect crest pogo AND easy Needle Strike stall ) ) ) ) ) OR ( easy Scuttlebrace AND faydown ) OR (medium scuttlebrace AND clawline right)  OR (faydown AND cling grip right AND (ledge grab left OR (hard beast reserve bind stall AND (medium plasmium stall OR hard voltvessels stall OR hard beast pogo))) AND (flea brew OR easy [voltvessels,flintslate,plasmium,pale nails,rune rage,cross stitch,thread storm] stall OR easy bind stall OR drifters OR sprint right OR dash right OR easy [beast,architect] charge OR sharpdart OR clawline right OR easy shaman pogo)) |  | Verified | ✓ |  |
 | SH | Shaft | Shardilard Ledge | Bottom | None |  | Verified | ✓ |  |
 
 ## Check Locations

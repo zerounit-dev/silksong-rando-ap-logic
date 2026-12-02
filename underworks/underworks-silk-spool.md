@@ -2,7 +2,7 @@
 
 **Game ID:** Library_11b
 
-**Contributors:** Rebel
+**Contributors:** Rebel, Cry, Moriko
 
 ## Subrooms
 
@@ -14,6 +14,7 @@
 | S4 | Upper Left | ✓ |
 | S5 | Bottom | ✓ |
 | S6 | Silk Spool | ✓ |
+| S7 | Spool Pit Entrance | ✓ |
 
 ## Room Transitions
 
@@ -31,7 +32,7 @@
 | CS2 | Collect Shards #2 | Upper Left | Shell Shard Alcove #2 | Nothing. (Fall) |  | Verified | ✓ |  |
 | CSS | Collect Silk Spool | Bottom | Silk Spool | Activate Underworks Silk Spool Wall |  | Verified | ✓ |  |
 | C | Climb | Upper Left | Bottom | Nothing. (Fall) |  | Verified | ✓ |  |
-| C | Climb | Bottom | Upper Left | Cling Grip OR (Scuttlebrace AND Faydown Cloak) |  | Verified | ✓ |  |
+| C | Climb | Bottom | Upper Left | Cling Grip Left OR (Easy Scuttlebrace AND Faydown Cloak) OR (Proficient Movement AND Elite Ball Knowledge AND Dash Left AND Medium Scuttlebrace) OR (Cling Grip Right AND Faydown Cloak) OR (Silk Soar AND Magma Bell) |  | Verified | ✓ | EBK Dash marks the usage of a Stepjump - Cry 12/1 |
 | CS2 | Collect Shards #2 | Shell Shard Alcove #2 | Upper Left | Ledge Grab OR Clawline OR Cling Grip OR Scuttlebrace OR Faydown Cloak OR Silk Soar |  | Verified | ✓ |  |
 | CSS | Collect Silk Spool | Silk Spool | Bottom | Nothing. |  | Verified | ✓ |  |
 | CS1 | Collect Shards #1 | Shell Shard Alcove #1 | Upper Right | Spike Pogo OR Dash OR Clawline OR Sharp Dart OR Drifter's cloak OR Faydown Cloak OR Scuttlebrace |  | Verified | ✓ |  |

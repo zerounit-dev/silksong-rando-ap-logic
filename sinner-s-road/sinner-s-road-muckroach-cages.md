@@ -2,7 +2,7 @@
 
 **Game ID:** Dust_03
 
-**Contributors:** Gallos, hutyrix, herchey and NOT these shitty muckroaches
+**Contributors:** Gallos, Hutyrix, herchey and NOT these shitty muckroaches
 
 ## Subrooms
 
@@ -16,7 +16,7 @@
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| C | ceiling | right half | [Sinner's Road Chef's Kitchen (Dust_Chef)](sinner-s-road-chef-s-kitchen.md) | H | ((faydown cloak OR medium pogo off muckroach OR easy pogo off roachfeeder) AND cling grip either) OR silk soar x 2 OR ((medium pogo off roachfeeder OR easy scuttlebrace) AND faydown) OR (hard pogo off roachfeeder AND hard scuttlebrace (rough with bad crests, that's why hard diff)) |  | Verified | ✓ |  |
+| C | ceiling | right half | [Sinner's Road Chef's Kitchen (Dust_Chef)](sinner-s-road-chef-s-kitchen.md) | H | ((faydown cloak OR medium pogo off muckroach OR easy pogo off roachfeeder) AND cling grip either) OR silk soar x 2 OR ((medium pogo off roachfeeder OR easy scuttlebrace) AND faydown) OR (medium pogo off roachfeeder AND (medium scuttlebrace OR medium [shaman,reaper] pogo OR (hard damage boost off roachfeeder x 3 (approximately) AND ( hard [hunter,wanderer,beast,witch,architect] pogo OR hard naked pogo)))) |  | Verified | ✓ |  |
 | LR | lower right | right half | [Sinner's Road Spike Basement (Dust_Barb)](sinner-s-road-spike-basement.md) | C | none |  | Verified | ✓ |  |
 | L | left | left half | [Sinner's Road Vertical Hall West (Dust_02)](sinner-s-road-vertical-hall-west.md) | LR | none |  | Verified | ✓ |  |
 

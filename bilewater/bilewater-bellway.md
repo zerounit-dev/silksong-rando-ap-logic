@@ -2,7 +2,7 @@
 
 **Game ID:** Bellway_Shadow
 
-**Contributors:** Herchey
+**Contributors:** Herchey, Hutyrix
 
 ## Subrooms
 
@@ -23,9 +23,11 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Bilewater - Bellway |  | spend 60 rosaries |  | Verified | travel | ✓ |  |
-| 2 | Bilewater Bellway Bench |  | none |  | Verified | bench | ✓ |  |
-| 3 | Craw Summons |  | craw summons ready |  | Verified | collectible |  |  |
+| 1 | Bilewater - Bellway |  | prereq Bilewater Bellway Lock |  | Verified | travel | ✓ |  |
+| 2 | Bilewater Bellway Lock |  | spend 80 rosaries |  | Verified | lock |  |  |
+| 3 | Bilewater Bellway Bench |  | complete Bilewater Bellway Bench Lock |  | Verified | bench | ✓ |  |
+| 4 | Bilewater Bellway Bench Lock |  | spend 60 rosaries |  | Verified | lock |  |  |
+| 5 | Craw Summons |  | craw summons ready |  | Verified | collectible |  |  |
 
 ## Room Images
 

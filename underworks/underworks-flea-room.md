@@ -22,7 +22,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FG | Flea Get | Hauler Dropzone | Flea | Ledge Grab Left OR Easy Pogo Off Cogwork Hauler  OR Cling Grip Left OR Easy Scuttlebrace  OR Faydown Cloak  OR Silk Soar OR (Elite Ball Knowledge AND Dash Either AND (Medium [Flea Brew, Voltvessels, Plasmium] Stall OR Medium [Air Bind, Thread Storm, Rune Rage] Stall OR Easy Beast Pogo OR Clawline Right OR Sharpdart OR Easy Reaper Needle Strike)) OR Easy Beast Needle Strike OR Easy Shaman Pogo |  | Verified | ✓ |  |
+| FG | Flea Get | Hauler Dropzone | Flea | Ledge Grab Left OR Easy Pogo Off Cogwork Hauler  OR Cling Grip Left OR Easy Scuttlebrace  OR Faydown Cloak  OR Silk Soar OR (Elite Ball Knowledge AND Dash Either AND (Medium [Flea Brew, Voltvessels, Plasmium] Stall OR Medium [Air Bind, Thread Storm, Rune Rage] Stall OR Easy Beast Pogo OR Clawline Right OR Sharpdart OR Easy Reaper Needle Strike)) OR Easy Beast Needle Strike OR Easy Shaman Pogo |  | Verified | ✓ | Dash EBK notes the usage of a Stepjump. - Cry 11/29 |
 | FG | Flea Get | Flea | Hauler Dropzone | Nothing. (Fall) |  | Verified | ✓ |  |
 | NML | No Man's Land | Entrance | Hauler Dropzone | Nothing. |  | Verified | ✓ |  |
 | NML | No Man's Land | Hauler Dropzone | Entrance | Nothing. |  | Verified | ✓ |  |

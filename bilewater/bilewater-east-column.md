@@ -19,7 +19,7 @@
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R | right | nest | [Bilewater Weavenest Murglin (Shadow_Weavehome)](bilewater-weavenest-murglin.md) | L | needolin AND (silkhearts x 1 OR get 12 spool fragments OR have Tool Weavelight) |  | Verified | ✓ |  |
+| R | right | nest | [Bilewater Weavenest Murglin (Shadow_Weavehome)](bilewater-weavenest-murglin.md) | L | needolin AND (silkhearts x 1 OR get 12 spool fragments OR have Tool Weavelight) |  | Verified | ✓ | flintslate skip is NOT taken into consideration here |
 | ML | middle left | behind wall | [Bilewater Flea Rescue (Shadow_28)](bilewater-flea-rescue.md) | R | break wall left |  | Verified | ✓ | breakable wall depending on entrance direction |
 | UL | upper left | upper | [Bilewater Lower East Hall (Shadow_03)](bilewater-lower-east-hall.md) | R | none |  | Verified | ✓ |  |
 | LL | lower left | floor | [Bilewater Sinner's Entrance (Shadow_05)](bilewater-sinner-s-entrance.md) | R | none |  | Verified | ✓ |  |

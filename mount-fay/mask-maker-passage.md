@@ -2,7 +2,7 @@
 
 **Game ID:** Peak_05d
 
-**Contributors:** Pyxl
+**Contributors:** Pyxl, Hutyrix
 
 ## Subrooms
 
@@ -22,15 +22,19 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PL | Platforming | Exit | Mask Maker Hut | Cling Grip Right AND Faydown Cloak AND ( intended pogo off driftlin OR Proficient movement ) |  | Verified | ✓ |  |
+| PL | Platforming | Exit | Mask Maker Hut | ( ( Cling Grip Right OR Silk Soar ) AND Faydown Cloak AND ( intended pogo off driftlin OR Proficient movement ) )  OR ((clawline left x 12 OR (clawline left x 9 AND intended pogo off driftlin)) AND silk soar x 1 AND medium damage boost x 2) OR (faydown AND cling grip left AND dash left AND hard heal stall) OR (faydown AND medium shaman scuttle slide AND proficient movement) |  | Verified | ✓ |  |
 | PL | Platforming | Mask Maker Hut | Exit | None |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Driftlin 1 | Mask Maker Hut | None |  | Verified | enemy | ✓ |  |
+| 1 | Driftlin 1 | Exit | silk soar x 1 AND clawline left x 1 |  | Verified | enemy | ✓ |  |
 | 2 | Driftlin 2 | Mask Maker Hut | None |  | Verified | enemy | ✓ |  |
+
+## Notes
+
+minor overhaul - tripled the syntax - Hutyrix, 11/29/26
 
 ## Room Images
 

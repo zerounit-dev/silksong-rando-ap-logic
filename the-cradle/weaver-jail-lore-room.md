@@ -31,7 +31,7 @@
 | P23 | Platform 2 To Platform 3 | Loreplatform2 | Loreplatform3 | Silk Soar OR Faydown Cloak OR ( Cling Grip Right AND Clawline Left ) |  | Verified |  |  |
 | P23 | Platform 2 To Platform 3 | Loreplatform3 | Loreplatform2 | None |  | Verified |  |  |
 | P3L | Platform 3 To Exit | Loreplatform3 | Exit | Clawline right OR ( Faydown Cloak AND Drifters Cloak ) |  | Verified |  |  |
-| P3L | Platform 3 To Exit | Exit | Loreplatform3 | Faydown Cloak OR Drifters Cloak OR Clawline left OR Sprint left OR Dash left |  | Verified |  |  |
+| P3L | Platform 3 To Exit | Exit | Loreplatform3 | Faydown Cloak OR Drifters Cloak OR Clawline left OR Sprint left OR Dash left OR easy beast pogo OR sharpdart |  | Verified |  |  |
 | LP2 | Exit To Platform 2 | Exit | Loreplatform2 | None |  | Verified |  |  |
 | LP2 | Exit To Platform 2 | Loreplatform2 | Exit | Cling Grip right OR Silk Soar OR Scuttlebrace OR ( Faydown Cloak AND ( Ledge grab right OR easy Shaman Crest pogo OR Clawline both ) ) |  | Verified |  |  |
 

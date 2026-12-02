@@ -24,9 +24,9 @@
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LC | left center | left | center | none |  | Verified | ✓ |  |
-| LC | left center | center | left | ledge grab left OR cling grip left OR silk soar OR faydown cloak OR scuttlebrace OR easy shaman pogo OR easy beast charge OR easy beast bind stall OR easy plasmium stall OR medium voltvessels stall |  | Verified | ✓ |  |
+| LC | left center | center | left | ledge grab left OR cling grip left OR silk soar OR faydown cloak OR scuttlebrace OR easy shaman pogo OR easy beast charge OR easy beast bind stall OR easy plasmium stall OR medium voltvessels stall OR easy pogo off muckroach |  | Verified | ✓ |  |
 | RC | right center | right | center | none |  | Verified | ✓ |  |
-| RC | right center | center | right | ledge grab right OR cling grip right OR silk soar OR faydown cloak OR easy scuttlebrace OR easy shaman pogo OR easy beast charge OR easy beast bind stall OR easy plasmium stall OR medium voltvessels stall OR medium shaman pogo |  | Verified | ✓ | Added medium shaman pogo -Hutyrix 11/24 |
+| RC | right center | center | right | ledge grab right OR cling grip right OR silk soar OR faydown cloak OR easy scuttlebrace OR easy shaman pogo OR easy beast charge OR medium beast bind stall OR easy plasmium stall OR medium voltvessels stall OR medium shaman pogo OR medium enemy pogo off muckroach  OR ((sharpdart OR clawline left OR cling grip left OR ledge grab left OR medium [hunter,architect,reaper] pogo OR easy beast pogo OR run left OR dash left OR easy [wanderer,architect] charge OR flea brew OR easy flintslate stall OR easy bind stall) AND  (clawline right OR sharpdart OR (run right AND (dash right OR easy architect charge OR medium wanderer charge OR easy beast pogo OR easy bind stall))))  OR (drifters AND (flea brew OR easy [flintslate,voltvessels,cross stitch,pale nails,thread storm,rune rage] stall OR medium silkspear stall OR sprint right OR dash right OR (proficient movement AND cling grip left)))  OR (cling grip left AND dash left AND flea brew AND proficient movement) |  | Verified | ✓ | Added medium shaman pogo -Hutyrix 11/24  turns out you can jump to the cage on the left, then go right |
 
 ## Check Locations
 

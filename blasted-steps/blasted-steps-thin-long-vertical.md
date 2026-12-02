@@ -22,7 +22,7 @@
 | BL | Bottom Left | Bottom Third (Lower Half) | [Blasted Steps Horizontal Room with Two Sand Pits (Coral_43)](blasted-steps-horizontal-room-with-two-sand-pits.md) | R | Nothing |  | Verified | ✓ |  |
 | R | Right | Bottom Third (Upper Half) | [Blasted Steps Bellway (Bellway_08)](blasted-steps-bellway.md) | L | Nothing |  | Verified | ✓ |  |
 | ML | Middle Left | Middle Third (Lower Half) | [Blasted Steps Grindle (Coral_42)](blasted-steps-grindle.md) | R | Nothing |  | Verified | ✓ |  |
-| MR | Middle Right | Middle Third (Upper Half) | [Blasted Steps Shell / Beast Shard (Coral_36)](blasted-steps-shell-beast-shard.md) | L | Break Wall Right OR Break Wall Left |  | Verified | ✓ |  |
+| MR | Middle Right | Middle Third (Upper Half) | [Blasted Steps Shell / Beast Shard (Coral_36)](blasted-steps-shell-beast-shard.md) | L | Break Wall either |  | Verified | ✓ | all pogos can break it |
 | T | Top | Top Third (Upper Half) | [Sands of Karak Tall Centre Room (Coral_35b)](../sands-of-karak/sands-of-karak-tall-centre-room.md) | F | activate Stalactite IN Sands of Karak Tall Centre Room AND (silk soar OR faydown OR cling grip right OR easy scuttlebrace) |  | Verified | ✓ |  |
 
 ## Subroom Connections

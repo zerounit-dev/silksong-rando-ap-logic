@@ -24,10 +24,10 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Blasted Steps: Bellway |  | Unlock Bellway Rosary Lock |  | Verified | travel | ✓ |  |
-| 2 | Bellway Rosary Lock |  | Spend 60 Rosaries |  | Verified | lock | ✓ |  |
-| 3 | Blasted Steps: Bellway Bench |  | Unlock Bench Rosary Lock |  | Verified | bench | ✓ |  |
-| 4 | Bench Rosary Lock |  | Spend 40 Rosaries |  | Verified | lock | ✓ |  |
+| 1 | Blasted Steps: Bellway |  | Unlock Blasted Steps Bellway Lock |  | Verified | travel | ✓ |  |
+| 2 | Blasted Steps Bellway Lock |  | Spend 60 Rosaries |  | Verified | lock | ✓ |  |
+| 3 | Blasted Steps Bellway Bench |  | Unlock Blasted Steps Bellway Bench Lock |  | Verified | bench | ✓ |  |
+| 4 | Blasted Steps Bellway Bench Lock |  | Spend 40 Rosaries |  | Verified | lock | ✓ |  |
 | 5 | Blasted Steps Bellway Spawn |  | none |  | Verified | spawn |  |  |
 
 ## Room Images

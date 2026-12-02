@@ -2,7 +2,7 @@
 
 **Game ID:** Library_08
 
-**Contributors:** Rebel
+**Contributors:** Rebel, Gallos
 
 ## Subrooms
 

@@ -19,14 +19,17 @@
 
 ## Subroom Connections
 
-No subroom connections defined.
+| Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CHV | Crank's Hidden Vault | Entry | Shards | Activate Underworks Big Guy's Personal Vault Door |  | Verified | ✓ |  |
+| CHV | Crank's Hidden Vault | Shards | Entry | Activate Underworks Big Guy's Personal Vault Door |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Underworks Big Guy's Shard Stache | Shards | Activate Underworks Big Guy's Personal Vault Door | TODO | Verified | collectible | ✓ |  |
-| 2 | Underworks Big Guy's Personal Vault Door | Entry | Break Wall Left OR Break Wall Up | TODO | Verified | blockade | ✓ |  |
+| 1 | Underworks Big Guy's Shard Stache | Shards | none |  | Verified | collectible | ✓ |  |
+| 2 | Underworks Big Guy's Personal Vault Door | Entry | Break Wall [Left, Up, Down] |  | Verified | blockade | ✓ |  |
 | 3 | Undercrank 1 | Entry | nada |  | Verified | enemy | ✓ |  |
 
 ## Notes

@@ -2,7 +2,7 @@
 
 **Game ID:** Bellway_Peak_02
 
-**Contributors:** Pyxl
+**Contributors:** Pyxl, Hutyrix
 
 ## Subrooms
 
@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | S1 | End | ✓ |
 | S2 | Start | ✓ |
+| S3 | Wall | ✓ |
 
 ## Room Transitions
 
@@ -21,15 +22,16 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| IT | Ice Tunnel | Start | End | None |  | Verified | ✓ |  |
-| IT | Ice Tunnel | End | Start | Cling Grip either OR Scuttlebrace OR Silk Soar |  | Verified | ✓ |  |
+| IT | Ice Tunnel | Start | End | complete Memory Crystal Wall AND (cloaked OR easy damage boost x 1 OR proficient movement) |  | Verified | ✓ | you can break wall, teleport out, and comeback again without taking damage |
+| BW | Breakable Wall | Start | Wall | attack either |  | Verified | ✓ | you can break it with naked pogos before you start freezing |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Mount Fay - Rosary Cache #4 | Start | None |  | Verified | resource | ✓ |  |
-| 2 | Memory Crystal | End | None |  | Verified | collectible | ✓ |  |
+| 1 | Mount Fay - Rosary Cache #4 | Start | attack either |  | Verified | resource | ✓ |  |
+| 2 | Memory Crystal | End | attack either |  | Verified | collectible | ✓ |  |
+| 3 | Memory Crystal Wall | Wall | break wall either |  | Verified | blockade | ✓ |  |
 
 ## Room Images
 

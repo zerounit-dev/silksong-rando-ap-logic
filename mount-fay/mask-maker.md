@@ -2,7 +2,7 @@
 
 **Game ID:** Peak_Mask_Maker
 
-**Contributors:** Pxyl
+**Contributors:** Pxyl, Hutyrix
 
 ## Subrooms
 

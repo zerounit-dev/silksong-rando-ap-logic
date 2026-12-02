@@ -49,7 +49,7 @@
 | G2 | gap 2 | upper path middle | upper path left | nothing |  | Verified | ✓ |  |
 | G3 | gap 3 | upper path left | left exit platform | Ledge grab left OR cling grip left OR medium pogo off craw OR faydown cloak OR medium scuttlebrace OR (progressive swift step 1 left AND (clawline left x 1 OR sharpdart x 1)) OR silk soar |  | Verified | ✓ |  |
 | G3 | gap 3 | left exit platform | upper path left | nothing |  | Verified | ✓ |  |
-| G4 | gap 4 | right exit platform | upper path right | progressive swift step 1 OR flea brew OR ledge grab left OR clawline left x 1 OR sharpdart x 1 OR drifters cloak OR faydown cloak OR silk soar OR easy [hunter, reaper, beast, architect, witch, shaman] crest pogo OR easy wanderer needle strike |  | Verified | ✓ |  |
+| G4 | gap 4 | right exit platform | upper path right | progressive swift step 1 left OR flea brew OR ledge grab left OR clawline left x 1 OR sharpdart x 1 OR drifters cloak OR faydown cloak OR silk soar OR easy [hunter, reaper, beast, architect, witch, shaman] crest pogo OR easy wanderer needle strike |  | Verified | ✓ |  |
 | G4 | gap 4 | upper path right | right exit platform | cling grip right OR progressive swift step 1 right OR faydown cloak OR silk soar OR clawline right x 3 OR sharpdart x 3 OR ((drifters cloak OR clawline right x 1 OR sharpdart x 1) AND ledge grab right) |  | Verified | ✓ |  |
 | F | floor | concussion momento | main path | clear floor blockade |  | Verified | ✓ |  |
 | F | floor | main path | concussion momento | clear floor blockade |  | Verified | ✓ |  |

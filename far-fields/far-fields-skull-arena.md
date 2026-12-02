@@ -16,6 +16,12 @@
 | S6 | dungeon descent | ✓ |
 | S7 | dungeon spike pit | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Tarmite Pogo to Mask Shard](https://youtu.be/Mr7AiTfQ6yk?si=bAQTk5Gz_gGQ-sRg) | Tarmite Pogo to Mask Shard | Video demonstration of Tarmite pogo sequence to reach the Mask Shard w&#47;o Drifter&#39;s Cloak&#46; &#40;Requires having beaten the Gauntlet in the Skull Arena&#46;&#41; |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -65,7 +71,7 @@
 
 modeled this area as:
 entrance <-> crossing <-> check alcove <-> crossing -> arena -> mask alcove -> entrance 
-the arena to mask shard connections are one-way so the full requirement chain is enforced
+the arena to mask shard connections are one-way so the full requirement chain is enforced - HeroUnit
 
 ## Room Images
 

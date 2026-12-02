@@ -23,7 +23,6 @@ No subroom connections defined.
 | 1 | Underworks Chapel Needolin Wall |  | Break Wall Up |  | Verified | blockade | ✓ |  |
 | 2 | Underworks: Needolin Lore |  | Needolin. |  | Verified | lore | ✓ |  |
 | 3 | Architect's Crest |  | Nothing. |  | Verified | collectible | ✓ |  |
-| 4 | import enemies |  |  | TODO | Needs verification |  |  |  |
 
 ## Room Images
 

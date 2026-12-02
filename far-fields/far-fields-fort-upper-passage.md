@@ -20,6 +20,12 @@
 
 - **fort attic exit:** formerly left exit area
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Rosary Niche Conchcutter Snipe](https://www.youtube.com/watch?v=KctxQ01GtI0) | Niche Conchcutter Snipe | Line&#45;up for Conchcutters to snipe the Rosrary Niche Caches&#46; |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -32,8 +38,8 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LP | lower platforms | fort attic exit | central rise | activate Far Fields - Fort Upper Passage - Stair Release Switch |  | Verified | ✓ |  |
-| LP | lower platforms | central rise | fort attic exit | activate Far Fields - Fort Upper Passage - Stair Release Switch |  | Verified | ✓ |  |
+| LP | lower platforms | karmelita's trust fund storage | central rise | activate Far Fields - Fort Upper Passage - Stair Release Switch |  | Verified | ✓ |  |
+| LP | lower platforms | central rise | karmelita's trust fund storage | activate Far Fields - Fort Upper Passage - Stair Release Switch |  | Verified | ✓ |  |
 | RJ | running jump | right exit ledge | right exit area | run  OR (ledge grab right AND (dash right OR flea brew OR easy voltvessels stall)) OR drifter's cloak  OR faydown cloak  OR clawline right OR sharpdart OR easy beast pogo OR (proficient movement AND ((cling grip both OR flea brew) AND architect slash right)) OR (silk soar AND (easy [architect, hunter] pogo OR ((medium shaman pogo OR easy [voltvessels, plasmium] stall x 1 OR easy cross stitch stall x 1 ) AND ledge grab right) OR dash right OR easy [voltvessels, flintslate, plasmium] stall x 2)) OR easy [beast, architect] needle strike OR (easy pogo off Flapping Fertid AND (easy [reaper, shaman, architect] pogo OR (easy damage boost off Flapping Fertid AND (easy hunter pogo OR easy naked pogo)))) |  | Verified | ✓ | silk soar doesn't get enough horizontal distance without one of the skills that just gets you there - cry: a few options that can't reach it independently will in conjunction w/ silkbored |
 | RJ | running jump | right exit area | right exit ledge | none (falling) |  | Verified | ✓ |  |
 | AC | access niche | main area | check niche | (faydown cloak AND (cling  grip right OR ledge grab left)) OR cling grip left OR easy scuttlebrace OR silk soar OR medium pogo off Skarr Stalker |  | Verified | ✓ |  |
@@ -48,7 +54,7 @@
 | FA | fort attic | karmelita's trust fund storage | fort attic exit | none |  | Verified | ✓ |  |
 | RN | rosary niche | check niche | rosary horde | none (jumping) |  | Verified | ✓ |  |
 | RN | rosary niche | rosary horde | check niche | invalid |  | Verified | ✓ | archive - Hutyrix Marked invalid for consistency with tool snipe connections. - Cry 11/29  Alright |
-| RS1 | rosary snipe 1 | main area | rosary horde | medium [curveclaw, pimpillo] use OR (elite ball knowledge AND medium conchcutter use) |  | Verified | ✓ |  |
+| RS1 | rosary snipe 1 | main area | rosary horde | medium &#91;curveclaw&#44; pimpillo&#93; use OR &#40;elite ball knowledge AND medium conchcutter use (see [Rosary Niche Conchcutter Snipe](https://www.youtube.com/watch?v=KctxQ01GtI0))&#41; |  | Verified | ✓ |  |
 | RS2 | rosary snipe 2 | central rise | rosary horde | easy [straight pin, threefold pin, throwing ring, silkshot original, rosary cannon] use OR easy pale nails use |  | Verified | ✓ |  |
 | SCS | soar chest snipe | central rise | queen's life saving | ponder the orb AND ((silk soar x 1 OR medium pogo off Flapping Fertid) AND [hunter, reaper, beast, witch, architect, shaman, wanderer] needle up) |  | Verified | ✓ |  |
 | NCS | niche ledge chest snipe | check niche | queen's life saving | ponder the orb AND faydown AND ([hunter,reaper,beast,witch,architect,shaman, wanderer] needle up OR easy [shaman, beast, reaper] needle strike) |  | Verified | ✓ |  |

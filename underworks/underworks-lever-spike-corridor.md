@@ -24,21 +24,22 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LC | Left-CentraL | Left Side Entrance | Central Top Shaft | Silk Soar OR Cling Grip OR Scuttlebrace OR Faydown Cloak |  | Verified | ✓ |  |
+| LC | Left-CentraL | Left Side Entrance | Central Top Shaft | Silk Soar OR  Cling Grip Either  OR Scuttlebrace  OR Faydown Cloak OR (Ledge Grab Either AND (Easy Shaman Pogo OR (Elite Ball Knowledge AND Dash Either AND Medium [Flea Brew, Air Bind, Thread Storm] Stall))) |  | Verified | ✓ |  |
 | LC | Left-CentraL | Central Top Shaft | Left Side Entrance | Nothing. (Fall) |  | Verified | ✓ |  |
-| RC | Right-Central | Right Side Entrance | Central Top Shaft | Silk Soar OR Cling Grip OR Scuttlebrace OR Faydown Cloak |  | Verified | ✓ |  |
+| RC | Right-Central | Right Side Entrance | Central Top Shaft | Silk Soar  OR Cling Grip Either  OR Scuttlebrace  OR Faydown Cloak OR (Ledge Grab Either AND (Easy Shaman Pogo OR (Elite Ball Knowledge AND Dash Either AND Medium [Flea Brew, Air Bind, Thread Storm] Stall))) |  | Verified | ✓ |  |
 | RC | Right-Central | Central Top Shaft | Right Side Entrance | Nothing. (Fall) |  | Verified | ✓ |  |
 | CL | Central-Lever | Central Top Shaft | Lever Shaft | Nothing. (fall) |  | Verified | ✓ |  |
-| CL | Central-Lever | Lever Shaft | Central Top Shaft | Activate Shaft Shortcut Lever  AND (Silk Soar OR Cling Grip OR Scuttlebrace OR Faydown Cloak) |  | Verified | ✓ |  |
-| LL | Left-Lever | Left Side Entrance | Lever Shaft | Activate Shaft Shortcut Lever  AND (Spike Pogo OR Dash OR Sprint OR Clawline OR Sharp Dart OR Faydown Cloak OR Drifter's Cloak OR Scuttlebrace) |  | Verified | ✓ |  |
-| LL | Left-Lever | Lever Shaft | Left Side Entrance | Activate Shaft Shortcut Lever  AND (Spike Pogo OR Dash OR Sprint OR Clawline OR Sharp Dart OR Faydown Cloak OR Drifter's Cloak OR Scuttlebrace) |  | Verified | ✓ |  |
+| CL | Central-Lever | Lever Shaft | Central Top Shaft | Activate Shaft Shortcut Lever AND (Silk Soar OR Cling Grip Either OR Scuttlebrace OR Faydown Cloak OR (Ledge Grab Either AND (Easy Shaman Pogo OR (Elite Ball Knowledge AND Dash Either AND Medium [Flea Brew, Air Bind, Thread Storm] Stall)))) |  | Verified | ✓ |  |
+| LL | Left-Lever | Left Side Entrance | Lever Shaft | Activate Shaft Shortcut Lever  AND (Spike Pogo OR Dash Right OR Sprint OR Clawline Right OR Sharp Dart OR Faydown Cloak OR Drifter's Cloak OR Scuttlebrace) |  | Verified | ✓ |  |
+| LL | Left-Lever | Lever Shaft | Left Side Entrance | Activate Shaft Shortcut Lever  AND (Spike Pogo OR Dash Left OR Sprint OR Clawline Left OR Sharp Dart OR Faydown Cloak OR Drifter's Cloak OR Scuttlebrace) |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Shaft Shortcut Lever | Lever Shaft | Nothing. |  | Verified | switch | ✓ |  |
-| 2 | import enemies |  |  | TODO | Needs verification |  |  |  |
+| 2 | Underworker 1 | Central Top Shaft | Nothing. |  | Verified | enemy | ✓ |  |
+| 3 | Underscrub 1 | Central Top Shaft | Nothing. |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

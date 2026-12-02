@@ -21,7 +21,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RP | Rosary Pickup | Entrance | Rosary Necklace | Ledge Grab OR Clawline OR  Cling Grip OR Scuttlebrace OR Faydown Cloak OR Silk Soar |  | Verified | ✓ |  |
+| RP | Rosary Pickup | Entrance | Rosary Necklace | Ledge Grab Right  OR Cling Grip Right  OR Easy Scuttlebrace  OR Faydown Cloak  OR Silk Soar OR Easy [Hunter, Architect, Reaper, Shaman, Beast, Wanderer] Pogo (Background Pogo) OR Easy Naked Pogo (Background Pogo) OR Easy Pogo Off [Underloft, Underworker] (Taunt Aggro) |  | Verified | ✓ |  |
 | RP | Rosary Pickup | Rosary Necklace | Entrance | Nothing. (Fall) |  | Verified | ✓ |  |
 
 ## Check Locations
@@ -29,7 +29,8 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Underworks: Frayed Rosary Necklace #1 | Rosary Necklace | Nothing. |  | Verified | collectible | ✓ |  |
-| 2 | import enemies |  |  | TODO | Needs verification |  |  |  |
+| 2 | Underloft 1 | Rosary Necklace | none |  | Verified | enemy | ✓ |  |
+| 3 | Underworker 1 | Rosary Necklace | none |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

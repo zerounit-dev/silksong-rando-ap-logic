@@ -2,7 +2,7 @@
 
 **Game ID:** Library_03
 
-**Contributors:** Rebel
+**Contributors:** Rebel, Gallos
 
 ## Subrooms
 
@@ -22,7 +22,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| V | Vertical | Entrance | Oil Room | Silk Soar OR Cling Grip OR (Scuttlebrace AND (Faydown Cloak OR Drifter's Cloak OR Clawline OR Sharpdart OR Sprint OR (Dash AND Proficient Movement (Easy Box Pogo)))) |  | Verified | ✓ | lever, one sided door |
+| V | Vertical | Entrance | Oil Room | Silk Soar x 3  OR (cling grip left AND (faydown OR cling grip right OR medium beast crest heal stall OR ((easy [hunter,wanderer,reaper,beast, architect,shaman] pogo (box pogo) OR easy naked pogo (box pogo) ) AND proficient movement))) OR (cling grip right AND faydown AND (clawline right x 2 OR sharpdart x 2 OR (easy [hunter,reaper,beast,architect,shaman] pogo (box pogo) AND proficient movement))) OR easy scuttlebrace OR (cling grip right AND proficient movement AND easy [shaman,reaper, beast] pogo (box pogo) AND (dash right OR clawline right OR sharpdart)) |  | Verified | ✓ | lever, one sided door |
 | V | Vertical | Oil Room | Entrance | Nothing. (Fall) |  | Verified | ✓ | both sides. |
 
 ## Check Locations
@@ -32,7 +32,6 @@
 | 1 | Whispering Vaults: Pale Oil | Oil Room | Activate Whispering Vaults: Flip Switch #11 |  | Verified | collectible | ✓ |  |
 | 2 | Whispering Vaults: Flip Switch #11 | Oil Room | Nothing. |  | Verified | switch | ✓ |  |
 | 3 | Whispering Vaults: Flip Switch #10 | Oil Room | Activate Whispering Vaults: Flip Switch #11 |  | Verified | switch | ✓ |  |
-| 4 | import enemies |  |  | TODO | Needs verification |  |  |  |
 
 ## Room Images
 

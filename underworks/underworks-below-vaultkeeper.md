@@ -28,8 +28,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TP | Top Path | Top Exit Corner | Top Exit Shaft | Nothing. (Fall) |  | Verified | ✓ |  |
 | TP | Top Path | Top Exit Shaft | Top Exit Corner | Cling Grip OR Scuttlebrace |  | Verified | ✓ |  |
-| NP | Needolin Path | Top Exit Shaft | Needolin Check | Nothing. (Fall) |  | Verified | ✓ | pretty precise fall |
-| NP | Needolin Path | Needolin Check | Top Exit Shaft | Cling Grip OR Spike Pogo |  | Verified | ✓ |  |
+| NP | Needolin Path | Top Exit Shaft | Needolin Check | Nothing. (Fall) | TODO | Verified | ✓ | pretty precise fall  please verify these are the intended subrooms to connect - hero, 11/29 |
+| NP | Needolin Path | Needolin Check | Top Exit Shaft | Cling Grip OR Spike Pogo |  | Verified | ✓ | pretty precise fall  please verify these are the intended subrooms to connect - hero, 11/29 |
 | LP | Left Path | Top Exit Shaft | Left Side Shafts | Nothing. (Fall) |  | Verified | ✓ |  |
 | LP | Left Path | Left Side Shafts | Top Exit Shaft | Ledge Grab OR Clawline OR Scuttlebrace OR Faydown Cloak OR Easy Shaman Pogo OR Easy Beast Charge |  | Verified | ✓ |  |
 | SP | Shell Path | Left Side Shafts | Shell Shard Check | Nothing. (fall) |  | Verified | ✓ |  |
@@ -43,7 +43,6 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Underworks: Needolin Lore #1 | Needolin Check | Needolin |  | Verified | lore | ✓ |  |
 | 2 | Underworks: Shell Shard Cache #1 | Shell Shard Check | Nothing. |  | Verified | collectible | ✓ |  |
-| 3 | import enemies |  |  | TODO | Needs verification |  |  |  |
 
 ## Room Images
 
