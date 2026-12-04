@@ -65,7 +65,7 @@
 | 1 | Mount Fay - Rosary Cache #1 | Left string | none |  | Verified | resource | ✓ | old syntax: Cling Grip left OR Silk Soar OR Ledge grab Left OR Faydown Cloak |
 | 2 | Mount Fay - Rosary Cache #2 | Mid string | none |  | Verified | resource | ✓ |  |
 | 3 | Mount Fay - Rosary Cache #3 | Right string | none |  | Verified | resource | ✓ |  |
-| 4 | Mount Fay Bench Toll Trapdoor Lever | Trapdoor | none |  | Verified | switch | ✓ | old syntax: Faydown Cloak OR Silk Soar OR ( Cling Grip Both AND Clawline Both ) OR ( Ledge Grab Both AND ( Dash Both OR Clawline Both OR Drifters Cloak ) ) |
+| 4 | Mount Fay Bench Toll Trapdoor Lever | Trapdoor | flip switch either |  | Verified | switch | ✓ | old syntax: Faydown Cloak OR Silk Soar OR ( Cling Grip Both AND Clawline Both ) OR ( Ledge Grab Both AND ( Dash Both OR Clawline Both OR Drifters Cloak ) ) |
 | 5 | Mount Fay Bench Toll Wall | Wall | break wall either |  | Verified | blockade | ✓ | can be destroyed with pogos |
 | 6 | Mount Fay Bench Toll | Lower Area | complete Mount Fay Bench Toll Lock |  | Verified | bench | ✓ |  |
 | 7 | Mount Fay Bench Toll Lock | Lower Area | Spend 60 rosaries |  | Verified | lock | ✓ |  |

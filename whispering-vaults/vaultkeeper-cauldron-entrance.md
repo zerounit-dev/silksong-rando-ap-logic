@@ -25,7 +25,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | W | Walk | Right Side | Left Side | Activate Whispering Vaults: Cauldron switch |  | Verified | ✓ |  |
 | W | Walk | Left Side | Right Side | Activate Whispering Vaults: Cauldron switch |  | Verified | ✓ |  |
-| J | Jump | Right Side | Top Room | clear Whispering Vaults: Cauldron ceiling AND (cling grip left OR (faydown AND (ledge grab either OR cling grip right OR (easy shaman pogo AND medium pale nails stall x 2))) OR silk soar OR easy scuttlebrace) |  | Verified | ✓ |  |
+| J | Jump | Right Side | Top Room | clear Whispering Vaults: Cauldron ceiling AND (cling grip left OR (faydown AND (ledge grab either OR cling grip right OR medium beast reserve bind stall OR (easy shaman pogo AND medium pale nails stall))) OR silk soar OR easy scuttlebrace) |  | Verified | ✓ |  |
 | J | Jump | Top Room | Right Side | clear Whispering Vaults: Cauldron ceiling |  | Verified | ✓ |  |
 
 ## Check Locations

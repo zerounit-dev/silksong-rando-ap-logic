@@ -2,7 +2,7 @@
 
 **Game ID:** Shadow_08
 
-**Contributors:** Herchey and Sadako Yamamura
+**Contributors:** Herchey, hutyrix, and Sadako Yamamura
 
 ## Subrooms
 
@@ -18,7 +18,7 @@
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | C | ceiling | top right | [Bilewater Lower Trap Gauntlet Hall (Shadow_10)](bilewater-lower-trap-gauntlet-hall.md) | LR | none |  | Verified | ✓ |  |
-| L | left | bench entrance | [Bilewater Mothleaf Hall (Shadow_27)](bilewater-mothleaf-hall.md) | R | none |  | Verified | ✓ |  |
+| L | left | bench entrance | [Bilewater Mothleaf Hall (Shadow_27)](bilewater-mothleaf-hall.md) | R | none |  | Verified | ✓ | Noted as unsafe, 02/12  Pitch black, requires EBK to traverse through. It will be logical someday, but it requires good breakable wall syntax |
 
 ## Subroom Connections
 

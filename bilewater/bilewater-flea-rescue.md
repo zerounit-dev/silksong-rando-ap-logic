@@ -2,7 +2,7 @@
 
 **Game ID:** Shadow_28
 
-**Contributors:** Herchey and absolutely no one else
+**Contributors:** Herchey, Hutyrix and NOT 8bitdo (awful ass controller firmware) and NOT pico8 (quite good video game console, check this: https://www.lexaloffle.com/bbs/?pid=73854) 
 
 ## Subrooms
 
@@ -15,13 +15,13 @@
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R | right | lower | [Bilewater East Column (Shadow_09)](bilewater-east-column.md) | ML | none |  | Verified | ✓ |  |
+| R | right | lower | [Bilewater East Column (Shadow_09)](bilewater-east-column.md) | ML | none |  | Verified | ✓ | blockade on other side of this door has no impact on this direction |
 
 ## Subroom Connections
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| UL | lower to upper | lower | upper | Scuttlebrace OR  cling grip left OR  (faydown AND cling grip right) |  | Verified | ✓ |  |
+| UL | lower to upper | lower | upper | Scuttlebrace OR  cling grip left OR  (faydown AND cling grip right)  OR (cling grip right AND (easy [hunter,wanderer] voltwater pogo OR medium shaman pogo OR hard [air bind,thread storm,parry,rune rage,pale nails,flea brew,plasmium,flintslate] stall)) OR  (faydown AND hard [hunter,wanderer] voltwater pogo AND (CBT wanderer voltwater pogo OR ledge grab left)) |  | Verified | ✓ | Hutyrix found some skips |
 | UL | lower to upper | upper | lower | none |  | Verified | ✓ |  |
 
 ## Check Locations

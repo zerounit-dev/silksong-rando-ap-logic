@@ -2,7 +2,7 @@
 
 **Game ID:** Bone_04
 
-**Contributors:** herounit, hutyrix
+**Contributors:** herounit, hutyrix, Pyxl
 
 ## Subrooms
 
@@ -13,6 +13,7 @@
 | S3 | middle upper platform | ✓ |
 | S4 | shakra intro | ✓ |
 | S5 | bench spot | ✓ |
+| S6 | Bench gate switch | ✓ |
 
 ## Room Transitions
 
@@ -40,6 +41,8 @@
 | V3 | vertical 3 | shakra intro | right lower path | none (falling) |  | Verified | ✓ |  |
 | G2 | gap 2 | middle upper platform | shakra intro | run left OR dash left OR easy beast pogo OR easy architect pogo OR drifters OR faydown OR clawline left OR sharpdart |  | Verified | ✓ |  |
 | G2 | gap 2 | shakra intro | middle upper platform | clawline right OR sharpdart OR dash right OR ((easy beast pogo OR hard shaman pogo) AND run right) |  | Verified | ✓ | anything that would get you from lower to upper is excluded for simplicity (ledge grab) |
+| HL | hit lever | bench spot | Bench gate switch | None |  | Verified |  |  |
+| SSS | Stupid shaman skip | shakra intro | Bench gate switch | Elite ball knowledge AND ( Shaman attack left OR Easy hunter charge OR Easy wanderer charge OR easy architect charge OR easy witch charge ) |  | Verified |  |  |
 
 ## Check Locations
 
@@ -56,7 +59,7 @@
 | 9 | map the marrow | shakra intro | spend 50 rosaries |  | Verified | collectible |  | shakra's shop |
 | 10 | map bench pins | shakra intro | spend 60 rosaries |  | Verified | collectible |  | shakra's shop |
 | 11 | map bellway pins | shakra intro | spend 60 rosaries |  | Verified | collectible |  | shakra's shop \| appears to be bugged in availability logic still. shows available but isn't |
-| 12 | bench gate switch | bench spot | flip switch up |  | Verified | switch | ✓ |  |
+| 12 | bench gate switch | Bench gate switch | flip switch up |  | Verified | switch | ✓ | added subroom cause someone found the switch is hittable through the gate with shaman |
 | 13 | bench | bench spot | none |  | Verified | bench | ✓ |  |
 | 14 | volatile flintbeetle 2 | right upper path | complete THE volatile flintbeetles wish promised |  | Verified | miniboss | ✓ | this one swaps position based on when the marrow bellshrine is activated (per the wiki) - best to ensure both locations are accessible for the quest |
 | 15 | Pilgrim Pouncer 1 | right upper path | have Progressive Swift Step |  | Verified | enemy | ✓ | ded if shakra here |

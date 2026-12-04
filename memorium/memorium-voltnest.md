@@ -8,31 +8,35 @@
 
 | No. | Subroom | Annotated |
 | --- | --- | --- |
-| S1 | left |  |
-| S2 | Memorium stuff |  |
+| S1 | left | ✓ |
+| S2 | stuff | ✓ |
+| S3 | arena | ✓ |
 
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L | left1 | left | [Memorium Start Shaft (Arborium_01)](memorium-start-shaft.md) | VN | nada |  | Verified | ✓ |  |
-| T | top1 | Memorium stuff | [BEEG flea (Arborium_08)](beeg-flea.md) | b | (silk soar AND silkhearts x 1) OR ledge grab OR faydown cloak OR cling grip |  | Verified | ✓ |  |
+| T | top1 | stuff | [BEEG flea (Arborium_08)](beeg-flea.md) | b | silk soar  OR ledge grab either OR cling grip either OR faydown OR easy shaman pogo |  | Verified | ✓ |  |
 
 ## Subroom Connections
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LM | memorium volt back and forth | left | Memorium stuff | (clawline AND silkhearts x 1 AND (spike pogo OR dash OR silkhearts x 2 OR drifter's cloak OR faydown cloak)) OR (cling grip AND run) OR (drifters AND (spike pogo OR faydown cloak)) OR (faydown cloak AND (run OR spike pogo)) OR (run AND spike pogo) OR easy beast pogo |  | Verified |  | OR (easy damage boost AND clawline AND silkhearts 1) can be added once damage boosts are added |
-| LM | memorium volt back and forth | Memorium stuff | left | cling grip  OR (clawline AND silkhearts x 1)  OR (faydown cloak AND spike pogo)  OR drifters  OR easy beast pogo  OR medium [hunter, reaper, architect] pogo OR (elite ball knowledge AND (easy [shaman, wanderer] pogo OR hard witch pogo)) |  | Verified |  |  |
+| LM | memorium volt back and forth | left | stuff | easy beast pogo OR clawline right x 2  OR ( run AND ( dash right OR clawline right OR faydown OR sharpdart OR drifters OR easy [ reaper, wanderer, hunter, architect, witch, shaman ] pogo ) ) OR ( dash right AND ( clawline right OR faydown OR sharpdart OR drifters OR easy [ reaper, wanderer, hunter, architect, witch, shaman ] pogo ) ) OR ( clawline right AND ( faydown OR sharpdart OR drifters OR easy [ reaper, wanderer, hunter, architect, witch, shaman ] pogo ) ) OR ( faydown AND ( cling grip either OR sharpdart OR drifters OR easy [ reaper, wanderer, hunter, architect, witch, shaman ] pogo ) ) OR ( sharpdart AND ( drifters OR easy [ reaper, wanderer, hunter, architect, witch, shaman ] pogo ) ) OR ( drifters AND easy [ reaper, wanderer, hunter, architect, witch, shaman ] pogo )  OR ( flea brew AND ( dash right OR clawline right OR sharpdart OR ( faydown AND ledge grab right ) OR cling grip both OR easy [ reaper, wanderer, hunter, architect, witch, shaman ] pogo OR ( ( cling grip left OR faydown ) AND ( easy damage boost OR easy [ flea brew, plasmium, flintslate, voltvessels ] stall ) ) ) )  OR ( cling grip left AND ( run OR clawline right OR sharpdart ) ) OR ( run AND easy damage boost ) OR ( clawline right AND ledge grab right ) |  | Verified | ✓ | OR (easy damage boost AND clawline AND silkhearts 1) can be added once damage boosts are added  the big chunk can be replaced with ANY 2 [ run, dash right, clawline right, faydown, sharpdart, drifters, easy [ reaper, wanderer, hunter, architect, witch, shaman ] pogo ] |
+| LM | memorium volt back and forth | stuff | left | cling grip both OR clawline left OR drifters  OR sharpdart OR easy [ beast, architect ] pogo OR medium [ hunter, reaper ] pogo OR ( elite ball knowledge AND ( easy [shaman, wanderer] pogo OR hard witch pogo ) )  OR ( run AND ( dash left OR faydown OR cling grip right OR easy [ reaper, wanderer, hunter, architect, witch, shaman ] pogo ) ) OR ( dash left AND ( faydown OR cling grip right OR easy [ reaper, wanderer, hunter, architect, witch, shaman ] pogo ) ) OR ( faydown AND ( cling grip either OR easy [ reaper, wanderer, hunter, architect, witch, shaman ] pogo ) ) OR ( cling grip right AND easy [ reaper, wanderer, hunter, architect, witch, shaman ] pogo )  OR ( flea brew AND ( dash left OR faydown OR cling grip right OR easy [ reaper, wanderer, hunter, architect, witch, shaman ] pogo ) )  OR ( run AND easy damage boost ) OR ( clawline left AND ledge grab left ) |  | Verified | ✓ |  |
+| BW | break wall | stuff | arena | break wall right AND ( silk soar  OR ledge grab right OR cling grip right OR faydown OR easy shaman pogo ) |  | Verified | ✓ |  |
+| BW | break wall | arena | stuff | break wall left AND complete Memoria gauntlet AND ( silk soar  OR ledge grab left OR cling grip left OR faydown OR easy shaman pogo ) |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Voltvessels | Memorium stuff | complete Memoria gauntlet |  | Verified | collectible | ✓ |  |
-| 2 | Memoria gauntlet | Memorium stuff | Combat Requirements |  | Verified | gauntlet | ✓ | custom name |
-| 3 | Memoria 1 |  |  |  |  | enemy | ✓ |  |
-| 4 | Memoria 2 |  |  |  |  | enemy | ✓ |  |
+| 1 | Materium | stuff | none |  | Verified | collectible | ✓ |  |
+| 2 | Voltvessels | arena | complete Memoria gauntlet |  | Verified | collectible | ✓ |  |
+| 3 | Memoria gauntlet | arena | Combat Requirements |  | Verified | gauntlet | ✓ | custom name |
+| 4 | Memoria 1 | arena | Soul Memoria |  | Verified | enemy | ✓ |  |
+| 5 | Memoria 2 | arena | Soul Memoria |  | Verified | enemy | ✓ |  |
 
 ## Notes
 

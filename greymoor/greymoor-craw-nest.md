@@ -48,13 +48,13 @@
 | 11 | Craw 1 | craw arena | nothing |  | Verified | enemy | ✓ | Spawn conditions: hitCrowCourtSwitch=false |
 | 12 | Craw 2 | craw arena | nothing |  | Verified | enemy | ✓ | Spawn conditions: hitCrowCourtSwitch=false |
 | 13 | Craw 3 | craw arena | nothing |  | Verified | enemy | ✓ | Spawn conditions: hitCrowCourtSwitch=false |
-| 14 | Tallcraw 1 | craw arena | nothing |  | Verified | enemy | ✓ | Spawn conditions: CrowCourtInSession=false |
+| 14 | Tallcraw 1 | craw arena | nothing |  | Verified | enemy |  | Spawn conditions: CrowCourtInSession=false |
 | 15 | Craw 4 | craw arena | nothing |  | Verified | enemy | ✓ | Spawn conditions: hitCrowCourtSwitch=false |
 | 16 | Craw 5 | craw arena | nothing |  | Verified | enemy | ✓ | Spawn conditions: hitCrowCourtSwitch=false |
 | 17 | Craw 6 | craw arena | nothing |  | Verified | enemy | ✓ | Spawn conditions: hitCrowCourtSwitch=false |
 | 18 | Craw 7 | craw arena | nothing |  | Verified | enemy | ✓ | Spawn conditions: hitCrowCourtSwitch=false |
 | 19 | Craw 8 | craw arena | nothing |  | Verified | enemy | ✓ | Spawn conditions: hitCrowCourtSwitch=false |
-| 20 | Tallcraw 2 | craw arena | nothing |  | Verified | enemy | ✓ | Spawn conditions: CrowCourtInSession=false |
+| 20 | Tallcraw 2 | craw arena | nothing |  | Verified | enemy |  | Spawn conditions: CrowCourtInSession=false |
 | 21 | Squatcraw 2 | craw arena | nothing |  | Verified | enemy | ✓ | Spawn conditions: CrowCourtInSession=false |
 | 22 | Tallcraw 3 | craw arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: CrowCourtInSession=false |
 | 23 | Squatcraw 3 | craw arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: CrowCourtInSession=false |

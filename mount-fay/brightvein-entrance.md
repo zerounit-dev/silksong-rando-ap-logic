@@ -13,7 +13,7 @@ No subrooms defined.
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L | left1 |  | [Mount Fay Magnetite Outcropping (Peak_05e)](mount-fay-magnetite-outcropping.md) | UR | None |  | Verified | ✓ |  |
-| D | door1 |  | [Brightvein (Peak_06)](brightvein.md) | L | entrance randomizer on OR Faydown OR CBT damage boost x 4 OR (hard damage boost x 4 AND bind) OR (medium damage boost x 4 AND bind AND medium flintslate use x 3) |  | Verified | ✓ | I know this syntax is VERY controversial and using syntax that was NOT supposed to be used like that, but without ER i think NO ONE wants to damage tank that much.  As always, feel free to roast me on discord -Hutyrix, 12/01/26 |
+| D | door1 |  | [Brightvein (Peak_06)](brightvein.md) | L | entrance randomizer on OR Faydown OR CBT damage boost x 4 OR (hard damage boost x 4 AND bind) OR (medium damage boost x 4 AND bind AND medium flintslate use x 3) |  | Verified | ✓ | I know this syntax is VERY controversial and using syntax that was NOT supposed to be used like that, but without ER i think NO ONE wants to damage tank that much.  As always, feel free to roast me on discord -Hutyrix, 12/01/26  We'll see. https://discord.com/channels/522404910445232130/1539140507618508860/1578172066031607819 -Hutyrix, 12/03/26 |
 
 ## Subroom Connections
 

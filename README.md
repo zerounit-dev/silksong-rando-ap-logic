@@ -651,6 +651,7 @@ Generated from the non-archived records in the accompanying frozen SQLite snapsh
 - [Bellhart Wish Wall](./wish-menus/bellhart-wish-wall.md)
 - [Bellhart Deliveries](./wish-menus/bellhart-deliveries.md)
 - [Songclave Wish Wall](./wish-menus/songclave-wish-wall.md)
+- [Sea of Sorrow Wish Wall](./wish-menus/sea-of-sorrow-wish-wall.md)
 
 ## Image Credits
 

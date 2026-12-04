@@ -15,7 +15,7 @@
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LR | right2 | Behind Wall | [Mount Fay Bench Toll (Bellway_Peak)](mount-fay-bench-toll.md) | LL | None |  | Verified | ✓ | No longer unsafe. important change, because after you get brekable wall check, and progress further if you found this dead end already -Hutyrix, 11/30/26 |
+| LR | right2 | Behind Wall | [Mount Fay Bench Toll (Bellway_Peak)](mount-fay-bench-toll.md) | LL | None |  | Verified | ✓ | No longer unsafe. After you get breakable wall check, you can progress further if you found this dead end already -Hutyrix, 11/30/26 |
 | UR | right1 | Main | [Mount Fay Bench Toll (Bellway_Peak)](mount-fay-bench-toll.md) | UL | None |  | Verified | ✓ |  |
 
 ## Subroom Connections

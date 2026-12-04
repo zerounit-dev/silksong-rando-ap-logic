@@ -2,7 +2,7 @@
 
 **Game ID:** Coral_37
 
-**Contributors:** skai
+**Contributors:** skai, hutyrix
 
 ## Subrooms
 
@@ -15,7 +15,7 @@
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L | Left | Silkeater Area | [Blasted Steps Shakra Room (Coral_12)](blasted-steps-shakra-room.md) | R | Nothing |  | Verified | ✓ |  |
+| L | Left | Silkeater Area | [Blasted Steps Shakra Room (Coral_12)](blasted-steps-shakra-room.md) | R | attack up OR (cloaked AND (attack left OR attack right)) OR [reaper,beast,architect,shaman] attack down OR hard naked pogo |  | Verified | ✓ |  |
 
 ## Subroom Connections
 
@@ -32,6 +32,10 @@
 | 2 | A Vassal Lost Wish Promised | Steel Soul Area | Steel Soul On AND Get 1 Maps |  | Verified | event | ✓ | must have a map requirement per the wiki |
 | 3 | A Vassal Lost Wish Granted | Steel Soul Area | defeat THE Summoned Savior Boss Fight |  | Verified | event | ✓ |  |
 | 4 | Growstone | Steel Soul Area | complete A Vassal Lost Wish Granted |  | Verified | collectible | ✓ |  |
+
+## Notes
+
+Added support for needle rando, breakable wall rando support still needed (no check for steel soul wall) -Hutyrix, 12/02/26
 
 ## Room Images
 

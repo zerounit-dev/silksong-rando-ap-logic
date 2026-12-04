@@ -33,9 +33,9 @@
 | G1 | gap 1 | middle upper platform | upper left exit | run left  OR ledge grab left  OR clawline left  OR faydown cloak  OR drifter's cloak   OR sharpdart  OR easy hunter pogo  OR easy beast pogo  OR (architect slash left AND easy architect pogo) |  | Verified | ✓ | based on after platform falls |
 | V2 | vertical 2 | main floor | lower right exit | ledge grab right  OR faydown cloak  OR silk soar  OR scuttlebrace  OR easy shaman pogo  OR easy beast needle strike  OR cling grip right  OR (easy beast pogo AND easy [flea brew, thread storm, rune rage, air bind, cross stitch] stall ) OR (elite ball knowledge AND dash right AND (easy beast pogo OR (easy [flea brew, thread storm, rune rage, air bind, cross stitch] stall))) |  | Verified | ✓ |  |
 | V2 | vertical 2 | lower right exit | main floor | none (falling) |  | Verified | ✓ |  |
-| V3 | vertical 3 | main floor | upper right exit | ledge grab right OR faydown cloak OR silk soar OR scuttlebrace OR cling grip right |  | Verified |  |  |
-| V3 | vertical 3 | upper right exit | main floor | none (falling) |  | Verified |  |  |
-| G2 | gap 2 | upper right exit | middle upper platform | run left  OR cling grip both OR dash left  OR drifter's cloak  OR faydown cloak  OR silk soar  OR clawline left  OR sharpdart OR scuttlebrace  OR (proficient movement AND (architect slash left OR cling grip right OR easy wanderer needle strike))  OR easy beast pogo  OR easy [beast, architect] needle strike |  | Verified | ✓ |  |
+| V3 | vertical 3 | main floor | upper right exit | ledge grab right OR faydown cloak OR silk soar OR scuttlebrace OR cling grip either OR easy beast charge OR easy shaman pogo |  | Verified | ✓ |  |
+| V3 | vertical 3 | upper right exit | main floor | none (falling) |  | Verified | ✓ |  |
+| G2 | gap 2 | upper right exit | middle upper platform | run left  OR cling grip both OR dash left  OR drifter's cloak  OR faydown cloak  OR silk soar  OR clawline left  OR sharpdart OR scuttlebrace  OR (proficient movement AND (architect slash left OR cling grip right OR medium shaman pogo))  OR easy beast pogo  OR easy [beast, architect,wanderer] needle strike |  | Verified | ✓ |  |
 | G2 | gap 2 | middle upper platform | upper right exit | none (jump) |  | Verified | ✓ |  |
 | V4 | vertical 4 | main floor | middle upper platform | silk soar |  | Verified | ✓ |  |
 | V4 | vertical 4 | middle upper platform | main floor | none (falling) |  | Verified | ✓ |  |

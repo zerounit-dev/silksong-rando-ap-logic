@@ -35,20 +35,20 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | one jump | base | Almost bottom | cling grip OR ledge grab OR faydown cloak OR (silk soar AND silkhearts x 1 ) |  | Verified |  |  |
+| 1 | one jump | base | Almost bottom | cling grip either OR ledge grab either OR faydown cloak OR silk soar x 1 |  | Verified |  |  |
 | 2 | drop | Almost bottom | base | nada |  | Verified |  |  |
 | 3 | drop farther | Almost middle | Lore Platform | nada |  | Verified |  |  |
-| 4 | couple jumps | Almost bottom | Almost middle | faydown cloak OR (silk soar AND silkhearts x 1) |  | Verified |  |  |
-| l | lore | Almost bottom | Lore Platform | cling grip OR ledge grab OR faydown cloak OR (silk soar AND silkhearts x 1) OR (clawline AND silkhearts x 1 AND easy scuttlebrace) |  | Verified |  |  |
+| 4 | couple jumps | Almost bottom | Almost middle | (faydown AND (proficient movement OR ledge grab either OR cling grip either OR easy enemy pogo OFF mossgrub OR easy shaman pogo OR easy beast charge)) OR silksoar x 2   OR (silksoar x 1 AND (cling grip right OR ledge grab right OR (cling grip left AND (clawline left OR sharpdart OR dash left)))) |  | Verified |  |  |
+| l | lore | Almost bottom | Lore Platform | cling grip either OR ledge grab either OR faydown cloak OR silk soar x 1 OR easy scuttlebrace |  | Verified |  |  |
 | 5 | drop a lil bit | Lore Platform | Almost bottom | nada |  | Verified |  |  |
 | O | one way | above evil wall | Almost middle | nada |  | Verified |  |  |
-| V | Ventrica-slightly below | above evil wall | Ventrica ledge | ((run OR (clawline AND silkhearts x 1))AND (cling grip OR ledge grab)) OR faydown cloak OR (cling grip AND (drifters OR easy needle strike stall(architect))) |  | Verified |  | easy damage boost AND (drifter's cloak OR ledge grab) OR silk soar OR faydown cloak OR (run And ledge grab)  can be added once damage boosts are added   OR (drifter's cloak AND cling grip)  can be added but also needs some kinda precise movement setting |
+| V | Ventrica-slightly below | above evil wall | Ventrica ledge | faydown OR (elite ball knowledge AND medium enemy pogo OFF mossmir) | TODO | Verified |  |  |
 | V | Ventrica-slightly below | Ventrica ledge | above evil wall | nada |  | Verified |  |  |
 | VV | ventrica volt | Volt Ledge | Ventrica ledge | nada |  | Verified |  |  |
-| VV | ventrica volt | Ventrica ledge | Volt Ledge | sprint OR (clawline AND silkhearts x 1) OR cling grip OR faydown cloak OR easy needle strike stall(architect) OR medium needle strike stall(wanderer) OR easy beast pogo OR (easy needle strike stall(reaper) AND ledge grab) |  | Verified |  |  |
+| VV | ventrica volt | Ventrica ledge | Volt Ledge | faydown OR | TODO | Verified |  |  |
 | tv | top | Tippidy top | Volt Ledge | nada |  | Verified |  |  |
-| tv | top | Volt Ledge | Tippidy top | faydown cloak OR (silk soar AND silkhearts x 1) |  | Verified |  | theres is some stuff you can do to avoid needing a silkheart that requires other items |
-| wv | wall to volt | above evil wall | Volt Ledge | silk soar |  | Verified |  |  |
+| tv | top | Volt Ledge | Tippidy top |  | TODO | Verified |  | theres is some stuff you can do to avoid needing a silkheart that requires other items |
+| wv | wall to volt | above evil wall | Volt Ledge |  | TODO | Verified |  |  |
 
 ## Check Locations
 

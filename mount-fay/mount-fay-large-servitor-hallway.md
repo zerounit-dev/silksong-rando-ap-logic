@@ -2,7 +2,7 @@
 
 **Game ID:** Peak_04d
 
-**Contributors:** Pyxl
+**Contributors:** Pyxl and Sparky
 
 ## Subrooms
 

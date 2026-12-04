@@ -2,7 +2,7 @@
 
 **Game ID:** Library_11
 
-**Contributors:** Rebel
+**Contributors:** Rebel, Cry
 
 ## Subrooms
 
@@ -27,10 +27,10 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SST | Side Shaft Traversal | Side Shaft Bottom Exit | Side Shaft Top Exit | Cling Grip OR (Scuttlebrace AND Spike Pogo) |  | Verified | ✓ |  |
+| SST | Side Shaft Traversal | Side Shaft Bottom Exit | Side Shaft Top Exit | Cling Grip Both  OR (Cling Grip Either AND (Faydown Cloak OR Spike Pogo)) OR (Spike Pogo AND ((Easy Scuttlebrace AND Faydown Cloak) OR (Medium Scuttlebrace AND (Medium Hunter Pogo OR Medium [Witch, Architect] Pogo OR Easy [Shaman, Reaper, Wanderer, Beast] Pogo)))) |  | Verified | ✓ |  |
 | SST | Side Shaft Traversal | Side Shaft Top Exit | Side Shaft Bottom Exit | Nothing. (Fall) |  | Verified | ✓ |  |
-| MST | Main Shaft Traversal | Elevator Shaft | Bottom Exit | Spike Pogo OR (Cling Grip AND (Faydown Cloak OR Drifter's Cloak OR Dash OR Clawline OR Sharp Dart)) OR (Hard Scuttlebrace AND (Clawline OR (Faydown Cloak AND Drifter's Cloak))) |  | Verified | ✓ |  |
-| MST | Main Shaft Traversal | Bottom Exit | Elevator Shaft | Cling Grip AND (Drifter's Cloak OR Clawline OR Sharp Dart OR Spike Pogo) |  | Verified | ✓ | requires the elevator be moved up, but seeing as its a permanently available toggle i dont think i need to state that |
+| MST | Main Shaft Traversal | Elevator Shaft | Bottom Exit | Spike Pogo OR (Cling Grip Both AND Dash Right AND Easy Naked POgo) |  | Verified | ✓ |  |
+| MST | Main Shaft Traversal | Bottom Exit | Elevator Shaft | Spike Pogo AND (Cling Grip Left OR (Faydown Cloak AND (Cling Grip Right OR Easy Scuttlebrace OR Easy [Shaman, Architect, Reaper, Beast] Pogo)) OR (Medium Scuttlebrace AND (Dash Right OR Drifter's Cloak))) | TODO | Verified | ✓ | requires the elevator be moved up, but seeing as its a permanently available toggle i dont think i need to state that - Rebel  Wanted to verify on Elevator state and how it effects reqs. Lever is resuable infinitely upon first activation but there is no way to reach it from the bottom subroom if it is currently in "Down" position. Might if possible make it default to up position on room refresh? (Shaft bottom switch can always bring it down).- Cry 12/2 |
 
 ## Check Locations
 

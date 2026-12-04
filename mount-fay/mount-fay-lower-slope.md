@@ -26,8 +26,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SH | Shaft | Ceiling Area | Right Exit | Complete Mount Fay Slope Lever |  | Verified | ✓ |  |
 | SH | Shaft | Right Exit | Ceiling Area | Complete Mount Fay Slope Lever AND ( ( Faydown Cloak AND Drifters Cloak AND Cling Grip Either AND Sharpdart ) OR Silk Soar OR ( Clawline Both AND Faydown Cloak AND Cling Grip Either ) ) |  | Verified | ✓ |  |
-| BS | Big Slope | Right Exit | Bottom | None |  | Verified | ✓ |  |
-| BS | Big Slope | Bottom | Right Exit | Faydown Cloak OR ( Cling Grip Both AND Clawline Right ) |  | Verified | ✓ |  |
+| BS | Big Slope | Right Exit | Bottom | cloaked OR (medium naked pogo AND medium damage boost x 1) |  | Verified | ✓ | old logic: none |
+| BS | Big Slope | Bottom | Right Exit | Faydown Cloak OR ( Cling Grip Both AND Clawline Right )   OR (CBT shaman scuttle slide AND intended pogo off driftlin AND silk soar) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -36,11 +36,11 @@
 | 1 | Mount Fay Slope Lever | Ceiling Area | None |  | Verified | switch | ✓ |  |
 | 2 | Driftlin 1 | Right Exit | None |  | Verified | enemy | ✓ |  |
 | 3 | Driftlin 2 | Right Exit | Faydown Cloak |  | Verified | enemy | ✓ |  |
-| 4 | Driftlin 3 | Right Exit | None |  | Verified | enemy | ✓ |  |
-| 5 | Driftlin 4 | Right Exit | Faydown Cloak |  | Verified | enemy | ✓ |  |
+| 4 | Driftlin 3 | Bottom | Silk soar x 1 |  | Verified | enemy | ✓ | easiest from bottom with soar |
+| 5 | Driftlin 4 | Right Exit | attack up (non-crest-dependent) |  | Verified | enemy | ✓ |  |
 | 6 | Driftlin 5 | Right Exit | None |  | Verified | enemy | ✓ |  |
 | 7 | Driftlin 6 | Right Exit | None |  | Verified | enemy | ✓ |  |
-| 8 | Driftlin 7 | Right Exit | None |  | Verified | enemy | ✓ |  |
+| 8 | Driftlin 7 | Bottom | faydown OR  ((cling grip either OR easy scuttlebrace) AND (clawline right x 1 OR sharpdart OR (dash right AND proficient movement (slope climbing)))) |  | Verified | enemy | ✓ | the easiest driftlin to kill, from both sides (if you do not have attack up) |
 | 9 | Driftlin 8 | Right Exit | None |  | Verified | enemy | ✓ |  |
 | 10 | Driftlin 9 | Bottom | Faydown Cloak OR ( Cling Grip Both AND Clawline Right ) |  | Verified | enemy | ✓ |  |
 

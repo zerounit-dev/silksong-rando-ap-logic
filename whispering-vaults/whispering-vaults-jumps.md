@@ -43,7 +43,7 @@
 | L2 | left to jump 2 | Jump 2 | Arena | dash right OR run OR spike pogo OR clawline right OR faydown OR drifters |  | Verified | ✓ |  |
 | LR | stuff to entry | Room With Stuff | left entry | activate Whispering Vaults: Switch right songlcave |  | Verified | ✓ |  |
 | LR | stuff to entry | left entry | Room With Stuff | activate Whispering Vaults: Switch right songlcave |  | Verified | ✓ |  |
-| 2R | jump 2 to rosary | Jump 2 | Rosary Necklace | (run AND faydown AND easy beast pogo)  OR (faydown AND clawline left AND spike pogo) OR (silk soar AND faydown AND spike pogo) |  | Verified | ✓ |  |
+| 2R | jump 2 to rosary | Jump 2 | Rosary Necklace | (run AND faydown AND easy beast pogo)  OR (faydown AND spike pogo AND (clawline left OR easy [shaman,beast] pogo)) OR (silk soar AND spike pogo AND (faydown OR (medium silk soar cancel AND (easy [shaman,wanderer,reaper,architect] pogo OR medium [hunter,witch,beast] pogo)))) |  | Verified | ✓ |  |
 | 2R | jump 2 to rosary | Rosary Necklace | Jump 2 | spike pogo |  | Verified | ✓ |  |
 
 ## Check Locations

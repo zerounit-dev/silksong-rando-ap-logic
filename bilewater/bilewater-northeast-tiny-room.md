@@ -2,7 +2,7 @@
 
 **Game ID:** Shadow_25
 
-**Contributors:** Herchey and NOT 8bitdo (awful ass controller firmware)
+**Contributors:** Herchey and absolutely no one else
 
 ## Subrooms
 

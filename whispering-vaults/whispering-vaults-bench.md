@@ -26,10 +26,10 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L | Loot! | Side Room | Loot shiny | Silk Soar x 2 OR Cling Grip either OR easy Scuttlebrace |  | Verified | ✓ |  |
+| L | Loot! | Side Room | Loot shiny | Silk Soar x 2 OR Cling Grip either OR easy Scuttlebrace OR (faydown AND ledge grab left AND easy bind stall) |  | Verified | ✓ |  |
 | L2 | rosaries snipe | Side Room | Loot rosaries | Silk Soar x 2 OR Cling Grip either OR easy Scuttlebrace OR (( ledge grab right OR easy shaman pogo OR easy beast charge) AND (easy [pimpillo,cogwork wheel,voltvessels] use OR medium curveclaw use x 4)) OR faydown |  | Verified | ✓ |  |
 | BT | Bench Time! | Bench | Cardinius | clear  Whispering Vaults: Bench Breakable Floor |  | Verified | ✓ |  |
-| BT | Bench Time! | Cardinius | Bench | silk soar OR easy shaman scuttle slide OR (faydown AND (cling grip either OR easy scuttlebrace)) OR (cling grip right AND (run OR dash right OR clawline right OR sharpdart OR flea brew OR easy [beast, architect] charge)) |  | Verified | ✓ |  |
+| BT | Bench Time! | Cardinius | Bench | silk soar OR easy shaman scuttle slide OR (faydown AND (cling grip either OR easy scuttlebrace)) OR (cling grip right AND (run OR dash right OR clawline right OR sharpdart OR flea brew OR easy [beast, architect] charge OR hard beast bind stall)) |  | Verified | ✓ |  |
 | PC | Psalm Cylinder | Cardinius | Cylinder | Silk Soar  OR Cling Grip either OR easy Scuttlebrace |  | Verified | ✓ |  |
 | PC | Psalm Cylinder | Cylinder | Cardinius | Nothing (Fall) |  | Verified | ✓ |  |
 

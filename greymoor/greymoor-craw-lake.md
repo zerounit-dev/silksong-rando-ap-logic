@@ -72,6 +72,7 @@
 | SL | spike lower | upper craw nest | spike room lower entrance | ((easy beast pogo AND (sharpdart x 1 OR clawline left x 1 OR (faydown cloak AND ledge grab left))) OR (clawline left x 1 AND (progressive swift step 2 left OR faydown cloak OR drifters cloak OR sharpdart x 1)) OR (sharpdart x 1 AND (faydown cloak OR drifters cloak OR progressive swift step 2 left)) OR (progressive swift step 2 left AND drifters cloak)) AND prereq spike room lever |  | Verified | ✓ |  |
 | SU | spike upper | spiked room | left top craw nest | (proficient movement AND spike pogo) OR prereq balloon lever IN greymoor craw nest |  | Verified | ✓ |  |
 | SU | spike upper | left top craw nest | spiked room | none |  | Verified | ✓ |  |
+| F0 | fall 0 | lil top | upper craw nest | none (falling) |  | Verified | ✓ | important for ER |
 | F1 | fall 1 | left top craw nest | upper craw nest | none (just fall) |  | Verified | ✓ |  |
 | F1 | fall 1 | upper craw nest | left top craw nest | silk soar OR (cling grip left AND ((easy pogo off craw AND prereq balloon lever IN greymoor craw nest) OR faydown cloak)) |  | Verified | ✓ |  |
 | F2 | fall 2 | right top craw nest | stupid platform i hate | nothing (just fall) |  | Verified | ✓ |  |
@@ -97,7 +98,7 @@
 | BL | building left | craw building middle | craw building lower left | nothing |  | Verified | ✓ |  |
 | BR | building right | craw building lower right | craw building middle | ((ledge grab left OR easy shaman pogo) AND faydown cloak) OR cling grip left OR silk soar OR (easy [hunter,wanderer] voltwater pogo x 1 AND faydown) OR (cbt wanderer voltwater pogo x 2) OR (cbt hunter voltwater pogo x 2 AND ledge grab left) OR prereq balloon lever IN greymoor craw nest |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
 | BR | building right | craw building middle | craw building lower right | nothing |  | Verified | ✓ |  |
-| RA | roof access | craw building middle | craw building roof | silk soar OR cling grip either OR (faydown AND ((medium [hunter,wanderer] voltwater pogo x 1 AND ledge grab left) OR hard [hunter,wanderer] voltwater pogo x 1)) OR (faydown AND easy [shaman] pogo AND ledge grab either) OR prereq balloon lever IN greymoor craw nest |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
+| RA | roof access | craw building middle | craw building roof | silk soar OR cling grip either OR scuttlebrace OR (faydown AND ((medium [hunter,wanderer] voltwater pogo x 1 AND ledge grab left) OR hard [hunter,wanderer] voltwater pogo x 1)) OR (faydown AND ledge grab either AND (easy shaman pogo OR medium [air bind,thread storm,rune rage,flea brew] stall)) OR prereq balloon lever IN greymoor craw nest |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
 | RA | roof access | craw building roof | craw building middle | nothing |  | Verified | ✓ |  |
 | MD | metal door | craw building lower left | craw building lower right | prereq metal door OR swim |  | Verified | ✓ |  |
 | MD | metal door | craw building lower right | craw building lower left | prereq metal door OR swim |  | Verified | ✓ |  |
@@ -109,6 +110,7 @@
 | LG4 | lage gap 4 | verdania ledge | craw building roof | faydown cloak AND (clawline left x 2 OR sharpdart x 2 OR ((clawline left x 1 OR sharpdart x 1) AND (progressive swift step 1 OR (drifters cloak AND ledge grab left)))) |  | Verified | ✓ |  |
 | F7 | fall 7 | small ass platform | lower left section | nothing |  | Verified | ✓ |  |
 | F7 | fall 7 | lower left section | small ass platform | (easy Silk Soar Cancel AND faydown) OR (faydown AND cling grip left AND (hard [hunter,wanderer] voltwater pogo x 1 OR hard pogo off craw)) |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
+| F8 | fall 8 | middle craw nest left | lower left section | none (falling) |  | Verified | ✓ | important for ER |
 | SR | stupid room | verdania ledge | stupid space behind stupid wall | ACT 3 AND have Simple Key Green Prince AND activate Bellshrine Enclave - Lever IN bellshrine-enclave AND defeat Cogwork Dancers Boss Fight IN cog dancers AND prereq Cog dancers - Green prince meeting IN cog dancers |  | Verified | ✓ |  |
 | SR | stupid room | stupid space behind stupid wall | verdania ledge | ACT 3 AND have Simple Key Green Prince AND activate Bellshrine Enclave - Lever IN bellshrine-enclave AND defeat Cogwork Dancers Boss Fight IN cog dancers AND prereq Cog dancers - Green prince meeting IN cog dancers |  | Verified | ✓ |  |
 | FS | flea shaft | flea room middle | flea room upper | cling grip right OR scuttlebrace OR silk soar OR ((faydown cloak OR easy [hunter, shaman, reaper, wanderer, beast, architect] pogo) AND cling grip left) |  | Verified | ✓ |  |

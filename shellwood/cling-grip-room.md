@@ -51,7 +51,7 @@
 | COU | CO UL | Core | Upper Level | Silk Soar OR ( Clawline Right AND Faydown Cloak AND ( Cling grip left OR Scuttlebrace ) ) OR ( Easy pogo off Phacia AND ( ( Cling grip left OR Scuttlebrace ) AND ( Faydown Cloak OR Easy reaper pogo OR easy shaman pogo ) ) ) |  | Verified | ✓ |  |
 | COU | CO UL | Upper Level | Core | None |  | Verified | ✓ |  |
 | ULM | UL MT | Upper Level | Middle Left Transition | None |  | Verified | ✓ |  |
-| UUR | UL UR | Upper Level | Upper Right Transition | Silk Soar OR Cling grip right OR scuttlebrace |  | Verified | ✓ |  |
+| UUR | UL UR | Upper Level | Upper Right Transition | Silk Soar OR Cling grip right OR scuttlebrace OR ( CBT rosary cannon use x 3 AND wanderer longclaw down ) |  | Verified | ✓ |  |
 | UUR | UL UR | Upper Right Transition | Upper Level | None |  | Verified | ✓ |  |
 | ULM | UL MT | Middle Left Transition | Upper Level | Clawline Right AND Faydown Cloak AND ( Cling grip left OR Scuttlebrace ) |  | Verified | ✓ |  |
 

@@ -43,7 +43,7 @@
 | V3 | vertical 3 | upper passage spike exit | herald lifted platform | none (falling) |  | Verified | ✓ |  |
 | UC | upper crossing | upper passage | upper exit channel | ledge grab either OR spike pogo OR easy naked pogo OR run OR dash left OR drifter's cloak OR faydown cloak OR clawline left OR sharpdart OR scuttlebrace |  | Verified | ✓ |  |
 | UC | upper crossing | upper exit channel | upper passage | ledge grab left OR spike pogo OR easy naked pogo OR run OR dash left OR drifter's cloak OR faydown cloak OR clawline left OR sharpdart OR scuttlebrace |  | Verified | ✓ |  |
-| HP | herald platform access | main floor | herald platform | ledge grab right OR cling grip right OR silk soar OR faydown OR easy pogo off [Pilgrim Hulk, Pilgrim Hornfly] |  | Verified | ✓ |  |
+| HP | herald platform access | main floor | herald platform | ledge grab either OR cling grip either OR silk soar OR faydown OR easy pogo off [Pilgrim Hulk, Pilgrim Hornfly] |  | Verified | ✓ | Hutyrix did a small fix here, directional right changed to either. |
 | HP | herald platform access | herald platform | main floor | none (falling) |  | Verified | ✓ |  |
 | EH | exit hop | upper left exit area | upper exit channel | none |  | Verified | ✓ |  |
 | EH | exit hop | upper exit channel | upper left exit area | none |  | Verified | ✓ |  |

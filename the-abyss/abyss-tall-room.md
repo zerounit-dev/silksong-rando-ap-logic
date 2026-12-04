@@ -25,11 +25,11 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SS | Silk Soar | Bottom | Top | Silk Soar |  | Verified | ✓ |  |
+| SS | Silk Soar | Bottom | Top | Silk Soar OR ( Rosary cannon pogo AND faydown cloak AND cling grip either ) |  | Verified | ✓ |  |
 | SS | Silk Soar | Top | Bottom | None |  | Verified | ✓ |  |
 | US | Upper Spikes | Top | Spike Platform | Spike pogo OR Drifters Cloak OR Clawline Right OR Sharpdart |  | Verified | ✓ |  |
 | US | Upper Spikes | Spike Platform | Top | Cling grip left AND ( Spike pogo OR Cling grip Right ) |  | Verified | ✓ |  |
-| LS | Lower Spikes | Bottom | Spike Platform | Silk Soar AND ( Spike pogo OR Drifters Cloak OR Clawline Right OR Sharpdart ) |  | Verified | ✓ |  |
+| LS | Lower Spikes | Bottom | Spike Platform | ( Silk Soar OR (  Rosary cannon pogo AND faydown cloak AND cling grip either ) ) AND ( Spike pogo OR Drifters Cloak OR Clawline Right OR Sharpdart ) |  | Verified | ✓ |  |
 | LS | Lower Spikes | Spike Platform | Bottom | Spike pogo OR clawline left OR Faydown cloak OR Drifters cloak OR ( Dash left AND Ledge Grab left ) |  | Verified | ✓ |  |
 
 ## Check Locations

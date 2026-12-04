@@ -2,7 +2,7 @@
 
 **Game ID:** Coral_11b
 
-**Contributors:** skai
+**Contributors:** skai, hutyrix
 
 ## Subrooms
 
@@ -22,12 +22,16 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SP | Sand Pit | Sand Pit Left | Sand Pit Right | run OR Faydown OR Clawline right x 1 OR Drifter's Cloak OR Easy Beast Crest Pogo OR Sharpdart OR (Flea Brew AND (Easy Flea Brew Stall OR Easy air bind Stall OR Ledge Grab right)) |  | Verified | ✓ | Didn't Split Sprint/Dash |
-| SP | Sand Pit | Sand Pit Right | Sand Pit Left | run OR Faydown OR Clawline left x 1 OR Drifter's Cloak OR Easy Beast Crest Pogo OR Sharpdart OR (Flea Brew AND (Easy Flea Brew Stall OR Easy air bind Stall OR Ledge Grab left)) |  | Verified | ✓ | Didn't Split Sprint/Dash |
+| SP | Sand Pit | Sand Pit Left | Sand Pit Right | run right OR Faydown OR Clawline right x 1 OR Drifter's Cloak OR Easy Beast Crest Pogo OR Sharpdart OR (Flea Brew AND (Easy Flea Brew Stall OR Easy air bind Stall OR Ledge Grab right))  OR sharpdart OR easy plasmium stall 3  OR (hard hazard respawn AND (hard voltvessels stall x 2 OR hard [flintslate,parry] stall x 4)) |  | Verified | ✓ | Didn't Split Sprint/Dash  ASYMETRICAL HAZARD RESPAWN AREA. <3 TC |
+| SP | Sand Pit | Sand Pit Right | Sand Pit Left | run left OR Faydown OR Clawline left x 1 OR Drifter's Cloak OR Easy Beast Crest Pogo OR Sharpdart OR (Flea Brew AND (Easy Flea Brew Stall OR Easy air bind Stall OR Ledge Grab left))  OR sharpdart OR easy plasmium stall 3 |  | Verified | ✓ | Didn't Split Sprint/Dash |
 
 ## Check Locations
 
 No check locations defined.
+
+## Notes
+
+hutyrix found some skips there and that TC does great job 12/03/26
 
 ## Room Images
 

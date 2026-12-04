@@ -56,7 +56,7 @@
 | WLS | left to stay | Sky High | White Palace Left | Activate Whispering Vaults - Palace open switch |  | Verified | ✓ |  |
 | SC2 | stay to collectible 2 | Sky High | Collectibles 2(TM) | Activate Whispering Vaults - Palace open switch AND (cling grip either OR easy scuttlebrace OR (activate Whispering Vaults - Air current switch AND drifters)) |  | Verified | ✓ |  |
 | SC2 | stay to collectible 2 | Collectibles 2(TM) | Sky High | Activate Whispering Vaults - Palace open switch |  | Verified | ✓ |  |
-| why | hard needs cling | Sky High | why | (cling grip either OR easy scuttlebrace) |  | Verified | ✓ |  |
+| why | hard needs cling | Sky High | why | (cling grip either OR easy scuttlebrace OR (medium silk soar cancel AND faydown)) |  | Verified | ✓ |  |
 | why | hard needs cling | why | Sky High | none |  | Verified | ✓ |  |
 | SS | sky to stay | Sky High | Center we stay | Activate Whispering Vaults - Palace open switch AND (cling grip either OR easy scuttlebrace OR (activate Whispering Vaults - Air current switch AND drifters)) |  | Verified | ✓ |  |
 | SS | sky to stay | Center we stay | Sky High | Activate Whispering Vaults - Palace open switch |  | Verified | ✓ |  |

@@ -2,7 +2,7 @@
 
 **Game ID:** Peak_02
 
-**Contributors:** Pyxl and Shakra
+**Contributors:** Pyxl and Shakra and Sauron
 
 ## Subrooms
 

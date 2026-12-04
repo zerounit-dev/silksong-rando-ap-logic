@@ -940,6 +940,16 @@
       "notes": "",
       "sortOrder": 93,
       "aliases": "entrance randomizer off"
+    },
+    {
+      "id": "dedf59ea-8e64-46b5-827c-99ffd7356eeb",
+      "name": "Rosary Cannon Pogo",
+      "category": "Technique",
+      "inputSyntax": "{predicate}",
+      "outputSyntax": "capability:rosary-cannon-pogo",
+      "notes": "Implies use of wanderer crest along with having rosary cannon and longclaw with the tool slots to equip them. No difficulty modifier because this is all CBT. Longclaw is optional for TAS apparently but we are making this for humans.",
+      "sortOrder": 94,
+      "aliases": "rosary cannon pogo, rosary pogo, cannon pogo"
     }
   ],
   "crests": [

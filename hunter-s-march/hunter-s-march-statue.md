@@ -22,7 +22,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SS | silk soar spot | statue area | right exit area | silk soar |  | Verified | ✓ |  |
+| SS | silk soar spot | statue area | right exit area | silk soar OR ( Elite ball knowledge AND wanderer longclaw down AND CBT rosary cannon use x 3 AND faydown cloak ) |  | Verified | ✓ | you can pogo the damn rosarys |
 | SS | silk soar spot | right exit area | statue area | none (falling) |  | Verified | ✓ |  |
 
 ## Check Locations

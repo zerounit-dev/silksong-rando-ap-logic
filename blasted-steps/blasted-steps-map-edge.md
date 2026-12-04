@@ -44,12 +44,12 @@
 | MEB | Map Edge to Before (Lower) | Before Map Edge (Lower) | Map Lower Edge | Nothing |  | Verified | ✓ |  |
 | BLB | Before to Lace Bridge | Before Map Edge (Lower) | Lace Bridge | Nothing |  | Verified | ✓ |  |
 | BLB | Before to Lace Bridge | Lace Bridge | Before Map Edge (Lower) | Nothing |  | Verified | ✓ |  |
-| ELM | Map Edge (Lower) to Middle | Before Map Edge (Lower) | Before Map Edge (Middle) | silk soar OR (cling grip right AND (ledge grab right OR faydown cloak OR cling grip left)) OR easy scuttlebrace |  | Verified | ✓ |  |
+| ELM | Map Edge (Lower) to Middle | Before Map Edge (Lower) | Before Map Edge (Middle) | silk soar OR cling grip right OR easy scuttlebrace OR (faydown AND cling grip left) |  | Verified | ✓ |  |
 | ELM | Map Edge (Lower) to Middle | Before Map Edge (Middle) | Before Map Edge (Lower) | Nothing (Fall) |  | Verified | ✓ |  |
-| EMU | Map Edge (Middle) to Upper | Before Map Edge (Middle) | Before Map Edge (Top) | (((spike pogo AND ledge grab right) OR ((spike pogo OR proficient movement) AND cling grip right)) AND (ledge grab left OR cling grip left OR silk soar)) OR faydown cloak OR easy scuttlebrace OR (flea brew AND ledge grab both) |  | Verified | ✓ | 🥀 |
+| EMU | Map Edge (Middle) to Upper | Before Map Edge (Middle) | Before Map Edge (Top) | (((spike pogo AND (ledge grab right OR easy shaman pogo)) OR ((spike pogo OR proficient movement) AND cling grip right)) AND (ledge grab left OR cling grip left OR silk soar)) OR faydown cloak OR easy scuttlebrace OR (flea brew AND ledge grab both) |  | Verified | ✓ | 🥀 |
 | EMU | Map Edge (Middle) to Upper | Before Map Edge (Top) | Before Map Edge (Middle) | Nothing (Fall) |  | Verified | ✓ |  |
 | EDG | Map Upper Edge to Map Lower Edge | Map Upper Edge | Map Lower Edge | Nothing (fall) |  | Verified | ✓ |  |
-| EDG | Map Upper Edge to Map Lower Edge | Map Lower Edge | Map Upper Edge | (run left AND faydown cloak AND run left AND ledge grab left AND cling grip right AND clawline right x 1) OR silk soar |  | Verified | ✓ |  |
+| EDG | Map Upper Edge to Map Lower Edge | Map Lower Edge | Map Upper Edge | (run AND faydown cloak AND dash left AND ledge grab left AND cling grip right AND clawline left x 1) OR silk soar |  | Verified | ✓ |  |
 
 ## Check Locations
 

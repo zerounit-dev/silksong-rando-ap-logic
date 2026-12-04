@@ -22,7 +22,7 @@
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LR | lower right | bottom right | [Bilewater East Bench (Shadow_08)](bilewater-east-bench.md) | C | none |  | Verified | ✓ | breakable wall |
+| LR | lower right | bottom right | [Bilewater East Bench (Shadow_08)](bilewater-east-bench.md) | C | none |  | Verified | ✓ | breakable wall  Noted as unsafe, 02/12  Pitch black, requires EBK to traverse through. It will be logical someday, but it requires good breakable wall syntax |
 | L | left | left door plat | [Bilewater Hanging Corpse Room (Shadow_16)](bilewater-hanging-corpse-room.md) | R | none |  | Verified | ✓ |  |
 | R | right | right door plat | [Bilewater Vertical Sac Pogo Room (Shadow_19)](bilewater-vertical-sac-pogo-room.md) | LL | none |  | Verified | ✓ |  |
 

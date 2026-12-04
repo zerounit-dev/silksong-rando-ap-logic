@@ -2,7 +2,7 @@
 
 **Game ID:** Shadow_05
 
-**Contributors:** Herchey and the big man upstairs (Jesus)
+**Contributors:** Herchey, hutyrix, and the big man upstairs (Jesus)
 
 ## Subrooms
 
@@ -30,15 +30,15 @@
 | LLR | left quarter to left rosary | left rosary platform | left quarter | none |  | Verified | ✓ |  |
 | LMQ | left quarter to middle quarter | left quarter | middle quarter | (cling grip right AND (drifter’s cloak OR clawline right OR sharpdart OR (faydown cloak AND swim))) OR (faydown cloak AND (scuttlebrace OR easy beast pogo)) OR ((clawline right OR sharpdart OR run right) AND scuttlebrace) |  | Verified | ✓ |  |
 | LMQ | left quarter to middle quarter | middle quarter | left quarter | Drifter’s cloak OR faydown cloak OR clawline left OR sharpdart OR scuttlebrace OR run OR dash left OR swim OR easy hunter pogo OR easy beast pogo OR easy architect pogo OR easy shaman pogo |  | Verified | ✓ |  |
-| MQL | middle quarter to left rosary | middle quarter | left rosary platform | Clawline left OR sharpdart OR (ledge grab left AND (drifter’s cloak OR run)) OR (faydown cloak AND (drifter's cloak OR easy beast pogo OR run OR scuttlebrace)) OR (run AND scuttlebrace) |  | Verified | ✓ | (run AND scuttlebrace) is possible, but probably easy_skips |
+| MQL | middle quarter to left rosary | middle quarter | left rosary platform | Clawline left OR sharpdart OR (ledge grab left AND (drifter’s cloak OR run left)) OR (faydown cloak AND (drifter's cloak OR easy beast pogo OR run left OR scuttlebrace)) OR (run left AND easy scuttlebrace) |  | Verified | ✓ | (run AND scuttlebrace) is possible, but probably easy_skips  that's why easy scuttlebrace syntax exist :) |
 | MQL | middle quarter to left rosary | left rosary platform | middle quarter | Clawline right OR drifter’s cloak OR sharpdart OR dash right OR (run right AND (faydown cloak OR cling grip right OR scuttlebrace OR easy architect pogo OR easy beast pogo)) |  | Verified | ✓ |  |
 | RQM | right quarter to middle quarter | right quarter | middle quarter | Drifter’s cloak OR faydown cloak OR sharpdart OR clawline right OR swim OR scuttlebrace OR run right OR easy beast pogo OR easy architect pogo |  | Verified | ✓ |  |
 | RQM | right quarter to middle quarter | middle quarter | right quarter | (silk soar AND (easy beast pogo OR dash right OR clawline right OR sharpdart OR drifter’s cloak OR faydown OR scuttlebrace)) OR (cling grip right AND (clawline right OR sharpdart OR faydown cloak OR (drifter’s cloak AND ledge grab right))) OR (faydown AND easy enemy pogo off swamp squit) OR easy shaman scuttle slide |  | Verified | ✓ | added enemy pogo logic -Hutyrix, 11/26/26 |
-| RQD | right quarter to door | right quarter | right door | run OR clawline right OR sharpdart OR drifter's cloak OR faydown cloak OR easy scuttlebrace OR proficient movement |  | Verified | ✓ |  |
+| RQD | right quarter to door | right quarter | right door | proficient movement OR   run OR clawline right OR sharpdart OR drifter's cloak OR faydown cloak OR easy scuttlebrace |  | Verified | ✓ | precise, but free! |
 | RQD | right quarter to door | right door | right quarter | run left OR clawline left OR sharpdart OR drifter's cloak OR faydown cloak OR easy scuttlebrace OR elite ball knowledge |  | Verified | ✓ | You can slap the ceiling on the right to prematurely trigger the spike trap and pogo it. |
 | RTM | right to top mid | right quarter | top mid plat | none |  | Verified | ✓ |  |
-| RTM | right to top mid | top mid plat | right quarter | faydown cloak OR (drifter's cloak AND proficient movement) OR (drifter's cloak AND ledge grab right) OR run right OR clawline right OR sharpdart OR scuttlebrace |  | Verified | ✓ |  |
-| MTM | mid to top mid | middle quarter | top mid plat | (faydown cloak AND cling grip left) OR (silk soar AND (dash right OR clawline right OR sharpdart OR easy beast pogo OR faydown cloak OR drifter's cloak)) |  | Verified | ✓ |  |
+| RTM | right to top mid | top mid plat | right quarter | faydown cloak OR (drifter's cloak AND proficient movement) OR (drifter's cloak AND ledge grab right) OR run right OR clawline right OR sharpdart OR easy scuttlebrace |  | Verified | ✓ |  |
+| MTM | mid to top mid | middle quarter | top mid plat | (faydown cloak AND cling grip left) OR (silk soar AND (dash right OR clawline right OR sharpdart OR easy beast pogo OR faydown cloak OR drifter's cloak)) OR (medium scuttlebrace AND proficient movement (attack down when on the platform, or attack up with beast)) |  | Verified | ✓ |  |
 | MTM | mid to top mid | top mid plat | middle quarter | none |  | Verified | ✓ |  |
 
 ## Check Locations
