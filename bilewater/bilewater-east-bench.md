@@ -2,7 +2,7 @@
 
 **Game ID:** Shadow_08
 
-**Contributors:** Herchey, hutyrix, and Sadako Yamamura
+**Contributors:** Herchey, Hutyrix, and Sadako Yamamura
 
 ## Subrooms
 
@@ -25,7 +25,7 @@
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | RB | right to bench | right room | bench room | break wall left AND  (cling grip either OR scuttlebrace) |  | Verified | ✓ | breakable wall |
-| RB | right to bench | bench room | right room | break wall right AND  (cling grip right OR silk soar OR scuttlebrace OR  (cling grip left AND    (clawline right OR    (ledge grab right AND (sharpdart OR drifter's)) OR   (faydown AND (drifter's OR dash right OR sharpdart)) OR   (drifter's AND (dash right OR sharpdart)) ))) |  | Verified | ✓ | breakable wall |
+| RB | right to bench | bench room | right room | break wall right AND  (proficient movement (pogo on corpse sacks) OR cling grip right OR silk soar OR scuttlebrace OR  (cling grip left AND    (clawline right OR    (ledge grab right AND (sharpdart OR drifter's)) OR   (faydown AND (drifter's OR dash right OR sharpdart)) OR   (drifter's AND (dash right OR sharpdart)) ))) |  | Verified | ✓ | breakable wall |
 | BE | bench entrance to bench room | bench entrance | bench room | break wall right |  | Verified | ✓ | breakable wall |
 | BE | bench entrance to bench room | bench room | bench entrance | break wall left |  | Verified | ✓ | breakable wall |
 | TR | top right to right | top right | right room | swim OR dash left OR clawline left OR sharpdart OR drifter's OR faydown OR easy beast pogo |  | Verified | ✓ |  |
@@ -35,8 +35,8 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Bilewater - Storeroom Record | bench room | none |  | Verified | lore |  |  |
-| 2 | Bilewater East Bench | bench room | none |  | Verified | bench |  |  |
+| 1 | Bilewater - Storeroom Record | bench room | none |  | Verified | lore | ✓ |  |
+| 2 | Bilewater East Bench | bench room | none |  | Verified | bench | ✓ |  |
 | 3 | Bilewater East Bench Left Exit Wall | bench entrance | break wall left |  | Verified | blockade |  |  |
 
 ## Room Images

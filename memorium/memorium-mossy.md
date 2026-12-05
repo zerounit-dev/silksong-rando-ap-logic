@@ -42,8 +42,6 @@
 | 3 | Massive Mossgrub 1 | Bottom | none |  | Verified | enemy | ✓ |  |
 | 4 | Mossgrub 1 | Bottom | nada |  | Verified | enemy | ✓ |  |
 | 5 | Massive Mossgrub 2 | Bottom | zilch |  | Verified | enemy | ✓ |  |
-| 6 | Nuphar 1 |  |  |  |  | enemy | ✓ | nonexistant pretty sure |
-| 7 | Nuphar 2 |  |  |  |  | enemy | ✓ | nonexistant pretty sure |
 
 ## Room Images
 

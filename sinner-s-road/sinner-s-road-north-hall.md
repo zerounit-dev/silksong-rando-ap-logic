@@ -18,6 +18,7 @@
 | S8 | right plat | ✓ |
 | S9 | right keeper plat | ✓ |
 | S10 | left area upper | ✓ |
+| S11 | two way breakable wall | ✓ |
 
 ## Room Transitions
 
@@ -31,8 +32,6 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LWL | Behind left wall to left area upper | behind left wall | left area upper | attack right |  | Verified | ✓ |  |
-| LWL | Behind left wall to left area upper | left area upper | behind left wall | attack left AND (Silk soar OR faydown cloak OR cling grip left OR scuttlebrace OR medium [hunter,wanderer] voltwater pogo x 1) |  | Verified | ✓ | Should NOT be problematic until breakable wall rando  temporarily removed "complete Secret Wall Logic AND" before whole syntax, it feels like it could disallow any mist logic:  https://discord.com/channels/522404910445232130/1539856853159387137/1575010264678662174 |
 | LAM | Left area to middle area | left area | middle area | clawline right OR (sharpdart x 3 AND (drifter’s cloak OR faydown cloak)) OR (drifter’s cloak AND ((cling grip right AND ledge grab right) OR faydown cloak)) OR (swim AND ledge grab right)  OR proficient movement |  | Verified | ✓ |  |
 | LAM | Left area to middle area | middle area | left area | clawline left OR (sharpdart AND (drifter’s cloak OR faydown cloak)) OR (drifter’s cloak AND faydown cloak) OR (swim AND (ledge grab left OR cling grip left))  OR proficient movement |  | Verified | ✓ |  |
 | MAH | Middle area to hatch | middle area | hatch | none OR  attack either |  | Verified | ✓ | Technically "any attack" is the requirement  Fair point! |
@@ -55,6 +54,10 @@
 | RPD | right plat to door | right door | right plat | none |  | Verified | ✓ | Can be done with regular pogos |
 | LAU | left area to upper -\|\|- | left area | left area upper | Silk soar OR faydown cloak OR cling grip left OR scuttlebrace OR medium [hunter,wanderer] voltwater pogo x 1 OR (cloaked AND medium damage boost x 1) |  | Verified | ✓ |  |
 | LAU | left area to upper -\|\|- | left area upper | left area | none (Falling) |  | Verified | ✓ |  |
+| BWL | break wall from left | behind left wall | two way breakable wall | break wall right |  | Verified | ✓ |  |
+| BWR | break wall from right | left area upper | two way breakable wall | break wall left |  | Verified | ✓ |  |
+| BWT | break wall traversal | behind left wall | left area upper | prereq Secret Wall to the Mists |  | Verified | ✓ |  |
+| BWT | break wall traversal | left area upper | behind left wall | prereq Secret Wall to the Mists  AND (Silk soar OR faydown cloak OR cling grip left OR scuttlebrace OR medium [hunter,wanderer] voltwater pogo x 1) |  | Verified | ✓ | Should NOT be problematic until breakable wall rando  temporarily removed "complete Secret Wall Logic AND" before whole syntax, it feels like it could disallow any mist logic:  https://discord.com/channels/522404910445232130/1539856853159387137/1575010264678662174 |
 
 ## Check Locations
 
@@ -65,7 +68,7 @@
 | 3 | Sinner's Road - That Rosary Chest in the Halls of the Spike Swingers that's RIGHT THERE | chest plat | none |  | Verified | collectible | ✓ | Formerly: Sinner's Road - Rosary Chest |
 | 4 | The Lever Gettin' You Outta The North Hall | right door | hit switch up OR hit switch right OR hit switch left |  | Verified | switch | ✓ | Formerly: North Hall Door Switch |
 | 5 | Garmond and Zaza Meeting Sinner's Road | right plat | Act 2 AND complete Sleeping Garmond IN greymoor towers patio |  | Verified | event | ✓ | visit this room then time pass in another zone |
-| 6 | Secret Wall Logic | behind left wall | complete Secret Wall to The Mists Left OR complete Secret Wall to The Mists Right |  | Verified | logic-point | ✓ | Should NOT be problematic until breakable wall rando |
+| 6 | Secret Wall to the Mists | two way breakable wall | none (criteria on the connections) |  | Verified | blockade | ✓ |  |
 | 7 | Steven, the Roachkeeper | right plat | none |  | Verified | enemy | ✓ | Formerly: Roachkeeper 1 |
 | 8 | Sturgis, the Roachkeeper | left area upper | none |  | Verified | enemy | ✓ | Formerly: Roachkeeper 2 |
 | 9 | Phillip, the Roachkeeper | right keeper plat | none |  | Verified | enemy | ✓ | Formerly: Roachkeeper 3 |

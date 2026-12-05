@@ -31,7 +31,7 @@
 | LLW | low to left wall | LL wall | lower | dash right OR clawline right OR sharpdart OR faydown OR drifter's OR easy beast pogo |  | Verified | ✓ |  |
 | LLM | LL to LM walls | LL wall | LM wall | cling grip right |  | Verified | ✓ |  |
 | LLM | LL to LM walls | LM wall | LL wall | cling grip left |  | Verified | ✓ |  |
-| LMD | LM to door | LM wall | upper | cling grip right AND    ((proficient movement AND dash right AND clawline right) OR   (faydown AND (clawline right OR sharpdart OR dash right OR drifter's)   )) |  | Verified | ✓ |  |
+| LMD | LM to door | LM wall | upper | cling grip right AND    ((proficient movement AND dash right AND clawline right) OR   (faydown AND (clawline right OR sharpdart OR dash right OR drifter's OR medium pogo off Mothleaf Lagnia)   )) |  | Verified | ✓ |  |
 | LMD | LM to door | upper | LM wall | cling grip right |  | Verified | ✓ |  |
 | UUL | upper to ul | upper | UL wall | cling grip left AND  ((faydown cloak OR medium pogo off Mothleaf Lagnia) AND (clawline left OR sharpdart OR dash left OR drifter's)) |  | Verified | ✓ |  |
 | UUL | upper to ul | UL wall | upper | dash right OR clawline right OR sharpdart OR easy beast pogo OR faydown OR drifter's |  | Verified | ✓ |  |

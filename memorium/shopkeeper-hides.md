@@ -35,26 +35,26 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Memorium - Shard Bundle | Main Area | none |  | Verified | collectible | ✓ | swapped the subroom - as it appeared to be incorrect - hero |
 | 2 | Memorium - Map Purchase | Entrance | spend 70 rosaries |  | Verified | collectible | ✓ | swapped the subroom - as it appeared to be incorrect - hero |
-| 3 | The Lost Merchant Wish Granted | Main Area | complete THE The Lost Merchant Wish Promised |  | Verified | event |  |  |
-| 4 | Drapelord 1 | Main Area | can miss (shopkeeper rescue quest) |  |  | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
-| 5 | Drapefly 1 | Main Area | can miss (shopkeeper rescue quest) |  |  | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
-| 6 | Drapefly 2 | Main Area | can miss (shopkeeper rescue quest) |  |  | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
-| 7 | Drapefly 3 | Main Area | can miss (shopkeeper rescue quest) |  |  | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
-| 8 | Drapefly 4 | Main Area | can miss (shopkeeper rescue quest) |  |  | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
-| 9 | Drapelord 2 | Main Area | can miss (shopkeeper rescue quest) |  |  | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
-| 10 | Drapelord 3 | Main Area | can miss (shopkeeper rescue quest) |  |  | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
-| 11 | Drapefly 5 | Main Area |  |  |  | enemy | ✓ | One guaranteed Drapefly whenever the rescue encounter is inactive |
-| 12 | Drapefly 6 | Main Area |  |  |  | enemy | ✓ | Inactive |
-| 13 | Drapefly 7 | Main Area |  |  |  | enemy | ✓ | One guaranteed Drapefly whenever the rescue encounter is inactive |
-| 14 | Drapefly 8 | Main Area |  |  |  | enemy | ✓ | Inactive |
-| 15 | Drapelord 4 | Main Area |  |  |  | enemy | ✓ | Inactive |
-| 16 | Drapelord 5 | Main Area |  |  |  | enemy | ✓ | Inactive |
-| 17 | Drapefly 9 | Main Area |  |  |  | enemy | ✓ | One guaranteed Drapefly before the rescue quest is accepted |
-| 18 | Drapefly 10 | Main Area |  |  |  | enemy | ✓ | Inactive |
-| 19 | Drapefly 11 | Main Area |  |  |  | enemy | ✓ | One guaranteed Drapefly before the rescue quest is accepted |
-| 20 | Drapefly 12 | Main Area |  |  |  | enemy | ✓ | Inactive |
-| 21 | Drapelord 6 | Main Area |  |  |  | enemy | ✓ | One guaranteed Drapelord after the rescue quest is completed |
-| 22 | Drapelord 7 | Main Area |  |  |  | enemy | ✓ | One guaranteed Drapelord after the rescue quest is completed |
+| 3 | The Lost Merchant Wish Granted | Main Area | complete THE The Lost Merchant Wish Promised |  | Verified | event | ✓ |  |
+| 4 | Drapelord 1 | Main Area | can miss (shopkeeper rescue quest) |  | Verified | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
+| 5 | Drapefly 1 | Main Area | can miss (shopkeeper rescue quest) |  | Verified | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
+| 6 | Drapefly 2 | Main Area | can miss (shopkeeper rescue quest) |  | Verified | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
+| 7 | Drapefly 3 | Main Area | can miss (shopkeeper rescue quest) |  | Verified | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
+| 8 | Drapefly 4 | Main Area | can miss (shopkeeper rescue quest) |  | Verified | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
+| 9 | Drapelord 2 | Main Area | can miss (shopkeeper rescue quest) |  | Verified | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
+| 10 | Drapelord 3 | Main Area | can miss (shopkeeper rescue quest) |  | Verified | enemy | ✓ | Spawn conditions: Save City Merchant Bridge accepted=true, Save City Merchant Bridge completed=false |
+| 11 | Drapefly 5 | Main Area | none (random spawn chance) |  | Verified | enemy | ✓ | One guaranteed Drapefly whenever the rescue encounter is inactive |
+| 12 | Drapefly 6 | Main Area | invalid (per moriko) |  | Verified | enemy | ✓ | Inactive |
+| 13 | Drapefly 7 | Main Area | none (per moriko) |  | Verified | enemy | ✓ | One guaranteed Drapefly whenever the rescue encounter is inactive |
+| 14 | Drapefly 8 | Main Area | invalid (per moriko) |  | Verified | enemy | ✓ | Inactive |
+| 15 | Drapelord 4 | Main Area | invalid (per moriko) |  | Verified | enemy | ✓ | Inactive |
+| 16 | Drapelord 5 | Main Area | invalid (per moriko) |  | Verified | enemy | ✓ | Inactive |
+| 17 | Drapefly 9 | Main Area | none (per moriko) |  | Verified | enemy | ✓ | One guaranteed Drapefly before the rescue quest is accepted |
+| 18 | Drapefly 10 | Main Area | invalid (per moriko) |  | Verified | enemy | ✓ | Inactive |
+| 19 | Drapefly 11 | Main Area | none (per moriko) |  | Verified | enemy | ✓ | One guaranteed Drapefly before the rescue quest is accepted |
+| 20 | Drapefly 12 | Main Area | invalid (per moriko) |  | Verified | enemy | ✓ | Inactive |
+| 21 | Drapelord 6 | Main Area | after The Lost Merchant Wish Granted |  | Verified | enemy | ✓ | One guaranteed Drapelord after the rescue quest is completed |
+| 22 | Drapelord 7 | Main Area | after The Lost Merchant Wish Granted |  | Verified | enemy | ✓ | One guaranteed Drapelord after the rescue quest is completed |
 
 ## Notes
 

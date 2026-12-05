@@ -53,8 +53,8 @@
 | TD | Trapdoor | Before Bench | Trapdoor | silk soar OR faydown OR (attack up AND complete Mount Fay Bench Toll) OR (attack left AND (complete Mount Fay Bench Toll OR run right OR clawline right OR sharpdart OR (drifters AND ledge grab right))) OR (cling grip right AND (attack left OR proficient movement)) OR (easy flea brew stall x 2 AND ledge grab right) |  | Verified | ✓ | This transition is only for lever logic  Welcome to trapdoor syntax, remember that all of those are one ways, because sometimes you could reach this lever with attack left without reaching its respective platform |
 | TDM | Trapdoor Mid | Mid | Trapdoor | Complete Mount Fay Bench Toll Trapdoor Lever |  | Verified | ✓ | Lever activation is permanent |
 | TDD | Trapdoor Drop | Mid | Lower Area | Complete Mount Fay Bench Toll Trapdoor Lever |  | Verified | ✓ | Lever activation is permanent |
-| W1 | Wall1left | Lower Area | Wall | attack either |  | Verified | ✓ | can be destroyed with pogos => not atk right |
-| W2 | Wall2right | Behind Wall | Wall | attack either |  | Verified | ✓ | can be destroyed with pogos => not needle left |
+| W1 | Wall1left | Lower Area | Wall | break wall right |  | Verified | ✓ | can be destroyed with pogos => not atk right  changed to classic break wall right. |
+| W2 | Wall2right | Behind Wall | Wall | break wall left |  | Verified | ✓ | can be destroyed with pogos => not needle left  changed to classic break wall right. |
 | BW | Breakable Wall | Behind Wall | Lower Area | Complete Mount Fay Bench Toll Wall |  | Verified | ✓ |  |
 | BW | Breakable Wall | Lower Area | Behind Wall | Complete Mount Fay Bench Toll Wall |  | Verified | ✓ |  |
 

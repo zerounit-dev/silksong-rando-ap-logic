@@ -2,7 +2,7 @@
 
 **Game ID:** Shadow_04
 
-**Contributors:** Herchey and Bill Gates
+**Contributors:** Herchey, Hutyrix and Bill Gates
 
 ## Subrooms
 
@@ -12,35 +12,42 @@
 | S2 | ceiling | ✓ |
 | S3 | left | ✓ |
 | S4 | lower right | ✓ |
+| S5 | wall | ✓ |
+| S6 | behind wall | ✓ |
 
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LR | lower right | lower right | [Bilewater Bellway (Bellway_Shadow)](bilewater-bellway.md) | L | break wall either |  | Verified | ✓ |  |
-| L | left | left | [Exhaust Organ Exterior (Dust_09)](exhaust-organ-exterior.md) | R | none |  | Verified | ✓ |  |
-| C | ceiling | ceiling | [Bilewater West Secret Rooms (Shadow_20)](bilewater-west-secret-rooms.md) | L | cling grip right OR scuttlebrace OR silk soar OR (faydown cloak AND easy pogo off Swamp Squit) |  | Verified | ✓ |  |
+| LR | lower right | lower right | [Bilewater Bellway (Bellway_Shadow)](bilewater-bellway.md) | L | none |  | Verified | ✓ |  |
+| L | left | behind wall | [Exhaust Organ Exterior (Dust_09)](exhaust-organ-exterior.md) | R | none |  | Verified | ✓ |  |
+| C | ceiling | ceiling | [Bilewater West Secret Rooms (Shadow_20)](bilewater-west-secret-rooms.md) | L | cling grip right OR scuttlebrace OR silk soar OR ((faydown cloak OR easy shaman pogo OR medium [wanderer,beast,witch,architect] pogo) AND easy pogo off Swamp Squit) OR (proficient movement AND hard damage boost off swamp squit x 2) OR (hard naked pogo AND hard damage boost x 4) |  | Verified | ✓ | hunter pogo, is for some reason very hard |
 | UR | upper right | up right | [Bilewater West Hall (Shadow_04b)](bilewater-west-hall.md) | L | none |  | Verified | ✓ |  |
 
 ## Subroom Connections
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LLR | left to low right | left | lower right | drifter's cloak OR faydown cloak OR clawline right OR sharpdart OR scuttlebrace OR run OR easy hunter pogo OR easy beast pogo OR easy architect pogo OR easy shaman pogo OR (cling grip right AND proficient movement) |  | Verified | ✓ |  |
-| LLR | left to low right | lower right | left | drifter's cloak OR faydown cloak OR clawline left OR sharpdart OR scuttlebrace OR run OR easy hunter pogo OR easy beast pogo OR easy architect pogo OR easy shaman pogo OR ledge grab  left OR cling grip left |  | Verified | ✓ |  |
-| LU | left to up right | left | up right | faydown cloak OR silk soar OR (cling grip both AND (dash both OR drifter's cloak OR (clawline both AND ledge grab right))) |  | Verified | ✓ |  |
-| LU | left to up right | up right | left | none |  | Verified | ✓ |  |
+| LLR | left to low right | left | lower right | drifter's cloak OR faydown cloak OR clawline right OR sharpdart OR scuttlebrace OR run right OR easy [hunter,reaper,beast,architect,shaman] pogo OR medium witch pogo OR easy wanderer charge OR easy wanderer heal stall OR flea brew OR easy [thread storm,parry,rune rage,pale nails, voltvessels,flintslate,plasmium] stall OR ((cling grip right OR ledge grab right ) AND proficient movement)   OR swim OR easy naked pogo |  | Verified | ✓ |  |
+| LLR | left to low right | lower right | left | drifter's cloak OR faydown cloak OR clawline left OR sharpdart OR scuttlebrace OR run left OR easy [hunter,reaper,beast,architect,shaman] pogo OR medium witch pogo OR ledge grab left OR cling grip left OR easy wanderer charge OR easy wanderer heal stall OR flea brew OR easy [thread storm,parry,rune rage,pale nails, voltvessels,flintslate,plasmium] stall  OR swim OR easy naked pogo |  | Verified | ✓ |  |
+| LU | left to up right | left | up right | faydown cloak OR silk soar x 1 OR (cling grip both AND (drifter's cloak OR ((clawline left 2 OR sharpdart 2 OR dash left) AND (clawline right OR sharpdart OR dash right)))) |  | Verified | ✓ |  |
+| LU | left to up right | up right | left | none (falling) |  | Verified | ✓ |  |
 | UC | up right to ceiling | up right | ceiling | ledge grab left OR cling grip left OR faydown cloak OR silk soar OR easy pogo off swamp squit |  | Verified | ✓ |  |
-| UC | up right to ceiling | ceiling | up right | none |  | Verified | ✓ |  |
+| UC | up right to ceiling | ceiling | up right | none (falling) |  | Verified | ✓ |  |
+| BWL | Break wall (from) left | behind wall | wall | break wall either |  | Verified | ✓ |  |
+| BWR | Break wall (from) right | left | wall | break wall either |  | Verified | ✓ |  |
+| BWC | Break wall Connector | behind wall | left | prereq Bilewater Mist Entrance Wall |  | Verified | ✓ |  |
+| BWC | Break wall Connector | left | behind wall | prereq Bilewater Mist Entrance Wall |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Swamp Squit 1 | up right | none |  | Verified | enemy | ✓ |  |
-| 2 | Swamp Squit 2 | ceiling | none |  | Verified | enemy | ✓ |  |
-| 3 | Miremite 1 | up right | none |  | Verified | enemy | ✓ |  |
-| 4 | Miremite 2 | up right | none |  | Verified | enemy | ✓ |  |
+| 1 | Bilewater Mist Entrance Wall | wall | break wall either |  | Verified | blockade | ✓ |  |
+| 2 | Swamp Squit 1 | up right | none |  | Verified | enemy | ✓ |  |
+| 3 | Swamp Squit 2 | ceiling | none |  | Verified | enemy | ✓ |  |
+| 4 | Miremite 1 | up right | none |  | Verified | enemy | ✓ |  |
+| 5 | Miremite 2 | up right | none |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

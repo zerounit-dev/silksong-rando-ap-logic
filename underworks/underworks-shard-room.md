@@ -30,7 +30,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Underworks Big Guy's Shard Stache | Shards | none |  | Verified | collectible | ✓ |  |
 | 2 | Underworks Big Guy's Personal Vault Door | Entry | Break Wall [Left, Up, Down] |  | Verified | blockade | ✓ |  |
-| 3 | Undercrank 1 | Entry | nada |  | Verified | enemy | ✓ |  |
+| 3 | Undercrank 1 | Entry | Needle Any |  | Verified | enemy | ✓ |  |
 
 ## Notes
 

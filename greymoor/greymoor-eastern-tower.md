@@ -15,6 +15,7 @@
 | S5 | tower top | ✓ |
 | S6 | upper airstream section | ✓ |
 | S7 | silly platform | ✓ |
+| S8 | above middle | ✓ |
 
 ## Room Transitions
 
@@ -34,7 +35,7 @@
 | F1 | fall 1 | lower airstream section | arena encounter | nothing (just fall) |  | Verified | ✓ |  |
 | S1 | shaft 1 | lower airstream section | middle section | silk soar OR (activate lower airstream AND drifters cloak) OR (easy pogo off fluttermite AND (faydown cloak OR ledge grab left OR ledge grab right)) |  | Verified | ✓ |  |
 | S1 | shaft 1 | middle section | lower airstream section | nothing (just fall) |  | Verified | ✓ |  |
-| S2 | shaft 2 | middle section | upper section | silk soar OR (drifters cloak  AND (activate lower airstream OR (faydown cloak AND (ledge grab right OR cling grip either OR easy scuttlebrace))) AND activate middle airstream) OR (faydown cloak AND (cling grip left OR easy scuttlebrace) AND progressive swift step 1 right AND (progressive swift step 1 left OR clawline left x 1 OR sharpdart x 1) AND (clawline right x 1 OR sharpdart x 1)) OR (faydown AND (cling grip left OR medium scuttlebrace) AND clawline both x 3 AND easy [air bind,thread storm,parry,rune rage,pale nails,flintslate,flea brew,plasmium] stall) OR (faydown AND cling grip left AND clawline both x 3 AND (easy voltvessels stall OR hard silkspear stall)) OR (faydown AND cling grip left AND clawline right x 1 AND sharpdart x 2) |  | Verified | ✓ | Minor changes, some extra ways without drifters - Hutyrix 30/11 |
+| S2 | shaft 2 | middle section | upper section | silk soar OR (drifters AND (prereq lower airstream OR (faydown AND (ledge grab right OR cling grip either OR easy scuttlebrace))) AND prereq middle airstream) |  | Verified | ✓ | Minor changes, some extra ways without drifters - Hutyrix 30/11  "Extra ways" were migrated into FA1 and FA2 subroomtransitions 04/12 |
 | S2 | shaft 2 | upper section | middle section | nothing (just fall) |  | Verified | ✓ |  |
 | PG1 | platform gap 1 | upper section | upper airstream section | nothing (just fall) |  | Verified | ✓ |  |
 | PG1 | platform gap 1 | upper airstream section | upper section | ledge grab right OR cling grip right OR faydown cloak OR silk soar OR (medium pogo off silk snipper) |  | Verified | ✓ |  |
@@ -44,6 +45,8 @@
 | F2 | fall 2 | silly platform | arena encounter | nothing |  | Verified | ✓ |  |
 | PG2 | platform gap 2 | silly platform | lower airstream section | (ledge grab right AND (faydown cloak OR cling grip right)) OR silk soar OR (faydown cloak AND ledge grab right) |  | Verified | ✓ |  |
 | PG2 | platform gap 2 | lower airstream section | silly platform | nothing |  | Verified | ✓ |  |
+| FA1 | faydown 1 | middle section | above middle | faydown AND  (run left OR clawline left OR drifters OR sharpdart OR flea brew OR easy beast pogo OR easy plasmium stall x 3   OR (ledge grab left AND (easy architect charge OR medium architect pogo OR easy voltvessels stall x 2))  OR (cling grip left AND (easy [hunter,architect] pogo OR hard [thread storm,parry,rune rage,pale nails,flintslate] stall x 2 ))) |  | Verified | ✓ |  |
+| FA2 | faydown 2 | above middle | upper section | faydown AND (  ((cling grip left OR easy scuttlebrace) AND progressive swift step 1 right AND (clawline right x 1 OR sharpdart x 1)) OR  ((cling grip left OR medium scuttlebrace) AND clawline right x 2 AND easy [air bind,thread storm,parry,rune rage,pale nails,flintslate,flea brew,plasmium] stall) OR   (cling grip left AND ((clawline right 1 AND sharpdart 1) OR (clawline right 2 AND hard [voltvessels,silkspear] stall 1)))) |  | Verified | ✓ |  |
 
 ## Check Locations
 

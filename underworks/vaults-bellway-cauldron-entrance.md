@@ -12,6 +12,7 @@
 | S2 | Bottom Exit | ✓ |
 | S3 | Side Shaft Bottom Exit | ✓ |
 | S4 | Side Shaft Top Exit | ✓ |
+| S5 | Elevator Shaft Entrance | ✓ |
 
 ## Room Transitions
 
@@ -30,13 +31,17 @@
 | SST | Side Shaft Traversal | Side Shaft Bottom Exit | Side Shaft Top Exit | Cling Grip Both  OR (Cling Grip Either AND (Faydown Cloak OR Spike Pogo)) OR (Spike Pogo AND ((Easy Scuttlebrace AND Faydown Cloak) OR (Medium Scuttlebrace AND (Medium Hunter Pogo OR Medium [Witch, Architect] Pogo OR Easy [Shaman, Reaper, Wanderer, Beast] Pogo)))) |  | Verified | ✓ |  |
 | SST | Side Shaft Traversal | Side Shaft Top Exit | Side Shaft Bottom Exit | Nothing. (Fall) |  | Verified | ✓ |  |
 | MST | Main Shaft Traversal | Elevator Shaft | Bottom Exit | Spike Pogo OR (Cling Grip Both AND Dash Right AND Easy Naked POgo) |  | Verified | ✓ |  |
-| MST | Main Shaft Traversal | Bottom Exit | Elevator Shaft | Spike Pogo AND (Cling Grip Left OR (Faydown Cloak AND (Cling Grip Right OR Easy Scuttlebrace OR Easy [Shaman, Architect, Reaper, Beast] Pogo)) OR (Medium Scuttlebrace AND (Dash Right OR Drifter's Cloak))) | TODO | Verified | ✓ | requires the elevator be moved up, but seeing as its a permanently available toggle i dont think i need to state that - Rebel  Wanted to verify on Elevator state and how it effects reqs. Lever is resuable infinitely upon first activation but there is no way to reach it from the bottom subroom if it is currently in "Down" position. Might if possible make it default to up position on room refresh? (Shaft bottom switch can always bring it down).- Cry 12/2 |
+| MST | Main Shaft Traversal | Bottom Exit | Elevator Shaft | Spike Pogo AND (Cling Grip Left OR (Faydown Cloak AND (Cling Grip Right OR Easy Scuttlebrace OR Easy [Shaman, Architect, Reaper, Beast] Pogo)) OR (Medium Scuttlebrace AND (Dash Right OR Drifter's Cloak))) |  | Verified | ✓ | requires the elevator be moved up, but seeing as its a permanently available toggle i dont think i need to state that - Rebel |
+| SD | Shaft Descent | Elevator Shaft Entrance | Elevator Shaft | Activate Bellway Elevator Lever |  | Verified | ✓ |  |
+| SD | Shaft Descent | Elevator Shaft | Elevator Shaft Entrance | Activate Bellway Elevator Lever OR (Activate Elevator Call Button AND (Cling Grip Left OR Silk Soar OR (Faydown Cloak AND (Cling Grip Right OR Easy Scuttlebrace)))) |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Underworks Elevator Door Switch | Elevator Shaft | Flip Switch Left |  | Verified | switch | ✓ |  |
+| 2 | Bellway Elevator Lever | Elevator Shaft Entrance | Flip Switch Either |  | Verified | switch | ✓ |  |
+| 3 | Elevator Call Button | Elevator Shaft | none (stand on) |  | Verified | switch | ✓ | Re-usable lever to send the elevator up or down the shaft. |
 
 ## Notes
 

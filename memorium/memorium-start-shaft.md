@@ -15,7 +15,9 @@
 | S5 | above evil wall | ✓ |
 | S6 | Ventrica ledge |  |
 | S7 | Volt Ledge |  |
-| S8 | Tippidy top |  |
+| S8 | Tippidy top ledge |  |
+| S9 | angry volt ledge | ✓ |
+| S10 | actual tippidy top | ✓ |
 
 ## Room Transitions
 
@@ -24,7 +26,7 @@
 | BL | left2 | Almost bottom | [Memorium Mossy (Arborium_09)](memorium-mossy.md) | R2 | Complete Memorium Mossy wall IN Memorium Mossy |  | Verified | ✓ | shortcut |
 | R | right3 | above evil wall | [Memorium Karak (Arborium_06)](memorium-karak.md) | L | nada |  | Verified | ✓ |  |
 | Ve | Ventrica | Ventrica ledge | [Memorium Ventrica (Arborium_Tube)](memorium-ventrica.md) | R | nada |  | Verified | ✓ |  |
-| T | right1 | Tippidy top | [BEEG flea (Arborium_08)](beeg-flea.md) | l | complete Big flea wall IN BEEG flea |  | Verified | ✓ | shortcut |
+| T | right1 | actual tippidy top | [BEEG flea (Arborium_08)](beeg-flea.md) | l | complete Big flea wall IN BEEG flea |  | Verified | ✓ | shortcut |
 | B | bot1 | base | [Memorium Entrance Tunnel (Song_25)](../choral-chambers/memorium-entrance-tunnel.md) | T | Complete Memorium entrance vines IN memorium entrance tunnel |  | Verified | ✓ | one way wall |
 | ML | left1 | above evil wall | [Memorium Mossy (Arborium_09)](memorium-mossy.md) | R | nada |  | Verified | ✓ |  |
 | LLR | right5 | Almost bottom | [Memorium Bench (Arborium_04)](memorium-bench.md) | L | nada |  | Verified | ✓ |  |
@@ -42,13 +44,21 @@
 | l | lore | Almost bottom | Lore Platform | cling grip either OR ledge grab either OR faydown cloak OR silk soar x 1 OR easy scuttlebrace |  | Verified |  |  |
 | 5 | drop a lil bit | Lore Platform | Almost bottom | nada |  | Verified |  |  |
 | O | one way | above evil wall | Almost middle | nada |  | Verified |  |  |
-| V | Ventrica-slightly below | above evil wall | Ventrica ledge | faydown OR (elite ball knowledge AND medium enemy pogo OFF mossmir) | TODO | Verified |  |  |
-| V | Ventrica-slightly below | Ventrica ledge | above evil wall | nada |  | Verified |  |  |
+| va | Ventrica-slightly below | Ventrica ledge | above evil wall | nada |  | Verified |  |  |
+| V | standard bit | above evil wall | angry volt ledge | ((ledge grab right OR cling grip right) AND (run right OR clawline right x 1 OR sharpdart OR easy beast charge OR drifters OR easy architect charge)) OR ((ledge grab left OR cling grip left) AND (sharpdart x 1 OR clawline right x 1 OR easy beast charge OR drifters)) OR faydown OR silksoar x 1     OR (easy enemy pogo off mossmir AND (easy damage boost x 2 OR ledge grab right OR cling grip either OR easy shaman pogo)) OR medium enemy pogo off mossmir |  | Verified |  |  |
 | VV | ventrica volt | Volt Ledge | Ventrica ledge | nada |  | Verified |  |  |
-| VV | ventrica volt | Ventrica ledge | Volt Ledge | faydown OR | TODO | Verified |  |  |
-| tv | top | Tippidy top | Volt Ledge | nada |  | Verified |  |  |
-| tv | top | Volt Ledge | Tippidy top |  | TODO | Verified |  | theres is some stuff you can do to avoid needing a silkheart that requires other items |
-| wv | wall to volt | above evil wall | Volt Ledge |  | TODO | Verified |  |  |
+| VV | ventrica volt | Ventrica ledge | Volt Ledge | run right OR clawline right x 1 OR cling grip right OR faydown OR sharp dart x 1 OR easy [architect,beast] charge OR easy beast pogo OR hard wanderer charge OR   ((ledge grab right) AND (drifters OR easy reaper charge OR easy shaman pogo OR easy [plasmium,flintslate,air bind,parry,thread storm,pale nails] stall x 1)) OR flea brew jump OR (proficient movement AND drifters)  OR easy voltvessels stall |  | Verified |  |  |
+| tv | top | Tippidy top ledge | Volt Ledge | nada |  | Verified |  |  |
+| tv | top | Volt Ledge | Tippidy top ledge | easy silk soar cancel x 1 OR faydown  OR (cling grip right AND (dash left OR (cling grip left AND (easy [flintslate,rune rage,pale nails,parry,thread storm] stall x 1 OR (proficient movement AND architect needle left))) OR sharpdart x 1 OR clawline left x 1 OR ledge grab left OR easy [voltvessels,plasmium, flea brew] stall x 1 OR easy [architect,beast] charge OR easy beast pogo OR flea brew jump OR drifters))     OR (silksoar x 1 AND (dash left OR easy beast pogo OR sharpdart x 1 OR easy [beast,architect] charge OR easy shaman pogo OR clawline left x 1 OR (proficient movement AND architect needle left) OR easy [plasmium,voltvessels,flea brew] stall x 1 OR ((cling grip left OR ledge grab left) AND(easy [parry,flintslate,rune rage,pale nails,thread storm,air bind] stall x 1)))) |  | Verified |  |  |
+| wv | wall to volt | above evil wall | Volt Ledge | hard enemy pogo off mossmir AND easy damage boost x 2 |  | Verified |  |  |
+| avv | angry volt - volt | angry volt ledge | Ventrica ledge | (clawline right x 1 AND(cling grip left OR ledge grab left OR easy shaman pogo OR easy beast pogo))  OR ((cling grip left OR ledge grab left) AND (easy architect charge OR drifters OR run left))  OR easy beast charge OR faydown cloak |  | Verified |  |  |
+| avv | angry volt - volt | Ventrica ledge | angry volt ledge | zilch |  | Verified |  |  |
+| va | Ventrica-slightly below | above evil wall | Ventrica ledge | ((elite ball knowledge OR easy damage boost x 1 OR easy shaman pogo OR easy beast charge OR cling grip either OR easy scuttlebrace OR ledge grab either) AND medium enemy pogo OFF mossmir) |  | Verified |  |  |
+| at | soaring | angry volt ledge | Tippidy top ledge | easy silk soar cancel x 1 OR (silksoar x 1 AND (dash left OR sharp dart  x 1 OR clawline left x 1 OR easy beast pogo OR easy shaman pogo OR (proficient movement AND architect needle left) OR  easy [parry,flintslate,rune rage,pale nails,thread storm,air bind,plasmium,voltvessels,flea brew] stall x 1)) |  | Verified |  |  |
+| tt | actual top | Tippidy top ledge | actual tippidy top | (silk soar x 1 AND attack up AND proficient movement) OR easy scuttlebrace OR cling grip either OR faydown OR (ledge grab either AND easy shaman pogo)  OR (rosary cannon pogo AND ledge grab either) |  | Verified |  |  |
+| vo | volt overload | angry volt ledge | Volt Ledge | silk soar x 1 |  | Verified |  |  |
+| att | mossmir fun | above evil wall | Tippidy top ledge | ((ledge grab right OR cling grip right) AND ledge grab left AND hard enemy pogo off mossmir) |  | Verified |  |  |
+| mm | more mossmir fun | above evil wall | actual tippidy top | (medium damage boost x 1 AND (ledge grab right OR cling grip right) AND hard enemy pogo off mossmir) |  | Verified |  |  |
 
 ## Check Locations
 
@@ -60,6 +70,10 @@
 | 4 | Mossmir 1 |  |  |  |  | enemy | ✓ |  |
 | 5 | Mossmir 2 |  |  |  |  | enemy | ✓ |  |
 | 6 | Memoria 1 |  | Black Thread World Spawn |  |  | enemy | ✓ |  |
+
+## Notes
+
+still need to add a bunch of logic surrounding the enemy in this room and how much it can used
 
 ## Room Images
 
