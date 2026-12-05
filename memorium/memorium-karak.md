@@ -2,7 +2,7 @@
 
 **Game ID:** Arborium_06
 
-**Contributors:** heric
+**Contributors:** heric, Pyxl
 
 ## Subrooms
 
@@ -39,13 +39,13 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Memorium - Shell Shard Cache #2 | Middle | cling grip right OR ledge grab right OR faydown OR silksoar x 1 OR easy shaman pogo OR  Easy beast needle strike OR  ((ledge grab left OR cling grip left) AND (drifters OR dash right OR clawline right x 1 OR easy beast pogo OR easy hunter pogo OR easy needle strike OR easy thread storm use OR sharpdart x 1 OR easy silkspear use OR easy pale nails use OR easy rune rage stall OR easy rune rage use OR easy [throwing ring,threefold pin,voltvessels] use OR medium [rosary cannon] use))  OR medium plasmium stall x 2  OR (cling grip left AND (easy witch pogo OR attack right OR easy reaper pogo OR easy [plasmium,flintslate,parry, voltvessels, air bind] stall x 1))   OR hard pogo off driznit  OR ((easy beast pogo OR medium flea brew stall OR (easy scuttlebrace AND (drifters OR clawline left x 1 OR easy bind stall OR sharpdart x 1 OR easy pale nails stall x 2 OR flea brew jump))) AND (easy thread storm use x 1 OR easy sting shard use x 1 OR medium curveclaw use x 1 OR witch longclaw up OR (easy pale nails use AND easy [plasmium,flea brew, voltvessels] stall x 1))) |  | Verified | resource |  | prob missed a tool tbh  also some stuff with architect right attack but just no good requirement to label it as |
+| 1 | Memorium - Shell Shard Cache #2 | Middle | cling grip right OR ledge grab right OR faydown OR silksoar x 1 OR easy shaman pogo OR  Easy beast needle strike OR  ((ledge grab left OR cling grip left) AND (drifters OR dash right OR clawline right x 1 OR easy beast pogo OR easy hunter pogo OR easy needle strike OR easy thread storm use OR sharpdart x 1 OR easy silkspear use OR easy pale nails use OR easy rune rage stall OR easy rune rage use OR easy [throwing ring,threefold pin,voltvessels] use OR medium [rosary cannon] use))  OR medium plasmium stall x 2  OR (cling grip left AND (easy witch pogo OR attack right OR easy reaper pogo OR easy [plasmium,flintslate,parry, voltvessels, air bind] stall x 1))   OR hard pogo off driznit  OR ((easy beast pogo OR medium flea brew stall OR (easy scuttlebrace AND (drifters OR clawline left x 1 OR easy bind stall OR sharpdart x 1 OR easy pale nails stall x 2 OR flea brew jump))) AND (easy thread storm use x 1 OR easy sting shard use x 1 OR medium curveclaw use x 1 OR witch longclaw up OR (easy pale nails use AND easy [plasmium,flea brew, voltvessels] stall x 1))) |  | Verified | resource | ✓ | prob missed a tool tbh  also some stuff with architect right attack but just no good requirement to label it as |
 | 2 | Memorium - Shell Shard Cache #1 | left and up | none |  | Verified | resource |  |  |
-| 3 | Crustcrag 1 |  |  |  |  | enemy | ✓ | two of the crust crags are labeled as 1 in debug enmey thingy so idk which is 1 |
-| 4 | Driznarga 1 | platform | nada |  |  | enemy | ✓ | you can hit them with tools and stuff from other subrooms |
+| 3 | Crustcrag 1 | Right side | easy enemy pogo OFF crustcrag OR ledge grab either OR faydown cloak OR silk soar x 1 OR cling grip either |  | Verified | enemy | ✓ | two of the crust crags are labeled as 1 in debug enmey thingy so idk which is 1 |
+| 4 | Driznarga 1 | platform | nada |  | Verified | enemy | ✓ | you can hit them with tools and stuff from other subrooms |
 | 5 | Driznit 1 | Middle | zilch |  | Verified | enemy | ✓ |  |
-| 6 | Crustcrag 2 |  |  |  |  | enemy | ✓ |  |
-| 7 | Crustcrag 3 |  |  |  |  | enemy | ✓ |  |
+| 6 | Crustcrag 2 | Right side | None |  | Verified | enemy | ✓ |  |
+| 7 | Crustcrag 3 | platform | None |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

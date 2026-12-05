@@ -2,7 +2,7 @@
 
 **Game ID:** Bone_16
 
-**Contributors:** herounit
+**Contributors:** herounit, epic, cry
 
 ## Subrooms
 
@@ -36,11 +36,11 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LT | lava track | left lava track | right lava track | activate track pressure plate  OR ( clawline right x 8 AND easy shaman pogo ) |  | Verified | ✓ | other stalls would work but would be harder |
-| LT | lava track | right lava track | left lava track | activate track pressure plate  OR ( clawline left x 8 AND easy shaman pogo ) |  | Verified | ✓ | other stalls would work but would be harder |
-| LC | left caranid access | left lava track | caranids over lava | activate track pressure plate OR ( clawline right x 4 AND easy shaman pogo ) OR hard shaman scuttle slide |  | Verified | ✓ | other stalls would work but would be harder |
-| RC | right caranid access | right lava track | caranids over lava | activate track pressure plate OR ( clawline left x 4 AND easy shaman pogo ) OR (hard shaman scuttle slide AND easy pogo off caranid) |  | Verified | ✓ | other stalls would work but would be harder |
-| AM | ascend to maze | right lava track | lower maze 2 | cling grip left OR silk soar  OR easy scuttlebrace OR ( cling grip right AND ( medium enemy pogo off caranid OR ( faydown AND easy enemy pogo off caranid ))) |  | Verified | ✓ |  |
+| LT | lava track | left lava track | right lava track | activate track pressure plate  OR ( clawline right x 8 AND easy shaman pogo ) OR ( hard architect fast needle strike stall AND faydown cloak AND drifter's cloak AND run) OR (run AND faydown cloak AND sharpdart x 3 AND easy pogo off Caranid) OR (faydown cloak AND clawline right x 5 AND easy pogo off Caranid) OR (drifter's cloak AND (clawline right x 4 OR (sharpdart x 4 AND easy pogo off caranid))) OR (clawline right x 6 AND (easy [flea brew, plasmium, flintslate] stall x 5 OR (medium voltvessels stall x 5 AND (run OR faydown cloak OR ledge grab right)))) |  | Verified | ✓ | other stalls would work but would be harder |
+| LT | lava track | right lava track | left lava track | activate track pressure plate  OR ( clawline left x 8 AND easy shaman pogo ) OR ( hard architect fast needle strike stall AND faydown cloak AND drifter's cloak AND run) OR (run AND faydown cloak AND sharpdart x 3 AND easy pogo off Caranid) OR (faydown cloak AND clawline left x 5 AND easy pogo off Caranid) OR (drifter's cloak AND ((sharp dart x 4 AND easy pogo off Caranid ) OR clawline left x 4)) OR (clawline left x 6 AND (easy [flea brew, plasmium, flintslate] stall x 5 OR (medium voltvessels stall x 5 AND (run OR faydown cloak OR ledge grab left)))) |  | Verified | ✓ | other stalls would work but would be harder |
+| LC | left caranid access | left lava track | caranids over lava | activate track pressure plate OR ( clawline right x 4 AND easy shaman pogo ) OR hard shaman scuttle slide OR (faydown cloak AND (clawline right x 2 OR sharpdart) AND easy pogo off Caranid) |  | Verified | ✓ | other stalls would work but would be harder |
+| RC | right caranid access | right lava track | caranids over lava | activate track pressure plate OR ( clawline left x 4 AND easy shaman pogo ) OR (hard shaman scuttle slide AND easy pogo off caranid) OR (faydown cloak AND clawline left x 2 AND easy pogo off Caranid) |  | Verified | ✓ | other stalls would work but would be harder |
+| AM | ascend to maze | right lava track | lower maze 2 | cling grip left OR silk soar  OR easy scuttlebrace OR ( cling grip right AND ( medium enemy pogo off caranid OR ( (faydown OR drifter's cloak) AND easy enemy pogo off caranid ))) |  | Verified | ✓ |  |
 | AM | ascend to maze | lower maze 2 | right lava track | none (falling) |  | Verified | ✓ |  |
 | RBW | right break wall | lower maze 2 | lower maze 3 | break wall right |  | Verified | ✓ |  |
 | RBW | right break wall | lower maze 3 | lower maze 2 | break wall left |  | Verified | ✓ |  |

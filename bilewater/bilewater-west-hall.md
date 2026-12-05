@@ -2,7 +2,7 @@
 
 **Game ID:** Shadow_04b
 
-**Contributors:** Herchey and the Tonight Show Band
+**Contributors:** Herchey, Hutyrix and the Tonight Show Band
 
 ## Subrooms
 
@@ -24,11 +24,11 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LML | left to mid left | left | mid left | clawline right OR sharpdart OR dash right OR drifter's cloak OR faydown cloak OR swim OR ((run OR proficient movement) AND easy beast pogo) |  | Verified | ✓ |  |
-| LML | left to mid left | mid left | left | clawline left OR easy beast pogo OR (sharpdart AND proficient movement) OR (dash left AND proficient movement) OR faydown cloak |  | Verified | ✓ |  |
-| MLR | mid left to mid right | mid left | mid right | scuttlebrace OR clawline right OR sharpdart OR drifter's cloak OR faydown cloak OR dash right OR swim OR easy beast pogo |  | Verified | ✓ |  |
-| MLR | mid left to mid right | mid right | mid left | faydown OR  (cling grip left AND (clawline left OR sharpdart OR (scuttlebrace AND proficient movement) OR drifter's cloak)) |  | Verified | ✓ |  |
-| RM | right to mid | mid right | right | faydown cloak OR (easy [hunter, wanderer, witch, architect, shaman] pogo AND (ledge grab right OR clawline right OR sharpdart OR drifter's cloak)) OR (easy [beast, reaper] pogo) |  | Verified | ✓ |  |
+| LML | left to mid left | left | mid left | clawline right OR sharpdart OR dash right OR drifter's cloak OR faydown cloak OR swim OR ((run OR proficient movement) AND easy beast pogo)  OR medium damage boost 2  OR easy [hunter,reaper,beast,witch,architect] pogo OR hard shaman pogo OR easy naked pogo |  | Verified | ✓ | old syntax ignored bile sac pogos  Always possible with damage boost off sac |
+| LML | left to mid left | mid left | left | faydown OR drifters OR clawline left OR easy beast pogo OR hard [reaper,shaman] pogo OR sharpdart OR flea brew OR dash left OR ((medium damage boost 2 OR easy naked pogo OR medium hunter pogo) AND (ledge grab left OR cling grip left)) |  | Verified | ✓ |  |
+| MLR | mid left to mid right | mid left | mid right | scuttlebrace OR clawline right OR sharpdart OR drifter's cloak OR faydown cloak OR dash right OR swim OR easy [hunter,reaper,beast,architect] pogo OR medium [wanderer,witch,shaman] pogo OR easy naked pogo OR easy damage boost 2 |  | Verified | ✓ | Always possible with bile sac pogos, although sometimes it's not free |
+| MLR | mid left to mid right | mid right | mid left | faydown OR  (medium silk soar cancel AND clawline left) OR ((cling grip left OR medium scuttlebrace) AND (clawline left OR sharpdart OR dash left OR drifter's cloak OR flea brew OR medium damage boost 2)) OR (medium [hunter,wanderer] voltwater pogo) |  | Verified | ✓ |  |
+| RM | right to mid | mid right | right | faydown cloak OR clawline right OR sharpdart OR drifters OR (easy [hunter, wanderer, witch, architect, shaman] pogo AND (ledge grab right OR cling grip right)) OR (easy [beast, reaper] pogo) OR (medium [hunter,wanderer,witch,shaman] pogo) |  | Verified | ✓ |  |
 | RM | right to mid | right | mid right | none |  | Verified | ✓ | Any pogo works here. |
 
 ## Check Locations

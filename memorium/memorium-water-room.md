@@ -2,7 +2,7 @@
 
 **Game ID:** Arborium_05
 
-**Contributors:** heric
+**Contributors:** heric, Pyxl
 
 ## Subrooms
 
@@ -15,7 +15,7 @@
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| T | top1 | Center | [Memorium Karak (Arborium_06)](memorium-karak.md) | B | silk soar OR (faydown cloak AND break wall up) |  | Verified | ✓ |  |
+| T | top1 | Center | [Memorium Karak (Arborium_06)](memorium-karak.md) | B | prereq water karak ceiling AND ( Faydown cloak OR silk soar ) |  | Verified | ✓ |  |
 | R | right1 | right side | [Memorium Seed Shooty (Arborium_03)](memorium-seed-shooty.md) | T | none |  | Verified | ✓ |  |
 
 ## Subroom Connections
@@ -30,19 +30,19 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Memorium - Memory Locket | Center | (faydown cloak AND (swim OR cling grip right) AND easy pogo off Gahlia AND (easy pogo off  pollenica OR sharpdart OR dash left)) OR (faydown AND (easy beast pogo OR clawline left x 3) AND (swim OR cling grip right OR easy pogo off pollenica)) |  | Verified | collectible | ✓ | (faydown cloak AND (clawline left OR medium beast pogo OR (dash AND (swim OR easy pogo off Gahlia AND (easy pogo off  pollenica OR clawline left OR sharpdart)))) OR |
-| 2 | Water karak ceiling | Center | silksoar OR (faydown cloak AND break wall up) |  | Verified | blockade |  | one way thingy |
-| 3 | Shellwood Goomba Flyer 1 |  |  |  |  | enemy | ✓ |  |
-| 4 | Gahlia 1 |  |  |  |  | enemy | ✓ |  |
-| 5 | Gahlia 2 |  |  |  |  | enemy | ✓ |  |
-| 6 | Gahlia 3 |  |  |  |  | enemy | ✓ |  |
-| 7 | Pollenica 1 |  |  |  |  | enemy | ✓ |  |
-| 8 | Shellwood Goomba 1 |  |  |  |  | enemy | ✓ |  |
-| 9 | Pond Skipper 1 |  |  |  |  | enemy | ✓ |  |
-| 10 | Pond Skipper 2 |  |  |  |  | enemy | ✓ |  |
-| 11 | Shellwood Gnat 1 |  |  |  |  | enemy | ✓ |  |
-| 12 | Shellwood Gnat 2 |  |  |  |  | enemy | ✓ |  |
-| 13 | Shellwood Gnat 3 |  |  |  |  | enemy | ✓ |  |
-| 14 | Shellwood Gnat 4 |  |  |  |  | enemy | ✓ |  |
+| 2 | Water karak ceiling | Center | ( ( silksoar OR faydown cloak ) AND break wall up ) |  | Verified | blockade |  | one way thingy |
+| 3 | Shellwood Goomba Flyer 1 | right side | None |  | Verified | enemy | ✓ |  |
+| 4 | Gahlia 1 | Center | (faydown cloak AND (swim OR cling grip right) AND easy pogo off Gahlia AND (easy pogo off  pollenica OR sharpdart OR dash left)) OR (faydown AND (easy beast pogo OR clawline left x 3) AND (swim OR cling grip right OR easy pogo off pollenica)) |  | Verified | enemy | ✓ |  |
+| 5 | Gahlia 2 | Center | Easy pogo off gahlia OR Faydown Cloak OR ( Silk soar AND ( Clawline left OR sharpdart ) ) OR easy pale nails use x 1 |  | Verified | enemy | ✓ |  |
+| 6 | Gahlia 3 | Center | None |  | Verified | enemy | ✓ |  |
+| 7 | Pollenica 1 | Center | (faydown cloak AND (swim OR cling grip right) AND easy pogo off Gahlia AND (easy pogo off  pollenica OR sharpdart OR dash left)) OR (faydown AND (easy beast pogo OR clawline left x 3) AND (swim OR cling grip right OR easy pogo off pollenica)) |  | Verified | enemy | ✓ |  |
+| 8 | Shellwood Goomba 1 | right side | None |  | Verified | enemy | ✓ |  |
+| 9 | Pond Skipper 1 | right side | None |  | Verified | enemy | ✓ |  |
+| 10 | Pond Skipper 2 | right side | None |  | Verified | enemy | ✓ |  |
+| 11 | Shellwood Gnat 1 | Center | None |  | Verified | enemy | ✓ |  |
+| 12 | Shellwood Gnat 2 | Center | NOne |  | Verified | enemy | ✓ |  |
+| 13 | Shellwood Gnat 3 | Center | None |  | Verified | enemy | ✓ |  |
+| 14 | Shellwood Gnat 4 | Center | None |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

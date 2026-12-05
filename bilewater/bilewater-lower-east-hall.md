@@ -27,12 +27,12 @@
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LLL | left to left lower | left platform | left lower | none |  | Verified | ✓ |  |
-| LLL | left to left lower | left lower | left platform | (cling grip left AND (swim OR clawline left OR sharpdart OR drifter’s cloak OR run OR dash left)) OR faydown cloak |  | Verified | ✓ | "OR medium voltvessel water pogo x 1" |
-| LLU | left lower to upper | left lower | upper | silk soar |  | Verified | ✓ |  |
+| LLL | left to left lower | left lower | left platform | (cling grip left AND (proficient movement OR swim OR clawline left OR sharpdart OR drifter’s cloak OR run left OR dash left)) OR (silk soar AND (clawline left OR sharpdart OR drifters OR dash left OR easy beast pogo)) OR (medium silk soar cancel AND medium architect pogo) OR faydown cloak OR easy scuttlebrace OR medium [hunter,wanderer] voltwater pogo x 1 |  | Verified | ✓ | "OR medium voltvessel water pogo x 1" |
+| LLU | left lower to upper | left lower | upper | silk soar OR  (faydown AND (clawline right OR sharpdart)) |  | Verified | ✓ |  |
 | LLU | left lower to upper | upper | left lower | none |  | Verified | ✓ |  |
 | LUU | left lower to under upper | left lower | under upper | none |  | Verified | ✓ |  |
 | LUU | left lower to under upper | under upper | left lower | Ledge grab left OR cling grip left OR easy scuttlebrace OR medium voltvessels stall x 1 OR clawline left x 1 |  | Verified | ✓ |  |
-| UUU | under upper to upper | upper | under upper | invalid |  | Verified | ✓ | itemless route: LLU->LUU |
+| UUU | under upper to upper | upper | under upper | free |  | Verified | ✓ | itemless route: LLU->LUU |
 | UUU | under upper to upper | under upper | upper | (cling grip right OR silk soar) AND (ledge grab left OR run left OR clawline left x 1 OR sharpdart x 1 OR easy voltvessels stall x 1) |  | Verified | ✓ |  |
 | RUU | right to under upper | right hall | under upper | ((cling grip left OR ledge grab left) AND (swim OR clawline left OR sharpdart OR drifter’s cloak OR run)) OR faydown cloak |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11  Cool. Add it when it's a real predicate. >:( - Herchey  "OR easy voltvessel water pogo x 1" |
 | RUU | right to under upper | under upper | right hall | swim OR run OR sharpdart OR clawline right x 1 OR scuttlebrace OR drifter's cloak OR faydown cloak OR easy hunter pogo OR easy beast pogo OR easy architect pogo OR medium voltvessels stall x 1 |  | Verified | ✓ |  |

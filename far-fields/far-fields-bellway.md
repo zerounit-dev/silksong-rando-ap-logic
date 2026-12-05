@@ -41,9 +41,9 @@
 | 3 | Far Fields - Bellway Toll Lock | bellway | get 40 rosaries |  | Verified | lock | ✓ | formerly bellway rosary lock |
 | 4 | Far Fields - Bellway | bellway | unlock Far Fields - Bellway Toll Lock |  | Verified | travel | ✓ | formerly bellway far fields |
 | 5 | Craw Summons | bellway | craw summons ready |  | Verified | collectible |  |  |
-| 6 | Vicious Caranid 1 | thorn path | none |  | Verified | enemy | ✓ | shell shards |
-| 7 | Vicious Caranid 2 | thorn path | Normal World Spawn |  | Verified | enemy | ✓ | shell shards |
-| 8 | Vicious Caranid 3 | thorn path | none |  | Verified | enemy | ✓ | shell shards |
+| 6 | Vicious Caranid 1 | thorn path | needle any |  | Verified | enemy | ✓ | shell shards |
+| 7 | Vicious Caranid 2 | thorn path | Normal World Spawn AND needle any |  | Verified | enemy | ✓ | shell shards |
+| 8 | Vicious Caranid 3 | thorn path | needle any |  | Verified | enemy | ✓ | shell shards |
 
 ## Notes
 

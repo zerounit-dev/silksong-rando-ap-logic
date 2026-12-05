@@ -101,12 +101,12 @@
 | 1 | Far Fields Wind Shaft - Rosary Stowaway | rosary cache spot | none |  | Verified | collectible | ✓ | formerly rosary cache far fields 1 |
 | 2 | Tool Weighted Belt | mort corpse platform | act 3 |  | Verified | collectible | ✓ | according to the wiki you can either buy it from pilgrim's rest in act 1/2 OR you can grab it from mort's corpse here in act 3 |
 | 3 | r4 blast rock | R4 left | none (attack) |  | Verified | blockade | ✓ |  |
-| 4 | Fertid 1 | left almost bottom | none |  | Verified | enemy | ✓ |  |
-| 5 | Vicious Caranid 1 | the bottom | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 6 | Vicious Caranid 2 | wind shaft rock steps | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 7 | Vicious Caranid 3 | wind shaft rock steps | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 8 | Vicious Caranid 4 | L2 area | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 9 | Vicious Caranid 5 | upper crossing | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 4 | Fertid 1 | left almost bottom | needle any |  | Verified | enemy | ✓ |  |
+| 5 | Vicious Caranid 1 | the bottom | Normal World Spawn AND needle any |  | Verified | enemy | ✓ |  |
+| 6 | Vicious Caranid 2 | wind shaft rock steps | Normal World Spawn AND needle any |  | Verified | enemy | ✓ |  |
+| 7 | Vicious Caranid 3 | wind shaft rock steps | Normal World Spawn AND needle any |  | Verified | enemy | ✓ |  |
+| 8 | Vicious Caranid 4 | L2 area | Black Thread World Spawn AND needle any |  | Verified | enemy | ✓ |  |
+| 9 | Vicious Caranid 5 | upper crossing | Black Thread World Spawn AND needle any |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

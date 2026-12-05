@@ -39,7 +39,7 @@
 | AT | arena tunnel | crossing | dungeon descent | break blast rock down |  | Verified | ✓ |  |
 | AT | arena tunnel | dungeon descent | crossing | cling grip both AND (dash both OR clawline both OR faydown cloak OR drifter's) |  | Verified | ✓ |  |
 | MA | mask ascent | mask alcove | entrance | none (falling) |  | Verified | ✓ |  |
-| MA | mask ascent | entrance | mask alcove | clear Gauntlet AND (drifter's cloak OR (faydown cloak AND dash either AND Hard pogo off Tarmite AND (cling grip either OR easy scuttlebrace))) |  | Verified | ✓ |  |
+| MA | mask ascent | entrance | mask alcove | clear Gauntlet AND &#40;drifter&#39;s cloak OR &#40;faydown cloak AND dash either AND Hard pogo off Tarmite AND &#40;cling grip either OR easy scuttlebrace&#41;&#41;&#41; (see [Tarmite Pogo to Mask Shard](https://youtu.be/Mr7AiTfQ6yk?si=bAQTk5Gz_gGQ-sRg)) |  | Verified | ✓ |  |
 | DS | dungeon scaffold | dungeon descent | dungeon spike pit | none (falling) |  | Verified | ✓ |  |
 | DS | dungeon scaffold | dungeon spike pit | dungeon descent | cling grip both AND (dash both OR clawline both OR faydown cloak OR drifter's) |  | Verified | ✓ |  |
 | ALR | arena lava rise | arena | entrance | clear gauntlet AND cling grip both AND (dash both OR clawline both OR faydown cloak OR drifter's) |  | Verified | ✓ | One-way post arena gauntlet climb with the lava; an invisible ceiling prevents silk soaring out of the arena before finishing the gauntlet, and the walls are too short to scaffold out of, even with full mobility options. |
@@ -64,8 +64,8 @@
 | 13 | Tarmite 5 | dungeon descent | can miss |  | Verified | enemy | ✓ |  |
 | 14 | Tarmite 6 | dungeon descent | can miss |  | Verified | enemy | ✓ |  |
 | 15 | Tarmite 7 | dungeon descent | can miss |  | Verified | enemy | ✓ |  |
-| 16 | Tarmite 8 | dungeon descent | none |  | Verified | enemy | ✓ |  |
-| 17 | Tarmite 9 | entrance | complete Gauntlet |  | Verified | enemy | ✓ |  |
+| 16 | Tarmite 8 | dungeon descent | can miss |  | Verified | enemy | ✓ |  |
+| 17 | Tarmite 9 | entrance | complete Gauntlet AND needle any |  | Verified | enemy | ✓ |  |
 
 ## Notes
 

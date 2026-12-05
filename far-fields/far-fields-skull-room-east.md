@@ -70,16 +70,16 @@
 | 3 | Mister Mushroom Meeting Far Fields | herald platform | after THE Mister Mushroom Meeting Bone Bottom AND Needolin |  | Verified | event | ✓ |  |
 | 4 | Tarmite 1 | clawline acrobatics | complete Gauntlet IN Far Fields Skull Arena |  | Verified | enemy | ✓ | shell shards |
 | 5 | Tarmite 2 | clawline acrobatics | complete Gauntlet IN Far Fields Skull Arena |  | Verified | enemy | ✓ | shell shards |
-| 6 | Fertid 1 | main floor | none |  | Verified | enemy | ✓ |  |
-| 7 | Fertid 2 | main floor | none |  | Verified | enemy | ✓ |  |
-| 8 | Fertid 3 | upper exit channel | none |  | Verified | enemy | ✓ |  |
-| 9 | Fertid 4 | main floor | none |  | Verified | enemy | ✓ |  |
-| 10 | Hoker 1 | upper left exit area | none |  | Verified | enemy | ✓ | shell shards, used to farm flexible spines |
-| 11 | Hoker 2 | upper exit channel | none |  | Verified | enemy | ✓ | shell shards, used to farm flexible spines |
-| 12 | Hoker 3 | main floor | none |  | Verified | enemy | ✓ | shell shards, used to farm flexible spines |
-| 13 | Hoker 4 | upper passage spike exit | none |  | Verified | enemy | ✓ | shell shards, used to farm flexible spines |
-| 14 | Pilgrim Hulk 1 | main floor | none |  | Verified | enemy | ✓ |  |
-| 15 | Pilgrim Hornfly 1 | main floor | none |  | Verified | enemy | ✓ |  |
+| 6 | Fertid 1 | main floor | needle any |  | Verified | enemy | ✓ |  |
+| 7 | Fertid 2 | main floor | needle any |  | Verified | enemy | ✓ |  |
+| 8 | Fertid 3 | upper exit channel | needle any |  | Verified | enemy | ✓ |  |
+| 9 | Fertid 4 | main floor | needle any |  | Verified | enemy | ✓ |  |
+| 10 | Hoker 1 | upper left exit area | needle any |  | Verified | enemy | ✓ | shell shards, used to farm flexible spines |
+| 11 | Hoker 2 | upper exit channel | needle any |  | Verified | enemy | ✓ | shell shards, used to farm flexible spines |
+| 12 | Hoker 3 | main floor | needle any |  | Verified | enemy | ✓ | shell shards, used to farm flexible spines |
+| 13 | Hoker 4 | upper passage spike exit | needle any |  | Verified | enemy | ✓ | shell shards, used to farm flexible spines |
+| 14 | Pilgrim Hulk 1 | main floor | needle any |  | Verified | enemy | ✓ |  |
+| 15 | Pilgrim Hornfly 1 | main floor | needle any |  | Verified | enemy | ✓ |  |
 | 16 | Fertid 5 | main floor | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 17 | Pilgrim Hulk 2 | rosary platform | Normal World Spawn |  | Verified | enemy | ✓ |  |
 

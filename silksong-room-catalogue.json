@@ -31915,7 +31915,7 @@
       "referenceId": "Memorium Karak",
       "friendlyName": "Memorium Karak",
       "inGameId": "Arborium_06",
-      "contributors": "heric",
+      "contributors": "heric, Pyxl",
       "comments": "",
       "sceneMinX": 0,
       "sceneMinY": 0,
@@ -31933,7 +31933,7 @@
       "isArchived": false,
       "archivedUtc": null,
       "createdUtc": "2026-09-04T17:11:14.28056Z",
-      "updatedUtc": "2026-12-03T02:25:16.0686521Z",
+      "updatedUtc": "2026-12-05T11:15:34.1168714Z",
       "subrooms": [
         {
           "id": "029d08ab-18d5-42bd-a491-4ad4b9a855c6",
@@ -32467,8 +32467,8 @@
           "localPositionX": null,
           "localPositionY": null,
           "localPositionZ": null,
-          "annotationSceneUnitX": null,
-          "annotationSceneUnitY": null,
+          "annotationSceneUnitX": 71.1319808959961,
+          "annotationSceneUnitY": 23.79048728942871,
           "subroomReferenceText": "Middle",
           "requirements": "cling grip right OR ledge grab right OR faydown OR silksoar x 1 OR easy shaman pogo OR \nEasy beast needle strike OR\n\n((ledge grab left OR cling grip left) AND (drifters OR dash right OR clawline right x 1 OR easy beast pogo OR easy hunter pogo OR easy needle strike OR easy thread storm use OR sharpdart x 1 OR easy silkspear use OR easy pale nails use OR easy rune rage stall OR easy rune rage use\nOR easy [throwing ring,threefold pin,voltvessels] use OR medium [rosary cannon] use))\n\nOR medium plasmium stall x 2\n\nOR (cling grip left AND (easy witch pogo OR attack right OR easy reaper pogo OR easy [plasmium,flintslate,parry, voltvessels, air bind] stall x 1)) \n\nOR hard pogo off driznit\n\nOR ((easy beast pogo OR medium flea brew stall OR (easy scuttlebrace AND (drifters OR clawline left x 1 OR easy bind stall OR sharpdart x 1 OR easy pale nails stall x 2 OR flea brew jump))) AND (easy thread storm use x 1 OR easy sting shard use x 1 OR medium curveclaw use x 1 OR witch longclaw up OR (easy pale nails use AND easy [plasmium,flea brew, voltvessels] stall x 1)))",
           "notes": "prob missed a tool tbh\n\nalso some stuff with architect right attack but just no good requirement to label it as",
@@ -32480,7 +32480,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-08T19:57:52.136018Z",
-          "updatedUtc": "2026-11-29T02:13:41.5789528Z"
+          "updatedUtc": "2026-12-05T11:12:55.0564286Z"
         },
         {
           "id": "2abeaae9-be6c-473e-a881-0bff950b6891",
@@ -32519,18 +32519,18 @@
           "localPositionZ": 0.006,
           "annotationSceneUnitX": 99.72,
           "annotationSceneUnitY": 15.6520891,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "Right side",
+          "requirements": "easy enemy pogo OFF crustcrag OR ledge grab either OR faydown cloak OR silk soar x 1 OR cling grip either",
           "notes": "two of the crust crags are labeled as 1 in debug enmey thingy so idk which is 1",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 2,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:50.4467497Z",
-          "updatedUtc": "2026-12-03T01:33:11.8548576Z"
+          "updatedUtc": "2026-12-05T11:14:38.7583168Z"
         },
         {
           "id": "0e3e8552-3698-471e-8c4e-4aa024c3ba5e",
@@ -32551,11 +32551,11 @@
           "enableAnnotation": true,
           "sortOrder": 3,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:50.4467497Z",
-          "updatedUtc": "2026-12-02T01:57:39.1527129Z"
+          "updatedUtc": "2026-12-05T11:14:43.5668252Z"
         },
         {
           "id": "01ed373e-3635-4d67-8265-c65c4c93e110",
@@ -32594,18 +32594,18 @@
           "localPositionZ": 0.006,
           "annotationSceneUnitX": 116.60994,
           "annotationSceneUnitY": 8.634554,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "Right side",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 5,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:50.4467497Z",
-          "updatedUtc": "2026-12-03T01:32:56.4358533Z"
+          "updatedUtc": "2026-12-05T11:15:00.631569Z"
         },
         {
           "id": "213b52e5-25bf-49b0-9545-18f35c2ddf3b",
@@ -32619,18 +32619,18 @@
           "localPositionZ": 0.006,
           "annotationSceneUnitX": 22.6599979,
           "annotationSceneUnitY": 9.708554,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "plat",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 6,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:50.4467497Z",
-          "updatedUtc": "2026-10-05T00:51:50.4467497Z"
+          "updatedUtc": "2026-12-05T11:15:27.6214934Z"
         }
       ]
     },
@@ -48970,34 +48970,34 @@
         {
           "id": "80b98785-67dd-4b6e-b928-1d109d14ea1f",
           "referenceId": "Arena Side",
-          "friendlyName": "Arena Side",
+          "friendlyName": "Left side",
           "notes": "",
           "sceneUnitX": 0,
           "sceneUnitY": 0,
-          "sceneUnitWidth": 109.141,
+          "sceneUnitWidth": 24.197416305541992,
           "sceneUnitHeight": 35,
           "enableAnnotation": true,
           "sortOrder": 0,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-19T18:20:38.8545365Z",
-          "updatedUtc": "2026-11-19T10:02:53.529244Z"
+          "updatedUtc": "2026-12-05T17:47:42.3299199Z"
         },
         {
           "id": "a4fc9980-64d0-4dfa-9478-f39c4746b295",
           "referenceId": "Right Side",
           "friendlyName": "Right Side",
           "notes": "",
-          "sceneUnitX": 109.141,
+          "sceneUnitX": 120.77604791259766,
           "sceneUnitY": 0,
-          "sceneUnitWidth": 30.858999999999995,
+          "sceneUnitWidth": 19.22395208740234,
           "sceneUnitHeight": 20.353,
           "enableAnnotation": true,
           "sortOrder": 1,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-19T18:20:42.8462542Z",
-          "updatedUtc": "2026-10-18T05:49:31.5966188Z"
+          "updatedUtc": "2026-12-05T17:24:22.8891811Z"
         },
         {
           "id": "926c8a99-266b-4a25-8a3c-912f66ed70e0",
@@ -49014,6 +49014,22 @@
           "archivedUtc": null,
           "createdUtc": "2026-10-17T18:04:48.2187243Z",
           "updatedUtc": "2026-10-17T18:04:58.3038327Z"
+        },
+        {
+          "id": "36bcb50b-f7aa-446a-9fe8-9fa371e1529d",
+          "referenceId": "Arena",
+          "friendlyName": "Arena",
+          "notes": null,
+          "sceneUnitX": 30.17915153503418,
+          "sceneUnitY": 0,
+          "sceneUnitWidth": 59.10531806945801,
+          "sceneUnitHeight": 29.60550308227539,
+          "enableAnnotation": true,
+          "sortOrder": 3,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T17:28:14.6446897Z",
+          "updatedUtc": "2026-12-05T17:50:04.049514Z"
         }
       ],
       "transitions": [
@@ -49109,18 +49125,18 @@
           "friendlyName": "Puddle",
           "sourceSubroomReferenceText": "Arena Side",
           "destinationSubroomReferenceText": "Right Side",
-          "requirements": "Swim OR ( Cling Grip left AND Ledge grab Right ) OR Dash Right OR Clawline Right OR SharpDart OR Drifters Cloak OR Faydown Cloak OR easy Beast Crest pogo OR Easy Scuttlebrace",
+          "requirements": "( Swim OR ( Cling Grip left AND Ledge grab Right ) OR Dash Right OR Clawline Right OR SharpDart OR Drifters Cloak OR Faydown Cloak OR easy Beast Crest pogo OR Easy Scuttlebrace ) AND prereq Boss: sister splinter ",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": 114.30879974365234,
-          "sceneUnitY": 5.615349769592285,
+          "sceneUnitX": 115.42753601074219,
+          "sceneUnitY": 3.6737160682678223,
           "sortOrder": 0,
           "isTodo": false,
           "isVerified": true,
-          "isArchived": false,
-          "archivedUtc": null,
+          "isArchived": true,
+          "archivedUtc": "2026-12-05T17:52:11.4219043Z",
           "createdUtc": "2026-08-19T18:21:04.1577853Z",
-          "updatedUtc": "2026-10-18T06:01:36.7354828Z"
+          "updatedUtc": "2026-12-05T17:52:11.4219043Z"
         },
         {
           "id": "43335065-8be6-4f98-b51e-87b2a7754a90",
@@ -49128,18 +49144,18 @@
           "friendlyName": "Puddle",
           "sourceSubroomReferenceText": "Right Side",
           "destinationSubroomReferenceText": "Arena Side",
-          "requirements": "Swim OR Dash Left OR Clawline Left OR SharpDart OR Drifters Cloak OR Faydown Cloak OR easy Beast Crest pogo",
+          "requirements": "( Swim OR Dash Left OR Clawline Left OR SharpDart OR Drifters Cloak OR Faydown Cloak OR easy Beast Crest pogo ) AND prereq Boss: sister splinter ",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": 114.30879974365234,
-          "sceneUnitY": 5.615349769592285,
+          "sceneUnitX": 115.42753601074219,
+          "sceneUnitY": 3.6737160682678223,
           "sortOrder": 1,
           "isTodo": false,
           "isVerified": true,
-          "isArchived": false,
-          "archivedUtc": null,
+          "isArchived": true,
+          "archivedUtc": "2026-12-05T17:52:13.4600354Z",
           "createdUtc": "2026-08-19T18:21:16.0974156Z",
-          "updatedUtc": "2026-10-15T10:55:07.9282557Z"
+          "updatedUtc": "2026-12-05T17:52:13.4600354Z"
         },
         {
           "id": "41d0853d-c064-4fa3-ac1c-d7b5207761d0",
@@ -49147,18 +49163,18 @@
           "friendlyName": "Left Wall",
           "sourceSubroomReferenceText": "Arena Side",
           "destinationSubroomReferenceText": "Top SIde",
-          "requirements": "Cling Grip Left OR Medium Scuttlebrace",
+          "requirements": "( Cling Grip Left OR Medium Scuttlebrace ) AND prereq Boss: sister splinter ",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": 111.39585876464844,
-          "sceneUnitY": 16.035099029541016,
+          "sceneUnitX": 60.924434661865234,
+          "sceneUnitY": 48.21401596069336,
           "sortOrder": 2,
           "isTodo": false,
           "isVerified": true,
-          "isArchived": false,
-          "archivedUtc": null,
+          "isArchived": true,
+          "archivedUtc": "2026-12-05T17:53:09.6996441Z",
           "createdUtc": "2026-10-18T05:50:43.0568938Z",
-          "updatedUtc": "2026-10-18T05:51:38.6685543Z"
+          "updatedUtc": "2026-12-05T17:53:09.6996441Z"
         },
         {
           "id": "64ac0fd0-ec18-414b-a974-da79541c8cb7",
@@ -49166,18 +49182,18 @@
           "friendlyName": "Left Wall",
           "sourceSubroomReferenceText": "Top SIde",
           "destinationSubroomReferenceText": "Arena Side",
-          "requirements": "Easy Hunter Pogo OR Easy Beast Pogo OR Easy Architect Pogo OR ( Ledge Grab Left AND ( Medium Reaper Pogo OR Medium Shaman Pogo ) ) OR Dash Left OR Drifters Cloak OR Faydown Cloak OR Clawline Left OR Scuttlebrace OR Swim OR Sharpdart",
+          "requirements": "( Easy Hunter Pogo OR Easy Beast Pogo OR Easy Architect Pogo OR ( Ledge Grab Left AND ( Medium Reaper Pogo OR Medium Shaman Pogo ) ) OR Dash Left OR Drifters Cloak OR Faydown Cloak OR Clawline Left OR Scuttlebrace OR Swim OR Sharpdart ) AND prereq Boss: sister splinter ",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": 111.39585876464844,
-          "sceneUnitY": 16.035099029541016,
+          "sceneUnitX": 60.924434661865234,
+          "sceneUnitY": 48.21401596069336,
           "sortOrder": 3,
           "isTodo": false,
           "isVerified": true,
-          "isArchived": false,
-          "archivedUtc": null,
+          "isArchived": true,
+          "archivedUtc": "2026-12-05T17:53:10.6735338Z",
           "createdUtc": "2026-10-18T05:51:00.0462057Z",
-          "updatedUtc": "2026-10-18T06:07:17.7133894Z"
+          "updatedUtc": "2026-12-05T17:53:10.6735338Z"
         },
         {
           "id": "439baf6f-7427-4100-902c-89787f3912aa",
@@ -49188,15 +49204,15 @@
           "requirements": "( ( Cling Grip Left OR Medium Scuttlebrace ) AND (  Sprint left OR Faydown Cloak OR Drifters Cloak OR Clawline Left ) ) OR ( Cling Grip Left AND Dash Left ) OR ( Medium Scuttlebrace AND Medium Scuttlebrace AND Medium Shaman Pogo )",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": 111.0859375,
-          "sceneUnitY": 18.20450210571289,
+          "sceneUnitX": 116.64579772949219,
+          "sceneUnitY": 12.539687156677246,
           "sortOrder": 4,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-18T05:52:40.3475069Z",
-          "updatedUtc": "2026-10-18T06:01:20.7915043Z"
+          "updatedUtc": "2026-12-05T17:53:23.5380471Z"
         },
         {
           "id": "56bd2564-f8e6-407d-a2d0-da10746f9cf2",
@@ -49207,15 +49223,129 @@
           "requirements": "Easy Hunter Pogo OR Easy Beast Pogo OR Easy Architect Pogo OR ( Ledge Grab Right AND ( Medium Reaper Pogo OR Medium Shaman Pogo ) ) OR Dash Right OR Drifters Cloak OR Faydown Cloak OR Clawline Right OR Scuttlebrace OR Swim OR Sharpdart",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": 111.0859375,
-          "sceneUnitY": 18.20450210571289,
+          "sceneUnitX": 116.64579772949219,
+          "sceneUnitY": 12.539687156677246,
           "sortOrder": 5,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-18T05:53:02.862184Z",
-          "updatedUtc": "2026-10-18T06:07:45.2189851Z"
+          "updatedUtc": "2026-12-05T17:53:23.5380471Z"
+        },
+        {
+          "id": "4d4f3e4e-794b-40c4-a311-5100705143f4",
+          "alias": "A1",
+          "friendlyName": "Arena 1",
+          "sourceSubroomReferenceText": "Arena Side",
+          "destinationSubroomReferenceText": "Arena",
+          "requirements": "None",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": 26.230375289916992,
+          "sceneUnitY": 9.21310806274414,
+          "sortOrder": 6,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T17:28:44.396912Z",
+          "updatedUtc": "2026-12-05T17:50:10.8765478Z"
+        },
+        {
+          "id": "003b8859-3c61-41ac-b9fe-1248927aa813",
+          "alias": "A1",
+          "friendlyName": "Arena 1",
+          "sourceSubroomReferenceText": "Arena",
+          "destinationSubroomReferenceText": "Arena Side",
+          "requirements": "prereq boss: sister splinter",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": null,
+          "sceneUnitY": null,
+          "sortOrder": 7,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T17:50:28.9335882Z",
+          "updatedUtc": "2026-12-05T17:51:00.7171858Z"
+        },
+        {
+          "id": "346a6f05-296e-457d-9fac-d988a35c80ed",
+          "alias": "A2",
+          "friendlyName": "Arena 2",
+          "sourceSubroomReferenceText": "Right Side",
+          "destinationSubroomReferenceText": "Arena",
+          "requirements": "Swim OR Dash Left OR Clawline Left OR SharpDart OR Drifters Cloak OR Faydown Cloak OR easy Beast Crest pogo",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": 107.31429290771484,
+          "sceneUnitY": 6.079414367675781,
+          "sortOrder": 8,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T17:29:15.6884831Z",
+          "updatedUtc": "2026-12-05T17:53:19.0263007Z"
+        },
+        {
+          "id": "df178396-7968-4331-a70e-267d8e018495",
+          "alias": "A2",
+          "friendlyName": "Arena 2",
+          "sourceSubroomReferenceText": "Arena",
+          "destinationSubroomReferenceText": "Right Side",
+          "requirements": "( Swim OR ( Cling Grip left AND Ledge grab Right ) OR Dash Right OR Clawline Right OR SharpDart OR Drifters Cloak OR Faydown Cloak OR easy Beast Crest pogo OR Easy Scuttlebrace ) AND prereq Boss: sister splinter ",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": 107.31429290771484,
+          "sceneUnitY": 6.079414367675781,
+          "sortOrder": 9,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T17:50:50.347254Z",
+          "updatedUtc": "2026-12-05T17:53:19.0263007Z"
+        },
+        {
+          "id": "0a736c1f-e883-4dda-b4f5-89ddf4a346d1",
+          "alias": "A3",
+          "friendlyName": "Arena 3",
+          "sourceSubroomReferenceText": "Top SIde",
+          "destinationSubroomReferenceText": "Arena",
+          "requirements": " Easy Hunter Pogo OR Easy Beast Pogo OR Easy Architect Pogo OR ( Ledge Grab Left AND ( Medium Reaper Pogo OR Medium Shaman Pogo ) ) OR Dash Left OR Drifters Cloak OR Faydown Cloak OR Clawline Left OR easy Scuttlebrace OR Swim OR Sharpdart",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": 98.70059967041016,
+          "sceneUnitY": 13.736034393310547,
+          "sortOrder": 10,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T17:32:34.6681446Z",
+          "updatedUtc": "2026-12-05T17:58:03.8263278Z"
+        },
+        {
+          "id": "ac580223-7bff-4188-982c-29781decf7c8",
+          "alias": "A3",
+          "friendlyName": "Arena 3",
+          "sourceSubroomReferenceText": "Arena",
+          "destinationSubroomReferenceText": "Top SIde",
+          "requirements": "( Cling Grip Left OR Medium Scuttlebrace ) AND prereq Boss: sister splinter ",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": 98.70059967041016,
+          "sceneUnitY": 13.736034393310547,
+          "sortOrder": 11,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T17:51:05.8848108Z",
+          "updatedUtc": "2026-12-05T17:53:22.4347424Z"
         }
       ],
       "checks": [
@@ -49231,7 +49361,7 @@
           "localPositionZ": null,
           "annotationSceneUnitX": 57.14136505126953,
           "annotationSceneUnitY": 12.397927284240723,
-          "subroomReferenceText": "Arena Side",
+          "subroomReferenceText": "Arena",
           "requirements": "Combat Requirements",
           "notes": "",
           "locationType": "boss",
@@ -49242,7 +49372,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-19T18:21:43.5152612Z",
-          "updatedUtc": "2026-10-23T00:58:55.4516624Z"
+          "updatedUtc": "2026-12-05T17:29:55.807868Z"
         },
         {
           "id": "8f592670-d50d-436d-a2fd-fae872a39e87",
@@ -49306,7 +49436,7 @@
           "localPositionZ": 0,
           "annotationSceneUnitX": 36.7,
           "annotationSceneUnitY": 22.44,
-          "subroomReferenceText": "Arena Side",
+          "subroomReferenceText": "Arena",
           "requirements": "None",
           "notes": "Sistersplinter summon",
           "locationType": "enemy",
@@ -49317,7 +49447,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-15T10:55:22.0449103Z",
-          "updatedUtc": "2026-10-15T10:56:16.8256403Z"
+          "updatedUtc": "2026-12-05T17:29:58.6796785Z"
         },
         {
           "id": "6f8697e0-f3a3-49f2-bc5f-684449cff332",
@@ -49331,7 +49461,7 @@
           "localPositionZ": 0,
           "annotationSceneUnitX": 54.42,
           "annotationSceneUnitY": 22.44,
-          "subroomReferenceText": "Arena Side",
+          "subroomReferenceText": "Arena",
           "requirements": "None",
           "notes": "Sistersplinter summon",
           "locationType": "enemy",
@@ -49342,7 +49472,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-15T10:55:22.0449103Z",
-          "updatedUtc": "2026-10-15T10:56:17.6340091Z"
+          "updatedUtc": "2026-12-05T17:30:01.5101489Z"
         },
         {
           "id": "54fd4208-5fd6-4ad1-8c7c-aecf6225ad9c",
@@ -49356,7 +49486,7 @@
           "localPositionZ": 0.009,
           "annotationSceneUnitX": 35.49,
           "annotationSceneUnitY": 13.38,
-          "subroomReferenceText": "Arena Side",
+          "subroomReferenceText": "Arena",
           "requirements": "None",
           "notes": "Sistersplinter summon",
           "locationType": "enemy",
@@ -49367,7 +49497,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-15T10:55:22.0449103Z",
-          "updatedUtc": "2026-10-15T10:56:19.0156786Z"
+          "updatedUtc": "2026-12-05T17:30:03.3835563Z"
         },
         {
           "id": "be5b49d1-92f7-45b8-8531-45ebf13b5d98",
@@ -49381,7 +49511,7 @@
           "localPositionZ": 0.009,
           "annotationSceneUnitX": 39.49,
           "annotationSceneUnitY": 13.38,
-          "subroomReferenceText": "Arena Side",
+          "subroomReferenceText": "Arena",
           "requirements": "None",
           "notes": "Sistersplinter summon",
           "locationType": "enemy",
@@ -49392,7 +49522,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-15T10:55:22.0449103Z",
-          "updatedUtc": "2026-10-15T10:56:19.9814905Z"
+          "updatedUtc": "2026-12-05T17:30:05.1084163Z"
         },
         {
           "id": "a7eff947-7597-4148-875d-1bd7a4be7a97",
@@ -49406,7 +49536,7 @@
           "localPositionZ": 0.009,
           "annotationSceneUnitX": 43.49,
           "annotationSceneUnitY": 13.38,
-          "subroomReferenceText": "Arena Side",
+          "subroomReferenceText": "Arena",
           "requirements": "None",
           "notes": "Sistersplinter summon",
           "locationType": "enemy",
@@ -49417,7 +49547,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-15T10:55:22.0449103Z",
-          "updatedUtc": "2026-10-15T10:56:20.9718968Z"
+          "updatedUtc": "2026-12-05T17:30:07.4558092Z"
         },
         {
           "id": "e4fa78af-8e84-4334-950c-8634e8954d3e",
@@ -49431,7 +49561,7 @@
           "localPositionZ": 0.009,
           "annotationSceneUnitX": 47.49,
           "annotationSceneUnitY": 13.38,
-          "subroomReferenceText": "Arena Side",
+          "subroomReferenceText": "Arena",
           "requirements": "None",
           "notes": "Sistersplinter summon",
           "locationType": "enemy",
@@ -49442,7 +49572,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-15T10:55:22.0449103Z",
-          "updatedUtc": "2026-10-15T10:56:22.041301Z"
+          "updatedUtc": "2026-12-05T17:30:09.2913126Z"
         },
         {
           "id": "2b8cfea7-7bba-4d37-a3b1-ea5a6e5a801e",
@@ -49456,7 +49586,7 @@
           "localPositionZ": 0.009,
           "annotationSceneUnitX": 51.49,
           "annotationSceneUnitY": 13.38,
-          "subroomReferenceText": "Arena Side",
+          "subroomReferenceText": "Arena",
           "requirements": "None",
           "notes": "Sistersplinter summon",
           "locationType": "enemy",
@@ -49467,7 +49597,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-15T10:55:22.0449103Z",
-          "updatedUtc": "2026-10-15T10:56:23.1736166Z"
+          "updatedUtc": "2026-12-05T17:30:10.8479364Z"
         },
         {
           "id": "097d4a94-fdc7-4feb-8d76-79e12aaf1a76",
@@ -49481,7 +49611,7 @@
           "localPositionZ": 0.009,
           "annotationSceneUnitX": 55.49,
           "annotationSceneUnitY": 13.38,
-          "subroomReferenceText": "Arena Side",
+          "subroomReferenceText": "Arena",
           "requirements": "None",
           "notes": "Sistersplinter summon",
           "locationType": "enemy",
@@ -49492,7 +49622,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-15T10:55:22.0449103Z",
-          "updatedUtc": "2026-10-15T10:56:24.6749459Z"
+          "updatedUtc": "2026-12-05T17:30:13.8497229Z"
         }
       ]
     },
@@ -52172,7 +52302,7 @@
       "referenceId": "Memorium Start Shaft",
       "friendlyName": "Memorium Start Shaft",
       "inGameId": "Arborium_01",
-      "contributors": "heric",
+      "contributors": "heric, Pyxl",
       "comments": "still need to add a bunch of logic surrounding the enemy in this room and how much it can used",
       "sceneMinX": 0,
       "sceneMinY": 0,
@@ -52190,7 +52320,7 @@
       "isArchived": false,
       "archivedUtc": null,
       "createdUtc": "2026-09-03T17:01:54.846756Z",
-      "updatedUtc": "2026-12-04T01:04:58.3299846Z",
+      "updatedUtc": "2026-12-05T11:35:06.7393636Z",
       "subrooms": [
         {
           "id": "46c019e3-be8e-4333-aeae-aa08861e9e1f",
@@ -52277,48 +52407,48 @@
           "referenceId": "Ventrica ledge",
           "friendlyName": "Ventrica ledge",
           "notes": "",
-          "sceneUnitX": null,
-          "sceneUnitY": null,
-          "sceneUnitWidth": null,
-          "sceneUnitHeight": null,
+          "sceneUnitX": 0,
+          "sceneUnitY": 117.1250991821289,
+          "sceneUnitWidth": 13.139293670654297,
+          "sceneUnitHeight": 13.802192687988281,
           "enableAnnotation": true,
           "sortOrder": 5,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-06T14:56:47.972746Z",
-          "updatedUtc": "2026-09-06T14:56:47.972746Z"
+          "updatedUtc": "2026-12-05T11:28:01.8572939Z"
         },
         {
           "id": "478ab276-04b6-4c62-ab1f-96cdb86b81d0",
           "referenceId": "Volt Ledge",
           "friendlyName": "Volt Ledge",
           "notes": "",
-          "sceneUnitX": null,
-          "sceneUnitY": null,
-          "sceneUnitWidth": null,
-          "sceneUnitHeight": null,
+          "sceneUnitX": 21.072837829589844,
+          "sceneUnitY": 122.3416748046875,
+          "sceneUnitWidth": 7.927162170410156,
+          "sceneUnitHeight": 8.585617065429688,
           "enableAnnotation": true,
           "sortOrder": 6,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-06T14:56:52.169974Z",
-          "updatedUtc": "2026-09-06T14:56:52.169974Z"
+          "updatedUtc": "2026-12-05T11:28:11.1075872Z"
         },
         {
           "id": "4122a8ca-1aa5-4320-9923-7470bf678fbc",
           "referenceId": "Tippidy top ledge",
           "friendlyName": "Tippidy top ledge",
           "notes": "",
-          "sceneUnitX": null,
-          "sceneUnitY": null,
-          "sceneUnitWidth": null,
-          "sceneUnitHeight": null,
+          "sceneUnitX": 0.4836173951625824,
+          "sceneUnitY": 131.3789520263672,
+          "sceneUnitWidth": 16.02857819199562,
+          "sceneUnitHeight": 6.2436676025390625,
           "enableAnnotation": true,
           "sortOrder": 7,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-06T14:56:55.368953Z",
-          "updatedUtc": "2026-12-04T01:15:41.6576369Z"
+          "updatedUtc": "2026-12-05T11:28:23.3584544Z"
         },
         {
           "id": "858fac79-ede1-4149-8a77-1df5af2a8480",
@@ -52351,6 +52481,22 @@
           "archivedUtc": null,
           "createdUtc": "2026-12-04T01:15:47.2898472Z",
           "updatedUtc": "2026-12-04T01:16:43.4963595Z"
+        },
+        {
+          "id": "1e224a54-2186-4cc5-87ab-c7c5328dc2ec",
+          "referenceId": "Vine wall",
+          "friendlyName": "Vine wall",
+          "notes": null,
+          "sceneUnitX": 21.072837829589844,
+          "sceneUnitY": 49.390419006347656,
+          "sceneUnitWidth": 4.397916793823242,
+          "sceneUnitHeight": 4.282886505126953,
+          "enableAnnotation": true,
+          "sortOrder": 10,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T11:23:05.9515304Z",
+          "updatedUtc": "2026-12-05T11:28:30.564037Z"
         }
       ],
       "transitions": [
@@ -52616,16 +52762,16 @@
           "destinationSubroomReferenceText": "Almost bottom",
           "requirements": "cling grip either OR ledge grab either OR faydown cloak OR silk soar x 1",
           "notes": "",
-          "enableAnnotation": false,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "enableAnnotation": true,
+          "sceneUnitX": 23.73866844177246,
+          "sceneUnitY": 7.526305675506592,
           "sortOrder": 0,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-03T17:54:55.910516Z",
-          "updatedUtc": "2026-12-03T13:11:21.2802905Z"
+          "updatedUtc": "2026-12-05T11:26:40.3980676Z"
         },
         {
           "id": "d8a7c9c9-89c3-4a89-b80c-4801c3d6b6b5",
@@ -52635,16 +52781,16 @@
           "destinationSubroomReferenceText": "base",
           "requirements": "nada",
           "notes": "",
-          "enableAnnotation": false,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "enableAnnotation": true,
+          "sceneUnitX": 30.534929275512695,
+          "sceneUnitY": 5.4874267578125,
           "sortOrder": 1,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-03T18:00:35.65325Z",
-          "updatedUtc": "2026-09-08T12:15:43.406451Z"
+          "updatedUtc": "2026-12-05T11:26:45.3056616Z"
         },
         {
           "id": "46f43aa1-5204-43b6-8284-a2c15b36871f",
@@ -52654,16 +52800,16 @@
           "destinationSubroomReferenceText": "Lore Platform",
           "requirements": "nada",
           "notes": "",
-          "enableAnnotation": false,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "enableAnnotation": true,
+          "sceneUnitX": 15.922966957092285,
+          "sceneUnitY": 26.216026306152344,
           "sortOrder": 2,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-03T18:06:36.747063Z",
-          "updatedUtc": "2026-09-08T12:15:44.806582Z"
+          "updatedUtc": "2026-12-05T11:27:07.35742Z"
         },
         {
           "id": "c72fcff4-b327-4885-a035-c8115a9911c8",
@@ -52674,15 +52820,15 @@
           "requirements": "(faydown AND (proficient movement OR ledge grab either OR cling grip either OR easy enemy pogo OFF mossgrub OR easy shaman pogo OR easy beast charge)) OR silksoar x 2\n\n\nOR (silksoar x 1 AND (cling grip right OR ledge grab right OR (cling grip left AND (clawline left OR sharpdart OR dash left))))",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "sceneUnitX": 26.117359161376953,
+          "sceneUnitY": 24.177146911621094,
           "sortOrder": 3,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-03T21:32:03.916833Z",
-          "updatedUtc": "2026-12-03T13:58:06.7039874Z"
+          "updatedUtc": "2026-12-05T11:27:05.0339289Z"
         },
         {
           "id": "c66d2df1-79e6-462b-b7a3-f150660532d8",
@@ -52692,16 +52838,16 @@
           "destinationSubroomReferenceText": "Lore Platform",
           "requirements": "cling grip either OR ledge grab either OR faydown cloak OR silk soar x 1 OR easy scuttlebrace",
           "notes": "",
-          "enableAnnotation": false,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "enableAnnotation": true,
+          "sceneUnitX": 18.639738082885742,
+          "sceneUnitY": 13.71021842956543,
           "sortOrder": 4,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-05T18:45:31.530541Z",
-          "updatedUtc": "2026-12-03T13:18:32.4627869Z"
+          "updatedUtc": "2026-12-05T11:27:18.4633741Z"
         },
         {
           "id": "9f686ede-8cd5-45c5-bd6a-60049b5e3c38",
@@ -52712,15 +52858,15 @@
           "requirements": "nada",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "sceneUnitX": 21.78406524658203,
+          "sceneUnitY": 17.35763931274414,
           "sortOrder": 5,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-05T18:46:09.833632Z",
-          "updatedUtc": "2026-09-08T12:15:35.340311Z"
+          "updatedUtc": "2026-12-05T11:27:39.3947072Z"
         },
         {
           "id": "5bc07863-bc53-4eaa-bd25-abd13a9f1089",
@@ -52728,18 +52874,18 @@
           "friendlyName": "one way",
           "sourceSubroomReferenceText": "above evil wall",
           "destinationSubroomReferenceText": "Almost middle",
-          "requirements": "nada",
+          "requirements": "prereq vine floor",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "sceneUnitX": 26.078079223632812,
+          "sceneUnitY": 68.01519012451172,
           "sortOrder": 6,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-06T14:02:36.024761Z",
-          "updatedUtc": "2026-09-08T12:15:39.223405Z"
+          "updatedUtc": "2026-12-05T11:27:48.6108939Z"
         },
         {
           "id": "eecdfe0e-a5fd-41e5-82e7-3353f3430855",
@@ -52749,16 +52895,16 @@
           "destinationSubroomReferenceText": "above evil wall",
           "requirements": "nada",
           "notes": "",
-          "enableAnnotation": false,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "enableAnnotation": true,
+          "sceneUnitX": 7.379323482513428,
+          "sceneUnitY": 111.58248901367188,
           "sortOrder": 7,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-06T21:14:59.62856Z",
-          "updatedUtc": "2026-12-04T00:56:38.29646Z"
+          "updatedUtc": "2026-12-05T11:27:55.3131577Z"
         },
         {
           "id": "84729d7f-9b50-4432-9d17-878a7210d0af",
@@ -52769,15 +52915,15 @@
           "requirements": "((ledge grab right OR cling grip right) AND (run right OR clawline right x 1 OR sharpdart OR easy beast charge OR drifters OR easy architect charge)) OR ((ledge grab left OR cling grip left) AND (sharpdart x 1 OR clawline right x 1 OR easy beast charge OR drifters)) OR faydown OR silksoar x 1\n\n\n\n\nOR (easy enemy pogo off mossmir AND (easy damage boost x 2 OR ledge grab right OR cling grip either OR easy shaman pogo)) OR medium enemy pogo off mossmir",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "sceneUnitX": 22.724454879760742,
+          "sceneUnitY": 106.66383361816406,
           "sortOrder": 8,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-06T21:14:48.444279Z",
-          "updatedUtc": "2026-12-05T01:31:58.0260546Z"
+          "updatedUtc": "2026-12-05T11:28:41.8197929Z"
         },
         {
           "id": "627f9c5d-9371-4f10-88ed-fc695ac9df44",
@@ -52788,15 +52934,15 @@
           "requirements": "nada",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "sceneUnitX": 16.970813751220703,
+          "sceneUnitY": 119.63129425048828,
           "sortOrder": 9,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-06T21:19:11.003218Z",
-          "updatedUtc": "2026-09-08T12:15:17.006976Z"
+          "updatedUtc": "2026-12-05T11:28:48.1360927Z"
         },
         {
           "id": "d7703c36-b1c2-42e1-8b6b-ad9dcc0e3582",
@@ -52807,15 +52953,15 @@
           "requirements": "run right OR clawline right x 1 OR cling grip right OR faydown OR sharp dart x 1 OR easy [architect,beast] charge OR easy beast pogo OR hard wanderer charge OR \n\n((ledge grab right) AND (drifters OR easy reaper charge OR easy shaman pogo OR easy [plasmium,flintslate,air bind,parry,thread storm,pale nails] stall x 1))\nOR flea brew jump\nOR (proficient movement AND drifters)\n\nOR easy voltvessels stall",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "sceneUnitX": 16.970813751220703,
+          "sceneUnitY": 119.63129425048828,
           "sortOrder": 10,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-06T21:19:13.919907Z",
-          "updatedUtc": "2026-12-04T01:32:32.7074942Z"
+          "updatedUtc": "2026-12-05T11:28:48.1360927Z"
         },
         {
           "id": "4747561c-3a22-4358-a3e3-c2037f6b9f46",
@@ -52826,15 +52972,15 @@
           "requirements": "nada",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "sceneUnitX": 19.578689575195312,
+          "sceneUnitY": 131.9594268798828,
           "sortOrder": 11,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-06T21:27:06.487309Z",
-          "updatedUtc": "2026-12-04T01:15:41.6576369Z"
+          "updatedUtc": "2026-12-05T11:28:54.1393969Z"
         },
         {
           "id": "4869db41-f1e6-466f-a775-f93fd91ebb82",
@@ -52864,15 +53010,15 @@
           "requirements": "easy silk soar cancel x 1 OR faydown\n\nOR (cling grip right AND (dash left OR (cling grip left AND (easy [flintslate,rune rage,pale nails,parry,thread storm] stall x 1 OR (proficient movement AND architect needle left)))\nOR sharpdart x 1 OR clawline left x 1 OR ledge grab left OR easy [voltvessels,plasmium, flea brew] stall x 1 OR easy [architect,beast] charge OR easy beast pogo OR flea brew jump OR drifters))\n\n\n\n\nOR (silksoar x 1 AND (dash left OR easy beast pogo OR sharpdart x 1 OR easy [beast,architect] charge OR easy shaman pogo OR clawline left x 1 OR (proficient movement AND architect needle left) OR easy [plasmium,voltvessels,flea brew] stall x 1 OR ((cling grip left OR ledge grab left) AND(easy [parry,flintslate,rune rage,pale nails,thread storm,air bind] stall x 1))))",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "sceneUnitX": 19.578689575195312,
+          "sceneUnitY": 131.9594268798828,
           "sortOrder": 12,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-06T21:27:22.152514Z",
-          "updatedUtc": "2026-12-04T18:07:57.8989688Z"
+          "updatedUtc": "2026-12-05T11:28:54.1393969Z"
         },
         {
           "id": "edb43f2e-c6c2-421f-87c0-2d0e4fc06d89",
@@ -52883,15 +53029,15 @@
           "requirements": "hard enemy pogo off mossmir AND easy damage boost x 2",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "sceneUnitX": 16.022497177124023,
+          "sceneUnitY": 113.94139099121094,
           "sortOrder": 13,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-09T13:01:59.651622Z",
-          "updatedUtc": "2026-12-05T02:04:02.924153Z"
+          "updatedUtc": "2026-12-05T11:29:12.9821922Z"
         },
         {
           "id": "d2ccdb63-f7aa-4f84-afe3-ca68c541b79b",
@@ -52902,15 +53048,15 @@
           "requirements": "(clawline right x 1 AND(cling grip left OR ledge grab left OR easy shaman pogo OR easy beast pogo))\n\nOR ((cling grip left OR ledge grab left) AND (easy architect charge OR drifters OR run left))\n\nOR easy beast charge\nOR faydown cloak",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "sceneUnitX": 9.384269714355469,
+          "sceneUnitY": 120.34253692626953,
           "sortOrder": 14,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-04T00:53:29.1357353Z",
-          "updatedUtc": "2026-12-04T01:19:54.3080755Z"
+          "updatedUtc": "2026-12-05T11:29:20.4017293Z"
         },
         {
           "id": "f5dfb3cf-6f5d-474b-abbc-98bd3d4c176f",
@@ -52940,15 +53086,15 @@
           "requirements": "zilch",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "sceneUnitX": 9.384269714355469,
+          "sceneUnitY": 120.34253692626953,
           "sortOrder": 15,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-04T00:53:38.668832Z",
-          "updatedUtc": "2026-12-04T00:55:36.9112778Z"
+          "updatedUtc": "2026-12-05T11:29:20.4017293Z"
         },
         {
           "id": "caa2aeaf-d17f-4891-8f0d-bb21ce50763f",
@@ -52958,16 +53104,16 @@
           "destinationSubroomReferenceText": "Ventrica ledge",
           "requirements": "((elite ball knowledge OR easy damage boost x 1 OR easy shaman pogo OR easy beast charge OR cling grip either OR easy scuttlebrace OR ledge grab either) AND medium enemy pogo OFF mossmir)",
           "notes": "",
-          "enableAnnotation": false,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "enableAnnotation": true,
+          "sceneUnitX": 7.379323482513428,
+          "sceneUnitY": 111.58248901367188,
           "sortOrder": 16,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-04T00:56:08.8494167Z",
-          "updatedUtc": "2026-12-05T01:38:10.515891Z"
+          "updatedUtc": "2026-12-05T11:27:55.3131577Z"
         },
         {
           "id": "9253d1e3-e7f3-407a-bcb1-542c8fa381b1",
@@ -52978,15 +53124,15 @@
           "requirements": "easy silk soar cancel x 1 OR (silksoar x 1 AND (dash left OR sharp dart  x 1 OR clawline left x 1 OR easy beast pogo OR easy shaman pogo OR (proficient movement AND architect needle left) OR\n\neasy [parry,flintslate,rune rage,pale nails,thread storm,air bind,plasmium,voltvessels,flea brew] stall x 1))",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "sceneUnitX": 30.242921829223633,
+          "sceneUnitY": 132.87754821777344,
           "sortOrder": 17,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-04T01:12:29.9680222Z",
-          "updatedUtc": "2026-12-04T18:09:56.8342465Z"
+          "updatedUtc": "2026-12-05T11:29:27.1839574Z"
         },
         {
           "id": "a4fdf9f5-39ff-4345-9523-308c3d5554e5",
@@ -52997,15 +53143,15 @@
           "requirements": "(silk soar x 1 AND attack up AND proficient movement) OR easy scuttlebrace OR cling grip either OR faydown OR (ledge grab either AND easy shaman pogo)\n\nOR (rosary cannon pogo AND ledge grab either)",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "sceneUnitX": 1.3542189598083496,
+          "sceneUnitY": 142.13133239746094,
           "sortOrder": 18,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-04T01:16:50.306116Z",
-          "updatedUtc": "2026-12-04T17:36:41.8210024Z"
+          "updatedUtc": "2026-12-05T11:29:53.6273301Z"
         },
         {
           "id": "dbb04048-08bb-4acc-b680-7c627fc6713a",
@@ -53015,16 +53161,16 @@
           "destinationSubroomReferenceText": "Volt Ledge",
           "requirements": "silk soar x 1",
           "notes": "",
-          "enableAnnotation": false,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "enableAnnotation": true,
+          "sceneUnitX": 32.673057556152344,
+          "sceneUnitY": 116.93133544921875,
           "sortOrder": 19,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-04T01:23:50.5335283Z",
-          "updatedUtc": "2026-12-04T01:24:47.2498089Z"
+          "updatedUtc": "2026-12-05T11:29:58.6460377Z"
         },
         {
           "id": "5d522ed6-6579-4638-b0b6-456de475c313",
@@ -53035,15 +53181,15 @@
           "requirements": "((ledge grab right OR cling grip right) AND ledge grab left AND hard enemy pogo off mossmir)",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "sceneUnitX": 43.82741928100586,
+          "sceneUnitY": 124.50367736816406,
           "sortOrder": 20,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-05T01:38:24.7736347Z",
-          "updatedUtc": "2026-12-05T02:03:45.5247671Z"
+          "updatedUtc": "2026-12-05T11:30:05.3775219Z"
         },
         {
           "id": "115a2b46-b52b-4a26-b49e-6ecc6cac3d51",
@@ -53054,15 +53200,72 @@
           "requirements": "(medium damage boost x 1 AND (ledge grab right OR cling grip right) AND hard enemy pogo off mossmir)",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "sceneUnitX": 43.64215850830078,
+          "sceneUnitY": 115.42584228515625,
           "sortOrder": 21,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-05T02:01:26.5524043Z",
-          "updatedUtc": "2026-12-05T02:03:46.7333187Z"
+          "updatedUtc": "2026-12-05T11:30:13.086532Z"
+        },
+        {
+          "id": "86f8e0ca-8818-44f6-9007-c0474dc757dc",
+          "alias": "VW1",
+          "friendlyName": "Vine wall top",
+          "sourceSubroomReferenceText": "above evil wall",
+          "destinationSubroomReferenceText": "Vine wall",
+          "requirements": "None",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": 42.69474411010742,
+          "sceneUnitY": 79.79550170898438,
+          "sortOrder": 22,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T11:23:11.832775Z",
+          "updatedUtc": "2026-12-05T11:30:19.6770921Z"
+        },
+        {
+          "id": "31dd3b47-4a15-4c76-9e4d-f2f070db83e2",
+          "alias": "VW2",
+          "friendlyName": "Vine wall bottom",
+          "sourceSubroomReferenceText": "Almost middle",
+          "destinationSubroomReferenceText": "Vine wall",
+          "requirements": "Invalid",
+          "notes": "So apparently you can only break it from this side if you had been on the other side of the room in one instance, there making the conditions inaccessible",
+          "enableAnnotation": true,
+          "sceneUnitX": 40.07769775390625,
+          "sceneUnitY": 46.011837005615234,
+          "sortOrder": 23,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T11:23:14.0654953Z",
+          "updatedUtc": "2026-12-05T11:40:59.4371896Z"
+        },
+        {
+          "id": "3d2f8cac-8be6-4eb1-a759-2aeff585694b",
+          "alias": "O",
+          "friendlyName": "one way",
+          "sourceSubroomReferenceText": "Almost middle",
+          "destinationSubroomReferenceText": "above evil wall",
+          "requirements": "prereq vine floor AND ( Silk soar OR ( easy Scuttlebrace AND Faydown cloak ) OR ( Cling grip right AND ( Faydown cloak OR ( ( Clawline left OR Dash left OR sharpdart ) AND cling grip left ) ) ) ) ",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": null,
+          "sceneUnitY": null,
+          "sortOrder": 24,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T11:31:09.7067351Z",
+          "updatedUtc": "2026-12-05T11:35:00.6931497Z"
         }
       ],
       "checks": [
@@ -53142,29 +53345,29 @@
           "updatedUtc": "2026-09-03T17:15:57.126391Z"
         },
         {
-          "id": "d85c640f-50f0-4cac-892a-8793c801b8bc",
-          "friendlyName": "Mossgrub 1",
-          "inGameId": "MossBone Crawler (1)",
-          "inGamePositionX": 12.1,
-          "inGamePositionY": 60.9819221,
-          "inGamePositionZ": 0,
-          "localPositionX": 12.1,
-          "localPositionY": 60.9819221,
-          "localPositionZ": 0,
-          "annotationSceneUnitX": 12.1,
-          "annotationSceneUnitY": 60.9819221,
-          "subroomReferenceText": "",
-          "requirements": "",
+          "id": "d75d87a3-3051-4d26-95ed-f9e246aaee10",
+          "friendlyName": "Vine Floor",
+          "inGameId": null,
+          "inGamePositionX": null,
+          "inGamePositionY": null,
+          "inGamePositionZ": null,
+          "localPositionX": null,
+          "localPositionY": null,
+          "localPositionZ": null,
+          "annotationSceneUnitX": null,
+          "annotationSceneUnitY": null,
+          "subroomReferenceText": "Vine wall",
+          "requirements": "None",
           "notes": "",
-          "locationType": "enemy",
+          "locationType": "blockade",
           "enableAnnotation": true,
           "sortOrder": 1,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
-          "createdUtc": "2026-10-05T00:51:48.0975148Z",
-          "updatedUtc": "2026-12-05T02:05:22.0751867Z"
+          "createdUtc": "2026-12-05T11:22:25.3282243Z",
+          "updatedUtc": "2026-12-05T11:24:50.8082145Z"
         },
         {
           "id": "f5679b88-ec31-4038-9d65-b36676ba7dc0",
@@ -53192,6 +53395,31 @@
           "updatedUtc": "2026-09-03T20:04:44.52568Z"
         },
         {
+          "id": "d85c640f-50f0-4cac-892a-8793c801b8bc",
+          "friendlyName": "Mossgrub 1",
+          "inGameId": "MossBone Crawler (1)",
+          "inGamePositionX": 12.1,
+          "inGamePositionY": 60.9819221,
+          "inGamePositionZ": 0,
+          "localPositionX": 12.1,
+          "localPositionY": 60.9819221,
+          "localPositionZ": 0,
+          "annotationSceneUnitX": 12.1,
+          "annotationSceneUnitY": 60.9819221,
+          "subroomReferenceText": "above evil wall",
+          "requirements": "None",
+          "notes": "",
+          "locationType": "enemy",
+          "enableAnnotation": true,
+          "sortOrder": 2,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-10-05T00:51:48.0975148Z",
+          "updatedUtc": "2026-12-05T11:22:25.3282243Z"
+        },
+        {
           "id": "aae381ab-03db-48b1-90e0-97c2bd611a30",
           "friendlyName": "Mossgrub 2",
           "inGameId": "MossBone Crawler (2)",
@@ -53203,18 +53431,18 @@
           "localPositionZ": 0,
           "annotationSceneUnitX": 6.16000128,
           "annotationSceneUnitY": 27.826,
-          "subroomReferenceText": null,
-          "requirements": "",
-          "notes": "",
+          "subroomReferenceText": "Lore Platform",
+          "requirements": "None",
+          "notes": "Just hit through the floor with any crest\n\nshould be changed later to account for needle rando",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 2,
+          "sortOrder": 3,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:48.0975148Z",
-          "updatedUtc": "2026-10-05T00:51:48.0975148Z"
+          "updatedUtc": "2026-12-05T11:48:29.3975689Z"
         },
         {
           "id": "ca86291f-1a96-4842-8e5a-273a1f974795",
@@ -53228,18 +53456,18 @@
           "localPositionZ": 0,
           "annotationSceneUnitX": 24.2548141,
           "annotationSceneUnitY": 88.0101,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "above evil wall",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 3,
+          "sortOrder": 4,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:48.0975148Z",
-          "updatedUtc": "2026-10-05T00:51:48.0975148Z"
+          "updatedUtc": "2026-12-05T11:22:25.3282243Z"
         },
         {
           "id": "75eb925d-02c7-4d71-9899-0616d1cf8b37",
@@ -53253,18 +53481,18 @@
           "localPositionZ": 0,
           "annotationSceneUnitX": 6.81136,
           "annotationSceneUnitY": 67.87642,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "above evil wall",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 4,
+          "sortOrder": 5,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:48.0975148Z",
-          "updatedUtc": "2026-10-05T00:51:48.0975148Z"
+          "updatedUtc": "2026-12-05T11:22:25.3282243Z"
         },
         {
           "id": "6c19f6ad-dcba-40e8-a4e6-c7a31f401979",
@@ -53278,18 +53506,18 @@
           "localPositionZ": 0,
           "annotationSceneUnitX": 11.4882164,
           "annotationSceneUnitY": 110.448242,
-          "subroomReferenceText": null,
+          "subroomReferenceText": "angry volt ledge",
           "requirements": "Black Thread World Spawn",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 5,
+          "sortOrder": 6,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:48.0975148Z",
-          "updatedUtc": "2026-10-05T00:51:48.0975148Z"
+          "updatedUtc": "2026-12-05T11:22:25.3282243Z"
         }
       ]
     },
@@ -75449,7 +75677,7 @@
       "referenceId": "Memorium water room",
       "friendlyName": "Memorium Water Room",
       "inGameId": "Arborium_05",
-      "contributors": "heric",
+      "contributors": "heric, Pyxl",
       "comments": "",
       "sceneMinX": 0,
       "sceneMinY": 3,
@@ -75467,7 +75695,7 @@
       "isArchived": false,
       "archivedUtc": null,
       "createdUtc": "2026-09-04T16:52:19.782265Z",
-      "updatedUtc": "2026-11-27T01:17:30.0003532Z",
+      "updatedUtc": "2026-12-05T11:15:39.6901614Z",
       "subrooms": [
         {
           "id": "1bb36276-ebfa-43dd-8718-266a10039220",
@@ -75490,16 +75718,16 @@
           "referenceId": "right side",
           "friendlyName": "right side",
           "notes": "",
-          "sceneUnitX": 107.08458465576172,
-          "sceneUnitY": 0,
-          "sceneUnitWidth": 24.915415344238284,
-          "sceneUnitHeight": 16.319,
+          "sceneUnitX": 89.01263946533203,
+          "sceneUnitY": 3,
+          "sceneUnitWidth": 42.98736053466797,
+          "sceneUnitHeight": 13.318999999999999,
           "enableAnnotation": true,
           "sortOrder": 1,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-04T16:54:41.401259Z",
-          "updatedUtc": "2026-09-06T00:09:40.757025Z"
+          "updatedUtc": "2026-12-05T10:47:33.7841322Z"
         }
       ],
       "transitions": [
@@ -75520,7 +75748,7 @@
           "sourceSubroomReferenceText": "Center",
           "destinationRoomReferenceText": "Memorium Karak",
           "destinationTransitionAliasText": "B",
-          "requirements": "silk soar OR (faydown cloak AND break wall up)",
+          "requirements": "prereq water karak ceiling AND ( Faydown cloak OR silk soar )",
           "notes": "",
           "sortOrder": 0,
           "isTodo": false,
@@ -75528,8 +75756,8 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-04T16:52:19.782265Z",
-          "updatedUtc": "2026-11-14T11:25:26.8133615Z",
-          "isUnsafeArrival": false
+          "updatedUtc": "2026-12-05T11:08:27.4418134Z",
+          "isUnsafeArrival": true
         },
         {
           "id": "a9cf4a9b-452d-4ff5-adc7-07150be3946b",
@@ -75570,15 +75798,15 @@
           "requirements": " swim OR (proficient movement AND (dash left AND medium beast pogo AND hard damage boost off pond skipper AND hard air bind stall AND medium pogo off pond skipper)) OR (clawline left x 2 AND (faydown OR ledge grab left) AND (drifters OR easy [parry,flea brew,flintslate] stall)) OR (clawline left x 2 AND faydown AND proficient movement)",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": 91.60204315185547,
-          "sceneUnitY": 19.049182891845703,
+          "sceneUnitX": 83.48143768310547,
+          "sceneUnitY": 7.690743923187256,
           "sortOrder": 0,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-04T16:55:26.137823Z",
-          "updatedUtc": "2026-11-14T22:09:51.9372824Z"
+          "updatedUtc": "2026-12-05T10:47:50.9238918Z"
         },
         {
           "id": "7ba38168-e59e-43bc-92c2-c1f7ff6802c4",
@@ -75589,15 +75817,15 @@
           "requirements": "swim AND (ledge grab either OR cling grip either OR easy pogo off pond skipper OR faydown)",
           "notes": "",
           "enableAnnotation": true,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
+          "sceneUnitX": 83.48143768310547,
+          "sceneUnitY": 7.690743923187256,
           "sortOrder": 1,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-11-14T11:19:20.1061431Z",
-          "updatedUtc": "2026-11-14T11:27:49.1364014Z"
+          "updatedUtc": "2026-12-05T10:47:50.9238918Z"
         },
         {
           "id": "151a6e00-55f5-4e31-b3f2-c74eb8aae14f",
@@ -75658,7 +75886,7 @@
           "annotationSceneUnitX": null,
           "annotationSceneUnitY": null,
           "subroomReferenceText": "Center",
-          "requirements": "silksoar OR (faydown cloak AND break wall up)",
+          "requirements": "( ( silksoar OR faydown cloak ) AND break wall up )",
           "notes": "one way thingy",
           "locationType": "blockade",
           "enableAnnotation": true,
@@ -75668,7 +75896,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-09T13:03:46.206938Z",
-          "updatedUtc": "2026-09-09T13:05:29.5868Z"
+          "updatedUtc": "2026-12-05T11:07:50.151826Z"
         },
         {
           "id": "d8659b5c-979f-4e7b-9cb6-8d54a1bc282a",
@@ -75707,18 +75935,18 @@
           "localPositionZ": 0,
           "annotationSceneUnitX": 113.22,
           "annotationSceneUnitY": 19.1,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "right side",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 2,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:49.9666066Z",
-          "updatedUtc": "2026-10-05T00:51:49.9666066Z"
+          "updatedUtc": "2026-12-05T11:09:25.2212076Z"
         },
         {
           "id": "180787b0-dec5-4c79-aa97-135122f720e6",
@@ -75732,18 +75960,18 @@
           "localPositionZ": 0.006,
           "annotationSceneUnitX": 30.49,
           "annotationSceneUnitY": 9.21,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "Center",
+          "requirements": " (faydown cloak AND (swim OR cling grip right) AND easy pogo off Gahlia AND (easy pogo off  pollenica OR sharpdart OR dash left)) OR (faydown AND (easy beast pogo OR clawline left x 3) AND (swim OR cling grip right OR easy pogo off pollenica))",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 3,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:49.9666066Z",
-          "updatedUtc": "2026-10-05T00:51:49.9666066Z"
+          "updatedUtc": "2026-12-05T11:12:18.84267Z"
         },
         {
           "id": "803bbc6c-830e-4b58-9738-6b349fcd7f3e",
@@ -75757,18 +75985,18 @@
           "localPositionZ": 0.006,
           "annotationSceneUnitX": 37.5,
           "annotationSceneUnitY": 16.72,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "Center",
+          "requirements": "Easy pogo off gahlia OR Faydown Cloak OR ( Silk soar AND ( Clawline left OR sharpdart ) ) OR easy pale nails use x 1",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 4,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:49.9666066Z",
-          "updatedUtc": "2026-10-05T00:51:49.9666066Z"
+          "updatedUtc": "2026-12-05T11:11:45.581Z"
         },
         {
           "id": "7448654b-201b-4712-834e-bd39d87a1b71",
@@ -75782,18 +76010,18 @@
           "localPositionZ": 0.006,
           "annotationSceneUnitX": 45.12,
           "annotationSceneUnitY": 9.21,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "Center",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 5,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:49.9666066Z",
-          "updatedUtc": "2026-10-05T00:51:49.9666066Z"
+          "updatedUtc": "2026-12-05T11:10:19.1442862Z"
         },
         {
           "id": "9d353306-bef7-44e1-a4d7-73453d0eaf00",
@@ -75807,18 +76035,18 @@
           "localPositionZ": 0.006,
           "annotationSceneUnitX": 11.54,
           "annotationSceneUnitY": 11.18,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "Center",
+          "requirements": " (faydown cloak AND (swim OR cling grip right) AND easy pogo off Gahlia AND (easy pogo off  pollenica OR sharpdart OR dash left)) OR (faydown AND (easy beast pogo OR clawline left x 3) AND (swim OR cling grip right OR easy pogo off pollenica))",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 6,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:49.9666066Z",
-          "updatedUtc": "2026-10-05T00:51:49.9666066Z"
+          "updatedUtc": "2026-12-05T11:12:16.5166434Z"
         },
         {
           "id": "0606297d-a0e0-40d0-8cd8-36ab4ef28a86",
@@ -75832,18 +76060,18 @@
           "localPositionZ": 0,
           "annotationSceneUnitX": 92.42,
           "annotationSceneUnitY": 11.99,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "right side",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 7,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:49.9666066Z",
-          "updatedUtc": "2026-10-05T00:51:49.9666066Z"
+          "updatedUtc": "2026-12-05T11:09:31.8064576Z"
         },
         {
           "id": "650d2e93-8cb1-4631-a3c4-08745268b55a",
@@ -75857,18 +76085,18 @@
           "localPositionZ": 0,
           "annotationSceneUnitX": 91.92,
           "annotationSceneUnitY": 7.02,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "right side",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 8,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:49.9666066Z",
-          "updatedUtc": "2026-10-05T00:51:49.9666066Z"
+          "updatedUtc": "2026-12-05T11:09:38.2845835Z"
         },
         {
           "id": "f1e27a21-1494-4e61-bf1a-3ab1c24dcc16",
@@ -75882,18 +76110,18 @@
           "localPositionZ": 0,
           "annotationSceneUnitX": 118,
           "annotationSceneUnitY": 7.02,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "right side",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 9,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:49.9666066Z",
-          "updatedUtc": "2026-10-05T00:51:49.9666066Z"
+          "updatedUtc": "2026-12-05T11:09:44.8709705Z"
         },
         {
           "id": "faad5f14-35cc-450f-969b-2880eb923f0c",
@@ -75907,18 +76135,18 @@
           "localPositionZ": 0.006,
           "annotationSceneUnitX": 46.77157,
           "annotationSceneUnitY": 6.57749844,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "Center",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 10,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:49.9666066Z",
-          "updatedUtc": "2026-10-05T00:51:49.9666066Z"
+          "updatedUtc": "2026-12-05T11:09:57.0208234Z"
         },
         {
           "id": "7e225a9a-6fc7-48a0-833c-03c88705f39d",
@@ -75932,18 +76160,18 @@
           "localPositionZ": 0.006,
           "annotationSceneUnitX": 46.77157,
           "annotationSceneUnitY": 6.57749844,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "Center",
+          "requirements": "NOne",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 11,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:49.9666066Z",
-          "updatedUtc": "2026-10-05T00:51:49.9666066Z"
+          "updatedUtc": "2026-12-05T11:09:58.7734534Z"
         },
         {
           "id": "f177afad-2ad9-42e6-922e-733aa27ffa10",
@@ -75957,18 +76185,18 @@
           "localPositionZ": 0.006,
           "annotationSceneUnitX": 46.77157,
           "annotationSceneUnitY": 6.57749844,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "Center",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 12,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:49.9666066Z",
-          "updatedUtc": "2026-10-05T00:51:49.9666066Z"
+          "updatedUtc": "2026-12-05T11:10:00.3396732Z"
         },
         {
           "id": "78f60b89-1a0b-4e51-863b-40740e829ee1",
@@ -75982,18 +76210,18 @@
           "localPositionZ": 0.006,
           "annotationSceneUnitX": 46.77157,
           "annotationSceneUnitY": 6.57749844,
-          "subroomReferenceText": null,
-          "requirements": "",
+          "subroomReferenceText": "Center",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 13,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:51:49.9666066Z",
-          "updatedUtc": "2026-10-05T00:51:49.9666066Z"
+          "updatedUtc": "2026-12-05T11:10:01.4625012Z"
         }
       ]
     },
@@ -77873,10 +78101,10 @@
           "localPositionX": -0.5,
           "localPositionY": 31,
           "localPositionZ": 0,
-          "annotationSceneUnitX": -0.5,
-          "annotationSceneUnitY": 31,
+          "annotationSceneUnitX": 0.9801403880119324,
+          "annotationSceneUnitY": 32.92021942138672,
           "enableAnnotation": true,
-          "sourceSubroomReferenceText": "Upper Area",
+          "sourceSubroomReferenceText": "Upper left exit",
           "destinationRoomReferenceText": "Sister Splinter",
           "destinationTransitionAliasText": "R",
           "requirements": "None",
@@ -77887,7 +78115,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-19T18:22:18.0067893Z",
-          "updatedUtc": "2026-11-16T13:06:13.4557171Z",
+          "updatedUtc": "2026-12-05T17:20:50.2207519Z",
           "isUnsafeArrival": false
         },
         {
@@ -148368,7 +148596,7 @@
       "referenceId": "the marrow lava track",
       "friendlyName": "The Marrow Lava Track",
       "inGameId": "Bone_16",
-      "contributors": "herounit",
+      "contributors": "herounit, epic, cry",
       "comments": null,
       "sceneMinX": 0,
       "sceneMinY": 0,
@@ -148386,7 +148614,7 @@
       "isArchived": false,
       "archivedUtc": null,
       "createdUtc": "2026-08-03T04:26:39.7420902Z",
-      "updatedUtc": "2026-10-17T00:09:56.5200219Z",
+      "updatedUtc": "2026-12-05T15:00:43.8853772Z",
       "subrooms": [
         {
           "id": "6d85ba2f-01f3-4f7c-b5b2-e81f498c24dd",
@@ -148690,7 +148918,7 @@
           "friendlyName": "lava track",
           "sourceSubroomReferenceText": "left lava track",
           "destinationSubroomReferenceText": "right lava track",
-          "requirements": "activate track pressure plate \nOR ( clawline right x 8 AND easy shaman pogo )",
+          "requirements": "activate track pressure plate \nOR ( clawline right x 8 AND easy shaman pogo )\nOR ( hard architect fast needle strike stall AND faydown cloak AND drifter\u0027s cloak AND run)\nOR (run AND faydown cloak AND sharpdart x 3\nAND easy pogo off Caranid)\nOR (faydown cloak AND clawline right x 5 AND easy pogo off Caranid)\nOR (drifter\u0027s cloak AND (clawline right x 4 OR (sharpdart x 4 AND easy pogo off caranid)))\nOR (clawline right x 6 AND (easy [flea brew, plasmium, flintslate] stall x 5 OR (medium voltvessels stall x 5 AND (run OR faydown cloak OR ledge grab right))))",
           "notes": "other stalls would work but would be harder",
           "enableAnnotation": true,
           "sceneUnitX": 58.77714538574219,
@@ -148701,7 +148929,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-03T04:28:35.8314751Z",
-          "updatedUtc": "2026-10-29T03:37:10.5097396Z"
+          "updatedUtc": "2026-12-05T15:41:07.9459418Z"
         },
         {
           "id": "fec31a52-8ae4-41ac-8e35-3ca2123fa562",
@@ -148709,7 +148937,7 @@
           "friendlyName": "lava track",
           "sourceSubroomReferenceText": "right lava track",
           "destinationSubroomReferenceText": "left lava track",
-          "requirements": "activate track pressure plate \nOR ( clawline left x 8 AND easy shaman pogo )",
+          "requirements": "activate track pressure plate \nOR ( clawline left x 8 AND easy shaman pogo )\nOR ( hard architect fast needle strike stall AND faydown cloak AND drifter\u0027s cloak AND run)\nOR (run AND faydown cloak AND sharpdart x 3\nAND easy pogo off Caranid)\nOR (faydown cloak AND clawline left x 5 AND easy pogo off Caranid)\nOR (drifter\u0027s cloak AND ((sharp dart x 4 AND easy pogo off Caranid ) OR clawline left x 4))\nOR (clawline left x 6 AND (easy [flea brew, plasmium, flintslate] stall x 5 OR (medium voltvessels stall x 5 AND (run OR faydown cloak OR ledge grab left))))",
           "notes": "other stalls would work but would be harder",
           "enableAnnotation": true,
           "sceneUnitX": 58.77714538574219,
@@ -148720,7 +148948,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-03T04:28:33.7410836Z",
-          "updatedUtc": "2026-10-29T03:37:13.225659Z"
+          "updatedUtc": "2026-12-05T15:41:31.6513152Z"
         },
         {
           "id": "4981aabd-6a90-4a0b-8374-81a1450ce294",
@@ -148728,7 +148956,7 @@
           "friendlyName": "left caranid access",
           "sourceSubroomReferenceText": "left lava track",
           "destinationSubroomReferenceText": "caranids over lava",
-          "requirements": "activate track pressure plate\nOR ( clawline right x 4 AND easy shaman pogo ) OR hard shaman scuttle slide",
+          "requirements": "activate track pressure plate\nOR ( clawline right x 4 AND easy shaman pogo ) OR hard shaman scuttle slide\nOR (faydown cloak AND (clawline right x 2 OR sharpdart) AND easy pogo off Caranid)",
           "notes": "other stalls would work but would be harder",
           "enableAnnotation": true,
           "sceneUnitX": 39.15312576293945,
@@ -148739,7 +148967,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-07T00:21:27.7280246Z",
-          "updatedUtc": "2026-11-20T09:13:33.0213637Z"
+          "updatedUtc": "2026-12-05T14:48:41.5604437Z"
         },
         {
           "id": "fb694747-64cf-46f5-84a6-2965777e70ef",
@@ -148747,7 +148975,7 @@
           "friendlyName": "right caranid access",
           "sourceSubroomReferenceText": "right lava track",
           "destinationSubroomReferenceText": "caranids over lava",
-          "requirements": "activate track pressure plate\nOR ( clawline left x 4 AND easy shaman pogo )\nOR (hard shaman scuttle slide AND easy pogo off caranid)",
+          "requirements": "activate track pressure plate\nOR ( clawline left x 4 AND easy shaman pogo )\nOR (hard shaman scuttle slide AND easy pogo off caranid)\nOR (faydown cloak AND clawline left x 2 AND easy pogo off Caranid)",
           "notes": "other stalls would work but would be harder",
           "enableAnnotation": true,
           "sceneUnitX": 87.652,
@@ -148758,7 +148986,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-07T00:22:22.7325331Z",
-          "updatedUtc": "2026-11-20T09:13:31.0544231Z"
+          "updatedUtc": "2026-12-05T14:47:07.4606492Z"
         },
         {
           "id": "c3f9350d-84ef-491c-8068-09d170b15d6a",
@@ -148766,7 +148994,7 @@
           "friendlyName": "ascend to maze",
           "sourceSubroomReferenceText": "right lava track",
           "destinationSubroomReferenceText": "lower maze 2",
-          "requirements": "cling grip left\nOR silk soar \nOR easy scuttlebrace OR ( cling grip right AND ( medium enemy pogo off caranid OR ( faydown AND easy enemy pogo off caranid )))",
+          "requirements": "cling grip left\nOR silk soar \nOR easy scuttlebrace OR ( cling grip right AND ( medium enemy pogo off caranid OR ( (faydown OR drifter\u0027s cloak) AND easy enemy pogo off caranid )))",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 96.30221557617188,
@@ -148777,7 +149005,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-03T04:29:06.1098022Z",
-          "updatedUtc": "2026-11-21T12:12:54.0390209Z"
+          "updatedUtc": "2026-12-05T15:00:36.8606453Z"
         },
         {
           "id": "e2e49c88-0d80-4081-bee1-26e41b0cd12e",
@@ -149152,8 +149380,8 @@
           "localPositionX": null,
           "localPositionY": null,
           "localPositionZ": null,
-          "annotationSceneUnitX": 99.81074523925781,
-          "annotationSceneUnitY": 9.476059913635254,
+          "annotationSceneUnitX": 103.63507080078125,
+          "annotationSceneUnitY": 12.701251029968262,
           "subroomReferenceText": "right lava track",
           "requirements": "none (stand on it)",
           "notes": "",
@@ -149165,7 +149393,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-03T04:30:45.4445774Z",
-          "updatedUtc": "2026-09-15T01:25:17.68956Z"
+          "updatedUtc": "2026-12-05T15:00:03.3123336Z"
         },
         {
           "id": "591c2425-8938-4ff0-a2d7-8ac5ad0b7fa3",
@@ -170034,7 +170262,7 @@
           "annotationSceneUnitX": 16.786562,
           "annotationSceneUnitY": 37.3936768,
           "subroomReferenceText": "left almost bottom",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -170044,7 +170272,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:06.2934901Z",
-          "updatedUtc": "2026-10-29T12:56:15.1043861Z"
+          "updatedUtc": "2026-12-05T16:12:10.3803301Z"
         },
         {
           "id": "891914ad-1a5a-437a-8421-ff977cdbc78b",
@@ -170084,7 +170312,7 @@
           "annotationSceneUnitX": 18.5845032,
           "annotationSceneUnitY": 15.2389069,
           "subroomReferenceText": "the bottom",
-          "requirements": "Normal World Spawn",
+          "requirements": "Normal World Spawn AND needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -170094,7 +170322,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:06.2934901Z",
-          "updatedUtc": "2026-10-29T12:56:15.1043861Z"
+          "updatedUtc": "2026-12-05T16:12:15.7943489Z"
         },
         {
           "id": "6e58d493-8381-43ed-a592-63af81826228",
@@ -170134,7 +170362,7 @@
           "annotationSceneUnitX": 30.36354,
           "annotationSceneUnitY": 146.6298,
           "subroomReferenceText": "wind shaft rock steps",
-          "requirements": "Normal World Spawn",
+          "requirements": "Normal World Spawn AND needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -170144,7 +170372,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:06.2934901Z",
-          "updatedUtc": "2026-10-29T12:56:15.1043861Z"
+          "updatedUtc": "2026-12-05T16:12:19.662263Z"
         },
         {
           "id": "84ec5885-98d7-4f93-8068-077b67c133b4",
@@ -170184,7 +170412,7 @@
           "annotationSceneUnitX": 17.4691849,
           "annotationSceneUnitY": 158.757751,
           "subroomReferenceText": "wind shaft rock steps",
-          "requirements": "Normal World Spawn",
+          "requirements": "Normal World Spawn AND needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -170194,7 +170422,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:06.2934901Z",
-          "updatedUtc": "2026-10-29T12:56:15.1043861Z"
+          "updatedUtc": "2026-12-05T16:12:24.3004178Z"
         },
         {
           "id": "8320f552-e49b-4517-b91b-88f1e5134c6a",
@@ -170259,7 +170487,7 @@
           "annotationSceneUnitX": 16.3466568,
           "annotationSceneUnitY": 66.59752,
           "subroomReferenceText": "L2 area",
-          "requirements": "Black Thread World Spawn",
+          "requirements": "Black Thread World Spawn AND needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -170269,7 +170497,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:06.2934901Z",
-          "updatedUtc": "2026-10-29T12:56:15.1043861Z"
+          "updatedUtc": "2026-12-05T16:12:28.1580868Z"
         },
         {
           "id": "680b8a4c-547b-4d3f-8c84-5986efe898e2",
@@ -170309,7 +170537,7 @@
           "annotationSceneUnitX": 11.8716087,
           "annotationSceneUnitY": 181.364548,
           "subroomReferenceText": "upper crossing",
-          "requirements": "Black Thread World Spawn",
+          "requirements": "Black Thread World Spawn AND needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -170319,7 +170547,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:06.2934901Z",
-          "updatedUtc": "2026-10-29T12:56:15.1043861Z"
+          "updatedUtc": "2026-12-05T16:12:33.1013875Z"
         },
         {
           "id": "f4286cb0-b2bc-45fc-a206-da781df9c755",
@@ -176874,7 +177102,7 @@
           "friendlyName": "Vertical",
           "sourceSubroomReferenceText": "Bottom",
           "destinationSubroomReferenceText": "Top",
-          "requirements": "(cling grip both AND (spike pogo OR (faydown cloak AND (clawline left x 1 OR sharpdart x 1 OR (progressive swift step 2 left AND drifters cloak))) OR (clawline left x 1 AND progressive swift step 2 left AND (drifters cloak OR progressive swift step 2 right OR clawline right x 1)))) OR (cling grip left AND spike pogo AND faydown cloak AND proficient movement)",
+          "requirements": "(cling grip both AND (spike pogo OR (faydown cloak AND (clawline left x 1 OR sharpdart x 1 OR (progressive swift step 2 left AND drifters cloak))) OR (clawline left x 1 AND progressive swift step 2 left AND (drifters cloak OR progressive swift step 2 right OR clawline right x 1)))) OR (spike pogo AND faydown cloak AND (cling grip left OR (cling grip right AND medium reaper bind stall)))",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 27.556467056274414,
@@ -176885,7 +177113,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-15T11:16:21.1148147Z",
-          "updatedUtc": "2026-11-25T19:38:04.2941028Z"
+          "updatedUtc": "2026-12-05T17:31:12.4438828Z"
         },
         {
           "id": "e47b8258-99f5-46e2-a8b1-11cc7ac4a0c6",
@@ -176912,7 +177140,7 @@
           "friendlyName": "pared aka wall",
           "sourceSubroomReferenceText": "Bottom",
           "destinationSubroomReferenceText": "behind hidden wall",
-          "requirements": "(break wall left) AND ((cling grip both AND (spike pogo OR (faydown cloak AND (clawline left x 1 OR sharpdart x 1 OR (progressive swift step 2 left AND drifters cloak))) OR (clawline left x 1 AND progressive swift step 2 left))) OR (cling grip left AND cling grip left AND spike pogo AND proficient movement))",
+          "requirements": "(break wall left) AND ((cling grip both AND (spike pogo OR (faydown cloak AND (clawline left x 1 OR sharpdart x 1 OR (progressive swift step 2 left AND drifters cloak))) OR (clawline left x 1 AND progressive swift step 2 left))) OR (spike pogo AND faydown cloak AND (cling grip left OR (cling grip right AND medium reaper bind stall))))",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 8.732735633850098,
@@ -176923,7 +177151,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-26T23:04:34.4866722Z",
-          "updatedUtc": "2026-11-25T19:39:32.1708866Z"
+          "updatedUtc": "2026-12-05T17:30:10.3135918Z"
         },
         {
           "id": "8bf53ca0-5d9f-4951-b22d-6e20dd02e6c6",
@@ -180938,7 +181166,7 @@
       "checks": [
         {
           "id": "e5299e8f-a6da-40fe-a48b-beccdd59d096",
-          "friendlyName": "berry picking wish start",
+          "friendlyName": "berry picking wish promised",
           "inGameId": null,
           "inGamePositionX": null,
           "inGamePositionY": null,
@@ -180959,11 +181187,11 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-02T20:49:50.4927449Z",
-          "updatedUtc": "2026-09-14T02:05:18.8374918Z"
+          "updatedUtc": "2026-12-05T17:58:50.7278797Z"
         },
         {
           "id": "82399cd2-c16b-42ad-b615-e698dae6245d",
-          "friendlyName": "berry picking wish goal",
+          "friendlyName": "berry picking wish granted",
           "inGameId": null,
           "inGamePositionX": null,
           "inGamePositionY": null,
@@ -180974,7 +181202,7 @@
           "annotationSceneUnitX": null,
           "annotationSceneUnitY": null,
           "subroomReferenceText": "",
-          "requirements": "get 3 mossberries",
+          "requirements": "complete berry picking wish promised\nAND get 3 mossberries",
           "notes": "",
           "locationType": "event",
           "enableAnnotation": true,
@@ -180984,7 +181212,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-14T02:04:29.335561Z",
-          "updatedUtc": "2026-10-03T22:25:47.5128095Z"
+          "updatedUtc": "2026-12-05T17:59:35.702989Z"
         },
         {
           "id": "527f1cd6-dbbc-48e8-86d5-bc4f0766d7c1",
@@ -180999,7 +181227,7 @@
           "annotationSceneUnitX": null,
           "annotationSceneUnitY": null,
           "subroomReferenceText": null,
-          "requirements": "complete berry picking wish goal",
+          "requirements": "complete berry picking wish granted",
           "notes": "TRACKER POSITION WRONG AS OF v0.4.5",
           "locationType": "collectible",
           "enableAnnotation": true,
@@ -181009,7 +181237,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-02T20:49:50.4927449Z",
-          "updatedUtc": "2026-09-14T02:06:54.809992Z"
+          "updatedUtc": "2026-12-05T17:59:02.4769354Z"
         },
         {
           "id": "157edc2f-fb59-415e-af4e-2674b8d18d74",
@@ -181024,7 +181252,7 @@
           "annotationSceneUnitX": null,
           "annotationSceneUnitY": null,
           "subroomReferenceText": null,
-          "requirements": "get 7 mossberries",
+          "requirements": "complete berry picking wish granted\nAND get 7 mossberries",
           "notes": "TRACKER POSITION WRONG AS OF v0.4.5",
           "locationType": "collectible",
           "enableAnnotation": true,
@@ -181034,7 +181262,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-02T20:49:50.4927449Z",
-          "updatedUtc": "2026-10-03T22:25:52.3666862Z"
+          "updatedUtc": "2026-12-05T17:59:40.0609427Z"
         },
         {
           "id": "3f9b38d1-3ab5-45ad-9414-4316121db75e",
@@ -228399,7 +228627,7 @@
           "friendlyName": "left to left lower",
           "sourceSubroomReferenceText": "left lower",
           "destinationSubroomReferenceText": "left platform",
-          "requirements": "(cling grip left AND (swim OR clawline left OR sharpdart OR drifter\u2019s cloak OR run OR dash left)) OR faydown cloak",
+          "requirements": "(cling grip left AND (proficient movement OR swim OR clawline left OR sharpdart OR drifter\u2019s cloak OR run left OR dash left)) OR (silk soar AND (clawline left OR sharpdart OR drifters OR dash left OR easy beast pogo)) OR (medium silk soar cancel AND medium architect pogo) OR faydown cloak OR easy scuttlebrace OR medium [hunter,wanderer] voltwater pogo x 1",
           "notes": "\u0022OR medium voltvessel water pogo x 1\u0022",
           "enableAnnotation": true,
           "sceneUnitX": 21.47136688232422,
@@ -228410,7 +228638,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-21T22:06:46.6054881Z",
-          "updatedUtc": "2026-11-18T04:14:11.2459485Z"
+          "updatedUtc": "2026-12-05T14:47:12.0041657Z"
         },
         {
           "id": "d65f9271-124e-4d3a-b1e8-25e6b3b715ad",
@@ -228418,7 +228646,7 @@
           "friendlyName": "left lower to upper",
           "sourceSubroomReferenceText": "left lower",
           "destinationSubroomReferenceText": "upper",
-          "requirements": "silk soar",
+          "requirements": "silk soar OR \n(faydown AND (clawline right OR sharpdart))",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 41.64087677001953,
@@ -228429,7 +228657,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-21T22:06:48.9724754Z",
-          "updatedUtc": "2026-09-24T02:14:12.5055329Z"
+          "updatedUtc": "2026-12-05T14:46:32.4878531Z"
         },
         {
           "id": "1b3f4863-06e9-40b1-87b9-377a3de25a41",
@@ -228494,7 +228722,7 @@
           "friendlyName": "under upper to upper",
           "sourceSubroomReferenceText": "upper",
           "destinationSubroomReferenceText": "under upper",
-          "requirements": "invalid",
+          "requirements": "free",
           "notes": "itemless route: LLU-\u003ELUU",
           "enableAnnotation": true,
           "sceneUnitX": 92.62940216064453,
@@ -228505,7 +228733,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-21T22:07:03.6839575Z",
-          "updatedUtc": "2026-11-18T00:25:16.983731Z"
+          "updatedUtc": "2026-12-05T14:51:47.6422197Z"
         },
         {
           "id": "1761f4e0-32df-4ae5-9bbc-c675ab44efcf",
@@ -230090,7 +230318,7 @@
           "annotationSceneUnitX": 120.3873062133789,
           "annotationSceneUnitY": 33.69095230102539,
           "subroomReferenceText": "upper right alcove",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "silk webs",
           "locationType": "resource",
           "enableAnnotation": true,
@@ -230100,7 +230328,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-17T02:33:02.6068509Z",
-          "updatedUtc": "2026-11-02T19:58:16.8935816Z"
+          "updatedUtc": "2026-12-05T16:13:25.2915378Z"
         },
         {
           "id": "e54c64bb-2486-4a2c-81f0-9af465fd3865",
@@ -238704,7 +238932,7 @@
           "friendlyName": "spire rise",
           "sourceSubroomReferenceText": "thorn pit spire landing",
           "destinationSubroomReferenceText": "upper right area",
-          "requirements": "silk soar\nOR drifter\u0027s cloak\nOR (faydown cloak AND (cling grip left OR ledge grab left OR proficient movement) AND (easy pogo off [Skarr Scout, Caranid, Vicious Caranid]))\nOR (faydown cloak AND cling grip left AND (elite ball knowledge AND dash either AND hard air bind stall x 2 AND own crest beast))",
+          "requirements": "silk soar\nOR drifter\u0027s cloak\nOR (faydown cloak AND (cling grip left OR ledge grab left) AND (easy pogo off [Skarr Scout, Caranid, Vicious Caranid]))\nOR (faydown cloak AND cling grip left AND (elite ball knowledge AND dash either AND hard air bind stall x 2 AND own crest beast))",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 79.10224151611328,
@@ -238715,7 +238943,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-11-09T05:20:17.1308729Z",
-          "updatedUtc": "2026-12-05T07:59:50.0821954Z"
+          "updatedUtc": "2026-12-05T14:30:44.4069819Z"
         },
         {
           "id": "d48721f6-91ca-42cd-89cb-a2c30d499c05",
@@ -274786,7 +275014,7 @@
           "annotationSceneUnitX": 93.44549560546875,
           "annotationSceneUnitY": 47.2274284362793,
           "subroomReferenceText": "thorn path",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "shell shards",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -274796,7 +275024,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-02T00:27:25.5028122Z",
-          "updatedUtc": "2026-12-04T13:41:20.9137921Z"
+          "updatedUtc": "2026-12-05T16:12:51.0033369Z"
         },
         {
           "id": "dea91105-b9f6-44c8-814a-0e73b55d6af9",
@@ -274811,7 +275039,7 @@
           "annotationSceneUnitX": 106.34024047851562,
           "annotationSceneUnitY": 50.77643966674805,
           "subroomReferenceText": "thorn path",
-          "requirements": "Normal World Spawn",
+          "requirements": "Normal World Spawn AND needle any",
           "notes": "shell shards",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -274821,7 +275049,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-02T00:35:19.6075124Z",
-          "updatedUtc": "2026-12-04T13:41:20.9137921Z"
+          "updatedUtc": "2026-12-05T16:12:59.6497058Z"
         },
         {
           "id": "02195abf-cf49-4a7c-8826-9bfa171c0537",
@@ -274836,7 +275064,7 @@
           "annotationSceneUnitX": 125.74151611328125,
           "annotationSceneUnitY": 45.098018646240234,
           "subroomReferenceText": "thorn path",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "shell shards",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -274846,7 +275074,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-02T00:35:45.4716804Z",
-          "updatedUtc": "2026-12-04T13:41:36.2245534Z"
+          "updatedUtc": "2026-12-05T16:12:54.9106866Z"
         },
         {
           "id": "26296cc4-a641-436b-a8b8-e1d6b8e8e3d7",
@@ -278783,7 +279011,7 @@
       "referenceId": "deep docks chains west",
       "friendlyName": "Deep Docks Chains West",
       "inGameId": "Dock_02",
-      "contributors": "herounit,Rebel, Gallos",
+      "contributors": "herounit,Rebel, Gallos,heric",
       "comments": "",
       "sceneMinX": 0,
       "sceneMinY": 0,
@@ -278801,7 +279029,7 @@
       "isArchived": false,
       "archivedUtc": null,
       "createdUtc": "2026-08-05T03:10:54.6922341Z",
-      "updatedUtc": "2026-11-14T08:47:30.3437181Z",
+      "updatedUtc": "2026-12-05T17:37:51.9417404Z",
       "subrooms": [
         {
           "id": "c33aed36-0496-4857-951d-e295a63a6086",
@@ -279489,6 +279717,25 @@
           "archivedUtc": "2026-11-09T09:15:49.6123583Z",
           "createdUtc": "2026-11-09T08:29:57.995494Z",
           "updatedUtc": "2026-11-09T09:15:49.6123583Z"
+        },
+        {
+          "id": "3e0b818c-d068-4550-bf05-8785d3af66c6",
+          "alias": "sm",
+          "friendlyName": "intended behaivor",
+          "sourceSubroomReferenceText": "Shard Bundle",
+          "destinationSubroomReferenceText": "middle crossing Left",
+          "requirements": "faydown AND cling grip both AND elite ball knowledge AND cbt damage boost AND dash left AND cbt hazard respawn",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": null,
+          "sceneUnitY": null,
+          "sortOrder": 18,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T17:35:05.8824063Z",
+          "updatedUtc": "2026-12-05T17:38:49.817427Z"
         }
       ],
       "checks": [
@@ -294000,7 +294247,7 @@
           "friendlyName": "vertical 4",
           "sourceSubroomReferenceText": "bone bridge silo",
           "destinationSubroomReferenceText": "bone bridge",
-          "requirements": "clear spine break blast rock AND (faydown cloak OR silk soar OR ledge grab both OR cling grip right OR easy pogo off Winged Pilgrim)",
+          "requirements": "clear spine break blast rock AND (faydown cloak OR silk soar OR ledge grab both OR (ledge grab right AND (proficient movement OR cling grip left)) OR cling grip right OR easy pogo off Winged Pilgrim)",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 119.57693481445312,
@@ -294011,7 +294258,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-22T03:28:59.7475704Z",
-          "updatedUtc": "2026-11-25T16:19:14.806214Z"
+          "updatedUtc": "2026-12-05T16:18:28.3091555Z"
         },
         {
           "id": "25744d37-41d4-46dd-89ca-c9a22429875c",
@@ -294874,7 +295121,7 @@
           "annotationSceneUnitX": 17.81,
           "annotationSceneUnitY": 19.3936825,
           "subroomReferenceText": "upper left exit area",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -294884,7 +295131,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:10.6759477Z",
-          "updatedUtc": "2026-10-11T05:53:45.6638093Z"
+          "updatedUtc": "2026-12-05T16:13:45.2582212Z"
         },
         {
           "id": "dafffa26-f1ce-4de0-af38-4d5e70c30da9",
@@ -294899,7 +295146,7 @@
           "annotationSceneUnitX": 63.969566345214844,
           "annotationSceneUnitY": 21.921621322631836,
           "subroomReferenceText": "main floor platform",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -294909,7 +295156,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:10.6759477Z",
-          "updatedUtc": "2026-11-25T16:07:30.895135Z"
+          "updatedUtc": "2026-12-05T16:13:49.2570313Z"
         },
         {
           "id": "00b0a63c-ff37-4862-91f1-9cd0bdcaf5d7",
@@ -294924,7 +295171,7 @@
           "annotationSceneUnitX": 103.47,
           "annotationSceneUnitY": 13.8593979,
           "subroomReferenceText": "main floor",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -294934,7 +295181,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:10.6759477Z",
-          "updatedUtc": "2026-10-11T05:53:46.6666631Z"
+          "updatedUtc": "2026-12-05T16:13:52.8137001Z"
         },
         {
           "id": "5edadbef-1c2a-4604-87c5-49d4a68eb446",
@@ -294974,7 +295221,7 @@
           "annotationSceneUnitX": 125.8004,
           "annotationSceneUnitY": 29.5996361,
           "subroomReferenceText": "bone bridge silo",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -294984,7 +295231,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:10.6759477Z",
-          "updatedUtc": "2026-11-25T16:18:42.4632115Z"
+          "updatedUtc": "2026-12-05T16:13:59.2549987Z"
         },
         {
           "id": "a07dc336-a9d0-44c3-b48d-dd51e10bc8ac",
@@ -295074,7 +295321,7 @@
           "annotationSceneUnitX": 90.02998,
           "annotationSceneUnitY": 40.4274368,
           "subroomReferenceText": "rosary alcove",
-          "requirements": "Normal World Spawn",
+          "requirements": "Normal World Spawn AND needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -295084,7 +295331,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:10.6759477Z",
-          "updatedUtc": "2026-10-11T05:53:58.9654152Z"
+          "updatedUtc": "2026-12-05T16:14:07.6021515Z"
         },
         {
           "id": "f9811c3f-4869-48ae-ace8-c5707605e619",
@@ -295099,7 +295346,7 @@
           "annotationSceneUnitX": 102.270004,
           "annotationSceneUnitY": 8.045292,
           "subroomReferenceText": "main floor",
-          "requirements": "Normal World Spawn",
+          "requirements": "Normal World Spawn AND needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -295109,7 +295356,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:10.6759477Z",
-          "updatedUtc": "2026-10-11T05:53:57.0005194Z"
+          "updatedUtc": "2026-12-05T16:14:10.3096737Z"
         },
         {
           "id": "bb67d344-b07f-4f7e-b435-db1f9072e1ff",
@@ -295124,7 +295371,7 @@
           "annotationSceneUnitX": 103.49,
           "annotationSceneUnitY": 40.0452843,
           "subroomReferenceText": "rosary alcove",
-          "requirements": "Normal World Spawn",
+          "requirements": "Normal World Spawn AND needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -295134,7 +295381,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:10.6759477Z",
-          "updatedUtc": "2026-10-11T05:53:59.4509491Z"
+          "updatedUtc": "2026-12-05T16:14:13.6910044Z"
         },
         {
           "id": "5a38a0f0-cf41-44a5-889f-cbee2e39ba07",
@@ -295174,7 +295421,7 @@
           "annotationSceneUnitX": 117.309708,
           "annotationSceneUnitY": 16.0054512,
           "subroomReferenceText": "main floor",
-          "requirements": "Normal World Spawn",
+          "requirements": "Normal World Spawn AND needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -295184,7 +295431,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:10.6759477Z",
-          "updatedUtc": "2026-10-11T05:54:00.2854591Z"
+          "updatedUtc": "2026-12-05T16:14:17.4003192Z"
         },
         {
           "id": "e44e9a49-1f9e-44ff-9217-26e039da006b",
@@ -295199,7 +295446,7 @@
           "annotationSceneUnitX": 108.1295,
           "annotationSceneUnitY": 14.5906954,
           "subroomReferenceText": "main floor",
-          "requirements": "Normal World Spawn",
+          "requirements": "Normal World Spawn AND needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -295209,7 +295456,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:10.6759477Z",
-          "updatedUtc": "2026-10-11T05:54:00.8864651Z"
+          "updatedUtc": "2026-12-05T16:14:21.1291914Z"
         },
         {
           "id": "a670580b-eb01-4935-bc49-7c958b76a75b",
@@ -295224,7 +295471,7 @@
           "annotationSceneUnitX": 71.5399857,
           "annotationSceneUnitY": 8.43,
           "subroomReferenceText": "main floor",
-          "requirements": "Normal World Spawn",
+          "requirements": "Normal World Spawn AND needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -295234,7 +295481,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:10.6759477Z",
-          "updatedUtc": "2026-10-11T05:54:01.4265078Z"
+          "updatedUtc": "2026-12-05T16:14:26.641468Z"
         },
         {
           "id": "0df2f738-769d-4ed1-a563-72c2e62c2fc1",
@@ -295249,7 +295496,7 @@
           "annotationSceneUnitX": 93.94,
           "annotationSceneUnitY": 8.39,
           "subroomReferenceText": "main floor",
-          "requirements": "Black Thread World Spawn",
+          "requirements": "Black Thread World Spawn AND needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -295259,7 +295506,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:10.6759477Z",
-          "updatedUtc": "2026-10-11T05:54:02.0446666Z"
+          "updatedUtc": "2026-12-05T16:14:33.0077819Z"
         },
         {
           "id": "1533abb1-2baf-4ad4-a6b9-87ce2e07f008",
@@ -295274,7 +295521,7 @@
           "annotationSceneUnitX": 98.35,
           "annotationSceneUnitY": 13.02,
           "subroomReferenceText": "main floor",
-          "requirements": "Black Thread World Spawn",
+          "requirements": "Black Thread World Spawn AND needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -295284,7 +295531,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:10.6759477Z",
-          "updatedUtc": "2026-10-11T05:54:02.836925Z"
+          "updatedUtc": "2026-12-05T16:15:21.44615Z"
         },
         {
           "id": "52007f76-505e-4ee1-bd67-1b979acbd3a4",
@@ -295299,7 +295546,7 @@
           "annotationSceneUnitX": 113.41,
           "annotationSceneUnitY": 65.52,
           "subroomReferenceText": "bone bridge",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -295309,7 +295556,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:10.6759477Z",
-          "updatedUtc": "2026-10-11T05:54:06.2606768Z"
+          "updatedUtc": "2026-12-05T16:14:01.9922132Z"
         },
         {
           "id": "300b4384-701b-4ff0-a2cf-b8c096e718c0",
@@ -295324,7 +295571,7 @@
           "annotationSceneUnitX": 112.281006,
           "annotationSceneUnitY": 69.39367,
           "subroomReferenceText": "bone bridge",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -295334,7 +295581,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:10.6759477Z",
-          "updatedUtc": "2026-10-11T05:54:08.1529799Z"
+          "updatedUtc": "2026-12-05T16:14:04.5228888Z"
         }
       ]
     },
@@ -299574,7 +299821,7 @@
           "annotationSceneUnitX": 188.12,
           "annotationSceneUnitY": 8.393675,
           "subroomReferenceText": "main floor",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -299584,7 +299831,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:11.2680131Z",
-          "updatedUtc": "2026-10-11T05:52:33.0846276Z"
+          "updatedUtc": "2026-12-05T16:22:07.2403333Z"
         },
         {
           "id": "69e1b950-b801-4726-b49f-959fc09261ff",
@@ -299624,7 +299871,7 @@
           "annotationSceneUnitX": 188.12,
           "annotationSceneUnitY": 8.75,
           "subroomReferenceText": "main floor",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -299634,7 +299881,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:11.2680131Z",
-          "updatedUtc": "2026-10-11T05:52:33.4457226Z"
+          "updatedUtc": "2026-12-05T16:22:12.2435504Z"
         },
         {
           "id": "957d7b4a-3311-41cf-be59-ac6b275a5002",
@@ -299649,7 +299896,7 @@
           "annotationSceneUnitX": 165.44,
           "annotationSceneUnitY": 59.3936768,
           "subroomReferenceText": "upper exit channel",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -299659,7 +299906,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:11.2680131Z",
-          "updatedUtc": "2026-10-11T05:52:33.8165181Z"
+          "updatedUtc": "2026-12-05T16:22:16.450487Z"
         },
         {
           "id": "7c2c9575-787b-434c-9e6c-48290806d336",
@@ -299674,7 +299921,7 @@
           "annotationSceneUnitX": 198.29,
           "annotationSceneUnitY": 8.75,
           "subroomReferenceText": "main floor",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -299684,7 +299931,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:11.2680131Z",
-          "updatedUtc": "2026-10-11T05:52:34.3283923Z"
+          "updatedUtc": "2026-12-05T16:22:19.0247601Z"
         },
         {
           "id": "8d3ef6d2-fb4a-49b0-8f8b-4b64650483ec",
@@ -299699,7 +299946,7 @@
           "annotationSceneUnitX": 150.060074,
           "annotationSceneUnitY": 65.11978,
           "subroomReferenceText": "upper left exit area",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "shell shards, used to farm flexible spines",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -299709,7 +299956,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:11.2680131Z",
-          "updatedUtc": "2026-10-11T05:52:34.7493077Z"
+          "updatedUtc": "2026-12-05T16:22:21.3117985Z"
         },
         {
           "id": "75070344-1beb-4aed-8e0e-0c92fd1f2c98",
@@ -299724,7 +299971,7 @@
           "annotationSceneUnitX": 181.4802,
           "annotationSceneUnitY": 66.30978,
           "subroomReferenceText": "upper exit channel",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "shell shards, used to farm flexible spines",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -299734,7 +299981,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:11.2680131Z",
-          "updatedUtc": "2026-10-11T05:52:35.1227182Z"
+          "updatedUtc": "2026-12-05T16:22:23.8944743Z"
         },
         {
           "id": "e3133a07-c297-4e02-9703-28819e1f695d",
@@ -299749,7 +299996,7 @@
           "annotationSceneUnitX": 223.43923950195312,
           "annotationSceneUnitY": 15.651267051696777,
           "subroomReferenceText": "main floor",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "shell shards, used to farm flexible spines",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -299759,7 +300006,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:11.2680131Z",
-          "updatedUtc": "2026-11-25T14:22:31.5014363Z"
+          "updatedUtc": "2026-12-05T16:22:26.2172364Z"
         },
         {
           "id": "475bd47d-1149-4a41-8400-4248d1e96410",
@@ -299774,7 +300021,7 @@
           "annotationSceneUnitX": 226.93739318847656,
           "annotationSceneUnitY": 51.840301513671875,
           "subroomReferenceText": "upper passage spike exit",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "shell shards, used to farm flexible spines",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -299784,7 +300031,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:11.2680131Z",
-          "updatedUtc": "2026-11-21T17:57:05.6293403Z"
+          "updatedUtc": "2026-12-05T16:22:28.9860457Z"
         },
         {
           "id": "f67422f3-0458-46fd-8aca-5da77c1e8beb",
@@ -299799,7 +300046,7 @@
           "annotationSceneUnitX": 252.150009,
           "annotationSceneUnitY": 9.433472,
           "subroomReferenceText": "main floor",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -299809,7 +300056,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:11.2680131Z",
-          "updatedUtc": "2026-10-11T05:52:36.7459704Z"
+          "updatedUtc": "2026-12-05T16:22:31.9508473Z"
         },
         {
           "id": "12b703c8-2c8d-45f1-b214-6eed1bf0d216",
@@ -299824,7 +300071,7 @@
           "annotationSceneUnitX": 260.72,
           "annotationSceneUnitY": 9.298154,
           "subroomReferenceText": "main floor",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -299834,7 +300081,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:11.2680131Z",
-          "updatedUtc": "2026-10-11T05:52:37.3969233Z"
+          "updatedUtc": "2026-12-05T16:22:36.8224968Z"
         },
         {
           "id": "6abbb9f9-f4c6-4b92-8fa0-f6748a07e4be",
@@ -304780,7 +305027,7 @@
           "friendlyName": "mask ascent",
           "sourceSubroomReferenceText": "entrance",
           "destinationSubroomReferenceText": "mask alcove",
-          "requirements": "clear Gauntlet AND (drifter\u0027s cloak OR (faydown cloak AND dash either AND Hard pogo off Tarmite AND (cling grip either OR easy scuttlebrace)))",
+          "requirements": "clear Gauntlet AND (drifter\u0027s cloak OR (faydown cloak AND dash either AND Hard pogo off Tarmite AND (cling grip either OR easy scuttlebrace))) SEE Tarmite Pogo to Mask Shard",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 14.672479629516602,
@@ -304791,7 +305038,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-11-24T03:37:26.2264224Z",
-          "updatedUtc": "2026-11-24T03:57:55.4332187Z"
+          "updatedUtc": "2026-12-05T13:39:09.9959531Z"
         },
         {
           "id": "ca2e1ed4-d049-4bd8-8ee4-81afe9381f57",
@@ -305278,7 +305525,7 @@
           "annotationSceneUnitX": 5.40217352,
           "annotationSceneUnitY": 143.29538,
           "subroomReferenceText": "dungeon descent",
-          "requirements": "none",
+          "requirements": "can miss",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -305288,7 +305535,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:17.4426113Z",
-          "updatedUtc": "2026-11-24T03:56:57.7465453Z"
+          "updatedUtc": "2026-12-05T16:18:54.8572984Z"
         },
         {
           "id": "f105f4cb-6c59-407a-adab-ab1445760033",
@@ -305303,7 +305550,7 @@
           "annotationSceneUnitX": 21.24,
           "annotationSceneUnitY": 249.63,
           "subroomReferenceText": "entrance",
-          "requirements": "complete Gauntlet",
+          "requirements": "complete Gauntlet AND needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -305313,7 +305560,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:17.4426113Z",
-          "updatedUtc": "2026-11-23T05:56:16.6591668Z"
+          "updatedUtc": "2026-12-05T16:20:00.0069097Z"
         }
       ]
     },
@@ -315563,8 +315810,8 @@
           "friendlyName": "gap 1",
           "sourceSubroomReferenceText": "left exit area",
           "destinationSubroomReferenceText": "crossing",
-          "requirements": "(clawline right\nAND silkhearts x 1) OR (sharpdart x 4 AND run AND drifter\u0027s cloak AND (cling grip right OR dash right))",
-          "notes": "Currently un-noted due to lack of predicate, but \n(Run AND Drifter\u0027s Cloak AND HARD Architect Needle Strike AND Pin Badge Use (proficient movement AND (cling grip right or ledge grab right))",
+          "requirements": "(clawline right\nAND silkhearts x 1) OR (sharpdart x 4 AND run AND drifter\u0027s cloak AND (cling grip right OR dash right))\nOR (run AND drifter\u0027s cloak AND hard architect fast needle strike AND (cling grip right OR ledge grab right))",
+          "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 94.38256072998047,
           "sceneUnitY": 78.81905364990234,
@@ -315574,7 +315821,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-23T00:47:02.0000115Z",
-          "updatedUtc": "2026-11-20T03:04:21.4538542Z"
+          "updatedUtc": "2026-12-05T15:47:53.0865758Z"
         },
         {
           "id": "94b6405f-e537-4223-9c7c-5fe240c7061f",
@@ -315582,7 +315829,7 @@
           "friendlyName": "gap 1",
           "sourceSubroomReferenceText": "crossing",
           "destinationSubroomReferenceText": "left exit area",
-          "requirements": "(clawline left\nAND silkhearts x 1 AND ( run OR dash left OR drifters OR faydown ))\nOR (sharpdart x 2 AND drifter\u0027s cloak AND (run OR cling grip left OR ledge grab left)) ",
+          "requirements": "(clawline left\nAND silkhearts x 1 AND ( run OR dash left OR drifters OR faydown ))\nOR (sharpdart x 2 AND drifter\u0027s cloak AND (run OR cling grip left OR ledge grab left)) \nOR (drifter\u0027s cloak AND ((run AND (dash left OR cling grip left OR ledge grab left) AND medium architect needle strike) OR easy architect fast needle strike OR easy shaman pogo OR easy plasmium stall x 5 OR (run AND medium beast fast needle strike AND medium beast pogo)))",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 94.38256072998047,
@@ -315593,7 +315840,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-23T00:47:08.4210899Z",
-          "updatedUtc": "2026-11-20T02:50:50.0927262Z"
+          "updatedUtc": "2026-12-05T16:08:40.287002Z"
         },
         {
           "id": "f3c39bf2-d66e-40db-a6ef-88970f61efb2",
@@ -319858,7 +320105,7 @@
       "referenceId": "Bilewater West Hall",
       "friendlyName": "Bilewater West Hall",
       "inGameId": "Shadow_04b",
-      "contributors": "Herchey and the Tonight Show Band",
+      "contributors": "Herchey, Hutyrix and the Tonight Show Band",
       "comments": null,
       "sceneMinX": 54,
       "sceneMinY": 42,
@@ -319876,7 +320123,7 @@
       "isArchived": false,
       "archivedUtc": null,
       "createdUtc": "2026-08-20T23:07:16.3298697Z",
-      "updatedUtc": "2026-11-01T23:06:28.635046Z",
+      "updatedUtc": "2026-12-05T10:49:47.4765939Z",
       "subrooms": [
         {
           "id": "4f682608-d898-4c9d-beea-ff5514f1f858",
@@ -320027,8 +320274,8 @@
           "friendlyName": "left to mid left",
           "sourceSubroomReferenceText": "left",
           "destinationSubroomReferenceText": "mid left",
-          "requirements": "clawline right OR sharpdart OR dash right OR drifter\u0027s cloak OR faydown cloak OR swim OR ((run OR proficient movement) AND easy beast pogo)",
-          "notes": "",
+          "requirements": "clawline right OR sharpdart OR dash right OR drifter\u0027s cloak OR faydown cloak OR swim OR ((run OR proficient movement) AND easy beast pogo)\n\nOR medium damage boost 2 \nOR easy [hunter,reaper,beast,witch,architect] pogo OR hard shaman pogo OR easy naked pogo\n",
+          "notes": "old syntax ignored bile sac pogos\n\nAlways possible with damage boost off sac",
           "enableAnnotation": true,
           "sceneUnitX": 83.78948211669922,
           "sceneUnitY": 71.60848236083984,
@@ -320038,7 +320285,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-11T04:34:57.0022541Z",
-          "updatedUtc": "2026-11-22T22:15:03.4463015Z"
+          "updatedUtc": "2026-12-05T13:21:16.6157499Z"
         },
         {
           "id": "b6008256-6008-4f55-b2c9-1bc9556396c1",
@@ -320046,7 +320293,7 @@
           "friendlyName": "left to mid left",
           "sourceSubroomReferenceText": "mid left",
           "destinationSubroomReferenceText": "left",
-          "requirements": "clawline left OR easy beast pogo OR (sharpdart AND proficient movement) OR (dash left AND proficient movement) OR faydown cloak",
+          "requirements": "faydown OR drifters OR clawline left OR easy beast pogo OR hard [reaper,shaman] pogo OR sharpdart OR flea brew OR dash left OR ((medium damage boost 2 OR easy naked pogo OR medium hunter pogo) AND (ledge grab left OR cling grip left))",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 83.78948211669922,
@@ -320057,7 +320304,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-11T04:35:03.7773568Z",
-          "updatedUtc": "2026-11-22T22:29:15.4355451Z"
+          "updatedUtc": "2026-12-05T11:44:36.7616093Z"
         },
         {
           "id": "f70a177c-2ca9-4e02-aaad-5ba4f75fa6ec",
@@ -320084,8 +320331,8 @@
           "friendlyName": "mid left to mid right",
           "sourceSubroomReferenceText": "mid left",
           "destinationSubroomReferenceText": "mid right",
-          "requirements": "scuttlebrace OR clawline right OR sharpdart OR drifter\u0027s cloak OR faydown cloak OR dash right OR swim OR easy beast pogo",
-          "notes": "",
+          "requirements": "scuttlebrace OR clawline right OR sharpdart OR drifter\u0027s cloak OR faydown cloak OR dash right OR swim OR easy [hunter,reaper,beast,architect] pogo OR medium [wanderer,witch,shaman] pogo OR easy naked pogo OR easy damage boost 2",
+          "notes": "Always possible with bile sac pogos, although sometimes it\u0027s not free",
           "enableAnnotation": true,
           "sceneUnitX": 109.21987915039062,
           "sceneUnitY": 49.79689025878906,
@@ -320095,7 +320342,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-11T04:34:26.3109526Z",
-          "updatedUtc": "2026-11-22T22:29:21.6187113Z"
+          "updatedUtc": "2026-12-05T13:18:48.4467137Z"
         },
         {
           "id": "1c5eed7f-adad-439b-869c-a518f24bf5e9",
@@ -320103,7 +320350,7 @@
           "friendlyName": "mid left to mid right",
           "sourceSubroomReferenceText": "mid right",
           "destinationSubroomReferenceText": "mid left",
-          "requirements": "faydown OR \n(cling grip left AND (clawline left OR sharpdart OR (scuttlebrace AND proficient movement) OR drifter\u0027s cloak))",
+          "requirements": "faydown OR \n(medium silk soar cancel AND clawline left) OR\n((cling grip left OR medium scuttlebrace) AND (clawline left OR sharpdart OR dash left OR drifter\u0027s cloak OR flea brew OR medium damage boost 2)) OR (medium [hunter,wanderer] voltwater pogo)",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 109.21987915039062,
@@ -320114,7 +320361,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-11T04:34:29.739908Z",
-          "updatedUtc": "2026-11-22T22:29:29.1718703Z"
+          "updatedUtc": "2026-12-05T13:19:50.3283264Z"
         },
         {
           "id": "cf287769-253e-4346-b89c-a20080e576d1",
@@ -320122,7 +320369,7 @@
           "friendlyName": "right to mid",
           "sourceSubroomReferenceText": "mid right",
           "destinationSubroomReferenceText": "right",
-          "requirements": "faydown cloak OR (easy [hunter, wanderer, witch, architect, shaman] pogo AND (ledge grab right OR clawline right OR sharpdart OR drifter\u0027s cloak)) OR (easy [beast, reaper] pogo)",
+          "requirements": "faydown cloak OR clawline right OR sharpdart OR drifters OR (easy [hunter, wanderer, witch, architect, shaman] pogo AND (ledge grab right OR cling grip right)) OR (easy [beast, reaper] pogo) OR (medium [hunter,wanderer,witch,shaman] pogo)",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 162.99462890625,
@@ -320133,7 +320380,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-11T04:27:23.5867047Z",
-          "updatedUtc": "2026-11-22T22:29:37.9650704Z"
+          "updatedUtc": "2026-12-05T13:44:36.7708349Z"
         },
         {
           "id": "b77554fe-9859-4e4b-abee-8fe7df40a2ac",
@@ -320291,8 +320538,8 @@
           "localPositionX": -42.3,
           "localPositionY": 30.4,
           "localPositionZ": 0,
-          "annotationSceneUnitX": -42.3,
-          "annotationSceneUnitY": 30.4,
+          "annotationSceneUnitX": 81.82485961914062,
+          "annotationSceneUnitY": 48.50193405151367,
           "subroomReferenceText": "mid right",
           "requirements": "none",
           "notes": "",
@@ -320304,7 +320551,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:59.1057339Z",
-          "updatedUtc": "2026-11-01T23:07:22.5218193Z"
+          "updatedUtc": "2026-12-05T10:24:42.0561208Z"
         },
         {
           "id": "3c05b5a9-3430-45fa-ad9a-b62719be1fc9",
@@ -321642,14 +321889,14 @@
           "notes": "",
           "sceneUnitX": 99.18001722717285,
           "sceneUnitY": 1.708197563171387,
-          "sceneUnitWidth": 75.85739793395994,
+          "sceneUnitWidth": 64.37726487731932,
           "sceneUnitHeight": 9.421464443206787,
           "enableAnnotation": true,
           "sortOrder": 3,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-27T03:22:39.5029986Z",
-          "updatedUtc": "2026-11-22T23:23:27.3436232Z"
+          "updatedUtc": "2026-12-05T10:11:22.6525587Z"
         },
         {
           "id": "959a5162-2afe-47d7-bc33-a37264174a13",
@@ -321762,6 +322009,22 @@
           "archivedUtc": null,
           "createdUtc": "2026-11-22T23:37:47.2757346Z",
           "updatedUtc": "2026-11-22T23:39:23.3103214Z"
+        },
+        {
+          "id": "798c74e1-0442-45eb-8fff-e28efc5afe3c",
+          "referenceId": "rosary rocks",
+          "friendlyName": "rosary rocks",
+          "notes": null,
+          "sceneUnitX": 166.9665069580078,
+          "sceneUnitY": 1.708197563171387,
+          "sceneUnitWidth": 24.50274658203125,
+          "sceneUnitHeight": 9.421464443206787,
+          "enableAnnotation": true,
+          "sortOrder": 10,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T10:11:32.484518Z",
+          "updatedUtc": "2026-12-05T10:11:46.114125Z"
         }
       ],
       "transitions": [
@@ -322095,7 +322358,7 @@
           "friendlyName": "memory locket",
           "sourceSubroomReferenceText": "bottom locket",
           "destinationSubroomReferenceText": "locket",
-          "requirements": "(cling grip left\nOR (faydown AND (easy [hunter,reaper,wanderer,shaman] pogo OR medium [witch,architect] pogo OR hard beast pogo))\nOR (proficient movement AND clawline right x 1 AND faydown AND ledge grab right (easier way for beast crests))\nOR hard shaman pogo\nOR (hard reaper pogo AND (flea brew jump OR ledge grab right))\nOR (cbt wanderer pogo AND hard flea brew stall x 2 AND ledge grab right))\n\nOR (defeat THE Boss Phantom AND(\n(faydown AND (easy [hunter,reaper,wanderer,witch,architect,shaman] pogo OR medium beast pogo))\nOR (clawline right x 3 AND (ledge grab right OR cling grip right))\nOR easy [reaper,shaman] pogo\nOR medium architect pogo\nOR (easy wanderer pogo AND easy flea brew stall x 2 AND (ledge grab right OR cling grip right))\nOR medium delvers drill stall x 4\n))",
+          "requirements": "(cling grip left\nOR (faydown AND (easy [hunter,reaper,wanderer,shaman] pogo OR medium [witch,architect] pogo OR hard beast pogo))\nOR (proficient movement AND clawline right x 1 AND faydown AND ledge grab right (easier way for beast crests))\nOR hard shaman pogo\nOR (hard reaper pogo AND (flea brew jump OR ledge grab right))\nOR (cbt wanderer pogo AND hard flea brew stall x 2 AND ledge grab right))\n\nOR (defeat THE Boss Phantom AND(\n(faydown AND (easy [hunter,reaper,wanderer,witch,architect,shaman] pogo OR medium beast pogo))\nOR (clawline right x 3 AND (ledge grab right OR cling grip right))\nOR easy [reaper,shaman] pogo\nOR medium architect pogo\nOR (easy wanderer pogo AND easy flea brew stall x 2 AND (ledge grab right OR cling grip right))\nOR medium delvers drill stall x 4\nOR easy scuttlebrace\n))",
           "notes": "I\u0027ll refine it before the end of this week -Hutyrix\n\nRefined - 22/11\n\nI feel like I used defeat syntax correctly",
           "enableAnnotation": true,
           "sceneUnitX": 20.255849838256836,
@@ -322106,7 +322369,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-11-19T18:48:48.2187365Z",
-          "updatedUtc": "2026-11-23T03:10:50.7640067Z"
+          "updatedUtc": "2026-12-05T09:47:05.6372461Z"
         },
         {
           "id": "89b83518-c6a4-44db-8c28-f695b3f026d4",
@@ -322278,6 +322541,44 @@
           "archivedUtc": null,
           "createdUtc": "2026-11-22T23:38:12.1700488Z",
           "updatedUtc": "2026-11-24T02:37:36.7501655Z"
+        },
+        {
+          "id": "da0989d3-f049-4bd5-9617-7eaf453bb7a8",
+          "alias": "VLT",
+          "friendlyName": "Voltvessel Legal Tactic",
+          "sourceSubroomReferenceText": "hatch",
+          "destinationSubroomReferenceText": "rosary rocks",
+          "requirements": "(elite ball knowledge AND easy voltvessels use (they can be destroyed through the floor))",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": 185.50416564941406,
+          "sceneUnitY": 11.460774421691895,
+          "sortOrder": 22,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T10:12:13.1866065Z",
+          "updatedUtc": "2026-12-05T10:15:44.1033268Z"
+        },
+        {
+          "id": "0d88597b-83bf-4595-afc1-bb73709816ac",
+          "alias": "RF",
+          "friendlyName": "Rosaries Free",
+          "sourceSubroomReferenceText": "bottom floor",
+          "destinationSubroomReferenceText": "rosary rocks",
+          "requirements": "none",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": 166.36865234375,
+          "sceneUnitY": 1.6803972721099854,
+          "sortOrder": 23,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T10:14:15.5005321Z",
+          "updatedUtc": "2026-12-05T10:16:29.644918Z"
         }
       ],
       "checks": [
@@ -323157,7 +323458,7 @@
           "annotationSceneUnitX": 44.055137634277344,
           "annotationSceneUnitY": 40.42060470581055,
           "subroomReferenceText": "silk bud ledge",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "farmable source of silk",
           "locationType": "resource",
           "enableAnnotation": true,
@@ -323167,7 +323468,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-31T16:37:14.0214823Z",
-          "updatedUtc": "2026-11-27T06:20:37.9230283Z"
+          "updatedUtc": "2026-12-05T16:11:42.112031Z"
         },
         {
           "id": "4fc923e0-0599-4e7f-81ee-bd5fd73c0d17",
@@ -323182,7 +323483,7 @@
           "annotationSceneUnitX": 102.29,
           "annotationSceneUnitY": 19.409996,
           "subroomReferenceText": "thorn thicket plateau",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -323192,7 +323493,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:16.8602493Z",
-          "updatedUtc": "2026-10-31T16:37:14.0214823Z"
+          "updatedUtc": "2026-12-05T16:11:32.8861306Z"
         },
         {
           "id": "383de372-22d4-43ee-83db-c9f2a90d55df",
@@ -323207,7 +323508,7 @@
           "annotationSceneUnitX": 22.0600319,
           "annotationSceneUnitY": 29.406683,
           "subroomReferenceText": "ceiling exit ledge",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -323217,7 +323518,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:16.8602493Z",
-          "updatedUtc": "2026-10-31T16:37:14.0214823Z"
+          "updatedUtc": "2026-12-05T16:11:45.1966297Z"
         },
         {
           "id": "52cd9383-869e-448f-89f0-b7223a194213",
@@ -323232,7 +323533,7 @@
           "annotationSceneUnitX": 73.32843,
           "annotationSceneUnitY": 22.3191662,
           "subroomReferenceText": "thorn thicket plateau",
-          "requirements": "none",
+          "requirements": "needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -323242,7 +323543,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:16.8602493Z",
-          "updatedUtc": "2026-10-31T16:37:14.0214823Z"
+          "updatedUtc": "2026-12-05T16:11:50.1186735Z"
         },
         {
           "id": "a446c9f7-b88b-4486-af67-f9d40834b825",
@@ -323257,7 +323558,7 @@
           "annotationSceneUnitX": 107.97,
           "annotationSceneUnitY": 26.02,
           "subroomReferenceText": "thorn thicket plateau",
-          "requirements": "Black Thread World Spawn",
+          "requirements": "Black Thread World Spawn AND needle any",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
@@ -323267,7 +323568,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:16.8602493Z",
-          "updatedUtc": "2026-10-31T16:37:14.0214823Z"
+          "updatedUtc": "2026-12-05T16:11:53.5878565Z"
         }
       ]
     },

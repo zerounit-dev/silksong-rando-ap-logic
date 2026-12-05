@@ -39,7 +39,7 @@
 | V2 | vertical 2 | relic alcove | main floor | none (falling) |  | Verified | ✓ |  |
 | V3 | vertical 3 | bone bridge silo | rosary alcove | drifter's cloak  OR faydown cloak  OR silk soar  OR ((medium shaman pogo OR ledge grab right) AND ( run OR dash left OR easy beast pogo OR cling grip left OR clawline left x 2 OR sharpdart x 2 OR easy scuttlebrace OR (sharpdart AND ledge grab left))) OR (easy pogo off winged pilgrim AND (dash left OR easy damage boost off winged pilgrim OR easy beast pogo OR easy architect charge OR ledge grab both)) |  | Verified | ✓ | Not sure if I should list this one; a hoker pogo/damage boost is possible in place of the winged pilgrim listed, but there are two spawns it can flip between on any given room reload, affecting which reqs it could substitute. - Cry 11/25 |
 | V3 | vertical 3 | rosary alcove | bone bridge silo | none (falling) |  | Verified | ✓ |  |
-| V4 | vertical 4 | bone bridge silo | bone bridge | clear spine break blast rock AND (faydown cloak OR silk soar OR ledge grab both OR cling grip right OR easy pogo off Winged Pilgrim) |  | Verified | ✓ |  |
+| V4 | vertical 4 | bone bridge silo | bone bridge | clear spine break blast rock AND (faydown cloak OR silk soar OR ledge grab both OR (ledge grab right AND (proficient movement OR cling grip left)) OR cling grip right OR easy pogo off Winged Pilgrim) |  | Verified | ✓ |  |
 | V4 | vertical 4 | bone bridge | bone bridge silo | clear spine break blast rock |  | Verified | ✓ |  |
 | V5 | vertical 5 | main floor platform | relic alcove | ((faydown AND medium damage boost off hoker AND easy pogo off hoker AND (cling grip either OR (easy drill crystal pogo AND ledge grab left))) OR (easy shaman pogo AND easy pogo off hoker AND faydown AND (cling grip either OR easy scuttlebrace))) |  | Verified | ✓ |  |
 | MG | main gap | main floor | main floor platform | run OR faydown cloak  OR easy beast pogo  OR easy [beast, architect] needle strike OR ((flea brew OR cling grip right OR easy [hunter, shaman, witch, reaper] pogo) AND (architect slash left OR easy wanderer needle strike OR cling grip left OR ledge grab left)) OR clawline left OR sharpdart |  | Verified | ✓ |  |
@@ -62,20 +62,20 @@
 | 7 | Resting Site Far Fields | bone bridge | complete THE a vassal lost wish promised |  | Verified | event | ✓ |  |
 | 8 | upper left blast rock blockade | relic alcove | break blast rock left |  | Verified | blockade | ✓ |  |
 | 9 | Garmond and Zaza Act 3 Meeting Far Fields East | main floor | Black Thread World Spawn |  | Verified | event | ✓ |  |
-| 10 | Fertid 1 | upper left exit area | none |  | Verified | enemy | ✓ |  |
-| 11 | Hoker 1 | main floor platform | none |  | Verified | enemy | ✓ |  |
-| 12 | Hoker 2 | main floor | none |  | Verified | enemy | ✓ |  |
-| 13 | Hoker 3 | bone bridge silo | none |  | Verified | enemy | ✓ |  |
-| 14 | Pilgrim Pouncer 1 | rosary alcove | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 15 | Pilgrim Groveller 1 | main floor | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 16 | Pilgrim Groveller 3 | rosary alcove | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 17 | Winged Pilgrim 1 | main floor | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 18 | Hoker 4 | main floor | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 19 | Pilgrim Pouncer 3 | main floor | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 20 | Pilgrim Hulk 1 | main floor | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 21 | Winged Pilgrim 2 | main floor | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 22 | Shardillard 1 | bone bridge | none |  | Verified | enemy | ✓ |  |
-| 23 | Fertid 3 | bone bridge | none |  | Verified | enemy | ✓ |  |
+| 10 | Fertid 1 | upper left exit area | needle any |  | Verified | enemy | ✓ |  |
+| 11 | Hoker 1 | main floor platform | needle any |  | Verified | enemy | ✓ |  |
+| 12 | Hoker 2 | main floor | needle any |  | Verified | enemy | ✓ |  |
+| 13 | Hoker 3 | bone bridge silo | needle any |  | Verified | enemy | ✓ |  |
+| 14 | Pilgrim Pouncer 1 | rosary alcove | Normal World Spawn AND needle any |  | Verified | enemy | ✓ |  |
+| 15 | Pilgrim Groveller 1 | main floor | Normal World Spawn AND needle any |  | Verified | enemy | ✓ |  |
+| 16 | Pilgrim Groveller 3 | rosary alcove | Normal World Spawn AND needle any |  | Verified | enemy | ✓ |  |
+| 17 | Winged Pilgrim 1 | main floor | Normal World Spawn AND needle any |  | Verified | enemy | ✓ |  |
+| 18 | Hoker 4 | main floor | Normal World Spawn AND needle any |  | Verified | enemy | ✓ |  |
+| 19 | Pilgrim Pouncer 3 | main floor | Normal World Spawn AND needle any |  | Verified | enemy | ✓ |  |
+| 20 | Pilgrim Hulk 1 | main floor | Black Thread World Spawn AND needle any |  | Verified | enemy | ✓ |  |
+| 21 | Winged Pilgrim 2 | main floor | Black Thread World Spawn AND needle any |  | Verified | enemy | ✓ |  |
+| 22 | Shardillard 1 | bone bridge | needle any |  | Verified | enemy | ✓ |  |
+| 23 | Fertid 3 | bone bridge | needle any |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

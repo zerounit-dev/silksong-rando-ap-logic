@@ -18,6 +18,7 @@
 | S8 | locket | ✓ |
 | S9 | hatch | ✓ |
 | S10 | bottom locket | ✓ |
+| S11 | rosary rocks | ✓ |
 
 ## Room Transitions
 
@@ -40,7 +41,7 @@
 | RM | right to mid | middle floor | right room | none |  | Verified | ✓ | falling |
 | BWA | bud wall access | bud wall plat | bud hall | complete breakable wall to bud |  | Verified | ✓ |  |
 | BWA | bud wall access | bud hall | bud wall plat | complete breakable wall to bud |  | Verified | ✓ |  |
-| ML | memory locket | bottom locket | locket | (cling grip left OR (faydown AND (easy [hunter,reaper,wanderer,shaman] pogo OR medium [witch,architect] pogo OR hard beast pogo)) OR (proficient movement AND clawline right x 1 AND faydown AND ledge grab right (easier way for beast crests)) OR hard shaman pogo OR (hard reaper pogo AND (flea brew jump OR ledge grab right)) OR (cbt wanderer pogo AND hard flea brew stall x 2 AND ledge grab right))  OR (defeat THE Boss Phantom AND( (faydown AND (easy [hunter,reaper,wanderer,witch,architect,shaman] pogo OR medium beast pogo)) OR (clawline right x 3 AND (ledge grab right OR cling grip right)) OR easy [reaper,shaman] pogo OR medium architect pogo OR (easy wanderer pogo AND easy flea brew stall x 2 AND (ledge grab right OR cling grip right)) OR medium delvers drill stall x 4 )) |  | Verified | ✓ | I'll refine it before the end of this week -Hutyrix  Refined - 22/11  I feel like I used defeat syntax correctly |
+| ML | memory locket | bottom locket | locket | (cling grip left OR (faydown AND (easy [hunter,reaper,wanderer,shaman] pogo OR medium [witch,architect] pogo OR hard beast pogo)) OR (proficient movement AND clawline right x 1 AND faydown AND ledge grab right (easier way for beast crests)) OR hard shaman pogo OR (hard reaper pogo AND (flea brew jump OR ledge grab right)) OR (cbt wanderer pogo AND hard flea brew stall x 2 AND ledge grab right))  OR (defeat THE Boss Phantom AND( (faydown AND (easy [hunter,reaper,wanderer,witch,architect,shaman] pogo OR medium beast pogo)) OR (clawline right x 3 AND (ledge grab right OR cling grip right)) OR easy [reaper,shaman] pogo OR medium architect pogo OR (easy wanderer pogo AND easy flea brew stall x 2 AND (ledge grab right OR cling grip right)) OR medium delvers drill stall x 4 OR easy scuttlebrace )) |  | Verified | ✓ | I'll refine it before the end of this week -Hutyrix  Refined - 22/11  I feel like I used defeat syntax correctly |
 | ML | memory locket | locket | bottom locket | proficient movement OR swim OR ledge grab right |  | Verified | ✓ | kinda free, useless logic |
 | HR | hatch to right | hatch | right room | swim OR run right OR faydown OR drifters OR clawline right x 1 OR sharpdart OR flea brew OR easy beast pogo OR ((easy [hunter,reaper] pogo OR medium [witch,shaman] pogo) AND ledge grab right) OR medium architect pogo OR hard shaman pogo OR easy wanderer charge OR easy [air heal,thread storm,parry,rune rage,voltvessels,plasmium] stall OR easy [flintslate,pale nails] stall x 2 |  | Verified | ✓ |  |
 | HR | hatch to right | right room | hatch | swim OR cling grip left OR run left OR faydown OR drifters OR clawline left x 1 OR sharpdart OR flea brew OR easy beast pogo OR ((easy [hunter, reaper] pogo OR medium [witch,shaman] pogo) AND ledge grab left) OR medium architect pogo OR hard [hunter,shaman] pogo OR easy wanderer charge OR easy [air heal,thread storm,parry,rune rage,voltvessels,plasmium] stall OR easy [flintslate,pale nails] stall x 2 |  | Verified | ✓ | asymetrical cling grip left syntax |
@@ -48,6 +49,8 @@
 | LH | lower to hatch | hatch | bottom floor | complete Bilewater - Lowerable hatch near Twisted Bud |  | Verified | ✓ |  |
 | BC | bottom connector | bottom floor | bottom locket | complete breakable wall to locket AND ( dash left OR clawline left x 2 OR sharpdart x 2 OR drifters OR faydown OR swim OR easy [hunter,reaper,beast,architect] pogo OR easy naked pogo OR flea brew jump  OR (easy witch pogo AND easy pale nails stall x 2 (leaving this, so cool)) OR (hard [witch,shaman] pogo) OR (easy [voltvessels,plasmium] stall x 2 OR medium flintslate stall x 3 OR medium [thread storm,parry,rune rage] stall x 2 OR hard pale nails stall x 2) OR hard damage boost x 4 OR (easy damage boost x 4 AND defeat THE Boss Phantom (having 1hp without steam is MUCH diffrent than having 1hp and having to do cycle based skip))) |  | Verified | ✓ | This can be 3x larger. Only relevant for witch and wanderer Wanderer gains approx. twice as less distance as witch.   old syntax for it (swim OR clawline left OR easy [hunter,beast,architect] pogo OR ((easy [wanderer,reaper,witch] pogo) AND (dash left OR faydown cloak OR drifter's cloak)))) |
 | BC | bottom connector | bottom locket | bottom floor | complete breakable wall to locket |  | Verified | ✓ | useless logic |
+| VLT | Voltvessel Legal Tactic | hatch | rosary rocks | (elite ball knowledge AND easy voltvessels use (they can be destroyed through the floor)) |  | Verified | ✓ |  |
+| RF | Rosaries Free | bottom floor | rosary rocks | none |  | Verified | ✓ |  |
 
 ## Check Locations
 

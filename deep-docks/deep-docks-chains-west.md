@@ -2,7 +2,7 @@
 
 **Game ID:** Dock_02
 
-**Contributors:** herounit,Rebel, Gallos
+**Contributors:** herounit,Rebel, Gallos,heric
 
 ## Subrooms
 
@@ -50,6 +50,7 @@
 | ST | shard <> top left | top left | Shard cache | none |  | Verified | ✓ |  |
 | LR | rosaries <> top left | top left | Top rosaries | none |  | Verified | ✓ |  |
 | LR | rosaries <> top left | Top rosaries | top left | cling grip either OR easy scuttlebrace OR ledge grab right OR silksoar |  | Verified | ✓ |  |
+| sm | intended behaivor | Shard Bundle | middle crossing Left | faydown AND cling grip both AND elite ball knowledge AND cbt damage boost AND dash left AND cbt hazard respawn |  | Verified |  |  |
 
 ## Check Locations
 
