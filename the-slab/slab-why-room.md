@@ -12,6 +12,12 @@
 | S2 | Left Lower | ✓ |
 | S3 | Mask Shard | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Mask Shard Soar Cancel](https://www.youtube.com/watch?v=jcwjRFPQD_Q) | Mask Shard Soar Cancel |  |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -24,7 +30,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LL | Left Lower | Left Lower | Left | faydown cloak OR cling grip left OR cling grip right OR scuttlebrace OR silk soar |  | Verified | ✓ |  |
 | LL | Left Lower | Left | Left Lower | none (falling) |  | Verified | ✓ |  |
-| M | Mask Shard | Left Lower | Mask Shard | (medium silk soar cancel AND (faydown OR cling grip right OR dash left OR clawline left OR sharpdart OR easy [beast,hunter,architect] pogo OR easy voltvessels stall OR (medium shaman pogo AND ledge grab left)))  OR (silk soar AND (Faydown AND (medium shaman pogo OR ((ledge grab left OR cling grip left) AND (easy [beast,shaman,architect,reaper] pogo OR medium [hunter,wanderer,witch] pogo)))))  OR (faydown AND spike pogo AND cling grip right) |  | Verified | ✓ |  |
+| M | Mask Shard | Left Lower | Mask Shard | &#40;medium silk soar cancel AND &#40;faydown OR cling grip right OR dash left OR clawline left OR sharpdart OR easy &#91;beast&#44;hunter&#44;architect&#93; pogo OR easy voltvessels stall OR &#40;medium shaman pogo AND ledge grab left&#41;&#41;&#41; (see [Mask Shard Soar Cancel](https://www.youtube.com/watch?v=jcwjRFPQD_Q))  OR &#40;silk soar AND &#40;Faydown AND &#40;medium shaman pogo OR &#40;&#40;ledge grab left OR cling grip left&#41; AND &#40;easy &#91;beast&#44;shaman&#44;architect&#44;reaper&#93; pogo OR medium &#91;hunter&#44;wanderer&#44;witch&#93; pogo&#41;&#41;&#41;&#41;&#41;  OR &#40;faydown AND spike pogo AND cling grip right&#41; |  | Verified | ✓ |  |
 
 ## Check Locations
 

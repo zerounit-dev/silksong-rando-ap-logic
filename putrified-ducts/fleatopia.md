@@ -17,6 +17,12 @@
 | S7 | Below Herald | ✓ |
 | S8 | Lake Middle | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Craftmetal Voltwater Pogo](https://www.youtube.com/watch?v=uTa0gWDnYos) | Craftmetal Voltwater Pogo |  |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -32,7 +38,7 @@
 | MP | Maggot Puddle | Fleatopia | Entrance | ( Swim AND Cling Grip left ) OR ( Faydown cloak AND ( Clawline left OR ( Sprint left AND Dash left ) ) ) OR medium [wanderer,hunter] voltwater pogo x 2 |  | Verified | ✓ | Syntax is very incomplete, but it's useless even with ER. |
 | PL1 | PaleLake1 | Fleatopia | Lake Middle | swim OR (silk soar x 1 AND clawline right x 6) OR ( silk soar x 1 AND easy [hunter,beast] pogo AND clawline right x 5 ) OR (drifters AND clawline right x 5) OR (medium shaman pogo AND clawline right x 7 AND ledge grab right) OR (hard shaman pogo AND clawline right x 8) OR (clawline right x 7 AND ((medium flintslate stall x 3 AND medium flea brew stall x 3) OR (medium flintslate stall x 3 AND medium plasmium stall x 3) OR (medium flea brew stall x 3 AND medium plasmium stall x 3 ))) OR (medium flea brew stall x 5 AND clawline right x 6) OR (hard voltvessels stall x 5 AND faydown AND clawline right x 5) OR medium [hunter,wanderer] voltwater pogo x 6 OR hard hunter voltwater pogo x 5 OR cbt hunter voltwater pogo x 4  OR (hard glitch AND hard parry use x 1 AND drifters AND dash right AND cling grip right (pilky skip, sent in AP batsong discord Nov 10)) |  | Verified | ✓ |  |
 | PL1 | PaleLake1 | Lake Middle | Fleatopia | swim |  | Verified | ✓ | Syntax is very incomplete, but it's useless even with ER.  Going from right to left is also slightly easier |
-| PL2 | PaleLake2 | Lake Middle | Craftmetal | (Swim AND Faydown Cloak AND ( Cling Grip either OR easy Scuttlebrace ))  OR (Faydown AND clawline right x 2 AND  ((hard [hunter,wanderer] voltwater pogo OR (medium hunter voltwater pogo x 2 AND medium flintslate stall x 1)) AND (Cling Grip either OR medium Scuttlebrace OR ledge grab right OR hard hunter voltwater pogo x 1)))  OR (cbt hunter voltwater pogo x 2 AND faydown)  OR cbt hunter voltwater pogo x 3 |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
+| PL2 | PaleLake2 | Lake Middle | Craftmetal | &#40;Swim AND Faydown Cloak AND &#40; Cling Grip either OR easy Scuttlebrace &#41;&#41;  OR &#40;Faydown AND clawline right x 2 AND  &#40;&#40;hard &#91;hunter&#44;wanderer&#93; voltwater pogo OR &#40;medium hunter voltwater pogo x 2 AND medium flintslate stall x 1&#41;&#41; AND &#40;Cling Grip either OR medium Scuttlebrace OR ledge grab right OR hard hunter voltwater pogo x 1&#41;&#41;&#41; (see [Craftmetal Voltwater Pogo](https://www.youtube.com/watch?v=uTa0gWDnYos))  OR &#40;cbt hunter voltwater pogo x 2 AND faydown&#41;  OR cbt hunter voltwater pogo x 3 |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
 | PL2 | PaleLake2 | Craftmetal | Lake Middle | swim |  | Verified | ✓ |  |
 | VL | Volt Lake | Fleatopia | Upper Ledge | (silk soar x 1 AND clawline right x 5 AND faydown AND ((drifters AND (ledge grab left OR medium [flintslate,flea brew] stall x 3)) OR medium flintslate stall x 5 OR medium flea brew stall x 4))  OR (medium [hunter,wanderer] voltwater pogo x 5 AND clawline right x 5 AND faydown AND ledge grab right) OR (hard [hunter,wanderer] voltwater pogo x 5 AND (dash right OR clawline right x 5) AND faydown)  OR (after Festival of the Flea AND   ( (silk soar x 1 AND clawline right x 5 AND faydown AND ((drifters AND (ledge grab left OR medium [flintslate,flea brew] stall x 3)) OR medium flintslate stall x 5 OR medium flea brew stall x 4))  OR (medium [hunter,wanderer] voltwater pogo x 5 AND clawline right x 5 AND faydown AND ledge grab right) OR (hard [hunter,wanderer] voltwater pogo x 5 AND (dash right OR clawline right x 5) AND faydown)))  OR ( Rosary cannon pogo AND Faydown cloak ) |  | Verified | ✓ | Could make some improvement with Festival of Flea active. (Raft) |
 | VL | Volt Lake | Upper Ledge | Fleatopia | Clawline left x 4 OR ( Drifters Cloak AND Sprint left AND Faydown Cloak ) OR swim OR medium [hunter,wanderer] voltwater pogo x 5 |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |

@@ -15,6 +15,12 @@
 | S5 | Mid Exit Arch | ✓ |
 | S6 | Thicket Saw Secret | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Breaking The Saw Planks&#44; But Cooler](https://www.youtube.com/watch?v=kWq6NQehD5o) | Breaking The Saw Planks&#44; But Cooler |  |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -45,7 +51,7 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Breakable Saw Floor | Wisp Thicket | Break Wall [Left, Right, Up] OR (Needle Down AND (Easy Damage Boost x 3 OR (Proficient Movement AND Dash Either))) |  | Verified | blockade | ✓ | Can be broken with Pogos but WILL launch you into the saws. Prof. Movement Dash implies using Pogo-Dash Cancel to avoid this. - Cry 12/1 |
+| 1 | Breakable Saw Floor | Wisp Thicket | Break Wall &#91;Left&#44; Right&#44; Up&#93; OR &#40;Needle Down AND &#40;Easy Damage Boost x 3 OR &#40;Proficient Movement AND Dash Either&#41;&#41;&#41; (see [Breaking The Saw Planks&#44; But Cooler](https://www.youtube.com/watch?v=kWq6NQehD5o)) |  | Verified | blockade | ✓ | Can be broken with Pogos but WILL launch you into the saws. Prof. Movement Dash implies using Pogo-Dash Cancel to avoid this. - Cry 12/1 |
 | 2 | Wisp Thicket Connection Lever | Wisp Thicket | Flip Switch Left |  | Verified | switch | ✓ |  |
 | 3 | Undersweep 1 | Bottom | none |  | Verified | enemy | ✓ |  |
 | 4 | Underpoke 1 | Mid | none |  | Verified | enemy | ✓ |  |

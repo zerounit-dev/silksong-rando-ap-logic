@@ -13,6 +13,12 @@
 | S3 | Shell Shard Slope | ✓ |
 | S4 | Top | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Mount Fay &#45; Silk Soar to Top](https://youtu.be/WZreNF402bI) | Mount Fay &#45; Silk Soar to Top | Second segment of the video&#46; |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -30,13 +36,13 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| WA | Wall | Bottom | Pinstress Arena | Silk Soar OR ( ( Cling Grip Both OR ( Cling Grip Left AND Spike Pogo ) ) AND ( ( Faydown Cloak AND intended pogo off driftlin AND Spike Pogo ) OR ( Clawline Both AND intended pogo off driftlin ) OR ( Hard Reaper crest Pogo AND Dash Both AND Sprint Both AND Drifters Cloak AND Hard Flea Brew Stall AND Hard Air Bind Stall ) ) ) |  | Verified | ✓ |  |
+| WA | Wall | Bottom | Pinstress Arena | &#40; &#40; Cling Grip Both OR &#40; Cling Grip Left AND Spike Pogo &#41; &#41; AND &#40; &#40; Faydown Cloak AND intended pogo off driftlin AND Spike Pogo &#41; OR &#40; Clawline Both AND intended pogo off driftlin &#41; OR &#40; Hard Reaper crest Pogo AND Dash Both AND Sprint Both AND Drifters Cloak AND Hard Flea Brew Stall AND Hard Air Bind Stall &#41; &#41; &#41;   OR &#40;elite ball knowledge AND easy silk soar cancel AND easy damage boost 3 (see [Mount Fay &#45; Silk Soar to Top](https://youtu.be/WZreNF402bI))&#41; |  | Verified | ✓ |  |
 | WA | Wall | Pinstress Arena | Bottom | None |  | Verified | ✓ |  |
 | LS | Lower Slope | Bottom | Shell Shard Slope | Silk SOar OR ( cling Grip Left AND ( Faydown Cloak OR Clawline Left OR ( Dash Both AND Drifters Cloak AND Easy Reaper Crest Pogo ) ) ) |  | Verified | ✓ |  |
 | LS | Lower Slope | Shell Shard Slope | Bottom | None |  | Verified | ✓ |  |
 | US | Upper Slope | Pinstress Arena | Shell Shard Slope | None |  | Verified | ✓ |  |
 | US | Upper Slope | Shell Shard Slope | Pinstress Arena | Faydown Cloak AND Cling Grip Left AND  Proficient Movement  AND Spike Pogo |  | Verified | ✓ |  |
-| UW | Upper Wall | Pinstress Arena | Top | Silk Soar OR ( Cling Grip Both AND ( ( Clawline Both OR Faydown Cloak ) OR ( Dash Both AND Drifters Cloak AND Sharpdart AND Proficient movement ) ) ) |  | Verified | ✓ |  |
+| UW | Upper Wall | Pinstress Arena | Top | &#40; Cling Grip Both AND &#40; &#40; Clawline Both OR Faydown Cloak &#41; OR &#40; Dash Both AND Drifters Cloak AND Sharpdart AND Proficient movement &#41; &#41; &#41;  OR &#40;elite ball knowledge AND silk soar (see [Mount Fay &#45; Silk Soar to Top](https://youtu.be/WZreNF402bI))&#41; |  | Verified | ✓ |  |
 | UW | Upper Wall | Top | Pinstress Arena | None |  | Verified | ✓ |  |
 
 ## Check Locations

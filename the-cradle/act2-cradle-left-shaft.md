@@ -12,6 +12,13 @@
 | S2 | Weaver Lore Ledge | ✓ |
 | S3 | Lower Right Ledge | ✓ |
 | S4 | Upper Right Ledge | ✓ |
+| S5 | Silk Soar Spot | ✓ |
+
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Silk Soar Map Ledge Tech](https://www.youtube.com/watch?v=RdK4YYifX2g) | Silk Soar Map Ledge Tech |  |
 
 ## Room Transitions
 
@@ -31,6 +38,8 @@
 | S2 | Central Shaft | Map Ledge | Lower Right Ledge | None |  | Verified | ✓ |  |
 | S3 | Upper Shaft | Map Ledge | Upper Right Ledge | Cling Grip either OR Scuttlebrace OR ( Silk Soar AND proficient movement (Uses that quick map to not fall off edge ) ) OR ( Rosary cannon pogo AND Faydown cloak ) |  | Verified | ✓ |  |
 | S3 | Upper Shaft | Upper Right Ledge | Map Ledge | None |  | Verified | ✓ |  |
+| S4 | Silk Soar Drop | Lower Right Ledge | Silk Soar Spot | Nothing (Fall) |  | Verified | ✓ |  |
+| S5 | Silk Soar Use | Silk Soar Spot | Upper Right Ledge | &#40;Proficient Movement AND Silk Soar AND Get 1 Maps&#41; (see [Silk Soar Map Ledge Tech](https://www.youtube.com/watch?v=RdK4YYifX2g)) |  | Verified | ✓ |  |
 
 ## Check Locations
 

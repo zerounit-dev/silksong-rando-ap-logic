@@ -11,6 +11,12 @@
 | S1 | bench area | ✓ |
 | S2 | left exit area | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Horizontal Movement Check](https://www.youtube.com/watch?v=H40vtPVh6oc) | Horizontal Movement Check |  |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -22,7 +28,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SW | swim | bench area | left exit area | swim OR  ( proficient movement AND (( dash left AND faydown AND hard beast crest heal stall ) OR (( clawline left OR sharpdart )AND ( faydown OR cling grip left )))) |  | Verified | ✓ | pilky said this took them 15 minutes to record after doing it second try. hard it goes - hero, 11/3 |
+| SW | swim | bench area | left exit area | swim OR  &#40; proficient movement AND &#40;&#40; dash left AND faydown AND hard beast crest heal stall &#41; OR &#40;&#40; clawline left OR sharpdart &#41;AND &#40; faydown OR cling grip left &#41;&#41;&#41;&#41; (see [Horizontal Movement Check](https://www.youtube.com/watch?v=H40vtPVh6oc)) |  | Verified | ✓ | pilky said this took them 15 minutes to record after doing it second try. hard it goes - hero, 11/3 |
 | SW | swim | left exit area | bench area | swim OR  ( proficient movement AND (( clawline right OR sharpdart ) AND faydown )) |  | Verified | ✓ |  |
 
 ## Check Locations

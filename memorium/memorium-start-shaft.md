@@ -20,6 +20,12 @@
 | S10 | actual tippidy top | ✓ |
 | S11 | Vine wall | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Memorium Entrance Escape](https://www.youtube.com/watch?v=eWYecgsKviQ) | Memorium Entrance Escape |  |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -28,7 +34,7 @@
 | R | right3 | above evil wall | [Memorium Karak (Arborium_06)](memorium-karak.md) | L | nada |  | Verified | ✓ |  |
 | Ve | Ventrica | Ventrica ledge | [Memorium Ventrica (Arborium_Tube)](memorium-ventrica.md) | R | nada |  | Verified | ✓ |  |
 | T | right1 | actual tippidy top | [BEEG flea (Arborium_08)](beeg-flea.md) | l | complete Big flea wall IN BEEG flea |  | Verified | ✓ | shortcut |
-| B | bot1 | base | [Memorium Entrance Tunnel (Song_25)](../choral-chambers/memorium-entrance-tunnel.md) | T | Complete Memorium entrance vines IN memorium entrance tunnel |  | Verified | ✓ | one way wall |
+| B | bot1 | base | [Memorium Entrance Tunnel (Song_25)](../choral-chambers/memorium-entrance-tunnel.md) | T | Complete Memorium entrance vines IN memorium entrance tunnel OR Elite Ball Knowledge (see [Memorium Entrance Escape](https://www.youtube.com/watch?v=eWYecgsKviQ)) |  | Verified | ✓ | one way wall |
 | ML | left1 | above evil wall | [Memorium Mossy (Arborium_09)](memorium-mossy.md) | R | nada |  | Verified | ✓ |  |
 | LLR | right5 | Almost bottom | [Memorium Bench (Arborium_04)](memorium-bench.md) | L | nada |  | Verified | ✓ |  |
 | VN | right2 | Volt Ledge | [Memorium Voltnest (Arborium_07)](memorium-voltnest.md) | L | nada |  | Verified | ✓ |  |

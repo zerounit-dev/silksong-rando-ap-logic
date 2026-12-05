@@ -849,7 +849,8 @@
       "input_syntax": "{difficulty} {predicate}",
       "output_syntax": "technique:glitch:{difficulty}",
       "aliases": [
-        "glitch"
+        "glitch",
+        "ooo look at me vanilla tech isnt good enough"
       ],
       "notes": ""
     },
@@ -10067,7 +10068,20 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Scuttlebrace Drifter's Variant",
+          "name": "Scuttlebrace Drifter's Variant",
+          "link": "https://www.youtube.com/watch?v=3UGk5oKAwFc",
+          "notes": ""
+        },
+        {
+          "reference": "Scuttlebrace Pogo Variant",
+          "name": "Scuttlebrace Pogo Variant",
+          "link": "https://www.youtube.com/watch?v=uqDg6LQ2znI",
+          "notes": ""
+        }
+      ],
       "transitions": [
         {
           "id": "bone-bottom/bone-bottom-town@ul",
@@ -10586,7 +10600,7 @@
           "source_node_id": "bone-bottom/bone-bottom-town#chapel-roof",
           "target_node_id": "bone-bottom/bone-bottom-town#upper-left-platforms",
           "requirement": {
-            "raw": "silk soar \nOR cling grip both\nOR ( cling grip left AND spike pogo )\nOR ( easy scuttlebrace AND faydown cloak AND (easy [flea brew,rune rage] stall OR hard air heal stall))\nOR ( hard scuttlebrace AND (hard [ hunter, reaper, wanderer, beast, architect ] crest heal stall OR easy delvers drill stall) AND easy [flea brew,rune rage] stall)\n OR (easy scuttlebrace AND easy shaman pogo)",
+            "raw": "silk soar \nOR cling grip both\nOR ( cling grip left AND spike pogo )\nOR ( easy scuttlebrace AND faydown cloak AND (easy [flea brew,rune rage] stall OR hard air heal stall))\nOR ( hard scuttlebrace AND (hard [ hunter, reaper, wanderer, beast, architect ] crest heal stall OR easy delvers drill stall) AND easy [flea brew,rune rage] stall)\n OR (easy scuttlebrace AND easy shaman pogo)\n OR (Medium Scuttlebrace AND Faydown Cloak AND Drifter's Cloak AND Spike Pogo) SEE Scuttlebrace Drifter's Variant\n OR (Medium Scuttlebrace AND Faydown Cloak AND Proficient Movement AND Spike Pogo) SEE Scuttlebrace Pogo Variant",
             "mode": "expression",
             "dnf": [
               [
@@ -10677,6 +10691,18 @@
               [
                 "capability:scuttlebrace:easy",
                 "capability:crest-pogo:shaman:easy"
+              ],
+              [
+                "capability:scuttlebrace:medium",
+                "capability:faydown-cloak",
+                "capability:drifters-cloak",
+                "capability:spike-pogo"
+              ],
+              [
+                "capability:scuttlebrace:medium",
+                "capability:faydown-cloak",
+                "capability:proficient-movement",
+                "capability:spike-pogo"
               ]
             ],
             "unresolved_reasons": [],
@@ -10797,6 +10823,50 @@
                       "atom": "capability:crest-pogo:shaman:easy"
                     }
                   ]
+                },
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:scuttlebrace:medium"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:faydown-cloak"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:drifters-cloak"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:spike-pogo"
+                    }
+                  ],
+                  "explanation": "Scuttlebrace Drifter's Variant"
+                },
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:scuttlebrace:medium"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:faydown-cloak"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:proficient-movement"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:spike-pogo"
+                    }
+                  ],
+                  "explanation": "Scuttlebrace Pogo Variant"
                 }
               ]
             }
@@ -39676,7 +39746,14 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Horizontal Movement Check",
+          "name": "Horizontal Movement Check",
+          "link": "https://www.youtube.com/watch?v=H40vtPVh6oc",
+          "notes": ""
+        }
+      ],
       "transitions": [
         {
           "id": "weavenest-atla/weavenest-atla-bench@r",
@@ -39739,7 +39816,7 @@
           "source_node_id": "weavenest-atla/weavenest-atla-bench#bench-area",
           "target_node_id": "weavenest-atla/weavenest-atla-bench#left-exit-area",
           "requirement": {
-            "raw": "swim\nOR \n( proficient movement AND (( dash left AND faydown AND hard beast crest heal stall ) OR (( clawline left OR sharpdart )AND ( faydown OR cling grip left ))))",
+            "raw": "swim\nOR \n( proficient movement AND (( dash left AND faydown AND hard beast crest heal stall ) OR (( clawline left OR sharpdart )AND ( faydown OR cling grip left )))) SEE Horizontal Movement Check",
             "mode": "expression",
             "dnf": [
               [
@@ -39840,7 +39917,8 @@
                         }
                       ]
                     }
-                  ]
+                  ],
+                  "explanation": "Horizontal Movement Check"
                 }
               ]
             }
@@ -69472,7 +69550,14 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Magma Bell-less Soar",
+          "name": "Magma Bell-less Soar",
+          "link": "https://www.youtube.com/watch?v=cm6dAyntaq8",
+          "notes": ""
+        }
+      ],
       "transitions": [
         {
           "id": "deep-docks/deep-docks-spool-east@l",
@@ -69509,7 +69594,7 @@
           "source_node_id": "deep-docks/deep-docks-spool-east#the-floor-is-lava",
           "target_node_id": "deep-docks/deep-docks-spool-east#spool-fragment-area",
           "requirement": {
-            "raw": "(Silk Soar AND (Proficient Movement OR Magma Bell OR faydown OR cling grip right)) OR (Faydown Cloak AND (Ledge Grab left OR Cling Grip either OR dash left OR easy Scuttlebrace OR Clawline left OR Sharpdart OR run)) OR (Sprint AND Cling Grip left) OR ((Clawline left OR Sharpdart) AND (Cling Grip left OR Ledge Grab left OR (medium Scuttlebrace AND Proficient Movement))) OR ((Clawline left x 2 AND (Drifter's Cloak OR Flea Brew OR Easy [Flea Brew, Voltvessels] stall OR Easy [Architect, Beast] Charge))) OR (Clawline left x 3 AND Medium Flintslate Stall) OR (Sharpdart x 2 AND (Drifter's Cloak OR (Flea Brew AND Medium Flea Brew Stall))) OR easy shaman scuttle slide OR easy pogo off flintstone flyer\nOR Activate Deep Docks - Spool East lever - AKA the one that makes the carefully crafted logic worthless ",
+            "raw": "(Silk Soar AND ((Proficient Movement SEE Magma Bell-less Soar) OR Magma Bell OR faydown OR cling grip right)) OR (Faydown Cloak AND (Ledge Grab left OR Cling Grip either OR dash left OR easy Scuttlebrace OR Clawline left OR Sharpdart OR run)) OR (Sprint AND Cling Grip left) OR ((Clawline left OR Sharpdart) AND (Cling Grip left OR Ledge Grab left OR (medium Scuttlebrace AND Proficient Movement))) OR ((Clawline left x 2 AND (Drifter's Cloak OR Flea Brew OR Easy [Flea Brew, Voltvessels] stall OR Easy [Architect, Beast] Charge))) OR (Clawline left x 3 AND Medium Flintslate Stall) OR (Sharpdart x 2 AND (Drifter's Cloak OR (Flea Brew AND Medium Flea Brew Stall))) OR easy shaman scuttle slide OR easy pogo off flintstone flyer\nOR Activate Deep Docks - Spool East lever - AKA the one that makes the carefully crafted logic worthless ",
             "mode": "expression",
             "dnf": [
               [
@@ -69649,7 +69734,8 @@
                       "children": [
                         {
                           "kind": "atom",
-                          "atom": "capability:proficient-movement"
+                          "atom": "capability:proficient-movement",
+                          "explanation": "Magma Bell-less Soar"
                         },
                         {
                           "kind": "atom",
@@ -88877,7 +88963,14 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Pimpillo Rosary Snipe",
+          "name": "Pimpillo Rosary Snipe",
+          "link": "https://www.youtube.com/watch?v=CIS4dYgk0ZU",
+          "notes": ""
+        }
+      ],
       "transitions": [
         {
           "id": "far-fields/far-fields-fort-lower-passage@f",
@@ -89097,7 +89190,7 @@
           "source_node_id": "far-fields/far-fields-fort-lower-passage#the-pit-of-despair",
           "target_node_id": "far-fields/far-fields-fort-lower-passage#rosary-threads",
           "requirement": {
-            "raw": "easy [curveclaw, conchcutter] use \nOR medium pimpillo use",
+            "raw": "easy [curveclaw, conchcutter] use \nOR medium pimpillo use SEE Pimpillo Rosary Snipe",
             "mode": "expression",
             "dnf": [
               [
@@ -89124,7 +89217,8 @@
                 },
                 {
                   "kind": "atom",
-                  "atom": "capability:use-tool:pimpillo:medium:1"
+                  "atom": "capability:use-tool:pimpillo:medium:1",
+                  "explanation": "Pimpillo Rosary Snipe"
                 }
               ]
             }
@@ -89142,7 +89236,7 @@
           "source_node_id": "far-fields/far-fields-fort-lower-passage#the-pit-of-despair",
           "target_node_id": "far-fields/far-fields-fort-lower-passage#this-god-damn-single-thread",
           "requirement": {
-            "raw": "easy [curveclaw, conchcutter] use \nOR hard pimpillo use",
+            "raw": "easy [curveclaw, conchcutter] use \nOR hard pimpillo use SEE Pimpillo Rosary Snipe",
             "mode": "expression",
             "dnf": [
               [
@@ -89169,7 +89263,8 @@
                 },
                 {
                   "kind": "atom",
-                  "atom": "capability:use-tool:pimpillo:hard:1"
+                  "atom": "capability:use-tool:pimpillo:hard:1",
+                  "explanation": "Pimpillo Rosary Snipe"
                 }
               ]
             }
@@ -98931,7 +99026,14 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Voltpogo Slide",
+          "name": "Voltpogo Slide",
+          "link": "https://www.youtube.com/watch?v=357KKKTi_2w",
+          "notes": ""
+        }
+      ],
       "transitions": [
         {
           "id": "far-fields/far-fields-chorus@l",
@@ -99057,7 +99159,7 @@
           "source_node_id": "far-fields/far-fields-chorus#left-exit-area",
           "target_node_id": "far-fields/far-fields-chorus#upper-left-alcove",
           "requirement": {
-            "raw": "drifter's cloak \nOR clawline right\nOR (easy hunter pogo AND ( sharpdart x 2 OR easy voltvessels stall x 3 OR Medium silkshot original stall x 3 ( silkshot only works if in a top tool slot apparently?) OR easy flea brew stall x 4) )\nOR (easy beast pogo AND ( Faydown cloak OR sharpdart x 1 OR dash right OR run OR easy voltvessels stall x 2 OR Hard silkshot original stall x 2 OR easy flintslate stall x 3 OR easy plasmium stall x 3 OR easy air bind stall x 1 OR ( Ledge grab right AND flea brew )OR easy rune rage stall x 2 OR easy silkspear stall x 3 OR easy cross stitch stall x 2 OR easy pale nails stall x 2 OR easy thread storm stall x 2 OR easy flea brew stall x 3 ))\nOR (easy architect pogo AND ((run AND easy voltvessels stall x 3) OR medium voltvessels stall x 3 OR medium [plasmium,flea brew] stall x 4 OR hard silkshot original stall x 3 ))\nOR ( flea brew AND easy voltvessels stall x 6 )",
+            "raw": "drifter's cloak \nOR clawline right\nOR (easy hunter pogo AND ( sharpdart x 2 OR easy voltvessels stall x 3 OR Medium silkshot original stall x 3 ( silkshot only works if in a top tool slot apparently?) OR easy flea brew stall x 4) ) SEE Voltpogo Slide\nOR (easy beast pogo AND ( Faydown cloak OR sharpdart x 1 OR dash right OR run OR easy voltvessels stall x 2 OR Hard silkshot original stall x 2 OR easy flintslate stall x 3 OR easy plasmium stall x 3 OR easy air bind stall x 1 OR ( Ledge grab right AND flea brew )OR easy rune rage stall x 2 OR easy silkspear stall x 3 OR easy cross stitch stall x 2 OR easy pale nails stall x 2 OR easy thread storm stall x 2 OR easy flea brew stall x 3 ))\nOR (easy architect pogo AND ((run AND easy voltvessels stall x 3) OR medium voltvessels stall x 3 OR medium [plasmium,flea brew] stall x 4 OR hard silkshot original stall x 3 ))\nOR ( flea brew AND easy voltvessels stall x 6 )",
             "mode": "expression",
             "dnf": [
               [
@@ -99214,7 +99316,8 @@
                         }
                       ]
                     }
-                  ]
+                  ],
+                  "explanation": "Voltpogo Slide"
                 },
                 {
                   "kind": "and",
@@ -109872,7 +109975,7 @@
       "area_id": "far-fields",
       "name": "Far Fields Deep Docks Backdoor",
       "in_game_id": "Dock_03b",
-      "contributors": "herounit",
+      "contributors": "herounit, Cry",
       "notes": "",
       "nodes": [
         {
@@ -127617,7 +127720,14 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Shell Shard Snipe",
+          "name": "Shell Shard Snipe",
+          "link": "https://www.youtube.com/watch?v=Ija-qjK4v5E",
+          "notes": "Why, Nio?"
+        }
+      ],
       "transitions": [
         {
           "id": "hunter-s-march/hunters-march-entrance@l",
@@ -127735,7 +127845,7 @@
           "has_persisted_state": true,
           "node_id": "hunter-s-march/hunters-march-entrance#after-door",
           "requirement": {
-            "raw": "ledge grab either OR cling grip either OR faydown cloak OR silk soar OR (medium shaman pogo AND hard pale nails stall x 3) OR (hard beast bind stall AND hard plasmium stall) OR easy [voltvessels,pimpillo,sting shard,thread storm,rune rage] use OR medium [conchcutter] use OR hard throwing ring use",
+            "raw": "ledge grab either OR cling grip either OR faydown cloak OR silk soar OR (medium shaman pogo AND hard pale nails stall x 3) OR (hard beast bind stall AND hard plasmium stall) OR easy [voltvessels,pimpillo,sting shard,thread storm,rune rage] use OR medium [conchcutter] use OR hard throwing ring use SEE Shell Shard Snipe",
             "mode": "expression",
             "dnf": [
               [
@@ -127852,7 +127962,8 @@
                 },
                 {
                   "kind": "atom",
-                  "atom": "capability:use-tool:throwing-ring:hard:1"
+                  "atom": "capability:use-tool:throwing-ring:hard:1",
+                  "explanation": "Shell Shard Snipe"
                 }
               ]
             }
@@ -127871,7 +127982,7 @@
           "has_persisted_state": true,
           "node_id": "hunter-s-march/hunters-march-entrance#after-door",
           "requirement": {
-            "raw": "ledge grab either OR cling grip either OR faydown cloak OR silk soar OR (medium shaman pogo AND hard pale nails stall x 3) OR (hard beast bind stall AND hard plasmium stall) OR easy [voltvessels,pimpillo,sting shard,thread storm,rune rage] use OR medium [conchcutter] use OR medium beast charge OR shaman longclaw up OR (medium beast bind stall AND beast longclaw up) OR easy witch bind stall (hit the shards with bind) OR hard throwing ring use",
+            "raw": "ledge grab either OR cling grip either OR faydown cloak OR silk soar OR (medium shaman pogo AND hard pale nails stall x 3) OR (hard beast bind stall AND hard plasmium stall) OR easy [voltvessels,pimpillo,sting shard,thread storm,rune rage] use OR medium [conchcutter] use OR medium beast charge OR shaman longclaw up OR (medium beast bind stall AND beast longclaw up) OR easy witch bind stall (hit the shards with bind) OR hard throwing ring use SEE Shell Shard Snipe",
             "mode": "expression",
             "dnf": [
               [
@@ -128027,7 +128138,8 @@
                 },
                 {
                   "kind": "atom",
-                  "atom": "capability:use-tool:throwing-ring:hard:1"
+                  "atom": "capability:use-tool:throwing-ring:hard:1",
+                  "explanation": "Shell Shard Snipe"
                 }
               ]
             }
@@ -212613,9 +212725,21 @@
           "id": "greymoor/greymoor-western-room#tiny-platform",
           "name": "tiny platform",
           "notes": ""
+        },
+        {
+          "id": "greymoor/greymoor-western-room#hanging-rosaries",
+          "name": "hanging rosaries",
+          "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Curveclaw glitched tool snipe",
+          "name": "Curveclaw glitched tool snipe",
+          "link": "https://youtu.be/oQgKAf0Nm7o",
+          "notes": "why do i hear curveclaw slicing through the air ~very likeable Silk snipper"
+        }
+      ],
       "transitions": [
         {
           "id": "greymoor/greymoor-western-room@lt",
@@ -214351,6 +214475,72 @@
           "is_verified": true,
           "logic_status": "active",
           "unresolved_reasons": []
+        },
+        {
+          "id": "greymoor/greymoor-western-room#rosaries-room>hanging-rosaries@h1",
+          "alias": "H1",
+          "name": "hanging rosaries 1",
+          "source_node_id": "greymoor/greymoor-western-room#rosaries-room",
+          "target_node_id": "greymoor/greymoor-western-room#hanging-rosaries",
+          "requirement": {
+            "raw": "none",
+            "mode": "none",
+            "dnf": [
+              []
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "greymoor/greymoor-western-room#lower-section>hanging-rosaries@h2",
+          "alias": "H2",
+          "name": "hanging rosaries 2",
+          "source_node_id": "greymoor/greymoor-western-room#lower-section",
+          "target_node_id": "greymoor/greymoor-western-room#hanging-rosaries",
+          "requirement": {
+            "raw": "elite ball knowledge AND CBT glitch AND cbt curveclaw use SEE Curveclaw glitched tool snipe",
+            "mode": "expression",
+            "dnf": [
+              [
+                "setting:elite-ball-knowledge-on",
+                "technique:glitch:cbt",
+                "capability:use-tool:curveclaw:cbt:1"
+              ]
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "setting:elite-ball-knowledge-on"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "technique:glitch:cbt"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:use-tool:curveclaw:cbt:1",
+                  "explanation": "Curveclaw glitched tool snipe"
+                }
+              ]
+            }
+          },
+          "notes": "Thank you, Nio",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         }
       ],
       "locations": [
@@ -214360,7 +214550,7 @@
           "in_game_id": "rosary_string_small",
           "location_type": "resource",
           "has_persisted_state": false,
-          "node_id": "greymoor/greymoor-western-room#rosaries-room",
+          "node_id": "greymoor/greymoor-western-room#hanging-rosaries",
           "requirement": {
             "raw": "nothing",
             "mode": "none",
@@ -214385,7 +214575,7 @@
           "in_game_id": "rosary_string_small_half (1)",
           "location_type": "resource",
           "has_persisted_state": false,
-          "node_id": "greymoor/greymoor-western-room#rosaries-room",
+          "node_id": "greymoor/greymoor-western-room#hanging-rosaries",
           "requirement": {
             "raw": "nothing",
             "mode": "none",
@@ -214410,7 +214600,7 @@
           "in_game_id": "rosary_shrine_small",
           "location_type": "resource",
           "has_persisted_state": false,
-          "node_id": "greymoor/greymoor-western-room#rosaries-room",
+          "node_id": "greymoor/greymoor-western-room#hanging-rosaries",
           "requirement": {
             "raw": "nothing",
             "mode": "none",
@@ -310721,7 +310911,14 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Breaking The Saw Planks, But Cooler",
+          "name": "Breaking The Saw Planks, But Cooler",
+          "link": "https://www.youtube.com/watch?v=kWq6NQehD5o",
+          "notes": ""
+        }
+      ],
       "transitions": [
         {
           "id": "underworks/underworks-central-shaft@tl",
@@ -311981,7 +312178,7 @@
           "has_persisted_state": true,
           "node_id": "underworks/underworks-central-shaft#wisp-thicket",
           "requirement": {
-            "raw": "Break Wall [Left, Right, Up] OR (Needle Down AND (Easy Damage Boost x 3 OR (Proficient Movement AND Dash Either)))",
+            "raw": "Break Wall [Left, Right, Up] OR (Needle Down AND (Easy Damage Boost x 3 OR (Proficient Movement AND Dash Either))) SEE Breaking The Saw Planks, But Cooler",
             "mode": "expression",
             "dnf": [
               [
@@ -312048,7 +312245,8 @@
                         }
                       ]
                     }
-                  ]
+                  ],
+                  "explanation": "Breaking The Saw Planks, But Cooler"
                 }
               ]
             }
@@ -316515,7 +316713,7 @@
               "atom": "none"
             }
           },
-          "notes": "",
+          "notes": "in vanilla, jubliana picks this up if you haven't",
           "is_todo": false,
           "is_verified": true,
           "logic_status": "active",
@@ -316652,6 +316850,322 @@
             "rule": {
               "kind": "atom",
               "atom": "none"
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "location:choral-chambers/songclave::collectible/ascendant-s-grip",
+          "name": "Ascendant's Grip",
+          "in_game_id": null,
+          "location_type": "collectible",
+          "has_persisted_state": true,
+          "node_id": "choral-chambers/songclave#base",
+          "requirement": {
+            "raw": "after THE The Wandering Merchant Wish Granted AND\nspend 350 rosaries",
+            "mode": "expression",
+            "dnf": [
+              [
+                "dependency:location:choral-chambers/choral-chambers-merchant-room::event/the-wandering-merchant-wish-granted",
+                "spend:rosaries:350"
+              ]
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "dependency:location:choral-chambers/choral-chambers-merchant-room::event/the-wandering-merchant-wish-granted"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "spend:rosaries:350"
+                }
+              ]
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "location:choral-chambers/songclave::collectible/mask-shard",
+          "name": "Mask Shard",
+          "in_game_id": null,
+          "location_type": "collectible",
+          "has_persisted_state": true,
+          "node_id": "choral-chambers/songclave#base",
+          "requirement": {
+            "raw": "after THE The Wandering Merchant Wish Granted AND\nspend 750 rosaries",
+            "mode": "expression",
+            "dnf": [
+              [
+                "dependency:location:choral-chambers/choral-chambers-merchant-room::event/the-wandering-merchant-wish-granted",
+                "spend:rosaries:750"
+              ]
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "dependency:location:choral-chambers/choral-chambers-merchant-room::event/the-wandering-merchant-wish-granted"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "spend:rosaries:750"
+                }
+              ]
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "location:choral-chambers/songclave::collectible/simple-key",
+          "name": "Simple Key",
+          "in_game_id": null,
+          "location_type": "collectible",
+          "has_persisted_state": true,
+          "node_id": "choral-chambers/songclave#base",
+          "requirement": {
+            "raw": "after THE The Wandering Merchant Wish Granted AND \nspend 650 rosaries",
+            "mode": "expression",
+            "dnf": [
+              [
+                "dependency:location:choral-chambers/choral-chambers-merchant-room::event/the-wandering-merchant-wish-granted",
+                "spend:rosaries:650"
+              ]
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "dependency:location:choral-chambers/choral-chambers-merchant-room::event/the-wandering-merchant-wish-granted"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "spend:rosaries:650"
+                }
+              ]
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "location:choral-chambers/songclave::collectible/spool-extender",
+          "name": "Spool Extender",
+          "in_game_id": null,
+          "location_type": "collectible",
+          "has_persisted_state": true,
+          "node_id": "choral-chambers/songclave#base",
+          "requirement": {
+            "raw": "after THE The Wandering Merchant Wish Granted AND \nspend 720 rosaries",
+            "mode": "expression",
+            "dnf": [
+              [
+                "dependency:location:choral-chambers/choral-chambers-merchant-room::event/the-wandering-merchant-wish-granted",
+                "spend:rosaries:720"
+              ]
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "dependency:location:choral-chambers/choral-chambers-merchant-room::event/the-wandering-merchant-wish-granted"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "spend:rosaries:720"
+                }
+              ]
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "location:choral-chambers/songclave::collectible/spider-strings",
+          "name": "Spider Strings",
+          "in_game_id": null,
+          "location_type": "collectible",
+          "has_persisted_state": true,
+          "node_id": "choral-chambers/songclave#base",
+          "requirement": {
+            "raw": "after THE The Wandering Merchant Wish Granted AND \nafter THE The Lost Merchant Wish Granted AND \nspend 320 rosaries",
+            "mode": "expression",
+            "dnf": [
+              [
+                "dependency:location:choral-chambers/choral-chambers-merchant-room::event/the-wandering-merchant-wish-granted",
+                "dependency:location:memorium/shopkeeper-hides::event/the-lost-merchant-wish-granted",
+                "spend:rosaries:320"
+              ]
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "dependency:location:choral-chambers/choral-chambers-merchant-room::event/the-wandering-merchant-wish-granted"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "dependency:location:memorium/shopkeeper-hides::event/the-lost-merchant-wish-granted"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "spend:rosaries:320"
+                }
+              ]
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "location:choral-chambers/songclave::collectible/spool-fragment",
+          "name": "Spool Fragment",
+          "in_game_id": null,
+          "location_type": "collectible",
+          "has_persisted_state": true,
+          "node_id": "choral-chambers/songclave#base",
+          "requirement": {
+            "raw": "after THE The Wandering Merchant Wish Granted AND \nafter THE The Lost Merchant Wish Granted AND \nspend 500 rosaries",
+            "mode": "expression",
+            "dnf": [
+              [
+                "dependency:location:choral-chambers/choral-chambers-merchant-room::event/the-wandering-merchant-wish-granted",
+                "dependency:location:memorium/shopkeeper-hides::event/the-lost-merchant-wish-granted",
+                "spend:rosaries:500"
+              ]
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "dependency:location:choral-chambers/choral-chambers-merchant-room::event/the-wandering-merchant-wish-granted"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "dependency:location:memorium/shopkeeper-hides::event/the-lost-merchant-wish-granted"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "spend:rosaries:500"
+                }
+              ]
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "location:choral-chambers/songclave::collectible/craftmetal",
+          "name": "Craftmetal",
+          "in_game_id": null,
+          "location_type": "collectible",
+          "has_persisted_state": true,
+          "node_id": "choral-chambers/songclave#base",
+          "requirement": {
+            "raw": "after THE The Wandering Merchant Wish Granted AND \nafter THE The Lost Merchant Wish Granted AND \nspend 180 rosaries",
+            "mode": "expression",
+            "dnf": [
+              [
+                "dependency:location:choral-chambers/choral-chambers-merchant-room::event/the-wandering-merchant-wish-granted",
+                "dependency:location:memorium/shopkeeper-hides::event/the-lost-merchant-wish-granted",
+                "spend:rosaries:180"
+              ]
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "dependency:location:choral-chambers/choral-chambers-merchant-room::event/the-wandering-merchant-wish-granted"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "dependency:location:memorium/shopkeeper-hides::event/the-lost-merchant-wish-granted"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "spend:rosaries:180"
+                }
+              ]
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "location:choral-chambers/songclave::collectible/choral-commandment",
+          "name": "Choral Commandment",
+          "in_game_id": null,
+          "location_type": "collectible",
+          "has_persisted_state": true,
+          "node_id": "choral-chambers/songclave#base",
+          "requirement": {
+            "raw": "after THE The Wandering Merchant Wish Granted AND \nafter THE The Lost Merchant Wish Granted AND \nspend 180 rosaries",
+            "mode": "expression",
+            "dnf": [
+              [
+                "dependency:location:choral-chambers/choral-chambers-merchant-room::event/the-wandering-merchant-wish-granted",
+                "dependency:location:memorium/shopkeeper-hides::event/the-lost-merchant-wish-granted",
+                "spend:rosaries:180"
+              ]
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "dependency:location:choral-chambers/choral-chambers-merchant-room::event/the-wandering-merchant-wish-granted"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "dependency:location:memorium/shopkeeper-hides::event/the-lost-merchant-wish-granted"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "spend:rosaries:180"
+                }
+              ]
             }
           },
           "notes": "",
@@ -329647,7 +330161,7 @@
           "source_node_id": "choral-chambers/choral-chambers-below-spa#left",
           "target_node_id": "choral-chambers/choral-chambers-below-spa#right",
           "requirement": {
-            "raw": "ledge grab left OR faydown cloak OR silk soar OR (advanced knowledge AND easy shaman pogo) OR (easy pogo off Drapemite AND medium damage boost off Choir Bellbearer) OR easy scuttlebrace",
+            "raw": "ledge grab left OR faydown cloak OR silk soar \nOR (advanced knowledge AND easy glitch AND easy shaman pogo) \nOR (easy pogo off Drapemite AND medium damage boost off Choir Bellbearer)\nOR easy scuttlebrace\nOR cling grip either",
             "mode": "expression",
             "dnf": [
               [
@@ -329661,6 +330175,7 @@
               ],
               [
                 "setting:elite-ball-knowledge-on",
+                "technique:glitch:easy",
                 "capability:crest-pogo:shaman:easy"
               ],
               [
@@ -329669,6 +330184,9 @@
               ],
               [
                 "capability:scuttlebrace:easy"
+              ],
+              [
+                "capability:cling-grip:either"
               ]
             ],
             "unresolved_reasons": [],
@@ -329696,6 +330214,10 @@
                     },
                     {
                       "kind": "atom",
+                      "atom": "technique:glitch:easy"
+                    },
+                    {
+                      "kind": "atom",
                       "atom": "capability:crest-pogo:shaman:easy"
                     }
                   ]
@@ -329716,6 +330238,10 @@
                 {
                   "kind": "atom",
                   "atom": "capability:scuttlebrace:easy"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:cling-grip:either"
                 }
               ]
             }
@@ -381155,7 +381681,14 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Voltwater Psalm Pogo",
+          "name": "Voltwater Psalm Pogo",
+          "link": "https://www.youtube.com/watch?v=8rtAA1glPMw",
+          "notes": ""
+        }
+      ],
       "transitions": [
         {
           "id": "high-halls/high-halls-flooded-room@l",
@@ -381670,30 +382203,75 @@
           "source_node_id": "high-halls/high-halls-flooded-room#right-exit-area",
           "target_node_id": "high-halls/high-halls-flooded-room#relic-spot-left",
           "requirement": {
-            "raw": "swim AND easy pogo off drapefly AND faydown cloak",
+            "raw": "(swim AND easy pogo off drapefly AND faydown cloak) OR ((CBT Hunter Voltvessels Water Pogo x 3 AND Cling Grip Right) OR (Hard Wanderer Voltvessels Water Pogo x 5 AND Cling Grip Right)) SEE Voltwater Psalm Pogo",
             "mode": "expression",
             "dnf": [
               [
                 "capability:swim",
                 "capability:enemy-type-pogo:Citadel Bat:easy",
                 "capability:faydown-cloak"
+              ],
+              [
+                "technique:hunter:cbt:3",
+                "capability:cling-grip:right"
+              ],
+              [
+                "technique:wanderer:hard:5",
+                "capability:cling-grip:right"
               ]
             ],
             "unresolved_reasons": [],
             "rule": {
-              "kind": "and",
+              "kind": "or",
               "children": [
                 {
-                  "kind": "atom",
-                  "atom": "capability:swim"
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:swim"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:enemy-type-pogo:Citadel Bat:easy"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:faydown-cloak"
+                    }
+                  ]
                 },
                 {
-                  "kind": "atom",
-                  "atom": "capability:enemy-type-pogo:Citadel Bat:easy"
-                },
-                {
-                  "kind": "atom",
-                  "atom": "capability:faydown-cloak"
+                  "kind": "or",
+                  "children": [
+                    {
+                      "kind": "and",
+                      "children": [
+                        {
+                          "kind": "atom",
+                          "atom": "technique:hunter:cbt:3"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:cling-grip:right"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "and",
+                      "children": [
+                        {
+                          "kind": "atom",
+                          "atom": "technique:wanderer:hard:5"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:cling-grip:right"
+                        }
+                      ]
+                    }
+                  ],
+                  "explanation": "Voltwater Psalm Pogo"
                 }
               ]
             }
@@ -387667,7 +388245,14 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Swimless Weavenest Murglin",
+          "name": "Swimless Weavenest Murglin",
+          "link": "https://youtu.be/KTZnpfeERxA",
+          "notes": "You can chain flintslate and clawline to travel almost perfectly horizontally.\n\nThree tool pouches or one tool pouch and shell satchel required."
+        }
+      ],
       "transitions": [
         {
           "id": "bilewater/bilewater-east-column@r",
@@ -388070,65 +388655,7 @@
           "source_node_id": "bilewater/bilewater-east-column#floor",
           "target_node_id": "bilewater/bilewater-east-column#nest",
           "requirement": {
-            "raw": "swim OR (proficient movement AND medium flintslate stall x 5 AND clawline left x 6 AND faydown cloak)",
-            "mode": "expression",
-            "dnf": [
-              [
-                "capability:swim"
-              ],
-              [
-                "capability:proficient-movement",
-                "capability:stall:flintslate:medium:5",
-                "capability:clawline:left:6",
-                "capability:faydown-cloak"
-              ]
-            ],
-            "unresolved_reasons": [],
-            "rule": {
-              "kind": "or",
-              "children": [
-                {
-                  "kind": "atom",
-                  "atom": "capability:swim"
-                },
-                {
-                  "kind": "and",
-                  "children": [
-                    {
-                      "kind": "atom",
-                      "atom": "capability:proficient-movement"
-                    },
-                    {
-                      "kind": "atom",
-                      "atom": "capability:stall:flintslate:medium:5"
-                    },
-                    {
-                      "kind": "atom",
-                      "atom": "capability:clawline:left:6"
-                    },
-                    {
-                      "kind": "atom",
-                      "atom": "capability:faydown-cloak"
-                    }
-                  ]
-                }
-              ]
-            }
-          },
-          "notes": "",
-          "is_todo": false,
-          "is_verified": true,
-          "logic_status": "active",
-          "unresolved_reasons": []
-        },
-        {
-          "id": "bilewater/bilewater-east-column#nest>floor@fn",
-          "alias": "FN",
-          "name": "floor to nest",
-          "source_node_id": "bilewater/bilewater-east-column#nest",
-          "target_node_id": "bilewater/bilewater-east-column#floor",
-          "requirement": {
-            "raw": "swim OR (proficient movement AND medium flintslate stall x 5 AND clawline right x 6 AND faydown cloak)",
+            "raw": "swim OR (proficient movement AND medium flintslate stall x 5 AND clawline right x 6 AND faydown cloak SEE Swimless Weavenest Murglin)",
             "mode": "expression",
             "dnf": [
               [
@@ -388166,7 +388693,67 @@
                     },
                     {
                       "kind": "atom",
-                      "atom": "capability:faydown-cloak"
+                      "atom": "capability:faydown-cloak",
+                      "explanation": "Swimless Weavenest Murglin"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "bilewater/bilewater-east-column#nest>floor@fn",
+          "alias": "FN",
+          "name": "floor to nest",
+          "source_node_id": "bilewater/bilewater-east-column#nest",
+          "target_node_id": "bilewater/bilewater-east-column#floor",
+          "requirement": {
+            "raw": "swim OR (proficient movement AND medium flintslate stall x 5 AND clawline left x 6 AND faydown cloak SEE Swimless Weavenest Murglin)",
+            "mode": "expression",
+            "dnf": [
+              [
+                "capability:swim"
+              ],
+              [
+                "capability:proficient-movement",
+                "capability:stall:flintslate:medium:5",
+                "capability:clawline:left:6",
+                "capability:faydown-cloak"
+              ]
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "or",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "capability:swim"
+                },
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:proficient-movement"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:stall:flintslate:medium:5"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:clawline:left:6"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:faydown-cloak",
+                      "explanation": "Swimless Weavenest Murglin"
                     }
                   ]
                 }
@@ -391381,18 +391968,45 @@
           "source_node_id": "bilewater/bilewater-lower-bloatroach-tower#mid-climb-first",
           "target_node_id": "bilewater/bilewater-lower-bloatroach-tower#halfway-up",
           "requirement": {
-            "raw": "(cling grip right AND faydown)  OR\n(cling grip left AND faydown AND scuttlebrace AND clawline left) OR\n(cling grip both AND (clawline both OR (clawline right AND drifter's cloak) OR (proficient movement AND dash both))) OR\nhard shaman scuttle slide",
+            "raw": "(cling grip right AND faydown AND (intended pogo off bloatroach OR clawline right OR sharpdart OR drifters OR dash right)) OR\n(cling grip left AND faydown AND scuttlebrace AND (clawline left OR sharpdart)) OR\n(cling grip both AND (clawline both OR (clawline right AND drifter's cloak) OR (proficient movement AND dash both))) OR\nhard shaman scuttle slide",
             "mode": "expression",
             "dnf": [
               [
                 "capability:cling-grip:right",
-                "capability:faydown-cloak"
+                "capability:faydown-cloak",
+                "capability:enemy-type-pogo:Bloat Roach:intended"
+              ],
+              [
+                "capability:cling-grip:right",
+                "capability:faydown-cloak",
+                "capability:clawline:right:1"
+              ],
+              [
+                "capability:cling-grip:right",
+                "capability:faydown-cloak",
+                "capability:sharpdart:1"
+              ],
+              [
+                "capability:cling-grip:right",
+                "capability:faydown-cloak",
+                "capability:drifters-cloak"
+              ],
+              [
+                "capability:cling-grip:right",
+                "capability:faydown-cloak",
+                "capability:dash:right"
               ],
               [
                 "capability:cling-grip:left",
                 "capability:faydown-cloak",
                 "capability:scuttlebrace:none",
                 "capability:clawline:left:1"
+              ],
+              [
+                "capability:cling-grip:left",
+                "capability:faydown-cloak",
+                "capability:scuttlebrace:none",
+                "capability:sharpdart:1"
               ],
               [
                 "capability:cling-grip:both",
@@ -391426,6 +392040,31 @@
                     {
                       "kind": "atom",
                       "atom": "capability:faydown-cloak"
+                    },
+                    {
+                      "kind": "or",
+                      "children": [
+                        {
+                          "kind": "atom",
+                          "atom": "capability:enemy-type-pogo:Bloat Roach:intended"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:clawline:right:1"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:sharpdart:1"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:drifters-cloak"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:dash:right"
+                        }
+                      ]
                     }
                   ]
                 },
@@ -391445,8 +392084,17 @@
                       "atom": "capability:scuttlebrace:none"
                     },
                     {
-                      "kind": "atom",
-                      "atom": "capability:clawline:left:1"
+                      "kind": "or",
+                      "children": [
+                        {
+                          "kind": "atom",
+                          "atom": "capability:clawline:left:1"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:sharpdart:1"
+                        }
+                      ]
                     }
                   ]
                 },
@@ -425788,7 +426436,14 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Memorium Entrance Escape",
+          "name": "Memorium Entrance Escape",
+          "link": "https://www.youtube.com/watch?v=eWYecgsKviQ",
+          "notes": ""
+        }
+      ],
       "transitions": [
         {
           "id": "memorium/memorium-start-shaft@bl",
@@ -425907,17 +426562,30 @@
           "source_node_id": "memorium/memorium-start-shaft#base",
           "target": "choral-chambers/memorium-entrance-tunnel@t",
           "requirement": {
-            "raw": "Complete Memorium entrance vines IN memorium entrance tunnel",
+            "raw": "Complete Memorium entrance vines IN memorium entrance tunnel OR Elite Ball Knowledge SEE Memorium Entrance Escape",
             "mode": "expression",
             "dnf": [
               [
                 "dependency:location:choral-chambers/memorium-entrance-tunnel::blockade/memorium-entrance-vines"
+              ],
+              [
+                "setting:elite-ball-knowledge-on"
               ]
             ],
             "unresolved_reasons": [],
             "rule": {
-              "kind": "atom",
-              "atom": "dependency:location:choral-chambers/memorium-entrance-tunnel::blockade/memorium-entrance-vines"
+              "kind": "or",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "dependency:location:choral-chambers/memorium-entrance-tunnel::blockade/memorium-entrance-vines"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "setting:elite-ball-knowledge-on",
+                  "explanation": "Memorium Entrance Escape"
+                }
+              ]
             }
           },
           "notes": "one way wall",
@@ -432744,7 +433412,14 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Memorium Entrance Scuttleslide",
+          "name": "Memorium Entrance Scuttleslide",
+          "link": "https://www.youtube.com/watch?v=z5FIZQ1A8SM",
+          "notes": ""
+        }
+      ],
       "transitions": [
         {
           "id": "memorium/shopkeeper-hides@l",
@@ -433045,7 +433720,7 @@
           "source_node_id": "memorium/shopkeeper-hides#memorium-exit",
           "target_node_id": "memorium/shopkeeper-hides#entrance",
           "requirement": {
-            "raw": "(drifter's cloak AND clawline left AND silkhearts x 1 AND (medium scuttlebrace OR (proficient movement AND run AND dash left AND faydown cloak) OR \n(faydown cloak AND easy scuttlebrace)))  OR\n(drifter's cloak AND clawline left x 9)\nOR (clawline left x 11 AND medium shaman pogo)\nOR (proficient movement AND hard shaman scuttle slide)",
+            "raw": "(drifter's cloak AND clawline left AND silkhearts x 1 AND (medium scuttlebrace OR (proficient movement AND run AND dash left AND faydown cloak) OR \n(faydown cloak AND easy scuttlebrace)))  OR\n(drifter's cloak AND clawline left x 9)\nOR (clawline left x 11 AND medium shaman pogo)\nOR (cbt shaman scuttle slide) SEE Memorium Entrance Scuttleslide",
             "mode": "expression",
             "dnf": [
               [
@@ -433079,8 +433754,7 @@
                 "capability:crest-pogo:shaman:medium"
               ],
               [
-                "capability:proficient-movement",
-                "capability:shaman-scuttler:hard"
+                "capability:shaman-scuttler:cbt"
               ]
             ],
             "unresolved_reasons": [],
@@ -433174,17 +433848,9 @@
                   ]
                 },
                 {
-                  "kind": "and",
-                  "children": [
-                    {
-                      "kind": "atom",
-                      "atom": "capability:proficient-movement"
-                    },
-                    {
-                      "kind": "atom",
-                      "atom": "capability:shaman-scuttler:hard"
-                    }
-                  ]
+                  "kind": "atom",
+                  "atom": "capability:shaman-scuttler:cbt",
+                  "explanation": "Memorium Entrance Scuttleslide"
                 }
               ]
             }
@@ -447732,7 +448398,14 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Mask Shard Soar Cancel",
+          "name": "Mask Shard Soar Cancel",
+          "link": "https://www.youtube.com/watch?v=jcwjRFPQD_Q",
+          "notes": ""
+        }
+      ],
       "transitions": [
         {
           "id": "the-slab/slab-why-room@l",
@@ -447855,7 +448528,7 @@
           "source_node_id": "the-slab/slab-why-room#left-lower",
           "target_node_id": "the-slab/slab-why-room#mask-shard",
           "requirement": {
-            "raw": "(medium silk soar cancel AND (faydown OR cling grip right OR dash left OR clawline left OR sharpdart OR easy [beast,hunter,architect] pogo OR easy voltvessels stall OR (medium shaman pogo AND ledge grab left)))\n\nOR (silk soar AND (Faydown AND (medium shaman pogo OR ((ledge grab left OR cling grip left) AND (easy [beast,shaman,architect,reaper] pogo OR medium [hunter,wanderer,witch] pogo)))))\n\nOR (faydown AND spike pogo AND cling grip right)",
+            "raw": "(medium silk soar cancel AND (faydown OR cling grip right OR dash left OR clawline left OR sharpdart OR easy [beast,hunter,architect] pogo OR easy voltvessels stall OR (medium shaman pogo AND ledge grab left))) SEE Mask Shard Soar Cancel\n\nOR (silk soar AND (Faydown AND (medium shaman pogo OR ((ledge grab left OR cling grip left) AND (easy [beast,shaman,architect,reaper] pogo OR medium [hunter,wanderer,witch] pogo)))))\n\nOR (faydown AND spike pogo AND cling grip right)",
             "mode": "expression",
             "dnf": [
               [
@@ -448059,7 +448732,8 @@
                         }
                       ]
                     }
-                  ]
+                  ],
+                  "explanation": "Mask Shard Soar Cancel"
                 },
                 {
                   "kind": "and",
@@ -449513,8 +450187,8 @@
       "area_id": "mount-fay",
       "name": "Mount Fay Entrance",
       "in_game_id": "Peak_01",
-      "contributors": "Pyxl",
-      "notes": "this room sucks so damn much and it still gets more reports than any other room i swear, fix the like 20 reports for this room\n\nHi Pyxl, i believe you will love extra 2 reports, thank you! -Hutyrix, 11/28/26 (no logic changes from me)\nhttps://discord.com/channels/731205301247803413/1540758118361727056/1576418478431150182\nhttps://discord.com/channels/731205301247803413/1540758118361727056/1576420523749941329",
+      "contributors": "Pyxl, hutyrix",
+      "notes": "this room sucks so damn much and it still gets more reports than any other room i swear, fix the like 20 reports for this room\n",
       "nodes": [
         {
           "id": "mount-fay/mount-fay-entrance#slab-spool-room",
@@ -449572,7 +450246,14 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Mount Fay - Silk Soar to Top",
+          "name": "Mount Fay - Silk Soar to Top",
+          "link": "https://youtu.be/WZreNF402bI",
+          "notes": "First segment of the video. Without entrance rando, you can go too Upper Middle Left Exit, and then C1 Ceiling Exit. It's probably safer!"
+        }
+      ],
       "transitions": [
         {
           "id": "mount-fay/mount-fay-entrance@lsr",
@@ -450132,7 +450813,7 @@
           "source_node_id": "mount-fay/mount-fay-entrance#lower-entrance",
           "target_node_id": "mount-fay/mount-fay-entrance#lower-left-exit",
           "requirement": {
-            "raw": "Silk Soar OR Clawline Left OR ( Faydown Cloak  AND medium air bind Stall AND (Ledge Grab left OR cling grip left) ) OR ( Sharpdart AND Drifters Cloak AND Proficient movement )",
+            "raw": "Silk Soar OR Clawline Left OR ( Faydown Cloak  AND medium air bind Stall AND (Ledge Grab left OR cling grip left) ) OR ( Sharpdart AND Drifters Cloak AND Proficient movement ) OR hard shaman scuttle slide",
             "mode": "expression",
             "dnf": [
               [
@@ -450155,6 +450836,9 @@
                 "capability:sharpdart:1",
                 "capability:drifters-cloak",
                 "capability:proficient-movement"
+              ],
+              [
+                "capability:shaman-scuttler:hard"
               ]
             ],
             "unresolved_reasons": [],
@@ -450211,6 +450895,10 @@
                       "atom": "capability:proficient-movement"
                     }
                   ]
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:shaman-scuttler:hard"
                 }
               ]
             }
@@ -450228,7 +450916,7 @@
           "source_node_id": "mount-fay/mount-fay-entrance#lower-left-exit",
           "target_node_id": "mount-fay/mount-fay-entrance#lower-entrance",
           "requirement": {
-            "raw": "Cling Grip right OR Silk Soar OR Clawline right OR Faydown Cloak OR ( Dash right AND ( Sprint Right OR Drifters Cloak OR Sharpdart OR easy Beast Crest pogo OR Medium air bind Stall ) )",
+            "raw": "Cling Grip right OR Silk Soar OR Clawline right OR Faydown Cloak OR ( Dash right AND ( Sprint Right OR Drifters Cloak OR Sharpdart OR easy Beast Crest pogo OR Medium air bind Stall ) ) OR easy shaman scuttle slide",
             "mode": "expression",
             "dnf": [
               [
@@ -450262,6 +450950,9 @@
               [
                 "capability:dash:right",
                 "capability:stall:air-bind:medium:1"
+              ],
+              [
+                "capability:shaman-scuttler:easy"
               ]
             ],
             "unresolved_reasons": [],
@@ -450317,6 +451008,10 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:shaman-scuttler:easy"
                 }
               ]
             }
@@ -450429,7 +451124,7 @@
           "source_node_id": "mount-fay/mount-fay-entrance#lower-middle-left-exit",
           "target_node_id": "mount-fay/mount-fay-entrance#shell-shard-ledge",
           "requirement": {
-            "raw": "( Cling Grip Right AND ( ( Clawline Right OR Drifters Cloak OR ( Faydown Cloak AND ( Dash Right OR Sharpdart ) ) ) OR ( Medium Reaper Crest pogo AND Faydown Cloak AND Clawline Right AND ( Proficient Movement AND Spike Pogo ) ) ) ) OR ( Clawline right AND Faydown Cloak AND ( Medium reaper pogo OR Medium wanderer pogo OR medium Beast pogo OR medium architect pogo OR medium witch pogo OR medium shaman pogo )AND Proficient movement AND Spike pogo) OR ( Faydown AND Clawline left AND Sprint right AND Cling grip both ) OR ( medium shaman pogo AND Clawline both AND ledge grab right )",
+            "raw": "( Cling Grip Right AND ( ( Clawline Right OR Drifters Cloak OR ( Faydown Cloak AND ( Dash Right OR Sharpdart ) ) ) OR ( Medium Reaper Crest pogo AND Faydown Cloak AND Clawline Right AND ( Proficient Movement AND Spike Pogo ) ) ) ) OR ( Clawline right AND Faydown Cloak AND ( Medium reaper pogo OR Medium wanderer pogo OR medium Beast pogo OR medium architect pogo OR medium witch pogo OR medium shaman pogo )AND Proficient movement AND Spike pogo) OR ( Faydown AND Clawline left AND Sprint right AND Cling grip both ) OR ( medium shaman pogo AND Clawline both AND ledge grab right ) OR (hard hunter heal stall AND dash both AND ledge grab both AND cling grip right AND soul driftlin)",
             "mode": "expression",
             "dnf": [
               [
@@ -450510,6 +451205,13 @@
                 "capability:crest-pogo:shaman:medium",
                 "capability:clawline:both:1",
                 "capability:ledge-grab:right"
+              ],
+              [
+                "capability:bind-stall:hunter:hard",
+                "capability:dash:both",
+                "capability:ledge-grab:both",
+                "capability:cling-grip:right",
+                "soul:Peaks Drifter"
               ]
             ],
             "unresolved_reasons": [],
@@ -450672,6 +451374,31 @@
                       "atom": "capability:ledge-grab:right"
                     }
                   ]
+                },
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:bind-stall:hunter:hard"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:dash:both"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:ledge-grab:both"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:cling-grip:right"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "soul:Peaks Drifter"
+                    }
+                  ]
                 }
               ]
             }
@@ -450751,17 +451478,60 @@
           "source_node_id": "mount-fay/mount-fay-entrance#lower-entrance",
           "target_node_id": "mount-fay/mount-fay-entrance#shell-shard-ledge",
           "requirement": {
-            "raw": "Silk Soar",
+            "raw": "(proficient movement AND faydown AND clawline left AND cling grip left)\n\nOR (elite ball knowledge AND silk soar SEE Mount Fay - Silk Soar to Top)",
             "mode": "expression",
             "dnf": [
               [
+                "capability:proficient-movement",
+                "capability:faydown-cloak",
+                "capability:clawline:left:1",
+                "capability:cling-grip:left"
+              ],
+              [
+                "setting:elite-ball-knowledge-on",
                 "capability:silk-soar:1"
               ]
             ],
             "unresolved_reasons": [],
             "rule": {
-              "kind": "atom",
-              "atom": "capability:silk-soar:1"
+              "kind": "or",
+              "children": [
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:proficient-movement"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:faydown-cloak"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:clawline:left:1"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:cling-grip:left"
+                    }
+                  ]
+                },
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "setting:elite-ball-knowledge-on"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:silk-soar:1",
+                      "explanation": "Mount Fay - Silk Soar to Top"
+                    }
+                  ]
+                }
+              ]
             }
           },
           "notes": "",
@@ -450777,18 +451547,105 @@
           "source_node_id": "mount-fay/mount-fay-entrance#shell-shard-ledge",
           "target_node_id": "mount-fay/mount-fay-entrance#lower-entrance",
           "requirement": {
-            "raw": "None",
-            "mode": "none",
+            "raw": "ledge grab right OR cling grip right OR clawline right OR dash right OR sharpdart OR faydown OR drifters OR easy [hunter,beast, architect] pogo OR (medium naked pogo AND medium damage boost)",
+            "mode": "expression",
             "dnf": [
-              []
+              [
+                "capability:ledge-grab:right"
+              ],
+              [
+                "capability:cling-grip:right"
+              ],
+              [
+                "capability:clawline:right:1"
+              ],
+              [
+                "capability:dash:right"
+              ],
+              [
+                "capability:sharpdart:1"
+              ],
+              [
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:drifters-cloak"
+              ],
+              [
+                "capability:crest-pogo:hunter:easy"
+              ],
+              [
+                "capability:crest-pogo:beast:easy"
+              ],
+              [
+                "capability:crest-pogo:architect:easy"
+              ],
+              [
+                "capability:naked-pogo:medium",
+                "capability:damage-boost:medium:1"
+              ]
             ],
             "unresolved_reasons": [],
             "rule": {
-              "kind": "atom",
-              "atom": "none"
+              "kind": "or",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "capability:ledge-grab:right"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:cling-grip:right"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:clawline:right:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:dash:right"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:sharpdart:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:faydown-cloak"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:drifters-cloak"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:crest-pogo:hunter:easy"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:crest-pogo:beast:easy"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:crest-pogo:architect:easy"
+                },
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:naked-pogo:medium"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:damage-boost:medium:1"
+                    }
+                  ]
+                }
+              ]
             }
           },
-          "notes": "",
+          "notes": "old logic: none. Needs refinement",
           "is_todo": false,
           "is_verified": true,
           "logic_status": "active",
@@ -451026,15 +451883,39 @@
           "source_node_id": "mount-fay/mount-fay-entrance#upper-middle-left-exit",
           "target_node_id": "mount-fay/mount-fay-entrance#lower-middle-left-exit",
           "requirement": {
-            "raw": "None",
-            "mode": "none",
+            "raw": "cloaked OR (medium naked pogo AND medium damage boost 2)",
+            "mode": "expression",
             "dnf": [
-              []
+              [
+                "ability:cloaked"
+              ],
+              [
+                "capability:naked-pogo:medium",
+                "capability:damage-boost:medium:2"
+              ]
             ],
             "unresolved_reasons": [],
             "rule": {
-              "kind": "atom",
-              "atom": "none"
+              "kind": "or",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "ability:cloaked"
+                },
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:naked-pogo:medium"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:damage-boost:medium:2"
+                    }
+                  ]
+                }
+              ]
             }
           },
           "notes": "",
@@ -451159,50 +452040,98 @@
           "unresolved_reasons": []
         },
         {
-          "id": "mount-fay/mount-fay-entrance#upper-left-exit>shell-shard-ledge@dr",
+          "id": "mount-fay/mount-fay-entrance#upper-middle-left-exit>shell-shard-ledge@dr",
           "alias": "DR",
           "name": "Drop",
-          "source_node_id": "mount-fay/mount-fay-entrance#upper-left-exit",
+          "source_node_id": "mount-fay/mount-fay-entrance#upper-middle-left-exit",
           "target_node_id": "mount-fay/mount-fay-entrance#shell-shard-ledge",
           "requirement": {
-            "raw": "None",
-            "mode": "none",
+            "raw": "cloaked OR (medium naked pogo AND medium damage boost 2)",
+            "mode": "expression",
             "dnf": [
-              []
+              [
+                "ability:cloaked"
+              ],
+              [
+                "capability:naked-pogo:medium",
+                "capability:damage-boost:medium:2"
+              ]
             ],
             "unresolved_reasons": [],
             "rule": {
-              "kind": "atom",
-              "atom": "none"
+              "kind": "or",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "ability:cloaked"
+                },
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:naked-pogo:medium"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:damage-boost:medium:2"
+                    }
+                  ]
+                }
+              ]
             }
           },
-          "notes": "",
+          "notes": "changed to upper middle left exit - Hutyrix",
           "is_todo": false,
           "is_verified": true,
           "logic_status": "active",
           "unresolved_reasons": []
         },
         {
-          "id": "mount-fay/mount-fay-entrance#shell-shard-ledge>upper-left-exit@dr",
+          "id": "mount-fay/mount-fay-entrance#shell-shard-ledge>upper-middle-left-exit@dr",
           "alias": "DR",
           "name": "Drop",
           "source_node_id": "mount-fay/mount-fay-entrance#shell-shard-ledge",
-          "target_node_id": "mount-fay/mount-fay-entrance#upper-left-exit",
+          "target_node_id": "mount-fay/mount-fay-entrance#upper-middle-left-exit",
           "requirement": {
-            "raw": "Silk Soar",
+            "raw": "Silk Soar AND (faydown OR medium damage boost 2 ) SEE Mount Fay - Silk Soar to Top",
             "mode": "expression",
             "dnf": [
               [
-                "capability:silk-soar:1"
+                "capability:silk-soar:1",
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:silk-soar:1",
+                "capability:damage-boost:medium:2"
               ]
             ],
             "unresolved_reasons": [],
             "rule": {
-              "kind": "atom",
-              "atom": "capability:silk-soar:1"
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "capability:silk-soar:1"
+                },
+                {
+                  "kind": "or",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:faydown-cloak"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:damage-boost:medium:2"
+                    }
+                  ],
+                  "explanation": "Mount Fay - Silk Soar to Top"
+                }
+              ]
             }
           },
-          "notes": "",
+          "notes": "changed to upper middle left exit - Hutyrix",
           "is_todo": false,
           "is_verified": true,
           "logic_status": "active",
@@ -451663,6 +452592,154 @@
                 {
                   "kind": "atom",
                   "atom": "capability:cling-grip:left"
+                }
+              ]
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "mount-fay/mount-fay-entrance#lower-entrance>ceiling-exits@ebk",
+          "alias": "EBK",
+          "name": "Elite ball knowledge",
+          "source_node_id": "mount-fay/mount-fay-entrance#lower-entrance",
+          "target_node_id": "mount-fay/mount-fay-entrance#ceiling-exits",
+          "requirement": {
+            "raw": "elite ball knowledge AND silk soar SEE Mount Fay - Silk Soar to Top",
+            "mode": "expression",
+            "dnf": [
+              [
+                "setting:elite-ball-knowledge-on",
+                "capability:silk-soar:1"
+              ]
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "setting:elite-ball-knowledge-on"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:silk-soar:1",
+                  "explanation": "Mount Fay - Silk Soar to Top"
+                }
+              ]
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "mount-fay/mount-fay-entrance#ceiling-exits>lower-entrance@ebk",
+          "alias": "EBK",
+          "name": "Elite ball knowledge",
+          "source_node_id": "mount-fay/mount-fay-entrance#ceiling-exits",
+          "target_node_id": "mount-fay/mount-fay-entrance#lower-entrance",
+          "requirement": {
+            "raw": "faydown OR (elite ball knowledge AND (hard [hunter,beast,architect] pogo OR clawline right OR sharpdart OR drifters OR (hard naked pogo AND hard damage boost 3)))",
+            "mode": "expression",
+            "dnf": [
+              [
+                "capability:faydown-cloak"
+              ],
+              [
+                "setting:elite-ball-knowledge-on",
+                "capability:crest-pogo:hunter:hard"
+              ],
+              [
+                "setting:elite-ball-knowledge-on",
+                "capability:crest-pogo:beast:hard"
+              ],
+              [
+                "setting:elite-ball-knowledge-on",
+                "capability:crest-pogo:architect:hard"
+              ],
+              [
+                "setting:elite-ball-knowledge-on",
+                "capability:clawline:right:1"
+              ],
+              [
+                "setting:elite-ball-knowledge-on",
+                "capability:sharpdart:1"
+              ],
+              [
+                "setting:elite-ball-knowledge-on",
+                "capability:drifters-cloak"
+              ],
+              [
+                "setting:elite-ball-knowledge-on",
+                "capability:naked-pogo:hard",
+                "capability:damage-boost:hard:3"
+              ]
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "or",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "capability:faydown-cloak"
+                },
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "setting:elite-ball-knowledge-on"
+                    },
+                    {
+                      "kind": "or",
+                      "children": [
+                        {
+                          "kind": "atom",
+                          "atom": "capability:crest-pogo:hunter:hard"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:crest-pogo:beast:hard"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:crest-pogo:architect:hard"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:clawline:right:1"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:sharpdart:1"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:drifters-cloak"
+                        },
+                        {
+                          "kind": "and",
+                          "children": [
+                            {
+                              "kind": "atom",
+                              "atom": "capability:naked-pogo:hard"
+                            },
+                            {
+                              "kind": "atom",
+                              "atom": "capability:damage-boost:hard:3"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
@@ -453500,7 +454577,7 @@
           "source_node_id": "mount-fay/brightvein#mid",
           "target_node_id": "mount-fay/brightvein#top",
           "requirement": {
-            "raw": "(faydown AND intended pogo off Mnemonord AND clawline both AND (cling grip right OR medium scuttlebrace))\n\nOR (faydown AND medium shaman pogo AND intended pogo off Mnemonord)\nOR (faydown AND medium beast pogo AND intended pogo off Mnemonord AND (ledge grab right OR cling grip right OR medium scuttlebrace OR ((clawline right OR sharpdart) AND cling grip left)))\nOR (faydown AND medium reaper pogo AND intended pogo off Mnemonord AND medium damage boost off Mnemonord x 1 AND (ledge grab right OR cling grip right OR medium scuttlebrace OR (cling grip left AND (clawline right OR sharpdart OR proficient movement))))\nOR (faydown AND hard damage boost off Mnemonord x 2 AND hard architect pogo AND intended pogo off Mnemonord AND (ledge grab right OR cling grip right OR medium scuttlebrace OR ((clawline right OR sharpdart) AND cling grip left)))\n\nOR (faydown AND hard damage boost off Mnemonord x 3 AND intended pogo off Mnemonord AND (cling grip left OR dash left OR sharpdart) AND (cling grip right OR hard scuttlebrace))\n\nOR (hard silk soar cancel x 2 AND hard damage boost x 4 AND faydown AND (cling grip right OR medium shaman pogo OR (ledge grab right AND (hard [hunter,reaper,wanderer,witch] pogo OR hard beast heal stall))))\n\nOR (elite ball knowledge AND CBT silk soar cancel x 2 AND CBT damage boost x 1 AND faydown AND (medium [reaper,architect,shaman] pogo OR hard [hunter,wanderer,beast,witch] pogo (EBK because you have to know mnemonords have 50HP, leave {mnemonord 6 in debug mode OR mnoemonord 4 listed here} at 5HP or less {making him onetapped by silk soar}, and only then you should use soar below again to pierce him without stopping soar. Also involves backpogos, weird wanderer brightice pogos, and other stupid tricks. Good luck.)))\n",
+            "raw": "(faydown AND intended pogo off Mnemonord AND clawline both AND (cling grip right OR medium scuttlebrace))\n\nOR (faydown AND medium shaman pogo AND intended pogo off Mnemonord)\nOR (faydown AND medium beast pogo AND intended pogo off Mnemonord AND (ledge grab right OR cling grip right OR medium scuttlebrace OR ((clawline right OR sharpdart) AND cling grip left)))\nOR (faydown AND medium reaper pogo AND intended pogo off Mnemonord AND medium damage boost off Mnemonord x 1 AND (ledge grab right OR cling grip right OR medium scuttlebrace OR (cling grip left AND (clawline right OR sharpdart OR proficient movement))))\nOR (faydown AND hard damage boost off Mnemonord x 2 AND hard architect pogo AND intended pogo off Mnemonord AND (ledge grab right OR cling grip right OR medium scuttlebrace OR ((clawline right OR sharpdart) AND cling grip left)))\n\nOR (faydown AND hard damage boost off Mnemonord x 3 AND intended pogo off Mnemonord AND (cling grip left OR dash left OR sharpdart) AND (cling grip right OR hard scuttlebrace))\n\nOR (hard silk soar cancel x 2 AND hard damage boost x 4 AND faydown AND (cling grip right OR medium shaman pogo OR (ledge grab right AND (hard [hunter,reaper,wanderer,witch] pogo OR hard beast heal stall))))\n\nOR (elite ball knowledge AND CBT silk soar cancel x 2 AND CBT damage boost x 1 AND faydown AND (medium [reaper,architect,shaman] pogo OR hard [hunter,wanderer,beast,witch] pogo (EBK because you have to know mnemonords have 50HP, leave {mnemonord 6 in debug mode OR mnemonord 4 listed here} at 5HP or less {making him onetapped by silk soar}, and only then you should use soar below again to pierce him without stopping soar. Also involves backpogos, weird wanderer brightice pogos, and other stupid tricks. Good luck.)))\n",
             "mode": "expression",
             "dnf": [
               [
@@ -454169,7 +455246,7 @@
                               "atom": "capability:crest-pogo:witch:hard"
                             }
                           ],
-                          "note": "EBK because you have to know mnemonords have 50HP, leave {mnemonord 6 in debug mode OR mnoemonord 4 listed here} at 5HP or less {making him onetapped by silk soar}, and only then you should use soar below again to pierce him without stopping soar. Also involves backpogos, weird wanderer brightice pogos, and other stupid tricks. Good luck."
+                          "note": "EBK because you have to know mnemonords have 50HP, leave {mnemonord 6 in debug mode OR mnemonord 4 listed here} at 5HP or less {making him onetapped by silk soar}, and only then you should use soar below again to pierce him without stopping soar. Also involves backpogos, weird wanderer brightice pogos, and other stupid tricks. Good luck."
                         }
                       ]
                     }
@@ -454629,7 +455706,7 @@
               ]
             }
           },
-          "notes": "",
+          "notes": "Problematic mnemonord for silk soar, that's why CBT is CBT  ",
           "is_todo": false,
           "is_verified": true,
           "logic_status": "active",
@@ -455092,7 +456169,14 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Mount Fay - Silk Soar to Top",
+          "name": "Mount Fay - Silk Soar to Top",
+          "link": "https://youtu.be/WZreNF402bI",
+          "notes": "Last segment of the video."
+        }
+      ],
       "transitions": [
         {
           "id": "mount-fay/fayforn@l2",
@@ -455800,17 +456884,28 @@
           "source_node_id": "mount-fay/fayforn#lower-entrance",
           "target_node_id": "mount-fay/fayforn#bench-entrance",
           "requirement": {
-            "raw": "easy silk soar cancel 2",
+            "raw": "(elite ball knowledge AND easy silk soar cancel x 2 SEE Mount Fay - Silk Soar to Top)",
             "mode": "expression",
             "dnf": [
               [
+                "setting:elite-ball-knowledge-on",
                 "technique:silk-soar-cancel:easy:2"
               ]
             ],
             "unresolved_reasons": [],
             "rule": {
-              "kind": "atom",
-              "atom": "technique:silk-soar-cancel:easy:2"
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "setting:elite-ball-knowledge-on"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "technique:silk-soar-cancel:easy:2",
+                  "explanation": "Mount Fay - Silk Soar to Top"
+                }
+              ]
             }
           },
           "notes": "old logic: Silk Soar",
@@ -464730,7 +465825,14 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Mount Fay - Silk Soar to Top",
+          "name": "Mount Fay - Silk Soar to Top",
+          "link": "https://youtu.be/WZreNF402bI",
+          "notes": "Second segment of the video."
+        }
+      ],
       "transitions": [
         {
           "id": "mount-fay/mount-fay-right-side-middle-room@c2",
@@ -464955,13 +466057,10 @@
           "source_node_id": "mount-fay/mount-fay-right-side-middle-room#bottom",
           "target_node_id": "mount-fay/mount-fay-right-side-middle-room#pinstress-arena",
           "requirement": {
-            "raw": "Silk Soar OR ( ( Cling Grip Both OR ( Cling Grip Left AND Spike Pogo ) ) AND ( ( Faydown Cloak AND intended pogo off driftlin AND Spike Pogo ) OR ( Clawline Both AND intended pogo off driftlin ) OR ( Hard Reaper crest Pogo AND Dash Both AND Sprint Both AND Drifters Cloak AND Hard Flea Brew Stall AND Hard Air Bind Stall ) ) ) ",
+            "raw": "( ( Cling Grip Both OR ( Cling Grip Left AND Spike Pogo ) ) AND ( ( Faydown Cloak AND intended pogo off driftlin AND Spike Pogo ) OR ( Clawline Both AND intended pogo off driftlin ) OR ( Hard Reaper crest Pogo AND Dash Both AND Sprint Both AND Drifters Cloak AND Hard Flea Brew Stall AND Hard Air Bind Stall ) ) ) \n\nOR (elite ball knowledge AND easy silk soar cancel AND easy damage boost 3 SEE Mount Fay - Silk Soar to Top)",
             "mode": "expression",
             "dnf": [
               [
-                "capability:silk-soar:1"
-              ],
-              [
                 "capability:cling-grip:both",
                 "capability:faydown-cloak",
                 "capability:enemy-type-pogo:Peaks Drifter:intended",
@@ -465003,16 +466102,17 @@
                 "capability:drifters-cloak",
                 "capability:stall:flea-brew:hard:1",
                 "capability:stall:air-bind:hard:1"
+              ],
+              [
+                "setting:elite-ball-knowledge-on",
+                "technique:silk-soar-cancel:easy:1",
+                "capability:damage-boost:easy:3"
               ]
             ],
             "unresolved_reasons": [],
             "rule": {
               "kind": "or",
               "children": [
-                {
-                  "kind": "atom",
-                  "atom": "capability:silk-soar:1"
-                },
                 {
                   "kind": "and",
                   "children": [
@@ -465101,6 +466201,24 @@
                           ]
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "setting:elite-ball-knowledge-on"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "technique:silk-soar-cancel:easy:1"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:damage-boost:easy:3",
+                      "explanation": "Mount Fay - Silk Soar to Top"
                     }
                   ]
                 }
@@ -465322,12 +466440,9 @@
           "source_node_id": "mount-fay/mount-fay-right-side-middle-room#pinstress-arena",
           "target_node_id": "mount-fay/mount-fay-right-side-middle-room#top",
           "requirement": {
-            "raw": "Silk Soar OR ( Cling Grip Both AND ( ( Clawline Both OR Faydown Cloak ) OR ( Dash Both AND Drifters Cloak AND Sharpdart AND Proficient movement ) ) )",
+            "raw": "( Cling Grip Both AND ( ( Clawline Both OR Faydown Cloak ) OR ( Dash Both AND Drifters Cloak AND Sharpdart AND Proficient movement ) ) )\n\nOR (elite ball knowledge AND silk soar SEE Mount Fay - Silk Soar to Top)",
             "mode": "expression",
             "dnf": [
-              [
-                "capability:silk-soar:1"
-              ],
               [
                 "capability:cling-grip:both",
                 "capability:clawline:both:1"
@@ -465342,16 +466457,16 @@
                 "capability:drifters-cloak",
                 "capability:sharpdart:1",
                 "capability:proficient-movement"
+              ],
+              [
+                "setting:elite-ball-knowledge-on",
+                "capability:silk-soar:1"
               ]
             ],
             "unresolved_reasons": [],
             "rule": {
               "kind": "or",
               "children": [
-                {
-                  "kind": "atom",
-                  "atom": "capability:silk-soar:1"
-                },
                 {
                   "kind": "and",
                   "children": [
@@ -465392,6 +466507,20 @@
                           ]
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "setting:elite-ball-knowledge-on"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:silk-soar:1",
+                      "explanation": "Mount Fay - Silk Soar to Top"
                     }
                   ]
                 }
@@ -472753,7 +473882,14 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Playing Basketball To Get A Flea",
+          "name": "Playing Basketball To Get A Flea",
+          "link": "https://www.youtube.com/watch?v=etfjmKxht7Q",
+          "notes": ""
+        }
+      ],
       "transitions": [
         {
           "id": "sands-of-karak/sands-of-karak-lower-right-long-room@l",
@@ -472816,7 +473952,7 @@
           "source_node_id": "sands-of-karak/sands-of-karak-lower-right-long-room#left-exit",
           "target_node_id": "sands-of-karak/sands-of-karak-lower-right-long-room#flea-ledge",
           "requirement": {
-            "raw": "silk soar OR (faydown AND cling grip left AND ((medium hunter pogo AND hunter hit up) OR (medium architect pogo AND architect hit up) OR (hard beast pogo AND beast hit up) OR (hard witch pogo AND witch hit up AND witch hit left) OR (medium wanderer pogo AND wanderer hit up AND wanderer hit left)))",
+            "raw": "silk soar OR (faydown AND cling grip left AND ((medium hunter pogo AND hunter hit up) OR (medium architect pogo AND architect hit up) OR (hard beast pogo AND beast hit up) OR (hard witch pogo AND witch hit up AND witch hit left) OR (medium wanderer pogo AND wanderer hit up AND wanderer hit left))) SEE Playing Basketball To Get A Flea",
             "mode": "expression",
             "dnf": [
               [
@@ -472952,7 +474088,8 @@
                         }
                       ]
                     }
-                  ]
+                  ],
+                  "explanation": "Playing Basketball To Get A Flea"
                 }
               ]
             }
@@ -506216,7 +507353,14 @@
           "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Craftmetal Voltwater Pogo",
+          "name": "Craftmetal Voltwater Pogo",
+          "link": "https://www.youtube.com/watch?v=uTa0gWDnYos",
+          "notes": ""
+        }
+      ],
       "transitions": [
         {
           "id": "putrified-ducts/fleatopia@l",
@@ -507192,7 +508336,7 @@
           "source_node_id": "putrified-ducts/fleatopia#lake-middle",
           "target_node_id": "putrified-ducts/fleatopia#craftmetal",
           "requirement": {
-            "raw": "(Swim AND Faydown Cloak AND ( Cling Grip either OR easy Scuttlebrace ))\n\nOR (Faydown AND clawline right x 2 AND \n((hard [hunter,wanderer] voltwater pogo OR (medium hunter voltwater pogo x 2 AND medium flintslate stall x 1)) AND (Cling Grip either OR medium Scuttlebrace OR ledge grab right OR hard hunter voltwater pogo x 1)))\n\nOR (cbt hunter voltwater pogo x 2 AND faydown) \nOR cbt hunter voltwater pogo x 3 \n\n",
+            "raw": "(Swim AND Faydown Cloak AND ( Cling Grip either OR easy Scuttlebrace ))\n\nOR (Faydown AND clawline right x 2 AND \n((hard [hunter,wanderer] voltwater pogo OR (medium hunter voltwater pogo x 2 AND medium flintslate stall x 1)) AND (Cling Grip either OR medium Scuttlebrace OR ledge grab right OR hard hunter voltwater pogo x 1))) SEE Craftmetal Voltwater Pogo\n\nOR (cbt hunter voltwater pogo x 2 AND faydown) \nOR cbt hunter voltwater pogo x 3 \n\n",
             "mode": "expression",
             "dnf": [
               [
@@ -507377,7 +508521,8 @@
                         }
                       ]
                     }
-                  ]
+                  ],
+                  "explanation": "Craftmetal Voltwater Pogo"
                 },
                 {
                   "kind": "and",
@@ -511073,9 +512218,21 @@
           "id": "the-cradle/act2-cradle-left-shaft#upper-right-ledge",
           "name": "Upper Right Ledge",
           "notes": ""
+        },
+        {
+          "id": "the-cradle/act2-cradle-left-shaft#silk-soar-spot",
+          "name": "Silk Soar Spot",
+          "notes": ""
         }
       ],
-      "explanations": [],
+      "explanations": [
+        {
+          "reference": "Silk Soar Map Ledge Tech",
+          "name": "Silk Soar Map Ledge Tech",
+          "link": "https://www.youtube.com/watch?v=RdK4YYifX2g",
+          "notes": ""
+        }
+      ],
       "transitions": [
         {
           "id": "the-cradle/act2-cradle-left-shaft@ur",
@@ -511447,6 +512604,73 @@
             "rule": {
               "kind": "atom",
               "atom": "none"
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "the-cradle/act2-cradle-left-shaft#lower-right-ledge>silk-soar-spot@s4",
+          "alias": "S4",
+          "name": "Silk Soar Drop",
+          "source_node_id": "the-cradle/act2-cradle-left-shaft#lower-right-ledge",
+          "target_node_id": "the-cradle/act2-cradle-left-shaft#silk-soar-spot",
+          "requirement": {
+            "raw": "Nothing (Fall)",
+            "mode": "none",
+            "dnf": [
+              []
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none",
+              "note": "Fall"
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "the-cradle/act2-cradle-left-shaft#silk-soar-spot>upper-right-ledge@s5",
+          "alias": "S5",
+          "name": "Silk Soar Use",
+          "source_node_id": "the-cradle/act2-cradle-left-shaft#silk-soar-spot",
+          "target_node_id": "the-cradle/act2-cradle-left-shaft#upper-right-ledge",
+          "requirement": {
+            "raw": "(Proficient Movement AND Silk Soar AND Get 1 Maps) SEE Silk Soar Map Ledge Tech",
+            "mode": "expression",
+            "dnf": [
+              [
+                "capability:proficient-movement",
+                "capability:silk-soar:1",
+                "count:maps:1"
+              ]
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "capability:proficient-movement"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:silk-soar:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "count:maps:1"
+                }
+              ],
+              "explanation": "Silk Soar Map Ledge Tech"
             }
           },
           "notes": "",

@@ -17,6 +17,13 @@
 | S7 | chapel roof | ✓ |
 | S8 | shakra platform | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Scuttlebrace Drifter&#39;s Variant](https://www.youtube.com/watch?v=3UGk5oKAwFc) | Scuttlebrace Drifter&#39;s Variant |  |
+| [Scuttlebrace Pogo Variant](https://www.youtube.com/watch?v=uqDg6LQ2znI) | Scuttlebrace Pogo Variant |  |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -41,7 +48,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CC | climb chapel | ground level | chapel roof | silk soar  OR cling grip left OR ( easy scuttlebrace AND faydown ) OR ( rosary cannon pogo AND faydown cloak ) |  | Verified | ✓ | cling grip only works by itself when the door has not been opened - this makes logic non-monotonic and needs a mod fix - in this case, a slow opening door |
 | CC | climb chapel | chapel roof | ground level | none (falling) |  | Verified | ✓ |  |
-| CR | climb roof | chapel roof | upper left platforms | silk soar  OR cling grip both OR ( cling grip left AND spike pogo ) OR ( easy scuttlebrace AND faydown cloak AND (easy [flea brew,rune rage] stall OR hard air heal stall)) OR ( hard scuttlebrace AND (hard [ hunter, reaper, wanderer, beast, architect ] crest heal stall OR easy delvers drill stall) AND easy [flea brew,rune rage] stall)  OR (easy scuttlebrace AND easy shaman pogo) |  | Verified | ✓ | You need a very precise heal or spell boost to scuttlebrace the wall without wings, which can be done by anything but witch crest |
+| CR | climb roof | chapel roof | upper left platforms | silk soar  OR cling grip both OR &#40; cling grip left AND spike pogo &#41; OR &#40; easy scuttlebrace AND faydown cloak AND &#40;easy &#91;flea brew&#44;rune rage&#93; stall OR hard air heal stall&#41;&#41; OR &#40; hard scuttlebrace AND &#40;hard &#91; hunter&#44; reaper&#44; wanderer&#44; beast&#44; architect &#93; crest heal stall OR easy delvers drill stall&#41; AND easy &#91;flea brew&#44;rune rage&#93; stall&#41;  OR &#40;easy scuttlebrace AND easy shaman pogo&#41;  OR &#40;Medium Scuttlebrace AND Faydown Cloak AND Drifter&#39;s Cloak AND Spike Pogo&#41; (see [Scuttlebrace Drifter&#39;s Variant](https://www.youtube.com/watch?v=3UGk5oKAwFc))  OR &#40;Medium Scuttlebrace AND Faydown Cloak AND Proficient Movement AND Spike Pogo&#41; (see [Scuttlebrace Pogo Variant](https://www.youtube.com/watch?v=uqDg6LQ2znI)) |  | Verified | ✓ | You need a very precise heal or spell boost to scuttlebrace the wall without wings, which can be done by anything but witch crest |
 | CR | climb roof | upper left platforms | chapel roof | none (falling) |  | Verified | ✓ |  |
 | SM | soar to middle platforms | ground level | upper middle platforms | silk soar |  | Verified | ✓ |  |
 | SSL | soar to sky exit left | ground level | sky left | silk soar |  | Verified | ✓ |  |

@@ -13,6 +13,12 @@
 | S3 | relic spot right | ✓ |
 | S4 | relic spot left | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Voltwater Psalm Pogo](https://www.youtube.com/watch?v=8rtAA1glPMw) | Voltwater Psalm Pogo |  |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -31,7 +37,7 @@
 | RR | Relic spot left n right | relic spot left | relic spot right | cling grip either OR (easy pogo off giant drapemite AND faydown cloak) OR easy scuttlebrace |  | Verified | ✓ |  |
 | RR | Relic spot left n right | relic spot right | relic spot left | cling grip either OR silk soar OR easy scuttlebrace |  | Verified | ✓ |  |
 | WB | relic spot to right exit | relic spot left | right exit area | (clawline right AND faydown cloak AND drifter's cloak AND cling grip either) |  | Verified | ✓ |  |
-| WB | relic spot to right exit | right exit area | relic spot left | swim AND easy pogo off drapefly AND faydown cloak |  | Verified | ✓ |  |
+| WB | relic spot to right exit | right exit area | relic spot left | &#40;swim AND easy pogo off drapefly AND faydown cloak&#41; OR &#40;&#40;CBT Hunter Voltvessels Water Pogo x 3 AND Cling Grip Right&#41; OR &#40;Hard Wanderer Voltvessels Water Pogo x 5 AND Cling Grip Right&#41;&#41; (see [Voltwater Psalm Pogo](https://www.youtube.com/watch?v=8rtAA1glPMw)) |  | Verified | ✓ |  |
 
 ## Check Locations
 

@@ -12,6 +12,12 @@
 | S2 | Main Area | ✓ |
 | S3 | Memorium exit | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Memorium Entrance Scuttleslide](https://www.youtube.com/watch?v=z5FIZQ1A8SM) | Memorium Entrance Scuttleslide |  |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -27,7 +33,7 @@
 | H2 | hidden area other way | Main Area | Entrance | (cling grip left AND (proficient movement OR faydown cloak OR medium enemy pogo off drapemite))  OR (faydown cloak AND (medium pogo off drapemite OR easy scuttlebrace)) |  | Verified | ✓ | prob could do a scuttle and enemy pogo here |
 | F | fall | Memorium exit | Main Area | nada |  | Verified | ✓ |  |
 | C | climb | Main Area | Memorium exit | silk soar x 1 OR (cling grip  right AND (faydown OR hard pogo off drapemite)) |  | Verified | ✓ | this could use some improvements but im focusing on memorium karak rn and will come back later for this - heric |
-| LC | long clawline spam | Memorium exit | Entrance | (drifter's cloak AND clawline left AND silkhearts x 1 AND (medium scuttlebrace OR (proficient movement AND run AND dash left AND faydown cloak) OR  (faydown cloak AND easy scuttlebrace)))  OR (drifter's cloak AND clawline left x 9) OR (clawline left x 11 AND medium shaman pogo) OR (proficient movement AND hard shaman scuttle slide) |  | Verified | ✓ | Updated the Clawline glide reqs to include a flat amount for just Drifter + Clawline, and the previously discovered Shaman + Clawline Glide. - Cry 12/3 |
+| LC | long clawline spam | Memorium exit | Entrance | &#40;drifter&#39;s cloak AND clawline left AND silkhearts x 1 AND &#40;medium scuttlebrace OR &#40;proficient movement AND run AND dash left AND faydown cloak&#41; OR  &#40;faydown cloak AND easy scuttlebrace&#41;&#41;&#41;  OR &#40;drifter&#39;s cloak AND clawline left x 9&#41; OR &#40;clawline left x 11 AND medium shaman pogo&#41; OR &#40;cbt shaman scuttle slide&#41; (see [Memorium Entrance Scuttleslide](https://www.youtube.com/watch?v=z5FIZQ1A8SM)) |  | Verified | ✓ | Updated the Clawline glide reqs to include a flat amount for just Drifter + Clawline, and the previously discovered Shaman + Clawline Glide. - Cry 12/3 |
 
 ## Check Locations
 

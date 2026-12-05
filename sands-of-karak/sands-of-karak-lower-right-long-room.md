@@ -14,6 +14,12 @@
 | S4 | Upper Centre Platform | ✓ |
 | S5 | Right Exit | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Playing Basketball To Get A Flea](https://www.youtube.com/watch?v=etfjmKxht7Q) | Playing Basketball To Get A Flea |  |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -25,7 +31,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LW | Left Wall | Left Exit | Flea Ledge | silk soar OR (faydown AND cling grip left AND ((medium hunter pogo AND hunter hit up) OR (medium architect pogo AND architect hit up) OR (hard beast pogo AND beast hit up) OR (hard witch pogo AND witch hit up AND witch hit left) OR (medium wanderer pogo AND wanderer hit up AND wanderer hit left))) |  | Verified | ✓ |  |
+| LW | Left Wall | Left Exit | Flea Ledge | silk soar OR &#40;faydown AND cling grip left AND &#40;&#40;medium hunter pogo AND hunter hit up&#41; OR &#40;medium architect pogo AND architect hit up&#41; OR &#40;hard beast pogo AND beast hit up&#41; OR &#40;hard witch pogo AND witch hit up AND witch hit left&#41; OR &#40;medium wanderer pogo AND wanderer hit up AND wanderer hit left&#41;&#41;&#41; (see [Playing Basketball To Get A Flea](https://www.youtube.com/watch?v=etfjmKxht7Q)) |  | Verified | ✓ |  |
 | LW | Left Wall | Flea Ledge | Left Exit | None |  | Verified | ✓ |  |
 | LN | Lower Left Nut Platforms | Left Exit | Lower Centre Platform | easy Beast Crest pogo OR Dash Right OR Clawline Right OR Faydown Cloak OR Drifters Cloak OR Sharpdart OR ( Ledge grab Right AND ( easy Reaper crest pogo OR easy Shaman Crest pogo OR easy Hunter Crest pogo OR easy Wanderer Crest pogo ) ) |  | Verified | ✓ |  |
 | LN | Lower Left Nut Platforms | Lower Centre Platform | Left Exit | ( Drifters Cloak AND ( Clawline Left OR easy Beast crest pogo OR Dash Left OR Faydown Cloak ) ) OR ( Clawline Left AND ( easy Shaman crest pogo OR Faydown Cloak OR Silk Soar OR easy Beast Crest pogo ) ) OR ( Faydown Cloak AND ( easy Beast Crest pogo OR Sharpdart ) ) |  | Verified | ✓ |  |

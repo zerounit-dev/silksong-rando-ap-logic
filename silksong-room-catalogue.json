@@ -18591,7 +18591,7 @@
           "friendlyName": "long clawline spam",
           "sourceSubroomReferenceText": "Memorium exit",
           "destinationSubroomReferenceText": "Entrance",
-          "requirements": "(drifter\u0027s cloak AND clawline left AND silkhearts x 1 AND (medium scuttlebrace OR (proficient movement AND run AND dash left AND faydown cloak) OR \n(faydown cloak AND easy scuttlebrace)))  OR\n(drifter\u0027s cloak AND clawline left x 9)\nOR (clawline left x 11 AND medium shaman pogo)\nOR (proficient movement AND hard shaman scuttle slide)",
+          "requirements": "(drifter\u0027s cloak AND clawline left AND silkhearts x 1 AND (medium scuttlebrace OR (proficient movement AND run AND dash left AND faydown cloak) OR \n(faydown cloak AND easy scuttlebrace)))  OR\n(drifter\u0027s cloak AND clawline left x 9)\nOR (clawline left x 11 AND medium shaman pogo)\nOR (cbt shaman scuttle slide) SEE Memorium Entrance Scuttleslide",
           "notes": "Updated the Clawline glide reqs to include a flat amount for just Drifter \u002B Clawline, and the previously discovered Shaman \u002B Clawline Glide. - Cry 12/3",
           "enableAnnotation": true,
           "sceneUnitX": 112.37860107421875,
@@ -18602,7 +18602,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-04T16:32:02.3879Z",
-          "updatedUtc": "2026-12-03T06:35:10.9472668Z"
+          "updatedUtc": "2026-12-05T20:08:45.4039088Z"
         }
       ],
       "checks": [
@@ -24896,7 +24896,7 @@
           "annotationSceneUnitX": 71.38137817382812,
           "annotationSceneUnitY": 16.909164428710938,
           "subroomReferenceText": "after door",
-          "requirements": "ledge grab either OR cling grip either OR faydown cloak OR silk soar OR (medium shaman pogo AND hard pale nails stall x 3) OR (hard beast bind stall AND hard plasmium stall) OR easy [voltvessels,pimpillo,sting shard,thread storm,rune rage] use OR medium [conchcutter] use OR hard throwing ring use",
+          "requirements": "ledge grab either OR cling grip either OR faydown cloak OR silk soar OR (medium shaman pogo AND hard pale nails stall x 3) OR (hard beast bind stall AND hard plasmium stall) OR easy [voltvessels,pimpillo,sting shard,thread storm,rune rage] use OR medium [conchcutter] use OR hard throwing ring use SEE Shell Shard Snipe",
           "notes": "hoping that these are labeled the correct way around",
           "locationType": "collectible",
           "enableAnnotation": true,
@@ -24906,7 +24906,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-09T21:18:37.4790517Z",
-          "updatedUtc": "2026-11-25T18:05:19.3739695Z"
+          "updatedUtc": "2026-12-05T20:11:16.1513764Z"
         },
         {
           "id": "98aa1bf4-f3d4-480b-acb0-0e59a1550e3e",
@@ -24921,7 +24921,7 @@
           "annotationSceneUnitX": 74.24076843261719,
           "annotationSceneUnitY": 15.609441757202148,
           "subroomReferenceText": "after door",
-          "requirements": "ledge grab either OR cling grip either OR faydown cloak OR silk soar OR (medium shaman pogo AND hard pale nails stall x 3) OR (hard beast bind stall AND hard plasmium stall) OR easy [voltvessels,pimpillo,sting shard,thread storm,rune rage] use OR medium [conchcutter] use OR medium beast charge OR shaman longclaw up OR (medium beast bind stall AND beast longclaw up) OR easy witch bind stall (hit the shards with bind) OR hard throwing ring use",
+          "requirements": "ledge grab either OR cling grip either OR faydown cloak OR silk soar OR (medium shaman pogo AND hard pale nails stall x 3) OR (hard beast bind stall AND hard plasmium stall) OR easy [voltvessels,pimpillo,sting shard,thread storm,rune rage] use OR medium [conchcutter] use OR medium beast charge OR shaman longclaw up OR (medium beast bind stall AND beast longclaw up) OR easy witch bind stall (hit the shards with bind) OR hard throwing ring use SEE Shell Shard Snipe",
           "notes": "",
           "locationType": "collectible",
           "enableAnnotation": true,
@@ -24931,7 +24931,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-09T21:18:40.5608693Z",
-          "updatedUtc": "2026-11-25T18:04:56.697001Z"
+          "updatedUtc": "2026-12-05T20:11:29.0293972Z"
         },
         {
           "id": "86bf015f-47b6-4294-8fc6-19935ed55164",
@@ -28471,7 +28471,7 @@
           "friendlyName": "climb roof",
           "sourceSubroomReferenceText": "chapel roof",
           "destinationSubroomReferenceText": "upper left platforms",
-          "requirements": "silk soar \nOR cling grip both\nOR ( cling grip left AND spike pogo )\nOR ( easy scuttlebrace AND faydown cloak AND (easy [flea brew,rune rage] stall OR hard air heal stall))\nOR ( hard scuttlebrace AND (hard [ hunter, reaper, wanderer, beast, architect ] crest heal stall OR easy delvers drill stall) AND easy [flea brew,rune rage] stall)\n OR (easy scuttlebrace AND easy shaman pogo)",
+          "requirements": "silk soar \nOR cling grip both\nOR ( cling grip left AND spike pogo )\nOR ( easy scuttlebrace AND faydown cloak AND (easy [flea brew,rune rage] stall OR hard air heal stall))\nOR ( hard scuttlebrace AND (hard [ hunter, reaper, wanderer, beast, architect ] crest heal stall OR easy delvers drill stall) AND easy [flea brew,rune rage] stall)\n OR (easy scuttlebrace AND easy shaman pogo)\n OR (Medium Scuttlebrace AND Faydown Cloak AND Drifter\u0027s Cloak AND Spike Pogo) SEE Scuttlebrace Drifter\u0027s Variant\n OR (Medium Scuttlebrace AND Faydown Cloak AND Proficient Movement AND Spike Pogo) SEE Scuttlebrace Pogo Variant",
           "notes": "You need a very precise heal or spell boost to scuttlebrace the wall without wings, which can be done by anything but witch crest",
           "enableAnnotation": true,
           "sceneUnitX": 11.275,
@@ -28482,7 +28482,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-02T20:49:50.4927449Z",
-          "updatedUtc": "2026-11-20T09:15:26.4801596Z"
+          "updatedUtc": "2026-12-05T21:25:34.2915357Z"
         },
         {
           "id": "37301cb5-51d7-47f0-8aea-daf852c8f40c",
@@ -52629,7 +52629,7 @@
           "sourceSubroomReferenceText": "base",
           "destinationRoomReferenceText": "memorium entrance tunnel",
           "destinationTransitionAliasText": "T",
-          "requirements": "Complete Memorium entrance vines IN memorium entrance tunnel",
+          "requirements": "Complete Memorium entrance vines IN memorium entrance tunnel OR Elite Ball Knowledge SEE Memorium Entrance Escape",
           "notes": "one way wall",
           "sortOrder": 4,
           "isTodo": false,
@@ -52637,7 +52637,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-03T17:01:54.846756Z",
-          "updatedUtc": "2026-09-09T13:12:26.169106Z",
+          "updatedUtc": "2026-12-05T20:51:03.3210952Z",
           "isUnsafeArrival": false
         },
         {
@@ -83722,8 +83722,8 @@
       "referenceId": "Mount Fay Entrance",
       "friendlyName": "Mount Fay Entrance",
       "inGameId": "Peak_01",
-      "contributors": "Pyxl",
-      "comments": "this room sucks so damn much and it still gets more reports than any other room i swear, fix the like 20 reports for this room\n\nHi Pyxl, i believe you will love extra 2 reports, thank you! -Hutyrix, 11/28/26 (no logic changes from me)\nhttps://discord.com/channels/731205301247803413/1540758118361727056/1576418478431150182\nhttps://discord.com/channels/731205301247803413/1540758118361727056/1576420523749941329",
+      "contributors": "Pyxl, hutyrix",
+      "comments": "this room sucks so damn much and it still gets more reports than any other room i swear, fix the like 20 reports for this room\n",
       "sceneMinX": 0,
       "sceneMinY": 45,
       "sceneMaxX": 100,
@@ -83740,7 +83740,7 @@
       "isArchived": false,
       "archivedUtc": null,
       "createdUtc": "2026-09-01T22:05:58.548245Z",
-      "updatedUtc": "2026-11-29T02:32:26.0707161Z",
+      "updatedUtc": "2026-12-05T21:57:33.6565792Z",
       "subrooms": [
         {
           "id": "8d278f4f-804b-47a2-b4c9-724267826009",
@@ -83909,14 +83909,14 @@
           "notes": null,
           "sceneUnitX": 77.17640686035156,
           "sceneUnitY": 257.0281677246094,
-          "sceneUnitWidth": 11.000593139648444,
+          "sceneUnitWidth": 9.323026611328132,
           "sceneUnitHeight": 11.805563720703162,
           "enableAnnotation": true,
           "sortOrder": 10,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-11-17T05:23:04.0162626Z",
-          "updatedUtc": "2026-11-17T05:23:08.5634976Z"
+          "updatedUtc": "2026-12-05T21:53:32.3331191Z"
         }
       ],
       "transitions": [
@@ -84330,7 +84330,7 @@
           "friendlyName": "Lower Crossing",
           "sourceSubroomReferenceText": "lower Entrance",
           "destinationSubroomReferenceText": "Lower Left Exit",
-          "requirements": "Silk Soar OR Clawline Left OR ( Faydown Cloak  AND medium air bind Stall AND (Ledge Grab left OR cling grip left) ) OR ( Sharpdart AND Drifters Cloak AND Proficient movement )",
+          "requirements": "Silk Soar OR Clawline Left OR ( Faydown Cloak  AND medium air bind Stall AND (Ledge Grab left OR cling grip left) ) OR ( Sharpdart AND Drifters Cloak AND Proficient movement ) OR hard shaman scuttle slide",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 53.548553466796875,
@@ -84341,7 +84341,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-02T05:52:43.4621655Z",
-          "updatedUtc": "2026-11-27T00:41:17.7160422Z"
+          "updatedUtc": "2026-12-05T21:56:01.7746284Z"
         },
         {
           "id": "9923e929-b5d0-4519-9e1a-f5aa057301cc",
@@ -84349,7 +84349,7 @@
           "friendlyName": "Lower Crossing",
           "sourceSubroomReferenceText": "Lower Left Exit",
           "destinationSubroomReferenceText": "lower Entrance",
-          "requirements": "Cling Grip right OR Silk Soar OR Clawline right OR Faydown Cloak OR ( Dash right AND ( Sprint Right OR Drifters Cloak OR Sharpdart OR easy Beast Crest pogo OR Medium air bind Stall ) )",
+          "requirements": "Cling Grip right OR Silk Soar OR Clawline right OR Faydown Cloak OR ( Dash right AND ( Sprint Right OR Drifters Cloak OR Sharpdart OR easy Beast Crest pogo OR Medium air bind Stall ) ) OR easy shaman scuttle slide",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 53.548553466796875,
@@ -84360,7 +84360,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-02T05:52:57.9217731Z",
-          "updatedUtc": "2026-11-14T22:11:03.3749108Z"
+          "updatedUtc": "2026-12-05T21:55:56.4052174Z"
         },
         {
           "id": "29ff4626-cff7-461a-a3f3-deb7b945f9be",
@@ -84406,7 +84406,7 @@
           "friendlyName": "Middle Crossing",
           "sourceSubroomReferenceText": "Lower Middle Left Exit",
           "destinationSubroomReferenceText": "Shell Shard Ledge",
-          "requirements": "( Cling Grip Right AND ( ( Clawline Right OR Drifters Cloak OR ( Faydown Cloak AND ( Dash Right OR Sharpdart ) ) ) OR ( Medium Reaper Crest pogo AND Faydown Cloak AND Clawline Right AND ( Proficient Movement AND Spike Pogo ) ) ) ) OR ( Clawline right AND Faydown Cloak AND ( Medium reaper pogo OR Medium wanderer pogo OR medium Beast pogo OR medium architect pogo OR medium witch pogo OR medium shaman pogo )AND Proficient movement AND Spike pogo) OR ( Faydown AND Clawline left AND Sprint right AND Cling grip both ) OR ( medium shaman pogo AND Clawline both AND ledge grab right )",
+          "requirements": "( Cling Grip Right AND ( ( Clawline Right OR Drifters Cloak OR ( Faydown Cloak AND ( Dash Right OR Sharpdart ) ) ) OR ( Medium Reaper Crest pogo AND Faydown Cloak AND Clawline Right AND ( Proficient Movement AND Spike Pogo ) ) ) ) OR ( Clawline right AND Faydown Cloak AND ( Medium reaper pogo OR Medium wanderer pogo OR medium Beast pogo OR medium architect pogo OR medium witch pogo OR medium shaman pogo )AND Proficient movement AND Spike pogo) OR ( Faydown AND Clawline left AND Sprint right AND Cling grip both ) OR ( medium shaman pogo AND Clawline both AND ledge grab right ) OR (hard hunter heal stall AND dash both AND ledge grab both AND cling grip right AND soul driftlin)",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 34.235748291015625,
@@ -84417,7 +84417,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-02T06:01:54.7896645Z",
-          "updatedUtc": "2026-11-17T05:41:08.8748995Z"
+          "updatedUtc": "2026-12-05T21:58:53.1002501Z"
         },
         {
           "id": "3f118a1d-84c4-4fb3-9631-ff5d0ebd8bdd",
@@ -84444,7 +84444,7 @@
           "friendlyName": "Silk Soar Shards",
           "sourceSubroomReferenceText": "lower Entrance",
           "destinationSubroomReferenceText": "Shell Shard Ledge",
-          "requirements": "Silk Soar",
+          "requirements": "(proficient movement AND faydown AND clawline left AND cling grip left)\n\nOR (elite ball knowledge AND silk soar SEE Mount Fay - Silk Soar to Top)",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 68.722900390625,
@@ -84455,7 +84455,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-02T06:11:30.8758795Z",
-          "updatedUtc": "2026-10-21T00:12:58.5168557Z"
+          "updatedUtc": "2026-12-05T21:51:16.2621348Z"
         },
         {
           "id": "bdb528e3-0088-42fa-bc33-3838b109f089",
@@ -84463,8 +84463,8 @@
           "friendlyName": "Silk Soar Shards",
           "sourceSubroomReferenceText": "Shell Shard Ledge",
           "destinationSubroomReferenceText": "lower Entrance",
-          "requirements": "None",
-          "notes": "",
+          "requirements": "ledge grab right OR cling grip right OR clawline right OR dash right OR sharpdart OR faydown OR drifters OR easy [hunter,beast, architect] pogo OR (medium naked pogo AND medium damage boost)",
+          "notes": "old logic: none. Needs refinement",
           "enableAnnotation": true,
           "sceneUnitX": 68.722900390625,
           "sceneUnitY": 94.19216918945312,
@@ -84474,7 +84474,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-02T06:13:08.7716613Z",
-          "updatedUtc": "2026-10-21T00:12:58.5168557Z"
+          "updatedUtc": "2026-12-05T21:38:31.4151112Z"
         },
         {
           "id": "8d06cf7b-adc6-4f38-8e1b-24966043824d",
@@ -84501,7 +84501,7 @@
           "friendlyName": "The Ascent",
           "sourceSubroomReferenceText": "Upper Middle Left Exit",
           "destinationSubroomReferenceText": "Lower Middle Left Exit",
-          "requirements": "None",
+          "requirements": "cloaked OR (medium naked pogo AND medium damage boost 2)",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 17.895387649536133,
@@ -84512,7 +84512,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-02T06:13:50.6631717Z",
-          "updatedUtc": "2026-09-02T06:18:36.2791267Z"
+          "updatedUtc": "2026-12-05T21:31:27.3249848Z"
         },
         {
           "id": "06876c6c-b27f-4a0c-aea5-c62042950308",
@@ -84556,39 +84556,39 @@
           "id": "5ffba7f3-ce09-483e-a45d-af6dae7750a7",
           "alias": "DR",
           "friendlyName": "Drop",
-          "sourceSubroomReferenceText": "Upper Left Exit",
+          "sourceSubroomReferenceText": "Upper Middle Left Exit",
           "destinationSubroomReferenceText": "Shell Shard Ledge",
-          "requirements": "None",
-          "notes": "",
+          "requirements": "cloaked OR (medium naked pogo AND medium damage boost 2)",
+          "notes": "changed to upper middle left exit - Hutyrix",
           "enableAnnotation": true,
-          "sceneUnitX": 63.75627899169922,
-          "sceneUnitY": 168.61280822753906,
+          "sceneUnitX": 65.00059509277344,
+          "sceneUnitY": 168.8251190185547,
           "sortOrder": 14,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-02T06:40:28.2328744Z",
-          "updatedUtc": "2026-09-02T06:41:34.1312126Z"
+          "updatedUtc": "2026-12-05T21:32:31.9366741Z"
         },
         {
           "id": "7ae5bd82-3aeb-475e-bc40-23a1562f963e",
           "alias": "DR",
           "friendlyName": "Drop",
           "sourceSubroomReferenceText": "Shell Shard Ledge",
-          "destinationSubroomReferenceText": "Upper Left Exit",
-          "requirements": "Silk Soar",
-          "notes": "",
+          "destinationSubroomReferenceText": "Upper Middle Left Exit",
+          "requirements": "Silk Soar AND (faydown OR medium damage boost 2 ) SEE Mount Fay - Silk Soar to Top",
+          "notes": "changed to upper middle left exit - Hutyrix",
           "enableAnnotation": true,
-          "sceneUnitX": 63.75627899169922,
-          "sceneUnitY": 168.61280822753906,
+          "sceneUnitX": 65.00059509277344,
+          "sceneUnitY": 168.8251190185547,
           "sortOrder": 15,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-02T06:41:27.135837Z",
-          "updatedUtc": "2026-09-02T06:41:34.1312126Z"
+          "updatedUtc": "2026-12-05T21:51:48.2445531Z"
         },
         {
           "id": "b9841ca7-efb6-45a9-8027-c6f307a8af3a",
@@ -84760,6 +84760,44 @@
           "archivedUtc": null,
           "createdUtc": "2026-11-17T05:26:28.5112181Z",
           "updatedUtc": "2026-11-17T05:31:43.0004846Z"
+        },
+        {
+          "id": "20b30e2f-aa92-4eed-a6a2-7c4f76826b1c",
+          "alias": "EBK",
+          "friendlyName": "Elite ball knowledge",
+          "sourceSubroomReferenceText": "lower Entrance",
+          "destinationSubroomReferenceText": "Ceiling Exits",
+          "requirements": "elite ball knowledge AND silk soar SEE Mount Fay - Silk Soar to Top",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": 115.65691375732422,
+          "sceneUnitY": 265.6506652832031,
+          "sortOrder": 24,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T20:54:35.8345262Z",
+          "updatedUtc": "2026-12-05T21:30:01.0495031Z"
+        },
+        {
+          "id": "91ff51a5-c4f0-4ee5-a383-a59b9e831b94",
+          "alias": "EBK",
+          "friendlyName": "Elite ball knowledge",
+          "sourceSubroomReferenceText": "Ceiling Exits",
+          "destinationSubroomReferenceText": "lower Entrance",
+          "requirements": "faydown OR (elite ball knowledge AND (hard [hunter,beast,architect] pogo OR clawline right OR sharpdart OR drifters OR (hard naked pogo AND hard damage boost 3)))",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": 115.65691375732422,
+          "sceneUnitY": 265.6506652832031,
+          "sortOrder": 25,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T21:00:48.0092219Z",
+          "updatedUtc": "2026-12-05T21:48:29.5122751Z"
         }
       ],
       "checks": [
@@ -107426,7 +107464,7 @@
           "friendlyName": "MidtoTop",
           "sourceSubroomReferenceText": "Mid",
           "destinationSubroomReferenceText": "Top",
-          "requirements": "(faydown AND intended pogo off Mnemonord AND clawline both AND (cling grip right OR medium scuttlebrace))\n\nOR (faydown AND medium shaman pogo AND intended pogo off Mnemonord)\nOR (faydown AND medium beast pogo AND intended pogo off Mnemonord AND (ledge grab right OR cling grip right OR medium scuttlebrace OR ((clawline right OR sharpdart) AND cling grip left)))\nOR (faydown AND medium reaper pogo AND intended pogo off Mnemonord AND medium damage boost off Mnemonord x 1 AND (ledge grab right OR cling grip right OR medium scuttlebrace OR (cling grip left AND (clawline right OR sharpdart OR proficient movement))))\nOR (faydown AND hard damage boost off Mnemonord x 2 AND hard architect pogo AND intended pogo off Mnemonord AND (ledge grab right OR cling grip right OR medium scuttlebrace OR ((clawline right OR sharpdart) AND cling grip left)))\n\nOR (faydown AND hard damage boost off Mnemonord x 3 AND intended pogo off Mnemonord AND (cling grip left OR dash left OR sharpdart) AND (cling grip right OR hard scuttlebrace))\n\nOR (hard silk soar cancel x 2 AND hard damage boost x 4 AND faydown AND (cling grip right OR medium shaman pogo OR (ledge grab right AND (hard [hunter,reaper,wanderer,witch] pogo OR hard beast heal stall))))\n\nOR (elite ball knowledge AND CBT silk soar cancel x 2 AND CBT damage boost x 1 AND faydown AND (medium [reaper,architect,shaman] pogo OR hard [hunter,wanderer,beast,witch] pogo (EBK because you have to know mnemonords have 50HP, leave {mnemonord 6 in debug mode OR mnoemonord 4 listed here} at 5HP or less {making him onetapped by silk soar}, and only then you should use soar below again to pierce him without stopping soar. Also involves backpogos, weird wanderer brightice pogos, and other stupid tricks. Good luck.)))\n",
+          "requirements": "(faydown AND intended pogo off Mnemonord AND clawline both AND (cling grip right OR medium scuttlebrace))\n\nOR (faydown AND medium shaman pogo AND intended pogo off Mnemonord)\nOR (faydown AND medium beast pogo AND intended pogo off Mnemonord AND (ledge grab right OR cling grip right OR medium scuttlebrace OR ((clawline right OR sharpdart) AND cling grip left)))\nOR (faydown AND medium reaper pogo AND intended pogo off Mnemonord AND medium damage boost off Mnemonord x 1 AND (ledge grab right OR cling grip right OR medium scuttlebrace OR (cling grip left AND (clawline right OR sharpdart OR proficient movement))))\nOR (faydown AND hard damage boost off Mnemonord x 2 AND hard architect pogo AND intended pogo off Mnemonord AND (ledge grab right OR cling grip right OR medium scuttlebrace OR ((clawline right OR sharpdart) AND cling grip left)))\n\nOR (faydown AND hard damage boost off Mnemonord x 3 AND intended pogo off Mnemonord AND (cling grip left OR dash left OR sharpdart) AND (cling grip right OR hard scuttlebrace))\n\nOR (hard silk soar cancel x 2 AND hard damage boost x 4 AND faydown AND (cling grip right OR medium shaman pogo OR (ledge grab right AND (hard [hunter,reaper,wanderer,witch] pogo OR hard beast heal stall))))\n\nOR (elite ball knowledge AND CBT silk soar cancel x 2 AND CBT damage boost x 1 AND faydown AND (medium [reaper,architect,shaman] pogo OR hard [hunter,wanderer,beast,witch] pogo (EBK because you have to know mnemonords have 50HP, leave {mnemonord 6 in debug mode OR mnemonord 4 listed here} at 5HP or less {making him onetapped by silk soar}, and only then you should use soar below again to pierce him without stopping soar. Also involves backpogos, weird wanderer brightice pogos, and other stupid tricks. Good luck.)))\n",
           "notes": "clawline both is only no-skip syntax, mainly because it\u0027s hard to do it hitless/without damage tanks\n\nno silk eco needed, renewable from mnemonords\n\ndamage boosts are not exact, but approximate\n\nbelow this messaege is small part of logic WITHOUT mnemonords, relevant only with souls rando, but CBT \u0026 EBK when you get soul of those icy boys (aka almost can miss)\n\nOR (medium silk soar cancel x 2 AND faydown AND (medium [reaper,architect,shaman] pogo OR hard [hunter,wanderer,beast,witch] pogo))",
           "enableAnnotation": true,
           "sceneUnitX": 26.401857376098633,
@@ -107437,7 +107475,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-11-29T21:05:17.7603722Z",
-          "updatedUtc": "2026-11-30T15:08:22.2640496Z"
+          "updatedUtc": "2026-12-05T19:45:10.7837984Z"
         },
         {
           "id": "877d56be-d4cd-4e66-9f58-b99e8ae1a8fe",
@@ -107818,16 +107856,16 @@
           "annotationSceneUnitY": 158.933289,
           "subroomReferenceText": "Mid",
           "requirements": "Clawline Both AND Cling Grip Both AND Faydown Cloak AND intended pogo off Mnemonord",
-          "notes": "",
+          "notes": "Problematic mnemonord for silk soar, that\u0027s why CBT is CBT  ",
           "locationType": "enemy",
-          "enableAnnotation": false,
+          "enableAnnotation": true,
           "sortOrder": 9,
           "isTodo": false,
           "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-05T00:52:53.7902924Z",
-          "updatedUtc": "2026-11-29T23:41:06.8165245Z"
+          "updatedUtc": "2026-12-05T19:46:01.9916398Z"
         },
         {
           "id": "e21426ff-5e5f-4318-981c-bc6627717286",
@@ -113701,14 +113739,14 @@
           "notes": null,
           "sceneUnitX": 10,
           "sceneUnitY": 0,
-          "sceneUnitWidth": 110,
+          "sceneUnitWidth": 97.0674819946289,
           "sceneUnitHeight": 11.658985137939453,
           "enableAnnotation": true,
           "sortOrder": 0,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-11T13:24:44.6856511Z",
-          "updatedUtc": "2026-10-26T09:09:21.29235Z"
+          "updatedUtc": "2026-12-05T18:22:27.9931724Z"
         },
         {
           "id": "3b9c880e-f74f-4788-8a85-942c84a7f8c9",
@@ -113725,6 +113763,38 @@
           "archivedUtc": null,
           "createdUtc": "2026-08-11T13:24:51.8319943Z",
           "updatedUtc": "2026-10-26T09:09:23.4341345Z"
+        },
+        {
+          "id": "b7cda50b-cd29-475d-a88a-3b37c9520861",
+          "referenceId": "Shop Tier 1",
+          "friendlyName": "Shop Tier 1",
+          "notes": null,
+          "sceneUnitX": 90.26390075683594,
+          "sceneUnitY": 11.658985137939453,
+          "sceneUnitWidth": 9.135719299316406,
+          "sceneUnitHeight": 8.20864725112915,
+          "enableAnnotation": false,
+          "sortOrder": 2,
+          "isArchived": true,
+          "archivedUtc": "2026-12-05T18:32:43.7928205Z",
+          "createdUtc": "2026-12-05T18:19:00.4132971Z",
+          "updatedUtc": "2026-12-05T18:32:43.7928205Z"
+        },
+        {
+          "id": "379fcadf-8e0b-4ca1-b317-5a48863d3282",
+          "referenceId": "Shop Tier 2",
+          "friendlyName": "Shop Tier 2",
+          "notes": null,
+          "sceneUnitX": 88.56425476074219,
+          "sceneUnitY": 11.658985137939453,
+          "sceneUnitWidth": 12.457794189453125,
+          "sceneUnitHeight": 8.464998245239258,
+          "enableAnnotation": false,
+          "sortOrder": 3,
+          "isArchived": true,
+          "archivedUtc": "2026-12-05T18:32:44.7126443Z",
+          "createdUtc": "2026-12-05T18:30:20.0541535Z",
+          "updatedUtc": "2026-12-05T18:32:44.7126443Z"
         }
       ],
       "transitions": [
@@ -113991,6 +114061,44 @@
           "archivedUtc": null,
           "createdUtc": "2026-08-11T13:25:48.8788544Z",
           "updatedUtc": "2026-10-15T21:46:33.9555407Z"
+        },
+        {
+          "id": "218855f3-d881-495e-8384-5e8c843a4f55",
+          "alias": "OS1",
+          "friendlyName": "open shop tier 1",
+          "sourceSubroomReferenceText": "Base",
+          "destinationSubroomReferenceText": "Shop Tier 1",
+          "requirements": "after THE The Lost Merchant Wish Granted",
+          "notes": "",
+          "enableAnnotation": false,
+          "sceneUnitX": 95.03241729736328,
+          "sceneUnitY": 12.351238250732422,
+          "sortOrder": 2,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": true,
+          "archivedUtc": "2026-12-05T18:33:48.7207441Z",
+          "createdUtc": "2026-12-05T18:22:41.5848905Z",
+          "updatedUtc": "2026-12-05T18:33:48.7207441Z"
+        },
+        {
+          "id": "a55c3748-3cdb-49aa-b123-0c354cab589e",
+          "alias": "OS2",
+          "friendlyName": "open shop tier 2",
+          "sourceSubroomReferenceText": "Shop Tier 1",
+          "destinationSubroomReferenceText": "Shop Tier 2",
+          "requirements": "after THE The Wandering Merchant Wish Granted",
+          "notes": "",
+          "enableAnnotation": false,
+          "sceneUnitX": 92.71685028076172,
+          "sceneUnitY": 12.787727355957031,
+          "sortOrder": 3,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": true,
+          "archivedUtc": "2026-12-05T18:33:49.5255713Z",
+          "createdUtc": "2026-12-05T18:30:56.5816003Z",
+          "updatedUtc": "2026-12-05T18:33:49.5255713Z"
         }
       ],
       "checks": [
@@ -114008,7 +114116,7 @@
           "annotationSceneUnitY": 6.27749872,
           "subroomReferenceText": "Base",
           "requirements": "none",
-          "notes": "",
+          "notes": "in vanilla, jubliana picks this up if you haven\u0027t",
           "locationType": "collectible",
           "enableAnnotation": true,
           "sortOrder": 0,
@@ -114017,7 +114125,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-11T13:16:03.4944716Z",
-          "updatedUtc": "2026-10-16T23:00:11.7279407Z"
+          "updatedUtc": "2026-12-05T18:26:24.1375561Z"
         },
         {
           "id": "06ed281a-76e1-4c25-a36e-e42c8ee0959c",
@@ -114218,6 +114326,206 @@
           "archivedUtc": "2026-10-15T21:16:10.7107127Z",
           "createdUtc": "2026-10-05T00:53:36.8406633Z",
           "updatedUtc": "2026-10-15T21:16:10.7107127Z"
+        },
+        {
+          "id": "233ffefe-1336-48f0-8c98-5c452c040936",
+          "friendlyName": "Ascendant\u0027s Grip",
+          "inGameId": null,
+          "inGamePositionX": null,
+          "inGamePositionY": null,
+          "inGamePositionZ": null,
+          "localPositionX": null,
+          "localPositionY": null,
+          "localPositionZ": null,
+          "annotationSceneUnitX": null,
+          "annotationSceneUnitY": null,
+          "subroomReferenceText": "Base",
+          "requirements": "after THE The Wandering Merchant Wish Granted AND\nspend 350 rosaries",
+          "notes": "",
+          "locationType": "collectible",
+          "enableAnnotation": true,
+          "sortOrder": 6,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T18:25:23.939694Z",
+          "updatedUtc": "2026-12-05T18:56:40.1302521Z"
+        },
+        {
+          "id": "ae3e5620-665f-4d4d-9d38-3d54c2a1bc09",
+          "friendlyName": "Mask Shard",
+          "inGameId": null,
+          "inGamePositionX": null,
+          "inGamePositionY": null,
+          "inGamePositionZ": null,
+          "localPositionX": null,
+          "localPositionY": null,
+          "localPositionZ": null,
+          "annotationSceneUnitX": null,
+          "annotationSceneUnitY": null,
+          "subroomReferenceText": "Base",
+          "requirements": "after THE The Wandering Merchant Wish Granted AND\nspend 750 rosaries",
+          "notes": "",
+          "locationType": "collectible",
+          "enableAnnotation": true,
+          "sortOrder": 7,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T18:25:52.7832958Z",
+          "updatedUtc": "2026-12-05T18:56:59.979974Z"
+        },
+        {
+          "id": "5334dea5-8173-46c3-b389-d61d80941219",
+          "friendlyName": "Simple Key",
+          "inGameId": null,
+          "inGamePositionX": null,
+          "inGamePositionY": null,
+          "inGamePositionZ": null,
+          "localPositionX": null,
+          "localPositionY": null,
+          "localPositionZ": null,
+          "annotationSceneUnitX": null,
+          "annotationSceneUnitY": null,
+          "subroomReferenceText": "Base",
+          "requirements": "after THE The Wandering Merchant Wish Granted AND \nspend 650 rosaries",
+          "notes": "",
+          "locationType": "collectible",
+          "enableAnnotation": true,
+          "sortOrder": 8,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T18:26:39.2248538Z",
+          "updatedUtc": "2026-12-05T18:57:02.9725974Z"
+        },
+        {
+          "id": "ba83b516-76dc-46e3-bb3f-92b5201d4325",
+          "friendlyName": "Spool Extender",
+          "inGameId": null,
+          "inGamePositionX": null,
+          "inGamePositionY": null,
+          "inGamePositionZ": null,
+          "localPositionX": null,
+          "localPositionY": null,
+          "localPositionZ": null,
+          "annotationSceneUnitX": null,
+          "annotationSceneUnitY": null,
+          "subroomReferenceText": "Base",
+          "requirements": "after THE The Wandering Merchant Wish Granted AND \nspend 720 rosaries",
+          "notes": "",
+          "locationType": "collectible",
+          "enableAnnotation": true,
+          "sortOrder": 9,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T18:27:13.6691293Z",
+          "updatedUtc": "2026-12-05T18:57:06.5014156Z"
+        },
+        {
+          "id": "ef915fc4-1e74-46f4-9d02-7d72c1a2bf0a",
+          "friendlyName": "Spider Strings",
+          "inGameId": null,
+          "inGamePositionX": null,
+          "inGamePositionY": null,
+          "inGamePositionZ": null,
+          "localPositionX": null,
+          "localPositionY": null,
+          "localPositionZ": null,
+          "annotationSceneUnitX": null,
+          "annotationSceneUnitY": null,
+          "subroomReferenceText": "Base",
+          "requirements": "after THE The Wandering Merchant Wish Granted AND \nafter THE The Lost Merchant Wish Granted AND \nspend 320 rosaries",
+          "notes": "",
+          "locationType": "collectible",
+          "enableAnnotation": true,
+          "sortOrder": 10,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T18:25:41.3025587Z",
+          "updatedUtc": "2026-12-05T18:57:31.0333591Z"
+        },
+        {
+          "id": "065b43c7-6220-44cb-96bd-1d5165d6ff6f",
+          "friendlyName": "Spool Fragment",
+          "inGameId": null,
+          "inGamePositionX": null,
+          "inGamePositionY": null,
+          "inGamePositionZ": null,
+          "localPositionX": null,
+          "localPositionY": null,
+          "localPositionZ": null,
+          "annotationSceneUnitX": null,
+          "annotationSceneUnitY": null,
+          "subroomReferenceText": "Base",
+          "requirements": "after THE The Wandering Merchant Wish Granted AND \nafter THE The Lost Merchant Wish Granted AND \nspend 500 rosaries",
+          "notes": "",
+          "locationType": "collectible",
+          "enableAnnotation": true,
+          "sortOrder": 11,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T18:28:06.916148Z",
+          "updatedUtc": "2026-12-05T18:57:33.1991251Z"
+        },
+        {
+          "id": "205f655d-4f41-4a7a-b0a5-8491061a3edb",
+          "friendlyName": "Craftmetal",
+          "inGameId": null,
+          "inGamePositionX": null,
+          "inGamePositionY": null,
+          "inGamePositionZ": null,
+          "localPositionX": null,
+          "localPositionY": null,
+          "localPositionZ": null,
+          "annotationSceneUnitX": null,
+          "annotationSceneUnitY": null,
+          "subroomReferenceText": "Base",
+          "requirements": "after THE The Wandering Merchant Wish Granted AND \nafter THE The Lost Merchant Wish Granted AND \nspend 180 rosaries",
+          "notes": "",
+          "locationType": "collectible",
+          "enableAnnotation": true,
+          "sortOrder": 12,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T18:28:42.9910451Z",
+          "updatedUtc": "2026-12-05T18:57:35.8531176Z"
+        },
+        {
+          "id": "d5a0928b-e201-4633-aa9f-f616beddbe87",
+          "friendlyName": "Choral Commandment",
+          "inGameId": null,
+          "inGamePositionX": null,
+          "inGamePositionY": null,
+          "inGamePositionZ": null,
+          "localPositionX": null,
+          "localPositionY": null,
+          "localPositionZ": null,
+          "annotationSceneUnitX": null,
+          "annotationSceneUnitY": null,
+          "subroomReferenceText": "Base",
+          "requirements": "after THE The Wandering Merchant Wish Granted AND \nafter THE The Lost Merchant Wish Granted AND \nspend 180 rosaries",
+          "notes": "",
+          "locationType": "collectible",
+          "enableAnnotation": true,
+          "sortOrder": 13,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T18:29:01.6045443Z",
+          "updatedUtc": "2026-12-05T18:57:43.1985049Z"
         }
       ]
     },
@@ -122238,7 +122546,7 @@
           "friendlyName": "rosary thread snipe",
           "sourceSubroomReferenceText": "the pit of despair",
           "destinationSubroomReferenceText": "rosary threads",
-          "requirements": "easy [curveclaw, conchcutter] use \nOR medium pimpillo use",
+          "requirements": "easy [curveclaw, conchcutter] use \nOR medium pimpillo use SEE Pimpillo Rosary Snipe",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 12.784445762634277,
@@ -122249,7 +122557,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-11-25T15:01:50.814263Z",
-          "updatedUtc": "2026-11-25T15:37:09.0098384Z"
+          "updatedUtc": "2026-12-05T20:56:33.5066108Z"
         },
         {
           "id": "aab76e6d-de2e-443d-a415-054da19b66bb",
@@ -122257,7 +122565,7 @@
           "friendlyName": "sentry rosaries snipe",
           "sourceSubroomReferenceText": "the pit of despair",
           "destinationSubroomReferenceText": "this god damn single thread",
-          "requirements": "easy [curveclaw, conchcutter] use \nOR hard pimpillo use",
+          "requirements": "easy [curveclaw, conchcutter] use \nOR hard pimpillo use SEE Pimpillo Rosary Snipe",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 17.063230514526367,
@@ -122268,7 +122576,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-11-25T15:36:19.5311759Z",
-          "updatedUtc": "2026-11-25T15:37:13.0927062Z"
+          "updatedUtc": "2026-12-05T20:56:31.1909713Z"
         }
       ],
       "checks": [
@@ -141465,7 +141773,7 @@
           "friendlyName": "drop",
           "sourceSubroomReferenceText": "Lower Entrance",
           "destinationSubroomReferenceText": "Bench Entrance",
-          "requirements": "easy silk soar cancel 2",
+          "requirements": "(elite ball knowledge AND easy silk soar cancel x 2 SEE Mount Fay - Silk Soar to Top)",
           "notes": "old logic: Silk Soar",
           "enableAnnotation": true,
           "sceneUnitX": null,
@@ -141476,7 +141784,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-11-19T10:16:03.9205564Z",
-          "updatedUtc": "2026-11-30T03:46:27.225657Z"
+          "updatedUtc": "2026-12-05T21:52:44.454342Z"
         },
         {
           "id": "3280b9b7-23c6-4334-be35-2264889cceeb",
@@ -161250,7 +161558,7 @@
           "friendlyName": "swim",
           "sourceSubroomReferenceText": "bench area",
           "destinationSubroomReferenceText": "left exit area",
-          "requirements": "swim\nOR \n( proficient movement AND (( dash left AND faydown AND hard beast crest heal stall ) OR (( clawline left OR sharpdart )AND ( faydown OR cling grip left ))))",
+          "requirements": "swim\nOR \n( proficient movement AND (( dash left AND faydown AND hard beast crest heal stall ) OR (( clawline left OR sharpdart )AND ( faydown OR cling grip left )))) SEE Horizontal Movement Check",
           "notes": "pilky said this took them 15 minutes to record after doing it second try. hard it goes - hero, 11/3",
           "enableAnnotation": true,
           "sceneUnitX": 15.037866592407227,
@@ -161261,7 +161569,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-26T01:08:35.5909032Z",
-          "updatedUtc": "2026-11-17T03:55:46.1097186Z"
+          "updatedUtc": "2026-12-05T20:37:04.2335935Z"
         },
         {
           "id": "437e18c1-5f8b-4e74-a354-31aecf08b3d9",
@@ -166907,6 +167215,22 @@
           "archivedUtc": null,
           "createdUtc": "2026-08-25T00:35:45.2237419Z",
           "updatedUtc": "2026-08-25T00:35:58.8337848Z"
+        },
+        {
+          "id": "7ac9ef06-45f1-431e-8724-6efdc9f34a28",
+          "referenceId": "Silk Soar Spot",
+          "friendlyName": "Silk Soar Spot",
+          "notes": null,
+          "sceneUnitX": 66.6259994506836,
+          "sceneUnitY": 9.664724349975586,
+          "sceneUnitWidth": 7.719429016113281,
+          "sceneUnitHeight": 9.92500114440918,
+          "enableAnnotation": true,
+          "sortOrder": 4,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T21:11:42.2923347Z",
+          "updatedUtc": "2026-12-05T21:11:48.5162117Z"
         }
       ],
       "transitions": [
@@ -167109,6 +167433,44 @@
           "archivedUtc": null,
           "createdUtc": "2026-08-25T00:46:23.5087497Z",
           "updatedUtc": "2026-12-03T14:10:32.0417955Z"
+        },
+        {
+          "id": "247d37d0-5f3e-4101-bf2d-f867a6167d1f",
+          "alias": "S4",
+          "friendlyName": "Silk Soar Drop",
+          "sourceSubroomReferenceText": "Lower Right Ledge",
+          "destinationSubroomReferenceText": "Silk Soar Spot",
+          "requirements": "Nothing (Fall)",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": 71.03711700439453,
+          "sceneUnitY": 27.309173583984375,
+          "sortOrder": 6,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T21:12:10.5193663Z",
+          "updatedUtc": "2026-12-05T21:13:03.525213Z"
+        },
+        {
+          "id": "0701a8e6-562b-43c4-8aed-ae0f22fede33",
+          "alias": "S5",
+          "friendlyName": "Silk Soar Use",
+          "sourceSubroomReferenceText": "Silk Soar Spot",
+          "destinationSubroomReferenceText": "Upper Right Ledge",
+          "requirements": "(Proficient Movement AND Silk Soar AND Get 1 Maps) SEE Silk Soar Map Ledge Tech",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": 67.1773910522461,
+          "sceneUnitY": 87.9619369506836,
+          "sortOrder": 7,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T21:12:43.4658177Z",
+          "updatedUtc": "2026-12-05T21:14:06.2786158Z"
         }
       ],
       "checks": [
@@ -180574,7 +180936,7 @@
           "friendlyName": "floor to nest",
           "sourceSubroomReferenceText": "floor",
           "destinationSubroomReferenceText": "nest",
-          "requirements": "swim OR (proficient movement AND medium flintslate stall x 5 AND clawline left x 6 AND faydown cloak)",
+          "requirements": "swim OR (proficient movement AND medium flintslate stall x 5 AND clawline right x 6 AND faydown cloak SEE Swimless Weavenest Murglin)",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 92.4673843383789,
@@ -180585,7 +180947,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-24T00:17:48.6823204Z",
-          "updatedUtc": "2026-11-25T04:21:35.4246366Z"
+          "updatedUtc": "2026-12-05T19:59:14.0070841Z"
         },
         {
           "id": "be661c15-f5e8-475e-af67-a2f07128f488",
@@ -180593,7 +180955,7 @@
           "friendlyName": "floor to nest",
           "sourceSubroomReferenceText": "nest",
           "destinationSubroomReferenceText": "floor",
-          "requirements": "swim OR (proficient movement AND medium flintslate stall x 5 AND clawline right x 6 AND faydown cloak)",
+          "requirements": "swim OR (proficient movement AND medium flintslate stall x 5 AND clawline left x 6 AND faydown cloak SEE Swimless Weavenest Murglin)",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 92.4673843383789,
@@ -180604,7 +180966,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-24T00:17:49.3658632Z",
-          "updatedUtc": "2026-11-25T04:21:07.3566387Z"
+          "updatedUtc": "2026-12-05T19:59:09.7117319Z"
         },
         {
           "id": "009be129-612e-4987-ad0d-278d0d5f02fe",
@@ -181580,7 +181942,7 @@
           "friendlyName": "relic spot to right exit",
           "sourceSubroomReferenceText": "right exit area",
           "destinationSubroomReferenceText": "relic spot left",
-          "requirements": "swim AND easy pogo off drapefly AND faydown cloak",
+          "requirements": "(swim AND easy pogo off drapefly AND faydown cloak) OR ((CBT Hunter Voltvessels Water Pogo x 3 AND Cling Grip Right) OR (Hard Wanderer Voltvessels Water Pogo x 5 AND Cling Grip Right)) SEE Voltwater Psalm Pogo",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 54.730804443359375,
@@ -181591,7 +181953,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-22T17:40:55.3961003Z",
-          "updatedUtc": "2026-11-13T01:00:13.7694348Z"
+          "updatedUtc": "2026-12-05T20:44:56.8902314Z"
         }
       ],
       "checks": [
@@ -197078,7 +197440,7 @@
           "friendlyName": "Left Wall",
           "sourceSubroomReferenceText": "Left Exit",
           "destinationSubroomReferenceText": "Flea Ledge",
-          "requirements": "silk soar OR (faydown AND cling grip left AND ((medium hunter pogo AND hunter hit up) OR (medium architect pogo AND architect hit up) OR (hard beast pogo AND beast hit up) OR (hard witch pogo AND witch hit up AND witch hit left) OR (medium wanderer pogo AND wanderer hit up AND wanderer hit left)))",
+          "requirements": "silk soar OR (faydown AND cling grip left AND ((medium hunter pogo AND hunter hit up) OR (medium architect pogo AND architect hit up) OR (hard beast pogo AND beast hit up) OR (hard witch pogo AND witch hit up AND witch hit left) OR (medium wanderer pogo AND wanderer hit up AND wanderer hit left))) SEE Playing Basketball To Get A Flea",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 8.804464340209961,
@@ -197089,7 +197451,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-19T13:59:17.1634988Z",
-          "updatedUtc": "2026-11-30T02:37:48.20122Z"
+          "updatedUtc": "2026-12-05T21:09:52.916735Z"
         },
         {
           "id": "b43d4532-931b-4d5f-967d-f2f7830599c5",
@@ -202053,7 +202415,7 @@
           "annotationSceneUnitX": 14.3215141,
           "annotationSceneUnitY": 47.6927872,
           "subroomReferenceText": "Wisp Thicket",
-          "requirements": "Break Wall [Left, Right, Up] OR (Needle Down AND (Easy Damage Boost x 3 OR (Proficient Movement AND Dash Either)))",
+          "requirements": "Break Wall [Left, Right, Up] OR (Needle Down AND (Easy Damage Boost x 3 OR (Proficient Movement AND Dash Either))) SEE Breaking The Saw Planks, But Cooler",
           "notes": "Can be broken with Pogos but WILL launch you into the saws. Prof. Movement Dash implies using Pogo-Dash Cancel to avoid this. - Cry 12/1",
           "locationType": "blockade",
           "enableAnnotation": true,
@@ -202063,7 +202425,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-03T05:36:29.9195257Z",
-          "updatedUtc": "2026-12-01T22:33:14.9122561Z"
+          "updatedUtc": "2026-12-05T21:17:07.0586469Z"
         },
         {
           "id": "75e9d4d8-ee46-406b-9ead-f6282d2ee49d",
@@ -216584,7 +216946,7 @@
           "friendlyName": "PaleLake2",
           "sourceSubroomReferenceText": "Lake Middle",
           "destinationSubroomReferenceText": "Craftmetal",
-          "requirements": "(Swim AND Faydown Cloak AND ( Cling Grip either OR easy Scuttlebrace ))\n\nOR (Faydown AND clawline right x 2 AND \n((hard [hunter,wanderer] voltwater pogo OR (medium hunter voltwater pogo x 2 AND medium flintslate stall x 1)) AND (Cling Grip either OR medium Scuttlebrace OR ledge grab right OR hard hunter voltwater pogo x 1)))\n\nOR (cbt hunter voltwater pogo x 2 AND faydown) \nOR cbt hunter voltwater pogo x 3 \n\n",
+          "requirements": "(Swim AND Faydown Cloak AND ( Cling Grip either OR easy Scuttlebrace ))\n\nOR (Faydown AND clawline right x 2 AND \n((hard [hunter,wanderer] voltwater pogo OR (medium hunter voltwater pogo x 2 AND medium flintslate stall x 1)) AND (Cling Grip either OR medium Scuttlebrace OR ledge grab right OR hard hunter voltwater pogo x 1))) SEE Craftmetal Voltwater Pogo\n\nOR (cbt hunter voltwater pogo x 2 AND faydown) \nOR cbt hunter voltwater pogo x 3 \n\n",
           "notes": "Voltvessel water pogo crusade was here 17/11",
           "enableAnnotation": true,
           "sceneUnitX": 313.92279052734375,
@@ -216595,7 +216957,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-28T15:04:00.215097Z",
-          "updatedUtc": "2026-11-21T16:14:05.3365446Z"
+          "updatedUtc": "2026-12-05T20:32:53.2770256Z"
         },
         {
           "id": "83876189-86a1-4bb6-9e7a-3363f01e7e2f",
@@ -220671,7 +221033,7 @@
           "friendlyName": "mid to halfway",
           "sourceSubroomReferenceText": "mid climb first",
           "destinationSubroomReferenceText": "halfway up",
-          "requirements": "(cling grip right AND faydown)  OR\n(cling grip left AND faydown AND scuttlebrace AND clawline left) OR\n(cling grip both AND (clawline both OR (clawline right AND drifter\u0027s cloak) OR (proficient movement AND dash both))) OR\nhard shaman scuttle slide",
+          "requirements": "(cling grip right AND faydown AND (intended pogo off bloatroach OR clawline right OR sharpdart OR drifters OR dash right)) OR\n(cling grip left AND faydown AND scuttlebrace AND (clawline left OR sharpdart)) OR\n(cling grip both AND (clawline both OR (clawline right AND drifter\u0027s cloak) OR (proficient movement AND dash both))) OR\nhard shaman scuttle slide",
           "notes": "brick",
           "enableAnnotation": true,
           "sceneUnitX": 47.71035385131836,
@@ -220682,7 +221044,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-25T23:10:58.0264157Z",
-          "updatedUtc": "2026-12-05T00:43:31.8971611Z"
+          "updatedUtc": "2026-12-05T22:05:24.5445131Z"
         },
         {
           "id": "86234de6-41f3-4832-8ab1-da03e2ff7290",
@@ -229847,7 +230209,7 @@
           "friendlyName": "gap 1",
           "sourceSubroomReferenceText": "left exit area",
           "destinationSubroomReferenceText": "upper left alcove",
-          "requirements": "drifter\u0027s cloak \nOR clawline right\nOR (easy hunter pogo AND ( sharpdart x 2 OR easy voltvessels stall x 3 OR Medium silkshot original stall x 3 ( silkshot only works if in a top tool slot apparently?) OR easy flea brew stall x 4) )\nOR (easy beast pogo AND ( Faydown cloak OR sharpdart x 1 OR dash right OR run OR easy voltvessels stall x 2 OR Hard silkshot original stall x 2 OR easy flintslate stall x 3 OR easy plasmium stall x 3 OR easy air bind stall x 1 OR ( Ledge grab right AND flea brew )OR easy rune rage stall x 2 OR easy silkspear stall x 3 OR easy cross stitch stall x 2 OR easy pale nails stall x 2 OR easy thread storm stall x 2 OR easy flea brew stall x 3 ))\nOR (easy architect pogo AND ((run AND easy voltvessels stall x 3) OR medium voltvessels stall x 3 OR medium [plasmium,flea brew] stall x 4 OR hard silkshot original stall x 3 ))\nOR ( flea brew AND easy voltvessels stall x 6 )",
+          "requirements": "drifter\u0027s cloak \nOR clawline right\nOR (easy hunter pogo AND ( sharpdart x 2 OR easy voltvessels stall x 3 OR Medium silkshot original stall x 3 ( silkshot only works if in a top tool slot apparently?) OR easy flea brew stall x 4) ) SEE Voltpogo Slide\nOR (easy beast pogo AND ( Faydown cloak OR sharpdart x 1 OR dash right OR run OR easy voltvessels stall x 2 OR Hard silkshot original stall x 2 OR easy flintslate stall x 3 OR easy plasmium stall x 3 OR easy air bind stall x 1 OR ( Ledge grab right AND flea brew )OR easy rune rage stall x 2 OR easy silkspear stall x 3 OR easy cross stitch stall x 2 OR easy pale nails stall x 2 OR easy thread storm stall x 2 OR easy flea brew stall x 3 ))\nOR (easy architect pogo AND ((run AND easy voltvessels stall x 3) OR medium voltvessels stall x 3 OR medium [plasmium,flea brew] stall x 4 OR hard silkshot original stall x 3 ))\nOR ( flea brew AND easy voltvessels stall x 6 )",
           "notes": "one way only - or was it\n\nNot just silkshot, you can only use tools to cancel a pogo if you are not holding down (so they have to be in the top slot).",
           "enableAnnotation": true,
           "sceneUnitX": 32.03005599975586,
@@ -229858,7 +230220,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-17T02:20:56.7454765Z",
-          "updatedUtc": "2026-11-25T17:05:04.1885172Z"
+          "updatedUtc": "2026-12-05T20:25:52.5641123Z"
         },
         {
           "id": "9e142554-60ea-4951-bcbf-ca4811d45988",
@@ -267639,7 +268001,7 @@
           "friendlyName": "lower platforms",
           "sourceSubroomReferenceText": "the floor is lava",
           "destinationSubroomReferenceText": "spool fragment area",
-          "requirements": "(Silk Soar AND (Proficient Movement OR Magma Bell OR faydown OR cling grip right)) OR (Faydown Cloak AND (Ledge Grab left OR Cling Grip either OR dash left OR easy Scuttlebrace OR Clawline left OR Sharpdart OR run)) OR (Sprint AND Cling Grip left) OR ((Clawline left OR Sharpdart) AND (Cling Grip left OR Ledge Grab left OR (medium Scuttlebrace AND Proficient Movement))) OR ((Clawline left x 2 AND (Drifter\u0027s Cloak OR Flea Brew OR Easy [Flea Brew, Voltvessels] stall OR Easy [Architect, Beast] Charge))) OR (Clawline left x 3 AND Medium Flintslate Stall) OR (Sharpdart x 2 AND (Drifter\u0027s Cloak OR (Flea Brew AND Medium Flea Brew Stall))) OR easy shaman scuttle slide OR easy pogo off flintstone flyer\nOR Activate Deep Docks - Spool East lever - AKA the one that makes the carefully crafted logic worthless ",
+          "requirements": "(Silk Soar AND ((Proficient Movement SEE Magma Bell-less Soar) OR Magma Bell OR faydown OR cling grip right)) OR (Faydown Cloak AND (Ledge Grab left OR Cling Grip either OR dash left OR easy Scuttlebrace OR Clawline left OR Sharpdart OR run)) OR (Sprint AND Cling Grip left) OR ((Clawline left OR Sharpdart) AND (Cling Grip left OR Ledge Grab left OR (medium Scuttlebrace AND Proficient Movement))) OR ((Clawline left x 2 AND (Drifter\u0027s Cloak OR Flea Brew OR Easy [Flea Brew, Voltvessels] stall OR Easy [Architect, Beast] Charge))) OR (Clawline left x 3 AND Medium Flintslate Stall) OR (Sharpdart x 2 AND (Drifter\u0027s Cloak OR (Flea Brew AND Medium Flea Brew Stall))) OR easy shaman scuttle slide OR easy pogo off flintstone flyer\nOR Activate Deep Docks - Spool East lever - AKA the one that makes the carefully crafted logic worthless ",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 52.832,
@@ -267650,7 +268012,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-08T06:22:32.205763Z",
-          "updatedUtc": "2026-12-04T03:09:52.3955598Z"
+          "updatedUtc": "2026-12-05T19:36:55.3435685Z"
         },
         {
           "id": "c65817fb-7783-4570-8915-f05acbc1bf0b",
@@ -273991,7 +274353,7 @@
           "friendlyName": "Wall",
           "sourceSubroomReferenceText": "Bottom",
           "destinationSubroomReferenceText": "Pinstress Arena",
-          "requirements": "Silk Soar OR ( ( Cling Grip Both OR ( Cling Grip Left AND Spike Pogo ) ) AND ( ( Faydown Cloak AND intended pogo off driftlin AND Spike Pogo ) OR ( Clawline Both AND intended pogo off driftlin ) OR ( Hard Reaper crest Pogo AND Dash Both AND Sprint Both AND Drifters Cloak AND Hard Flea Brew Stall AND Hard Air Bind Stall ) ) ) ",
+          "requirements": "( ( Cling Grip Both OR ( Cling Grip Left AND Spike Pogo ) ) AND ( ( Faydown Cloak AND intended pogo off driftlin AND Spike Pogo ) OR ( Clawline Both AND intended pogo off driftlin ) OR ( Hard Reaper crest Pogo AND Dash Both AND Sprint Both AND Drifters Cloak AND Hard Flea Brew Stall AND Hard Air Bind Stall ) ) ) \n\nOR (elite ball knowledge AND easy silk soar cancel AND easy damage boost 3 SEE Mount Fay - Silk Soar to Top)",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 71.62803649902344,
@@ -274002,7 +274364,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-09T09:30:11.8142716Z",
-          "updatedUtc": "2026-11-14T22:13:34.9339282Z"
+          "updatedUtc": "2026-12-05T21:43:00.3539577Z"
         },
         {
           "id": "8b1f0871-962b-44ae-ae7b-5f0edf9b4e4b",
@@ -274105,7 +274467,7 @@
           "friendlyName": "Upper Wall",
           "sourceSubroomReferenceText": "Pinstress Arena",
           "destinationSubroomReferenceText": "Top",
-          "requirements": "Silk Soar OR ( Cling Grip Both AND ( ( Clawline Both OR Faydown Cloak ) OR ( Dash Both AND Drifters Cloak AND Sharpdart AND Proficient movement ) ) )",
+          "requirements": "( Cling Grip Both AND ( ( Clawline Both OR Faydown Cloak ) OR ( Dash Both AND Drifters Cloak AND Sharpdart AND Proficient movement ) ) )\n\nOR (elite ball knowledge AND silk soar SEE Mount Fay - Silk Soar to Top)",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 39.27309036254883,
@@ -274116,7 +274478,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-09T09:48:46.8728232Z",
-          "updatedUtc": "2026-10-20T08:17:34.3464034Z"
+          "updatedUtc": "2026-12-05T21:43:50.1965385Z"
         },
         {
           "id": "92831ac3-324f-4c87-94f7-2a47ebb2f966",
@@ -292496,7 +292858,7 @@
       "referenceId": "far fields deep docks backdoor",
       "friendlyName": "Far Fields Deep Docks Backdoor",
       "inGameId": "Dock_03b",
-      "contributors": "herounit",
+      "contributors": "herounit, Cry",
       "comments": null,
       "sceneMinX": 131.66615295410156,
       "sceneMinY": 78.20134735107422,
@@ -292514,7 +292876,7 @@
       "isArchived": false,
       "archivedUtc": null,
       "createdUtc": "2026-08-08T20:09:59.6937364Z",
-      "updatedUtc": "2026-11-15T00:45:54.1810501Z",
+      "updatedUtc": "2026-12-05T18:36:32.7519801Z",
       "subrooms": [
         {
           "id": "e2009b18-5532-4298-b595-511f27516d72",
@@ -292976,7 +293338,7 @@
           "friendlyName": "Horizontal",
           "sourceSubroomReferenceText": "Left",
           "destinationSubroomReferenceText": "Right",
-          "requirements": "ledge grab left OR faydown cloak OR silk soar OR (advanced knowledge AND easy shaman pogo) OR (easy pogo off Drapemite AND medium damage boost off Choir Bellbearer) OR easy scuttlebrace",
+          "requirements": "ledge grab left OR faydown cloak OR silk soar \nOR (advanced knowledge AND easy glitch AND easy shaman pogo) \nOR (easy pogo off Drapemite AND medium damage boost off Choir Bellbearer)\nOR easy scuttlebrace\nOR cling grip either",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 89.72816467285156,
@@ -292987,7 +293349,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-14T19:43:19.9962153Z",
-          "updatedUtc": "2026-11-02T12:04:17.898083Z"
+          "updatedUtc": "2026-12-05T20:30:30.3557522Z"
         }
       ],
       "checks": [
@@ -310491,7 +310853,7 @@
           "friendlyName": "Mask Shard",
           "sourceSubroomReferenceText": "Left Lower",
           "destinationSubroomReferenceText": "Mask Shard",
-          "requirements": "(medium silk soar cancel AND (faydown OR cling grip right OR dash left OR clawline left OR sharpdart OR easy [beast,hunter,architect] pogo OR easy voltvessels stall OR (medium shaman pogo AND ledge grab left)))\n\nOR (silk soar AND (Faydown AND (medium shaman pogo OR ((ledge grab left OR cling grip left) AND (easy [beast,shaman,architect,reaper] pogo OR medium [hunter,wanderer,witch] pogo)))))\n\nOR (faydown AND spike pogo AND cling grip right)",
+          "requirements": "(medium silk soar cancel AND (faydown OR cling grip right OR dash left OR clawline left OR sharpdart OR easy [beast,hunter,architect] pogo OR easy voltvessels stall OR (medium shaman pogo AND ledge grab left))) SEE Mask Shard Soar Cancel\n\nOR (silk soar AND (Faydown AND (medium shaman pogo OR ((ledge grab left OR cling grip left) AND (easy [beast,shaman,architect,reaper] pogo OR medium [hunter,wanderer,witch] pogo)))))\n\nOR (faydown AND spike pogo AND cling grip right)",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 46.047607421875,
@@ -310502,7 +310864,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-13T01:42:01.5098768Z",
-          "updatedUtc": "2026-11-27T07:40:10.3178776Z"
+          "updatedUtc": "2026-12-05T20:31:01.6670869Z"
         }
       ],
       "checks": [
@@ -313776,6 +314138,22 @@
           "archivedUtc": null,
           "createdUtc": "2026-10-10T07:00:49.599459Z",
           "updatedUtc": "2026-10-17T04:42:43.2172542Z"
+        },
+        {
+          "id": "85e4af06-cd86-48a1-8ffd-e2b76d75d074",
+          "referenceId": "hanging rosaries",
+          "friendlyName": "hanging rosaries",
+          "notes": null,
+          "sceneUnitX": 20.471450805664062,
+          "sceneUnitY": 7.415,
+          "sceneUnitWidth": 10.136964797973633,
+          "sceneUnitHeight": 8.0717000579834,
+          "enableAnnotation": true,
+          "sortOrder": 8,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T20:19:13.2158185Z",
+          "updatedUtc": "2026-12-05T20:19:39.9663482Z"
         }
       ],
       "transitions": [
@@ -314234,6 +314612,44 @@
           "archivedUtc": null,
           "createdUtc": "2026-10-10T07:02:50.8884093Z",
           "updatedUtc": "2026-10-10T07:04:30.7774738Z"
+        },
+        {
+          "id": "4a9c463a-240e-470b-aade-71a9f89f221c",
+          "alias": "H1",
+          "friendlyName": "hanging rosaries 1",
+          "sourceSubroomReferenceText": "rosaries room",
+          "destinationSubroomReferenceText": "hanging rosaries",
+          "requirements": "none",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": null,
+          "sceneUnitY": null,
+          "sortOrder": 18,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T20:20:08.3060027Z",
+          "updatedUtc": "2026-12-05T20:20:41.9137107Z"
+        },
+        {
+          "id": "8820385a-a969-4249-848f-eca9c16c7f40",
+          "alias": "H2",
+          "friendlyName": "hanging rosaries 2",
+          "sourceSubroomReferenceText": "lower section",
+          "destinationSubroomReferenceText": "hanging rosaries",
+          "requirements": "elite ball knowledge AND CBT glitch AND cbt curveclaw use SEE Curveclaw glitched tool snipe",
+          "notes": "Thank you, Nio",
+          "enableAnnotation": true,
+          "sceneUnitX": null,
+          "sceneUnitY": null,
+          "sortOrder": 19,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2026-12-05T20:20:11.7063829Z",
+          "updatedUtc": "2026-12-05T20:27:39.3900223Z"
         }
       ],
       "checks": [
@@ -314249,7 +314665,7 @@
           "localPositionZ": 0,
           "annotationSceneUnitX": 27.3294239,
           "annotationSceneUnitY": 15.2928438,
-          "subroomReferenceText": "rosaries room",
+          "subroomReferenceText": "hanging rosaries",
           "requirements": "nothing",
           "notes": "",
           "locationType": "resource",
@@ -314260,7 +314676,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-03T16:15:52.8283808Z",
-          "updatedUtc": "2026-10-17T04:47:32.182642Z"
+          "updatedUtc": "2026-12-05T20:19:54.2177255Z"
         },
         {
           "id": "47827f07-09f7-419b-8c59-4ec883ac272c",
@@ -314274,7 +314690,7 @@
           "localPositionZ": 0,
           "annotationSceneUnitX": 28.4338169,
           "annotationSceneUnitY": 16.25,
-          "subroomReferenceText": "rosaries room",
+          "subroomReferenceText": "hanging rosaries",
           "requirements": "nothing",
           "notes": "",
           "locationType": "resource",
@@ -314285,7 +314701,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-03T16:15:55.7285253Z",
-          "updatedUtc": "2026-10-17T04:47:46.6208105Z"
+          "updatedUtc": "2026-12-05T20:19:57.5284832Z"
         },
         {
           "id": "aad0ff0a-2e9a-4969-9cc1-7c9c40789593",
@@ -314324,7 +314740,7 @@
           "localPositionZ": 0,
           "annotationSceneUnitX": 28.11,
           "annotationSceneUnitY": 11.03742,
-          "subroomReferenceText": "rosaries room",
+          "subroomReferenceText": "hanging rosaries",
           "requirements": "nothing",
           "notes": "",
           "locationType": "resource",
@@ -314335,7 +314751,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-03T16:17:40.5554727Z",
-          "updatedUtc": "2026-10-17T04:47:54.7083659Z"
+          "updatedUtc": "2026-12-05T20:20:00.7666584Z"
         },
         {
           "id": "abba0ea9-2a61-4789-adc8-a36af5ecd737",

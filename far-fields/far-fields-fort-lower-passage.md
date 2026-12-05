@@ -13,6 +13,12 @@
 | S3 | rosary threads | ✓ |
 | S4 | this god damn single thread | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Pimpillo Rosary Snipe](https://www.youtube.com/watch?v=CIS4dYgk0ZU) | Pimpillo Rosary Snipe |  |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -28,8 +34,8 @@
 | MJ | massive jump | the pit of despair | the highest highs | ledge grab right OR cling grip right OR easy scuttlebrace OR easy shaman pogo OR (easy pogo off Fertid AND easy reaper pogo) OR silk soar OR faydown cloak |  | Verified | ✓ |  |
 | RC | rosary connection | the highest highs | rosary threads | none |  | Verified |  |  |
 | RC | rosary connection | rosary threads | the highest highs | none |  | Verified |  |  |
-| RTS | rosary thread snipe | the pit of despair | rosary threads | easy [curveclaw, conchcutter] use  OR medium pimpillo use |  | Verified | ✓ |  |
-| SRS | sentry rosaries snipe | the pit of despair | this god damn single thread | easy [curveclaw, conchcutter] use  OR hard pimpillo use |  | Verified | ✓ |  |
+| RTS | rosary thread snipe | the pit of despair | rosary threads | easy &#91;curveclaw&#44; conchcutter&#93; use  OR medium pimpillo use (see [Pimpillo Rosary Snipe](https://www.youtube.com/watch?v=CIS4dYgk0ZU)) |  | Verified | ✓ |  |
+| SRS | sentry rosaries snipe | the pit of despair | this god damn single thread | easy &#91;curveclaw&#44; conchcutter&#93; use  OR hard pimpillo use (see [Pimpillo Rosary Snipe](https://www.youtube.com/watch?v=CIS4dYgk0ZU)) |  | Verified | ✓ |  |
 
 ## Check Locations
 

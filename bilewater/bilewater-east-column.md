@@ -15,6 +15,12 @@
 | S5 | nest | ✓ |
 | S6 | small plat | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Swimless Weavenest Murglin](https://youtu.be/KTZnpfeERxA) | Swimless Weavenest Murglin | You can chain flintslate and clawline to travel almost perfectly horizontally&#46;  Three tool pouches or one tool pouch and shell satchel required&#46; |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -32,8 +38,8 @@
 | FM | Floor to middle | middle | floor | none |  | Verified | ✓ |  |
 | MU | middle to upper | middle | upper | Silk soar OR scuttlebrace OR (cling grip left AND faydown) OR (cling grip right AND  (clawline left OR sharpdart OR easy beast pogo OR dash left OR faydown OR drifter's))  OR (CBT shaman pogo AND CBT damage boost off miremite x 5 (without swamp squits!)) |  | Verified | ✓ |  |
 | MU | middle to upper | upper | middle | none |  | Verified | ✓ |  |
-| FN | floor to nest | floor | nest | swim OR (proficient movement AND medium flintslate stall x 5 AND clawline left x 6 AND faydown cloak) |  | Verified | ✓ |  |
-| FN | floor to nest | nest | floor | swim OR (proficient movement AND medium flintslate stall x 5 AND clawline right x 6 AND faydown cloak) |  | Verified | ✓ |  |
+| FN | floor to nest | floor | nest | swim OR &#40;proficient movement AND medium flintslate stall x 5 AND clawline right x 6 AND faydown cloak (see [Swimless Weavenest Murglin](https://youtu.be/KTZnpfeERxA))&#41; |  | Verified | ✓ |  |
+| FN | floor to nest | nest | floor | swim OR &#40;proficient movement AND medium flintslate stall x 5 AND clawline left x 6 AND faydown cloak (see [Swimless Weavenest Murglin](https://youtu.be/KTZnpfeERxA))&#41; |  | Verified | ✓ |  |
 | MBW | middle to behind wall | middle | behind wall | break wall left |  | Verified | ✓ |  |
 | MBW | middle to behind wall | behind wall | middle | break wall right |  | Verified | ✓ |  |
 | FSP | floor to small plat | floor | small plat | cling grip left OR scuttlebrace OR (faydown AND (ledge grab either OR cling grip right))  OR (medium [beast,architect,shaman] pogo AND medium pogo off swamp squit) |  | Verified | ✓ |  |

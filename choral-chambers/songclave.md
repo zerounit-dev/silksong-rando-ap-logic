@@ -33,12 +33,20 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | White Key | Base | none |  | Verified | collectible | ✓ |  |
+| 1 | White Key | Base | none |  | Verified | collectible | ✓ | in vanilla, jubliana picks this up if you haven't |
 | 2 | Wish: Pain, Anguish and Misery | Base | Act 3 AND Defeat Trobbio IN Trobbio |  | Verified | event |  |  |
 | 3 | Meet the Caretaker | Base | activate Bellshrine Enclave - lever  IN bellshrine-enclave |  | Verified | logic-point | ✓ |  |
 | 4 | Reach Songclave | Base | none |  | Verified | logic-point |  | Used for Savage Beastfly wish. |
 | 5 | Songclave - bench | Base | none |  | Verified | bench | ✓ |  |
 | 6 | Songclave Spawn | Base | none |  | Verified | spawn |  |  |
+| 7 | Ascendant's Grip | Base | after THE The Wandering Merchant Wish Granted AND spend 350 rosaries |  | Verified | collectible |  |  |
+| 8 | Mask Shard | Base | after THE The Wandering Merchant Wish Granted AND spend 750 rosaries |  | Verified | collectible |  |  |
+| 9 | Simple Key | Base | after THE The Wandering Merchant Wish Granted AND  spend 650 rosaries |  | Verified | collectible |  |  |
+| 10 | Spool Extender | Base | after THE The Wandering Merchant Wish Granted AND  spend 720 rosaries |  | Verified | collectible |  |  |
+| 11 | Spider Strings | Base | after THE The Wandering Merchant Wish Granted AND  after THE The Lost Merchant Wish Granted AND  spend 320 rosaries |  | Verified | collectible |  |  |
+| 12 | Spool Fragment | Base | after THE The Wandering Merchant Wish Granted AND  after THE The Lost Merchant Wish Granted AND  spend 500 rosaries |  | Verified | collectible |  |  |
+| 13 | Craftmetal | Base | after THE The Wandering Merchant Wish Granted AND  after THE The Lost Merchant Wish Granted AND  spend 180 rosaries |  | Verified | collectible |  |  |
+| 14 | Choral Commandment | Base | after THE The Wandering Merchant Wish Granted AND  after THE The Lost Merchant Wish Granted AND  spend 180 rosaries |  | Verified | collectible |  |  |
 
 ## Room Images
 

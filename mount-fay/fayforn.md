@@ -15,6 +15,12 @@
 | S5 | Bench Entrance | ✓ |
 | S6 | Left Exit Inner | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Mount Fay &#45; Silk Soar to Top](https://youtu.be/WZreNF402bI) | Mount Fay &#45; Silk Soar to Top | Last segment of the video&#46; |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -37,7 +43,7 @@
 | CR | Crossing | Left Exit | Fayforn | Drifters Cloak  OR (faydown AND (cling grip left OR easy scuttlebrace)) OR (proficient movement AND cling grip left AND dash right AND clawline left x 1 AND (cling grip right OR easy scuttlebrace)) |  | Verified | ✓ | old logic: Drifters |
 | CR | Crossing | Fayforn | Left Exit | Dash Left OR Sprint Left OR Drifters Cloak OR Faydown Cloak OR Clawline Left OR Sharpdart  OR easy [hunter,reaper,beast,witch,architect] pogo OR medium shaman pogo OR easy wanderer charge |  | Verified | ✓ | OR easy naked pogo.  you can't really reach fayforn naked tho |
 | BL | drop | Bench Entrance | Lower Entrance | none |  | Verified | ✓ |  |
-| BL | drop | Lower Entrance | Bench Entrance | easy silk soar cancel 2 |  | Verified | ✓ | old logic: Silk Soar |
+| BL | drop | Lower Entrance | Bench Entrance | &#40;elite ball knowledge AND easy silk soar cancel x 2 (see [Mount Fay &#45; Silk Soar to Top](https://youtu.be/WZreNF402bI))&#41; |  | Verified | ✓ | old logic: Silk Soar |
 | WBL | Workbench to Left | Bench Entrance | Left Exit | drifters OR (easy silk soar cancel x 1 AND (faydown OR cling grip right OR easy scuttlebrace)) |  | Verified | ✓ | new! |
 | WT2 | Wind Tunnel 2 | Left Exit | Lower Entrance | clawline right x 7 OR faydown OR (dash right AND ((clawline left x 1 AND cling grip left) OR easy [reaper,witch,architect,shaman] pogo OR medium wanderer pogo OR (elite ball knowledge AND (cloaked OR hard damage boost x 3 (there is a tight spot you can jump on, so only dash right is enough, even naked, but with damage tanks from freezing))))) |  | Verified | ✓ | new! |
 | WT3 | Wind Tunnel 3 | Left Exit | Drop | faydown OR (medium shaman pogo AND (clawline right x 7 OR (dash right AND ledge grab right))) |  | Verified | ✓ | new! |

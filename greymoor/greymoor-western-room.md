@@ -16,6 +16,13 @@
 | S6 | door cage | ✓ |
 | S7 | wood corridor | ✓ |
 | S8 | tiny platform | ✓ |
+| S9 | hanging rosaries | ✓ |
+
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Curveclaw glitched tool snipe](https://youtu.be/oQgKAf0Nm7o) | Curveclaw glitched tool snipe | why do i hear curveclaw slicing through the air &#126;very likeable Silk snipper |
 
 ## Room Transitions
 
@@ -48,14 +55,16 @@
 | PG5 | platform gap 5 | upper section | tiny platform | faydown cloak OR clawline right x 2 OR sharpdart x 2 OR ((easy pogo off fluttermite AND (ACT 1 OR ACT 2)) AND (sharpdart x 1 OR clawline right x 1)) OR progressive swift step 1 right  OR ledge grab right OR cling grip right OR easy beast pogo OR medium shaman pogo |  | Verified | ✓ |  |
 | F2 | fall 2 | tiny platform | middle section | nothing |  | Verified | ✓ |  |
 | F2 | fall 2 | middle section | tiny platform | silk soar |  | Verified | ✓ |  |
+| H1 | hanging rosaries 1 | rosaries room | hanging rosaries | none |  | Verified |  |  |
+| H2 | hanging rosaries 2 | lower section | hanging rosaries | elite ball knowledge AND CBT glitch AND cbt curveclaw use (see [Curveclaw glitched tool snipe](https://youtu.be/oQgKAf0Nm7o)) |  | Verified |  | Thank you, Nio |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Greymoor - hanging rosaries below scissor fucker | rosaries room | nothing |  | Verified | resource | ✓ |  |
-| 2 | Greymoor - the other hanging rosaries below scissor fucker | rosaries room | nothing |  | Verified | resource | ✓ |  |
-| 3 | Greymoor - Rosary Dish (scissor fucker mortage) | rosaries room | nothing |  | Verified | resource | ✓ |  |
+| 1 | Greymoor - hanging rosaries below scissor fucker | hanging rosaries | nothing |  | Verified | resource | ✓ |  |
+| 2 | Greymoor - the other hanging rosaries below scissor fucker | hanging rosaries | nothing |  | Verified | resource | ✓ |  |
+| 3 | Greymoor - Rosary Dish (scissor fucker mortage) | hanging rosaries | nothing |  | Verified | resource | ✓ |  |
 | 4 | tower entrance door | tower entrance | break lever right OR break lever left OR break lever up |  | Verified | blockade | ✓ |  |
 | 5 | Greymoor - that one rosary i hate in tiny platform to the right | tiny platform | nothing |  | Verified | resource | ✓ |  |
 | 6 | Silk Snipper 1 | wood corridor | nothing |  | Verified | enemy | ✓ |  |
