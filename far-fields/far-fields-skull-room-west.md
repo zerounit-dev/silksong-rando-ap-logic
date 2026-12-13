@@ -63,8 +63,8 @@
 | 8 | upper left blast rock blockade | relic alcove | break blast rock left |  | Verified | blockade | ✓ |  |
 | 9 | Garmond and Zaza Act 3 Meeting Far Fields East | main floor | Black Thread World Spawn |  | Verified | event | ✓ |  |
 | 10 | Fertid 1 | upper left exit area | needle any |  | Verified | enemy | ✓ |  |
-| 11 | Hoker 1 | main floor platform | needle any |  | Verified | enemy | ✓ |  |
-| 12 | Hoker 2 | main floor | needle any |  | Verified | enemy | ✓ |  |
+| 11 | Hoker 1 | main floor platform | needle any |  | Verified | enemy | ✓ | Spawn conditions: visitedBoneEast14b=false  This is interesting, as supposedly visitedBoneEast14b gets set to false instead of true upon entering the room. - hero, 12/6/26 |
+| 12 | Hoker 2 | main floor | Visit The Citadel AND needle any |  | Verified | enemy | ✓ | Spawn conditions: visitedCitadel=true |
 | 13 | Hoker 3 | bone bridge silo | needle any |  | Verified | enemy | ✓ |  |
 | 14 | Pilgrim Pouncer 1 | rosary alcove | Normal World Spawn AND needle any |  | Verified | enemy | ✓ |  |
 | 15 | Pilgrim Groveller 1 | main floor | Normal World Spawn AND needle any |  | Verified | enemy | ✓ |  |
@@ -74,7 +74,7 @@
 | 19 | Pilgrim Pouncer 3 | main floor | Normal World Spawn AND needle any |  | Verified | enemy | ✓ |  |
 | 20 | Pilgrim Hulk 1 | main floor | Black Thread World Spawn AND needle any |  | Verified | enemy | ✓ |  |
 | 21 | Winged Pilgrim 2 | main floor | Black Thread World Spawn AND needle any |  | Verified | enemy | ✓ |  |
-| 22 | Shardillard 1 | bone bridge | needle any |  | Verified | enemy | ✓ |  |
+| 22 | Shardillard 1 | bone bridge | complete THE faydown cloak AND needle any |  | Verified | enemy | ✓ | Spawn conditions: hasDoubleJump=true  Using the faydown location instead of item check for consistency - hero, 12/6/26 |
 | 23 | Fertid 3 | bone bridge | needle any |  | Verified | enemy | ✓ |  |
 
 ## Room Images

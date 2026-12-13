@@ -25,17 +25,17 @@ No subroom connections defined.
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | sharpdart | weavenest hall | none |  | Verified | collectible | ✓ |  |
-| 2 | Grom 1 | weavenest hall | none |  | Verified | enemy | ✓ |  |
-| 3 | Grom 2 | weavenest hall | none |  | Verified | enemy | ✓ |  |
-| 4 | Grom 3 | weavenest hall | none |  | Verified | enemy | ✓ |  |
-| 5 | Grom 4 | weavenest hall | none |  | Verified | enemy | ✓ |  |
-| 6 | Grom 5 | weavenest hall | none |  | Verified | enemy | ✓ |  |
-| 7 | Grom 6 | weavenest hall | none |  | Verified | enemy | ✓ |  |
-| 8 | Grom 7 | weavenest hall | none |  | Verified | enemy | ✓ |  |
-| 9 | Grom 8 | weavenest hall | none |  | Verified | enemy | ✓ |  |
-| 10 | Grom 9 | weavenest hall | none |  | Verified | enemy | ✓ |  |
-| 11 | Grom 10 | weavenest hall | none |  | Verified | enemy | ✓ |  |
-| 12 | Gromling 1 | weavenest hall | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 2 | Grom 1 | weavenest hall | invalid (see spawner) |  | Verified | enemy |  |  |
+| 3 | Grom 2 | weavenest hall | invalid (see spawner) |  | Verified | enemy |  |  |
+| 4 | Grom 3 | weavenest hall | invalid (see spawner) |  | Verified | enemy |  |  |
+| 5 | Grom 4 | weavenest hall | invalid (see spawner) |  | Verified | enemy |  |  |
+| 6 | Grom 5 | weavenest hall | invalid (see spawner) |  | Verified | enemy |  |  |
+| 7 | Grom 6 | weavenest hall | invalid (see spawner) |  | Verified | enemy |  |  |
+| 8 | Grom 7 | weavenest hall | invalid (see spawner) |  | Verified | enemy |  |  |
+| 9 | Grom 8 | weavenest hall | invalid (see spawner) |  | Verified | enemy |  |  |
+| 10 | Grom 9 | weavenest hall | invalid (see spawner) |  | Verified | enemy |  |  |
+| 11 | Grom 10 | weavenest hall | invalid (see spawner) |  | Verified | enemy |  |  |
+| 12 | Gromling 1 | weavenest hall | Normal World Spawn |  | Verified | enemy |  |  |
 | 13 | Gromling 2 | weavenest hall | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 14 | Gromling 3 | weavenest hall | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 15 | Gromling 4 | weavenest hall | Normal World Spawn |  | Verified | enemy | ✓ |  |
@@ -49,6 +49,9 @@ No subroom connections defined.
 | 23 | Weaver Servitor Broken (1) 1 | weavenest hall | none |  | Verified | enemy | ✓ |  |
 | 24 | Plasmid 1 | weavenest hall | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 | 25 | Plasmid 2 | weavenest hall | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 26 | Plasmidas 1 | weavenest hall | Invalid (Disabled) |  | Verified | enemy | ✓ |  |
+| 27 | Grom Spawner 1 | weavenest hall | none |  | Verified | enemy | ✓ |  |
+| 28 | Grom Spawner 2 | weavenest hall | none |  | Verified | enemy | ✓ |  |
 
 ## Notes
 

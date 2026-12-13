@@ -42,15 +42,15 @@
 | LC | left to chest | chest plat | left area upper | (dash left AND faydown cloak AND drifter's cloak) OR (clawline left x 5) |  | Verified | ✓ |  |
 | MLR | mid to low right | middle area | low right | none (falling) |  | Verified | ✓ |  |
 | MLR | mid to low right | low right | middle area | faydown cloak OR ledge grab left OR silk soar OR cling grip left |  | Verified | ✓ |  |
-| LRR | low right to right | low right | right plat | faydown cloak OR silk soar |  | Verified | ✓ |  |
+| LRR | low right to right | low right | right plat | faydown cloak OR silk soar OR (hard pogo off muckroach AND (cloaked OR ledge grab right OR cling grip right)) |  | Verified | ✓ |  |
 | LRR | low right to right | right plat | low right | none |  | Verified | ✓ | falling |
 | LRK | low right to keeper | low right | right keeper plat | faydown cloak OR ledge grab either OR silk soar OR cling grip either OR easy damage boost OR proficient movement |  | Verified | ✓ | Proficient movement can get a pogo from the swinging spikes. |
 | LRK | low right to keeper | right keeper plat | low right | none |  | Verified | ✓ | falling |
 | MRK | mid to right keep | middle area | right keeper plat | none |  | Verified | ✓ | spike balls |
 | MRK | mid to right keep | right keeper plat | middle area | none |  | Verified | ✓ | Just pogoing them spikey ball pendulums thingermajingers |
-| MKR | mid keeper to right | right keeper plat | right plat | (easy beast pogo OR ledge grab right OR cling grip right) AND (drifter's cloak OR clawline right OR sharpdart OR dash right) |  | Verified | ✓ |  |
+| MKR | mid keeper to right | right keeper plat | right plat | ((easy [beast,shaman] pogo OR ledge grab right OR cling grip right) AND (drifter's cloak OR clawline right OR sharpdart OR dash right)) OR (run right AND ledge grab right AND proficient movement) |  | Verified | ✓ |  |
 | MKR | mid keeper to right | right plat | right keeper plat | (proficient movement AND clawline left) OR ((ledge grab left OR clawline left OR dash left) AND ledge grab left) OR (faydown cloak AND drifter's cloak) |  | Verified | ✓ |  |
-| RPD | right plat to door | right plat | right door | ledge grab right OR cling grip right OR faydown cloak OR clawline right OR sharpdart OR dash right OR easy beast pogo |  | Verified | ✓ |  |
+| RPD | right plat to door | right plat | right door | ledge grab right OR cling grip right OR faydown cloak OR clawline right OR sharpdart OR dash right OR easy [reaper,beast,shaman] pogo OR medium [hunter,wanderer,witch,architect] pogo OR proficient movement OR medium naked pogo |  | Verified | ✓ |  |
 | RPD | right plat to door | right door | right plat | none |  | Verified | ✓ | Can be done with regular pogos |
 | LAU | left area to upper -\|\|- | left area | left area upper | Silk soar OR faydown cloak OR cling grip left OR scuttlebrace OR medium [hunter,wanderer] voltwater pogo x 1 OR (cloaked AND medium damage boost x 1) |  | Verified | ✓ |  |
 | LAU | left area to upper -\|\|- | left area upper | left area | none (Falling) |  | Verified | ✓ |  |
@@ -69,7 +69,7 @@
 | 4 | The Lever Gettin' You Outta The North Hall | right door | hit switch up OR hit switch right OR hit switch left |  | Verified | switch | ✓ | Formerly: North Hall Door Switch |
 | 5 | Garmond and Zaza Meeting Sinner's Road | right plat | Act 2 AND complete Sleeping Garmond IN greymoor towers patio |  | Verified | event | ✓ | visit this room then time pass in another zone |
 | 6 | Secret Wall to the Mists | two way breakable wall | none (criteria on the connections) |  | Verified | blockade | ✓ |  |
-| 7 | Steven, the Roachkeeper | right plat | none |  | Verified | enemy | ✓ | Formerly: Roachkeeper 1 |
+| 7 | Steven, the Roachkeeper | right plat | can miss (linked to garmond encounter) |  | Verified | enemy | ✓ | Formerly: Roachkeeper 1  Spawn conditions: dust05EnemyClearedOut=false |
 | 8 | Sturgis, the Roachkeeper | left area upper | none |  | Verified | enemy | ✓ | Formerly: Roachkeeper 2 |
 | 9 | Phillip, the Roachkeeper | right keeper plat | none |  | Verified | enemy | ✓ | Formerly: Roachkeeper 3 |
 | 10 | Trash, the Muckroach | low right | none |  | Verified | enemy | ✓ | Formerly: Muckroach 1 |

@@ -45,10 +45,10 @@
 | 8 | Gleamlights | Lower Area | Spend 320 Rosaries AND Prereq Visit Bellhome IN Bellhome |  | Verified | collectible | ✓ |  |
 | 9 | Bell Lacquer | Lower Area | Spend 520 Rosaries AND Prereq Visit Bellhome IN Bellhome |  | Verified | collectible | ✓ |  |
 | 10 | Personal Spa | Lower Area | Get 2 Bellhome Items AND Spend 1100 Rosaries AND Prereq Visit Bellhome IN Bellhome |  | Verified | collectible | ✓ |  |
-| 11 | Gramophone | Lower Area | Get 6 Psalm Cylinders Turned In AND Spend 490 Rosaries AND Prereq Visit Bellhome IN Bellhome AND Prereq Desk |  | Verified | collectible | ✓ |  |
+| 11 | Gramophone | Lower Area | Spend 490 Rosaries  AND Get 6 Psalm Cylinders Turned In AND have Vaultkeepers Melody AND Prereq THE Visit Bellhome AND Prereq Desk |  | Verified | collectible | ✓ |  |
 | 12 | Bench | Lower Area | none |  | Verified | bench | ✓ |  |
 | 13 | Craw Summons | Lower Area | Craw Summons Ready |  | Verified | collectible | ✓ |  |
-| 14 | Bellhart Spawn | Lower Area | none |  | Verified | spawn |  |  |
+| 14 | Bellhart Spawn | Lower Area | none |  | Verified | start |  |  |
 
 ## Room Images
 

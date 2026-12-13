@@ -35,6 +35,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Dead Verdania Breakable Wall Left Side | Green Prince | Needle Up OR Needle Right OR Needle Down |  | Verified | blockade | ✓ | Same Wall |
 | 2 | Dead Verdania Breakable Wall Right Side | Right Transition | Needle Up OR Needle Left OR Needle Down |  | Verified | blockade | ✓ | Same Wall |
+| 3 | Conjoined Heart | Green Prince | defeat THE Clover Dancers Boss Fight |  | Verified | collectible | ✓ |  |
 
 ## Room Images
 

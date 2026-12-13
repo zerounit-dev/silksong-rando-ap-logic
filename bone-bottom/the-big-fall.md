@@ -38,7 +38,7 @@
 | T6 | top6 | top area | [Blasted Steps Map Edge (Coral_19)](../blasted-steps/blasted-steps-map-edge.md) | B6 | silk soar |  | Verified | ✓ |  |
 | T7 | top7 | top area | [Blasted Steps Map Edge (Coral_19)](../blasted-steps/blasted-steps-map-edge.md) | B7 | silk soar |  | Verified | ✓ |  |
 | UR | upper right | shellwood platform | [Shellwood Lower Toll bench (Shellwood_08c)](../shellwood/shellwood-lower-toll-bench.md) | L | none |  | Verified | ✓ |  |
-| MR | middle right | mosshome upper platform | [Mosshome Upper (Mosstown_02)](mosshome-upper.md) | L | clear left exit breakable wall IN mosshome upper |  | Verified | ✓ |  |
+| MR | middle right | mosshome upper platform | [Mosshome Upper (Mosstown_02)](mosshome-upper.md) | L | clear Mosshome - Commandment Relic Wall IN mosshome upper |  | Verified | ✓ |  |
 | LR | lower right | mosshome lower platform | [Mosshome Lower (Bone_11)](mosshome-lower.md) | L | none |  | Verified | ✓ |  |
 | UL | upper left | wormways upper platform | [Wormways Upper East (Crawl_01)](../wormways/wormways-upper-east.md) | R | none |  | Verified | ✓ |  |
 | LL | lower left | wormways lower platform | [Wormways Craggler Hallway (Crawl_04)](../wormways/wormways-craggler-hallway.md) | R | none |  | Verified | ✓ |  |

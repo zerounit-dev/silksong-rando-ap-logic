@@ -44,7 +44,7 @@
 | 5 | progressive tool pouch | ground floor | complete pin minigame 1 OR Act 3 |  | Verified | collectible |  | tool pouch will be available for free in act 3 if not already collected |
 | 6 | heavy rosary necklace | ground floor | complete pin minigame 2 |  | Verified | collectible |  |  |
 | 7 | straight pin | above grindle cell | none |  | Verified | collectible | ✓ |  |
-| 8 | Pilgrim Guide 1 | other cell | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 8 | Pilgrim Guide 1 | other cell | Normal World Spawn AND Can Miss (Throwing Pin Game) | TODO | Verified | enemy | ✓ | I'd like to see this enemy still around during the pin minigame given that it shouldn't interfere and will make it so you can't miss it.  Spawn conditions: IsPinGallerySetup=false |
 
 ## Room Images
 

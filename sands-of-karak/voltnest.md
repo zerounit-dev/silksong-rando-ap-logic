@@ -33,7 +33,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Volt Filament | Bottom | None |  | Verified | collectible | ✓ |  |
 | 2 | Voltstone | Bottom | None |  | Verified | lore | ✓ |  |
-| 3 | Boss: Voltwyrm | Bottom | Combat Requirements |  | Verified | enemy | ✓ |  |
+| 3 | Boss: Voltwyrm | Bottom | Combat Requirements |  | Verified | boss | ✓ | Spawn conditions: defeatedZapCoreEnemy=false |
 
 ## Room Images
 

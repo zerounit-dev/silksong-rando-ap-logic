@@ -24,7 +24,7 @@ No subroom connections defined.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Magnetite Dice |  | ( Complete Bankrupt Lumble OR Prereq Clawline Pickup IN Underworks Clawline Room OR Prereq THE cogwork dancers boss fight ) AND ( Act 1 OR Act 2 ) |  | Verified | collectible | ✓ |  |
 | 2 | Bankrupt Lumble |  | None |  | Verified | event | ✓ |  |
-| 3 | Lost Garmond Boss Fight |  | complete THE Hero's Call Wish Promised AND Combat Requirements |  | Verified | boss | ✓ |  |
+| 3 | Lost Garmond Boss Fight |  | complete THE Hero's Call Wish Promised AND Combat Requirements | TODO | Verified | boss | ✓ |  |
 | 4 | Hero's Call Wish Granted |  | defeat Lost Garmond Boss Fight |  | Verified | event |  |  |
 | 5 | Hero's Memento |  | defeat Lost Garmond Boss Fight |  | Verified | collectible |  |  |
 | 6 | Elder Pilgrim 1 |  | act 3 |  | Verified | enemy | ✓ |  |

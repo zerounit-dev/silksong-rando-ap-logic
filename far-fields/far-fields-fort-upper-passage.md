@@ -24,7 +24,10 @@
 
 | Name | Reference | Notes |
 | --- | --- | --- |
-| [Rosary Niche Conchcutter Snipe](https://www.youtube.com/watch?v=KctxQ01GtI0) | Niche Conchcutter Snipe | Line&#45;up for Conchcutters to snipe the Rosrary Niche Caches&#46; |
+| [Rosary Niche Conchcutter Snipe](https://www.youtube.com/watch?v=KctxQ01GtI0) | Niche Conchcutter Snipe | Line&#45;up for Conchcutters to snipe the Rosary Niche Caches&#46; |
+| [Skarr Rosary Heist &#40;Needle Strike&#41;](https://youtu.be/0cmY_tbt6NA?t=36) | Skarr Rosary Heist &#40;Needle Strike&#41; | Demonstration of Needle Strike EBK&#46; |
+| [Skarr Rosary Heist &#40;Silk Soar&#41;](https://youtu.be/0cmY_tbt6NA) | Skarr Rosary Heist &#40;Silk Soar&#41; | Demonstration of Silk Soar EBK&#46; |
+| [Skarr Rosary Heist &#40;Faydown and N&#46;Up&#41;](https://youtu.be/0cmY_tbt6NA?t=8) | Skarr Rosary Heist &#40;Faydown and N&#46;Up&#41; | Demonstration of Faydown w&#47; Needle Up EBK&#46; |
 
 ## Room Transitions
 
@@ -56,8 +59,8 @@
 | RN | rosary niche | rosary horde | check niche | invalid |  | Verified | ✓ | archive - Hutyrix Marked invalid for consistency with tool snipe connections. - Cry 11/29  Alright |
 | RS1 | rosary snipe 1 | main area | rosary horde | medium &#91;curveclaw&#44; pimpillo&#93; use OR &#40;elite ball knowledge AND medium conchcutter use (see [Rosary Niche Conchcutter Snipe](https://www.youtube.com/watch?v=KctxQ01GtI0))&#41; |  | Verified | ✓ |  |
 | RS2 | rosary snipe 2 | central rise | rosary horde | easy [straight pin, threefold pin, throwing ring, silkshot original, rosary cannon] use OR easy pale nails use |  | Verified | ✓ |  |
-| SCS | soar chest snipe | central rise | queen's life saving | ponder the orb AND ((silk soar x 1 OR medium pogo off Flapping Fertid) AND [hunter, reaper, beast, witch, architect, shaman, wanderer] needle up) |  | Verified | ✓ |  |
-| NCS | niche ledge chest snipe | check niche | queen's life saving | ponder the orb AND faydown AND ([hunter,reaper,beast,witch,architect,shaman, wanderer] needle up OR easy [shaman, beast, reaper] needle strike) |  | Verified | ✓ |  |
+| SCS | soar chest snipe | central rise | queen's life saving | ponder the orb AND &#40;&#40;silk soar x 1 OR medium pogo off Flapping Fertid&#41; AND &#91;hunter&#44; reaper&#44; beast&#44; witch&#44; architect&#44; shaman&#44; wanderer&#93; needle up&#41; (see [Skarr Rosary Heist &#40;Silk Soar&#41;](https://youtu.be/0cmY_tbt6NA)) |  | Verified | ✓ |  |
+| NCS | niche ledge chest snipe | check niche | queen's life saving | &#40;ponder the orb AND faydown AND &#40;run right OR clawline right OR sharpdart&#41; AND &#91;hunter&#44;reaper&#44; beast&#44;witch&#44;architect&#44;shaman&#44; wanderer&#93; needle up&#41; (see [Skarr Rosary Heist &#40;Faydown and N&#46;Up&#41;](https://youtu.be/0cmY_tbt6NA?t=8)) OR &#40;ponder the orb AND faydown cloak AND easy &#91;shaman&#44; beast&#44; reaper&#93; needle strike&#41; (see [Skarr Rosary Heist &#40;Needle Strike&#41;](https://youtu.be/0cmY_tbt6NA?t=36)) |  | Verified | ✓ | Added horizontal requirement -Hutyrix Adjusted needle strike EBK, only needs faydown in conjunction with relevant crests. - Cry 12/12 |
 | SH | the skarr heist | karmelita's trust fund storage | queen's life saving | none |  | Verified | ✓ |  |
 | SH | the skarr heist | queen's life saving | karmelita's trust fund storage | invalid |  | Verified | ✓ | archive - Hutyrix Marked invalid for consistency with tool snipe connections. - Cry 11/29  Well done ;) |
 

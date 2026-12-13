@@ -6,24 +6,30 @@
 
 ## Subrooms
 
-No subrooms defined.
+| No. | Subroom | Annotated |
+| --- | --- | --- |
+| S1 | shrine | ✓ |
+| S2 | seth | ✓ |
 
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D | door1 |  | [Nyleth Shrine (Shellwood_11b)](nyleth-shrine.md) | R | defeat Boss: Shrine Guardian Seth |  | Verified | ✓ |  |
-| R | right1 |  | [Entrance to Nyleth (Under_27)](entrance-to-nyleth.md) | L | None |  | Verified | ✓ |  |
+| D | door1 | shrine | [Nyleth Shrine (Shellwood_11b)](nyleth-shrine.md) | R | None |  | Verified | ✓ |  |
+| R | right1 | seth | [Entrance to Nyleth (Under_27)](entrance-to-nyleth.md) | L | None |  | Verified | ✓ |  |
 
 ## Subroom Connections
 
-No subroom connections defined.
+| Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| VW | vine wall | seth | shrine | defeat Boss: Shrine Guardian Seth |  | Verified | ✓ |  |
+| VW | vine wall | shrine | seth | defeat Boss: Shrine Guardian Seth |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Boss: Shrine Guardian Seth |  | Combat Requirements |  | Verified | enemy | ✓ |  |
+| 1 | Boss: Shrine Guardian Seth | seth | Combat Requirements |  | Verified | enemy | ✓ | Spawn conditions: defeatedSeth=false FSM Boolean flags: encounteredSeth |
 
 ## Room Images
 

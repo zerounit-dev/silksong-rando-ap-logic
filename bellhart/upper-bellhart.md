@@ -14,6 +14,7 @@
 | S4 | Central Passage | ✓ |
 | S5 | Upper Big room | ✓ |
 | S6 | Unsafe Lower Left Landing | ✓ |
+| S7 | Stupid room cause of stupid rng | ✓ |
 
 - **Unsafe Lower Left Landing:** [Unsafe] The lower left blockade makes entering from the other side drop you into the void.
 
@@ -37,10 +38,12 @@
 | TS3 | Tall Shaft3 | Silver Bell Cubby | Lower Big Room | None |  | Verified | ✓ |  |
 | TS4 | Tall Shaft4 | Silver Bell Cubby | Central Passage | Cling Grip Left OR Cling Grip Right OR Scuttlebrace |  | Verified | ✓ |  |
 | TS4 | Tall Shaft4 | Central Passage | Silver Bell Cubby | None |  | Verified | ✓ |  |
-| US | Upper Shafts | Central Passage | Upper Big room | Cling Grip Right OR Cling Grip Left OR Scuttlebrace |  | Verified | ✓ |  |
-| US | Upper Shafts | Upper Big room | Central Passage | None |  | Verified | ✓ |  |
+| US | Upper Shafts | Stupid room cause of stupid rng | Upper Big room | Cling Grip Right OR Cling Grip Left OR Scuttlebrace OR medium pogo off winged furm |  | Verified | ✓ |  |
+| US | Upper Shafts | Upper Big room | Stupid room cause of stupid rng | None |  | Verified | ✓ |  |
 | BLB | Break Lower Blockade | Lower Exits | Unsafe Lower Left Landing | clear Lower Left Bell Blockade |  | Verified | ✓ |  |
 | BLB | Break Lower Blockade | Unsafe Lower Left Landing | Lower Exits | clear Lower Left Bell Blockade |  | Verified | ✓ |  |
+| US2 | Upper shaft 2 | Central Passage | Stupid room cause of stupid rng | Cling grip either OR scuttlebrace OR silk soar OR rosary cannon pogo |  | Verified | ✓ |  |
+| US2 | Upper shaft 2 | Stupid room cause of stupid rng | Central Passage | None |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -56,13 +59,26 @@
 | 8 | Silver Bell Spawn Location #5 | Upper Big room | None |  | Verified | collectible | ✓ |  |
 | 9 | Flea: Bellhart | Upper Big room | Cling Grip Right OR Cling Grip Left OR Scuttlebrace OR Silk Soar OR ( Easy pogo off winged furm AND ( Faydown Cloak OR Drifters Cloak ) ) |  | Verified | collectible | ✓ |  |
 | 10 | Lower Left Bell Blockade | Lower Exits | Break Wall Left |  | Verified | blockade | ✓ | can also be broken from the right while falling into the void - hero, 9/30  What does falling into the void even imply - pyxl, 18/10 |
-| 11 | Winged Furm 1 | Silver Bell Cubby | None |  | Verified | enemy | ✓ |  |
-| 12 | Winged Furm 2 | Upper Big room | None |  | Verified | enemy | ✓ |  |
-| 13 | Winged Furm 3 | Lower Big Room | None |  | Verified | enemy | ✓ |  |
-| 14 | Furm 1 | Upper Big room | None |  | Verified | enemy | ✓ |  |
-| 15 | Furm 2 | Lower Big Room | None |  | Verified | enemy | ✓ |  |
-| 16 | Furm 3 | Lower Big Room | None |  | Verified | enemy | ✓ |  |
-| 17 | Furm 4 | Upper Big room | None |  | Verified | enemy | ✓ |  |
+| 11 | Silver Bell Spawn Location #6 | Stupid room cause of stupid rng | None |  | Verified | collectible | ✓ |  |
+| 12 | Silver Bell Spawn Location #7 | Upper Big room | Cling Grip Right OR Cling Grip Left OR Scuttlebrace OR Silk Soar OR ( Easy pogo off winged furm AND ( Faydown Cloak OR Drifters Cloak ) ) |  | Verified | collectible | ✓ |  |
+| 13 | Winged Furm 1 | Silver Bell Cubby | None |  | Verified | enemy | ✓ |  |
+| 14 | Winged Furm 2 | Upper Big room | None |  | Verified | enemy | ✓ |  |
+| 15 | Winged Furm 3 | Lower Big Room | None |  | Verified | enemy | ✓ |  |
+| 16 | Furm 1 | Upper Big room | Invalid |  | Verified | enemy |  |  |
+| 17 | Furm 2 | Lower Big Room | Invalid |  | Verified | enemy |  |  |
+| 18 | Furm 3 | Lower Big Room | Invalid |  | Verified | enemy |  |  |
+| 19 | Furm 4 | Upper Big room | Invalid |  | Verified | enemy |  |  |
+| 20 | Furm Random Spawn 1 | Upper Big room | None |  | Verified | enemy | ✓ |  |
+| 21 | Furm Random Spawn 2 | Upper Big room | None |  | Verified | enemy | ✓ |  |
+| 22 | Furm Random Spawn 3 | Central Passage | None |  | Verified | enemy | ✓ |  |
+| 23 | Furm Random Spawn 4 | Lower Big Room | None |  | Verified | enemy | ✓ |  |
+| 24 | Furm Random Spawn 5 | Lower Big Room | None |  | Verified | enemy | ✓ |  |
+
+## Notes
+
+This room has a pool of four Furm that share eight randomized spawn points. - hero, 12/6/26
+
+Need all the bell walls added if anyone has time
 
 ## Room Images
 

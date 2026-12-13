@@ -76,7 +76,7 @@
 | 9 | Fertid 4 | main floor | needle any |  | Verified | enemy | ✓ |  |
 | 10 | Hoker 1 | upper left exit area | needle any |  | Verified | enemy | ✓ | shell shards, used to farm flexible spines |
 | 11 | Hoker 2 | upper exit channel | needle any |  | Verified | enemy | ✓ | shell shards, used to farm flexible spines |
-| 12 | Hoker 3 | main floor | needle any |  | Verified | enemy | ✓ | shell shards, used to farm flexible spines |
+| 12 | Hoker 3 | main floor | Visit the Citadel AND needle any |  | Verified | enemy | ✓ | shell shards, used to farm flexible spines  Spawn conditions: visitedCitadel=true |
 | 13 | Hoker 4 | upper passage spike exit | needle any |  | Verified | enemy | ✓ | shell shards, used to farm flexible spines |
 | 14 | Pilgrim Hulk 1 | main floor | needle any |  | Verified | enemy | ✓ |  |
 | 15 | Pilgrim Hornfly 1 | main floor | needle any |  | Verified | enemy | ✓ |  |

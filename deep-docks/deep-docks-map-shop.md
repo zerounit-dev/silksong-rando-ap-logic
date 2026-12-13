@@ -55,7 +55,7 @@
 | 2 | pin purchase vendor pins | Floor | spend 60 rosaries |  | Verified | collectible | ✓ | shakra shop |
 | 3 | switch to upper lower platform | Upper Switch | Flip Switch Left |  | Verified | switch | ✓ |  |
 | 4 | switch to lower lower platform | Lower Right Switch | Flip Switch Right |  | Verified | switch | ✓ |  |
-| 5 | Smelt Shoveller 1 | Floor | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 5 | Smelt Shoveller 1 | Floor | Invalid |  | Verified | enemy | ✓ | Spawn conditions: MapperLeftDocks=true  Sharka is kept at her shops by the randomizer, so this enemy never appears. |
 | 6 | Flintstone Flyer 1 | Center Left | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 7 | Flintstone Flyer 2 | Center Left | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 

@@ -71,7 +71,7 @@
 | 2 | Underworks: Needolin Lore #2 | One-way Entrance (Top) | Needolin |  | Verified | lore | ✓ | futureproofing in case |
 | 3 | Underworks: Needolin Lore #3 | Third Chorus | Needolin |  | Verified | lore | ✓ | futureproofing in case |
 | 4 | Underworks Architect Forge Fan Lever | Left Exit Bottom) | Flip Switch Left OR Flip Switch Right |  | Verified | switch | ✓ |  |
-| 5 | Twelfth Architect: Silkshot | First Floor | have Ruined Tool  AND Spend 1 Craftmetals |  | Verified | collectible | ✓ |  |
+| 5 | Twelfth Architect: Silkshot | First Floor | have Ruined Tool  AND (Spend 1 Craftmetals OR prereq silkshot forge daughter IN Deep Docks Forge OR prereq Silkshot Original IN Mount Fay Peak Bench) |  | Verified | collectible | ✓ | Hutyrix added some logic here, shouldn't change a thing, attempt to fix craftmetal softlocks |
 | 6 | Twelfth Architect: Cogwork Wheel | First Floor | Spend 1 Craftmetals |  | Verified | collectible | ✓ |  |
 | 7 | Twelfth Architect: Sawtooth Circlet | First Floor | Spend 1 Craftmetals |  | Verified | collectible | ✓ |  |
 | 8 | Twelfth Architect: Scuttlebrace | First Floor | Spend 1 Craftmetals |  | Verified | collectible | ✓ |  |

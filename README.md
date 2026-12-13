@@ -186,14 +186,14 @@ Generated from the non-archived records in the accompanying frozen SQLite snapsh
 - [Shellwood Lower Left Tall Room (Shellwood_03)](./shellwood/shellwood-lower-left-tall-room.md)
 - [Shellwood Lower Toll bench (Shellwood_08c)](./shellwood/shellwood-lower-toll-bench.md)
 - [Shellwood Mask Shard Room (Shellwood_14)](./shellwood/shellwood-mask-shard-room.md)
-- [Shellwood Right Side Big room (Shellwood_01)](./shellwood/shellwood-right-side-big-room.md)
+- [Shellwood Right Side Big Room (Shellwood_01)](./shellwood/shellwood-right-side-big-room.md)
+- [Shellwood Shakra (Shellwood_16)](./shellwood/shellwood-shakra.md)
 - [Shellwood Sister Splinter Bench (Shellwood_01b)](./shellwood/shellwood-sister-splinter-bench.md)
 - [Shellwood Top Room (Shellwood_26)](./shellwood/shellwood-top-room.md)
 - [Shellwood Upper Bellhart Entrance (Shellwood_13)](./shellwood/shellwood-upper-bellhart-entrance.md)
 - [Sister Splinter (Shellwood_18)](./shellwood/sister-splinter.md)
 - [Witch Chapel (Shellwood_25b)](./shellwood/witch-chapel.md)
 - [shellwood Far Left Tall Room (Shellwood_04c)](./shellwood/shellwood-far-left-tall-room.md)
-- [shellwood Shakra (Shellwood_16)](./shellwood/shellwood-shakra.md)
 
 ## Bellhart
 
@@ -441,7 +441,7 @@ Generated from the non-archived records in the accompanying frozen SQLite snapsh
 - [Whiteward Junk Dump (Ward_07)](./whiteward/whiteward-junk-dump.md)
 - [Whiteward Long Horizontal (Ward_05)](./whiteward/whiteward-long-horizontal.md)
 - [Whiteward Silkeater (Ward_04)](./whiteward/whiteward-silkeater.md)
-- [Whiteward Unravelled Arena Room (Ward_02)](./whiteward/whiteward-unravelled-arena-room.md)
+- [Whiteward Unravelled Arena Room (Ward_02_boss)](./whiteward/whiteward-unravelled-arena-room.md)
 - [Whiteward Tunnel Room (Ward_02b)](./whiteward/whiteward-tunnel-room.md)
 
 ## High Halls
@@ -595,6 +595,7 @@ Generated from the non-archived records in the accompanying frozen SQLite snapsh
 - [Putrified Ducts Rosary Room (Aqueduct_08)](./putrified-ducts/putrified-ducts-rosary-room.md)
 - [Putrified Ducts Tall Room (Aqueduct_02)](./putrified-ducts/putrified-ducts-tall-room.md)
 - [Fleatopia (Aqueduct_05)](./putrified-ducts/fleatopia.md)
+- [Putrified Ducts Pharloom Bay Entrance (Bay_05)](./putrified-ducts/putrified-ducts-pharloom-bay-entrance.md)
 
 ## The Cradle
 
@@ -637,10 +638,72 @@ Generated from the non-archived records in the accompanying frozen SQLite snapsh
 - [Varga Caravan Room (Room_Caravan_Interior)](./flea-caravan/varga-caravan-room.md)
 - [Kratt Spa (Room_Caravan_Spa)](./flea-caravan/kratt-spa.md)
 
+## Pharloom Bay
+
+- [Pharloom Bay Dock Town (Bay_01)](./pharloom-bay/pharloom-bay-dock-town.md)
+- [Bay_03 (Bay_03)](./pharloom-bay/bay-03.md)
+- [Bay_04 (Bay_04)](./pharloom-bay/bay-04.md)
+- [Bay_06 (Bay_06)](./pharloom-bay/bay-06.md)
+- [Pharloom Bay House (Bay_House)](./pharloom-bay/pharloom-bay-house.md)
+- [Pharloom Bay Shop (Bay_Shop)](./pharloom-bay/pharloom-bay-shop.md)
+- [Pharloom Bay Upper (Bay_02)](./pharloom-bay/pharloom-bay-upper.md)
+
+## Undersea
+
+- [Twin Islses (Bay_Island_Twins)](./undersea/twin-islses.md)
+- [Clambite Cove (Bay_Island_Clam)](./undersea/clambite-cove.md)
+- [The Salty Shell Island (Bay_Island_Tavern)](./undersea/the-salty-shell-island.md)
+- [The Salty Shell Tavern (Bay_Island_Tavern_Interior)](./undersea/the-salty-shell-tavern.md)
+- [Sharpshoal Reef (Bay_Island_Test)](./undersea/sharpshoal-reef.md)
+- [The Pillars (Bay_Island_Pillars)](./undersea/the-pillars.md)
+- [Gamorga Island (Bay_Island)](./undersea/gamorga-island.md)
+- [Gamorga Basement (Bay_Island_Basement)](./undersea/gamorga-basement.md)
+- [Gamorga Laboratory (Bay_Island_Lab)](./undersea/gamorga-laboratory.md)
+- [Saltbreak Manor Island (Bay_Mansion)](./undersea/saltbreak-manor-island.md)
+- [Saltbreak Manor Main Floor (Bay_Mansion_Interior_top)](./undersea/saltbreak-manor-main-floor.md)
+- [Saltbreak Manor Museum (Bay_Mansion_Interior)](./undersea/saltbreak-manor-museum.md)
+- [Saltbreak Manor Basement (Bay_Mansion_Basement)](./undersea/saltbreak-manor-basement.md)
+- [Undersea Bugs Adrift (Bay_Raft)](./undersea/undersea-bugs-adrift.md)
+
+## Scourer's Fort
+
+- [Bay_Fort_01 (Bay_Fort_01)](./scourer-s-fort/bay-fort-01.md)
+- [Bay_Fort_02 (Bay_Fort_02)](./scourer-s-fort/bay-fort-02.md)
+- [Bay_Fort_03 (Bay_Fort_03)](./scourer-s-fort/bay-fort-03.md)
+- [Bay_Fort_04 (Bay_Fort_04)](./scourer-s-fort/bay-fort-04.md)
+- [Bay_Fort_05 (Bay_Fort_05)](./scourer-s-fort/bay-fort-05.md)
+- [Bay_Fort_06 (Bay_Fort_06)](./scourer-s-fort/bay-fort-06.md)
+- [Bay_Fort_07 (Bay_Fort_07)](./scourer-s-fort/bay-fort-07.md)
+- [Bay_Fort_08 (Bay_Fort_08)](./scourer-s-fort/bay-fort-08.md)
+- [Bay_Fort_09 (Bay_Fort_09)](./scourer-s-fort/bay-fort-09.md)
+- [Bay_Fort_10 (Bay_Fort_10)](./scourer-s-fort/bay-fort-10.md)
+- [Bay_Fort_11 (Bay_Fort_11)](./scourer-s-fort/bay-fort-11.md)
+- [Bay_Fort_12 (Bay_Fort_12)](./scourer-s-fort/bay-fort-12.md)
+- [Bay_Fort_13 (Bay_Fort_13)](./scourer-s-fort/bay-fort-13.md)
+- [Bay_Fort_14 (Bay_Fort_14)](./scourer-s-fort/bay-fort-14.md)
+- [Bay_Fort_15 (Bay_Fort_15)](./scourer-s-fort/bay-fort-15.md)
+
+## Drowning Depths
+
+- [Bay_Cave_01 (Bay_Cave_01)](./drowning-depths/bay-cave-01.md)
+- [Bay_Cave_02 (Bay_Cave_02)](./drowning-depths/bay-cave-02.md)
+- [Bay_Cave_03 (Bay_Cave_03)](./drowning-depths/bay-cave-03.md)
+- [Bay_Cave_04 (Bay_Cave_04)](./drowning-depths/bay-cave-04.md)
+- [Bay_Cave_05 (Bay_Cave_05)](./drowning-depths/bay-cave-05.md)
+- [Bay_Cave_06 (Bay_Cave_06)](./drowning-depths/bay-cave-06.md)
+- [Bay_Cave_07 (Bay_Cave_07)](./drowning-depths/bay-cave-07.md)
+- [Bay_Cave_08 (Bay_Cave_08)](./drowning-depths/bay-cave-08.md)
+- [Bay_Cave_09 (Bay_Cave_09)](./drowning-depths/bay-cave-09.md)
+- [Bay_Cave_10 (Bay_Cave_10)](./drowning-depths/bay-cave-10.md)
+- [Bay_Cave_11 (Bay_Cave_11)](./drowning-depths/bay-cave-11.md)
+- [Bay_Cave_12 (Bay_Cave_12)](./drowning-depths/bay-cave-12.md)
+- [Bay_Cave_Sub (Bay_Cave_Sub)](./drowning-depths/bay-cave-sub.md)
+
 ## Fast Travel
 
 - [Bellway Menu](./fast-travel/bellway-menu.md)
 - [Ventrica Menu](./fast-travel/ventrica-menu.md)
+- [Submarine Menu (Bay_Submersible)](./fast-travel/submarine-menu.md)
 - [Slab Capture](./fast-travel/slab-capture.md)
 - [Flea Caravan](./fast-travel/flea-caravan.md)
 - [The Mist Fog](./fast-travel/the-mist-fog.md)
@@ -651,7 +714,7 @@ Generated from the non-archived records in the accompanying frozen SQLite snapsh
 - [Bellhart Wish Wall](./wish-menus/bellhart-wish-wall.md)
 - [Bellhart Deliveries](./wish-menus/bellhart-deliveries.md)
 - [Songclave Wish Wall](./wish-menus/songclave-wish-wall.md)
-- [Sea of Sorrow Wish Wall](./wish-menus/sea-of-sorrow-wish-wall.md)
+- [Pharloom Bay Wish Wall](./wish-menus/pharloom-bay-wish-wall.md)
 
 ## Image Credits
 

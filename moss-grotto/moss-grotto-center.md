@@ -2,7 +2,7 @@
 
 **Game ID:** Tut_01
 
-**Contributors:** herounit, super epicguy, gallos
+**Contributors:** herounit, super epicguy, gallos, hutyrix
 
 ## Subrooms
 
@@ -52,6 +52,7 @@
 | S5 | shaft 5 | dead ledge | rock bottom | none (falling) |  | Verified | ✓ |  |
 | LG | ledge grab 1 | rock bottom | beast alcove | ledge grab right OR faydown cloak OR silk soar OR cling grip right OR easy scuttlebrace |  | Verified | ✓ | left cling grip does not work due to blue hitbox on left wall |
 | LG | ledge grab 1 | beast alcove | rock bottom | none (falling) |  | Verified | ✓ |  |
+| EMK | elite mossmir knowledge | side room | beast alcove | elite ball knowledge AND easy pogo off mossmir |  | Verified | ✓ | very funny skip |
 
 ## Check Locations
 
@@ -61,7 +62,7 @@
 | 2 | moss grotto shell shard cache 1 | rock bottom | none |  | Verified | collectible | ✓ |  |
 | 3 | moss grotto beast shard | beast alcove | defeat Marrowmaw 1 |  | Verified | collectible | ✓ |  |
 | 4 | moss grotto rosary chest | side room | none |  | Verified | collectible | ✓ |  |
-| 5 | moss grotto vanilla spawn | rock bottom | none (see [Vanilla Start Guide](https://youtu.be/dQw4w9WgXcQ)) |  | Verified | spawn |  |  |
+| 5 | moss grotto vanilla spawn | rock bottom | none (see [Vanilla Start Guide](https://youtu.be/dQw4w9WgXcQ)) |  | Verified | start |  |  |
 | 6 | Mossmir 1 | side room | None |  | Verified | enemy | ✓ |  |
 | 7 | Mossmir 2 | side room | None |  | Verified | enemy | ✓ |  |
 | 8 | Marrowmaw 1 | beast alcove | Normal World Spawn |  | Verified | enemy | ✓ |  |

@@ -43,7 +43,7 @@
 | G2M | graveyard to mossberry | mossberry platform | graveyard | none (falling) |  | Verified | ✓ |  |
 | M2M | mossberry to middle | mossberry platform | middle right platform | faydown  OR clawline right OR dash right OR easy scuttlebrace OR easy [ beast, hunter, architect ] pogo OR sharpdart  OR drifters |  | Verified | ✓ | there's likely a few possible skips with the aknid |
 | M2M | mossberry to middle | middle right platform | mossberry platform | clawline left OR ( run AND dash left AND ( sharpdart OR ( ( ledge grab left OR cling grip left ) AND faydown ) ) ) |  | Verified | ✓ |  |
-| USF | upper stall fall | upper right exit | mossberry platform | sharpdart  OR clawline left OR drifters  OR sharpdart OR medium scuttlebrace OR ( run AND dash left ) OR ( faydown AND ( run OR dash left OR flea brew OR cling grip right) ) OR ( easy beast pogo ) OR ( easy wanderer charge AND dash left ) OR ( medium architect charge AND easy architect pogo ) OR ( flea brew AND (dash left OR easy flea brew stall x 3)) OR (easy hunter pogo AND (ledge grab left OR cling grip left)) OR easy [plasmium,voltvessels] stall x 4 OR (easy [parry, flintslate, pale nails] stall x 4 AND (ledge grab left OR cling grip left)) |  | Verified | ✓ | there are probably more here - hero, 11/14 |
+| USF | upper stall fall | upper right exit | mossberry platform | sharpdart  OR clawline left OR drifters  OR sharpdart OR medium scuttlebrace OR ( run AND dash left ) OR ( faydown AND ( run OR dash left OR flea brew OR cling grip right) ) OR ( easy beast pogo ) OR ( easy wanderer charge AND dash left ) OR ( medium architect pogo ) OR ( flea brew AND (dash left OR easy flea brew stall x 3)) OR (easy hunter pogo AND (ledge grab left OR cling grip left)) OR easy [plasmium,voltvessels] stall x 4 OR (easy [parry, flintslate, pale nails] stall x 4 AND (ledge grab left OR cling grip left)) |  | Verified | ✓ | there are probably more here - hero, 11/14 |
 
 ## Check Locations
 
@@ -66,7 +66,7 @@
 | 15 | Elder Pilgrim 2 | graveyard | prereq THE wanderer crest |  | Verified | enemy | ✓ | FSM Boolean flags: completedMemory_wanderer |
 | 16 | Pilgrim Hornfly 3 | graveyard | prereq THE wanderer crest |  | Verified | enemy | ✓ | FSM Boolean flags: completedMemory_wanderer |
 | 17 | Pilgrim Bellbearer 2 | graveyard | Black Thread World Spawn  AND prereq THE wanderer crest |  | Verified | enemy | ✓ | FSM Boolean flags: completedMemory_wanderer |
-| 18 | Covetous Pilgrim 1 | graveyard | prereq THE wanderer crest |  | Verified | enemy | ✓ | FSM Boolean flags: completedMemory_wanderer |
+| 18 | Covetous Pilgrim 1 | graveyard | Thread World AND prereq THE wanderer crest | TODO | Verified | enemy | ✓ | FSM Boolean flags: completedMemory_wanderer  y no act 3 detect? Also, double check to make sure that the covetous pilgrim actually requires wanderers crest |
 | 19 | Overgrown Pilgrim 1 | upper right exit | None |  | Verified | enemy | ✓ |  |
 | 20 | Aknid 1 | upper right exit | None |  | Verified | enemy | ✓ |  |
 | 21 | Aknid 2 | mossberry platform | None |  | Verified | enemy | ✓ | Spawn conditions: bonegraveAspidBerryCollected=false |

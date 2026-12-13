@@ -1,6 +1,6 @@
-# Whiteward Unravelled Arena Room (Ward_02)
+# Whiteward Unravelled Arena Room (Ward_02_boss)
 
-**Game ID:** Ward_02
+**Game ID:** Ward_02_boss
 
 **Contributors:** skai, Gallos
 
@@ -41,22 +41,31 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | The Unravelled - Silk Heart | Unravelled Arena | Defeat Boss: The Unravelled |  | Verified | collectible | ✓ |  |
 | 2 | The Unravelled Gauntlet | Unravelled Arena | Combat Requirements |  | Verified | gauntlet | ✓ |  |
-| 3 | Boss: The Unravelled | Unravelled Arena | Defeat The Unravelled Gauntlet AND Combat Requirements |  | Verified | boss | ✓ |  |
-| 4 | Dreg Husk 1 | Unravelled Arena | none |  | Verified | enemy | ✓ | Defeat Unravelled Gauntlet = false |
-| 5 | Dregwheel 1 | Unravelled Arena | none |  | Verified | enemy | ✓ | Defeat Unravelled Gauntlet = false |
-| 6 | Dreg Husk 2 | Unravelled Arena | none |  | Verified | enemy | ✓ | Defeat Unravelled Gauntlet = false |
-| 7 | Dregwheel 2 | Unravelled Arena | none |  | Verified | enemy | ✓ | Defeat Unravelled Gauntlet = false |
+| 3 | Boss: The Unravelled | Unravelled Arena | Defeat The Unravelled Gauntlet AND Combat Requirements |  | Verified | boss | ✓ | Spawn conditions: wardBossDefeated=false FSM Boolean flags: wardBossEncountered |
+| 4 | Dreg Husk 1 | Unravelled Arena | Defeat Boss: The Unravelled |  | Verified | enemy | ✓ | Spawn conditions: wardWoken=true |
+| 5 | Dregwheel 1 | Unravelled Arena | Defeat Boss: The Unravelled |  | Verified | enemy | ✓ | Spawn conditions: wardWoken=true |
+| 6 | Dreg Husk 2 | Unravelled Arena | Defeat Boss: The Unravelled |  | Verified | enemy | ✓ | Spawn conditions: wardWoken=true |
+| 7 | Dregwheel 2 | Unravelled Arena | Defeat Boss: The Unravelled |  | Verified | enemy | ✓ | Spawn conditions: wardWoken=true |
+| 8 | Dreg Husk 3 | Unravelled Arena | Invalid (Boss Summon) |  | Verified | enemy |  | Spawn conditions: wardBossDefeated=false FSM Boolean flags: wardBossEncountered |
+| 9 | Dregwheel 3 | Unravelled Arena | Invalid (Boss Summon) |  | Verified | enemy |  | Spawn conditions: wardBossDefeated=false FSM Boolean flags: wardBossEncountered |
+| 10 | Dreg Husk 4 | Unravelled Arena | Invalid (Boss Summon) |  | Verified | enemy |  | Spawn conditions: wardBossDefeated=false FSM Boolean flags: wardBossEncountered |
+| 11 | Dregwheel 4 | Unravelled Arena | Invalid (Boss Summon) |  | Verified | enemy |  | Spawn conditions: wardBossDefeated=false FSM Boolean flags: wardBossEncountered |
+| 12 | Dreg Husk 5 | Unravelled Arena | Invalid (Boss Summon) |  | Verified | enemy |  | Spawn conditions: wardBossDefeated=false FSM Boolean flags: wardBossEncountered |
+| 13 | Dreg Husk 6 | Unravelled Arena | Invalid (Boss Summon) |  | Verified | enemy |  | Spawn conditions: wardBossDefeated=false FSM Boolean flags: wardBossEncountered |
+| 14 | Dreg Husk 7 | Unravelled Arena | Invalid (Boss Summon) |  | Verified | enemy |  | Spawn conditions: wardBossDefeated=false FSM Boolean flags: wardBossEncountered |
+| 15 | Dreg Husk 8 | Unravelled Arena | Invalid (Boss Summon) |  | Verified | enemy |  | Spawn conditions: wardBossDefeated=false FSM Boolean flags: wardBossEncountered |
+| 16 | Dreg Husk 9 | Unravelled Arena | Invalid (Boss Summon) |  | Verified | enemy |  | Spawn conditions: wardBossDefeated=false FSM Boolean flags: wardBossEncountered |
 
 ## Room Images
 
 ### Connections
 
-[![Connections for Whiteward Unravelled Arena Room (Ward_02)](../00-annotations/whiteward/whiteward-unravelled-arena-room-connections.png)](../00-annotations/whiteward/whiteward-unravelled-arena-room-connections.png)
+[![Connections for Whiteward Unravelled Arena Room (Ward_02_boss)](../00-annotations/whiteward/whiteward-unravelled-arena-room-connections.png)](../00-annotations/whiteward/whiteward-unravelled-arena-room-connections.png)
 
 ### Checks
 
-[![Checks for Whiteward Unravelled Arena Room (Ward_02)](../00-annotations/whiteward/whiteward-unravelled-arena-room-checks.png)](../00-annotations/whiteward/whiteward-unravelled-arena-room-checks.png)
+[![Checks for Whiteward Unravelled Arena Room (Ward_02_boss)](../00-annotations/whiteward/whiteward-unravelled-arena-room-checks.png)](../00-annotations/whiteward/whiteward-unravelled-arena-room-checks.png)
 
 ### Scene
 
-[![Scene for Whiteward Unravelled Arena Room (Ward_02)](../00-annotations/whiteward/whiteward-unravelled-arena-room-scene.png)](../00-annotations/whiteward/whiteward-unravelled-arena-room-scene.png)
+[![Scene for Whiteward Unravelled Arena Room (Ward_02_boss)](../00-annotations/whiteward/whiteward-unravelled-arena-room-scene.png)](../00-annotations/whiteward/whiteward-unravelled-arena-room-scene.png)

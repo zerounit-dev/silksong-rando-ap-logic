@@ -22,8 +22,7 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Pollen Heart |  | None |  | Verified | collectible |  |  |
-| 2 | Boss: Nyleth |  | Combat Requirements |  | Verified | enemy | ✓ |  |
+| 1 | Boss: Nyleth |  | Combat Requirements |  | Verified | enemy | ✓ | FSM Boolean flags: encounteredFlowerQueen, defeatedFlowerQueen |
 
 ## Room Images
 

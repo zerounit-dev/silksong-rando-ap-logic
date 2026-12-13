@@ -2,7 +2,7 @@
 
 **Game ID:** Peak_12
 
-**Contributors:** Pyxl
+**Contributors:** Pyxl, Hutyrix
 
 ## Subrooms
 
@@ -23,7 +23,11 @@ No subroom connections defined.
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Mount Fay Peak Bench |  | None |  | Verified | bench | ✓ |  |
-| 2 | Silkshot ( Original ) |  | Have Craftmetal AND Have Ruined Tool |  | Verified | collectible | ✓ |  |
+| 2 | Silkshot Original |  | Have Ruined Tool AND (spend 1 craftmetals OR prereq Twelfth Architect: Silkshot IN Underworks Twelfth Architect OR  prereq silkshot forge daughter IN Deep Docks Forge) |  | Verified | collectible | ✓ | Hutyrix added some logic here, shouldn't change a thing, attempt to fix craftmetal softlocks  Also changed have to spend |
+
+## Notes
+
+It's peak
 
 ## Room Images
 

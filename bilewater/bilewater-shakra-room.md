@@ -13,6 +13,7 @@ No subrooms defined.
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L | left |  | [Bilewater Lower Bloatroach Tower (Shadow_02)](bilewater-lower-bloatroach-tower.md) | MR | none |  | Verified | ✓ |  |
+| R | right |  | [Bay_04 (Bay_04)](../pharloom-bay/bay-04.md) | L | prereq shakra plank IN bay-04 |  | Verified | ✓ |  |
 
 ## Subroom Connections
 
@@ -23,7 +24,7 @@ No subroom connections defined.
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Bilewater - Map Purchase |  | none |  | Verified | collectible | ✓ |  |
-| 2 | Dave, The Covetous Pilgrim Who Was Also Looking For Shakra |  | complete Boss: Groal the Great IN Bilewater Groal Arena |  | Verified | enemy | ✓ | Formerly: Covetous Pilgrim 1 |
+| 2 | Dave, The Covetous Pilgrim Who Was Also Looking For Shakra |  | defeat THE Boss: Groal the Great | TODO | Verified | enemy | ✓ | Formerly: Covetous Pilgrim 1  Spawn conditions: DefeatedSwampShaman=true  Spawn conditions: shadow23_rosaryPilgrimAppeared=true  need to verify which is right. might have changed with DLC - hero, 12/12 |
 
 ## Room Images
 

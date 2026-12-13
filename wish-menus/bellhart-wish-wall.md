@@ -46,6 +46,7 @@ No subroom connections defined.
 | 24 | The Hidden Hunter - Mask Shard |  | complete the hidden hunter wish granted |  | Verified | collectible |  |  |
 | 25 | fastest in pharloom wish promised |  | have silk soar |  | Verified | event |  | one of two places to accept this wish |
 | 26 | ecstasy of the end wish promised |  | act 3 AND after THE flea caravan move to fleatopia AND silk soar AND have egg of flealia |  | Verified | event |  | one of two places to accept this wish  spreadsheet flag is vague, so using wiki requirements |
+| 27 | the forgotten sea wish promised |  | act 3 |  | Needs verification | event |  | can miss - no reward, so probably shouldn't be randomized |
 
 ## Notes
 

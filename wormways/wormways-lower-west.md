@@ -30,7 +30,7 @@
 | LC | left climb | upper tunnels | left exit shaft | cling grip right  OR faydown cloak  OR easy [reaper, architect, shaman, beast] pogo OR ((easy scuttlebrace OR cling grip left) AND (spike pogo OR dash left OR easy naked pogo)) OR (ponder the orb AND dash left AND medium [hunter, witch, wanderer] pogo) |  | Verified | ✓ |  |
 | RC | right climb | right exit tunnel | right exit basement | none (falling) |  | Verified | ✓ |  |
 | RC | right climb | right exit basement | right exit tunnel | cling grip either  OR easy scuttlebrace  OR easy pogo off grom |  | Verified | ✓ | speficied pogo has to be off grom, pyxl |
-| TS | tunnel shaft | lower tunnels | upper tunnels | silk soar  OR easy scuttlebrace  OR cling grip either  OR (ponder the orb AND faydown cloak AND ledge grab left AND dash either AND (medium flea brew stall x 2 OR (medium heal stall AND have crest beast))) |  | Verified | ✓ |  |
+| TS | tunnel shaft | lower tunnels | upper tunnels | silk soar  OR easy scuttlebrace  OR cling grip either  OR (ponder the orb AND faydown cloak AND ledge grab left AND dash either AND (medium flea brew stall x 2 OR (medium beast heal stall))) |  | Verified | ✓ |  |
 | TS | tunnel shaft | upper tunnels | lower tunnels | none (falling) |  | Verified | ✓ |  |
 | TC | tunnel connector | right exit tunnel | upper tunnels | none |  | Verified |  |  |
 | TC | tunnel connector | upper tunnels | right exit tunnel | none |  | Verified |  |  |

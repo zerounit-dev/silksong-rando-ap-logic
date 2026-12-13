@@ -36,13 +36,13 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Verdania Essence 12 | Shrine | Cling Grip Left AND Faydown Cloak |  | Verified | collectible | ✓ |  |
-| 2 | Pendra 1 | Lilypads rng | None |  | Verified | enemy | ✓ |  |
-| 3 | Pendra 2 | Lilypads rng | None |  | Verified | enemy | ✓ |  |
-| 4 | Cloverstag 1 | Dry land | None |  | Verified | enemy | ✓ |  |
-| 5 | Leaf Glider 1 | Lilypads rng | None |  | Verified | enemy | ✓ |  |
-| 6 | Nuphar 1 | Lilypads rng | None |  | Verified | enemy | ✓ |  |
-| 7 | Nuphar 2 | Lilypads rng | None |  | Verified | enemy | ✓ |  |
-| 8 | Nuphar 3 | Lilypads rng | None |  | Verified | enemy | ✓ |  |
+| 2 | Pendra 1 | Lilypads rng | None | TODO | Verified | enemy | ✓ |  |
+| 3 | Pendra 2 | Lilypads rng | None | TODO | Verified | enemy | ✓ |  |
+| 4 | Cloverstag 1 | Dry land | None | TODO | Verified | enemy | ✓ |  |
+| 5 | Leaf Glider 1 | Lilypads rng | None | TODO | Verified | enemy | ✓ |  |
+| 6 | Nuphar 1 | Lilypads rng | None | TODO | Verified | enemy | ✓ |  |
+| 7 | Nuphar 2 | Lilypads rng | None | TODO | Verified | enemy | ✓ |  |
+| 8 | Nuphar 3 | Lilypads rng | None | TODO | Verified | enemy | ✓ |  |
 
 ## Room Images
 

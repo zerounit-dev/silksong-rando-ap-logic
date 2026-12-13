@@ -19,7 +19,7 @@
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| T | top1 | Whiteward Entrance | [Whiteward Unravelled Arena Room (Ward_02)](../whiteward/whiteward-unravelled-arena-room.md) | B | Defeat The Unravelled Gauntlet IN Whiteward Unravelled Arena Room |  | Verified | ✓ | has to be checked from white ward |
+| T | top1 | Whiteward Entrance | [Whiteward Unravelled Arena Room (Ward_02_boss)](../whiteward/whiteward-unravelled-arena-room.md) | B | Defeat The Unravelled Gauntlet IN Whiteward Unravelled Arena Room |  | Verified | ✓ | has to be checked from white ward |
 | B | bot1 | Base | [Underworks Below Confession (Under_06)](underworks-below-confession.md) | T | none |  | Verified | ✓ |  |
 
 ## Subroom Connections

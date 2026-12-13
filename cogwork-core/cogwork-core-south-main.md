@@ -2,7 +2,7 @@
 
 **Game ID:** Cog_04
 
-**Contributors:** Rebel, Gallos
+**Contributors:** Rebel, Gallos, Hutyrix
 
 ## Subrooms
 
@@ -44,24 +44,25 @@
 | SC | Shortcut | Shaft Shortcut | Left Shaft Bottom Side | activate Cogwork Core: under dancers switch 1 AND (spike pogo OR silk soar OR faydown OR ledge grab left OR cling grip left) |  | Verified | ✓ |  |
 | LBB | Left Bottom-Bottom | Left Shaft Bottom Side | Bottom left | Nothing. (Fall) |  | Verified | ✓ |  |
 | LBB | Left Bottom-Bottom | Bottom left | Left Shaft Bottom Side | (easy shaman pogo OR cling grip left OR faydown OR silk soar x 3) AND spike pogo |  | Verified | ✓ |  |
-| BBE | Bottom-Bottom Exit | Bottom left | Bottom Right Entrance | Spike Pogo OR Clawline right OR Sharpdart OR Sprint OR Dash right OR Drifter's Cloak OR Faydown Cloak |  | Verified | ✓ |  |
+| BBE | Bottom-Bottom Exit | Bottom left | Bottom Right Entrance | Spike Pogo OR Clawline right OR Sharpdart OR Sprint OR Dash right OR Drifter's Cloak OR Faydown Cloak OR (easy naked pogo AND easy hazard respawn) |  | Verified | ✓ | little naked skip from Hutyrix, found Dec 7  Alternatively, you could go from Left Shaft Bottom Side to Bottom right with medium naked pogo, but i'm not adding another subroom transition, i'm just passing by :) |
 | BBE | Bottom-Bottom Exit | Bottom Right Entrance | Bottom left | Spike Pogo OR Clawline  left OR Sharpdart OR Sprint OR Dash left OR Drifter's Cloak OR Faydown Cloak |  | Verified | ✓ |  |
 | BB | bottom left <> right | Bottom left | Bottom right | (silk soar AND Elite ball knowledge) OR spike pogo OR clawline right x 2 OR (run AND dash right AND (ledge grab right OR faydown)) |  | Verified | ✓ |  |
 | BB | bottom left <> right | Bottom right | Bottom left | none |  | Verified | ✓ |  |
 | RR | right <> right entrance | Bottom right | Bottom Right Entrance | spike pogo OR dash right OR easy naked pogo |  | Verified | ✓ |  |
 | RR | right <> right entrance | Bottom Right Entrance | Bottom right | easy [wanderer,reaper,shaman] pogo |  | Verified | ✓ |  |
-| BRR | Bottom-Right Bottom Shaft | Bottom right | Shaft Shortcut | (hard shaman pogo AND proficient movement AND (hard pale nails stall x 2 OR hard shaman scuttle slide OR easy pogo off cogwork choirbug OR ledge grab right OR cling grip right)) OR (medium [wanderer,reaper] pogo AND faydown) OR (cling grip both AND (faydown OR spike pogo OR clawline both x 2 OR (dash both AND drifters))) OR (clawline both AND faydown AND proficient movement) OR (silk soar AND elite ball knowledge) OR (proficient movement AND hard [hunter,architect,beast,witch] pogo AND faydown) |  | Verified | ✓ |  |
+| BRR | Bottom-Right Bottom Shaft | Bottom right | Shaft Shortcut | (hard shaman pogo AND proficient movement AND (hard pale nails stall x 2 OR hard shaman scuttle slide OR easy pogo off cogwork choirbug OR ledge grab right OR cling grip right)) OR ((hard reaper pogo OR (medium reaper pogo AND cling grip either)) AND drifters AND (easy pogo off cogwork choirbug OR ledge grab right OR cling grip right)) OR (medium [wanderer,reaper] pogo AND faydown) OR (cling grip both AND (faydown OR spike pogo OR clawline both x 2 OR (dash both AND drifters))) OR (clawline both AND faydown AND proficient movement) OR (silk soar AND elite ball knowledge) OR (proficient movement AND hard [hunter,architect,beast,witch] pogo AND faydown) |  | Verified | ✓ |  |
 | BRR | Bottom-Right Bottom Shaft | Shaft Shortcut | Bottom right | none |  | Verified | ✓ | git gud |
-| RBT | Right Bottom-Right Top | Shaft Shortcut | Right Shaft Top Side | spike pogo AND (faydown OR ledge grab right OR cling grip right OR easy [flea brew,plasmium,voltvessels] stall OR easy beast charge) |  | Verified | ✓ |  |
+| RBT | Right Bottom-Right Top | Shaft Shortcut | Right Shaft Top Side | spike pogo AND (faydown OR ledge grab right OR cling grip right OR easy [flea brew,plasmium,voltvessels] stall OR easy beast charge  OR proficient movement) |  | Verified | ✓ | Always possible with spike pogos. Added proficient movement at the end of syntax  -Hutyrix |
 | RBT | Right Bottom-Right Top | Right Shaft Top Side | Shaft Shortcut | spike pogo OR run OR easy naked pogo |  | Verified | ✓ |  |
-| RST | Right Top-Top Door | Right Shaft Top Side | sniping platform | ((spike pogo OR cling grip right) AND faydown) OR (medium shaman pogo AND proficient movement) OR (silk soar AND elite ball knowledge) |  | Verified | ✓ |  |
-| RST | Right Top-Top Door | sniping platform | Right Shaft Top Side | Nothing. (Fall) |  | Verified | ✓ |  |
 | TDT | Right Top Door-Top | Top Right Door | Top Entrance | activate Cogwork Core: under dancers switch 2 |  | Verified | ✓ |  |
 | TDT | Right Top Door-Top | Top Entrance | Top Right Door | activate Cogwork Core: under dancers switch 2 |  | Verified | ✓ |  |
 | SR | snipe <> DR | sniping platform | Top Right Door | faydown OR ledge grab either OR cling grip either OR (hard pale nails stall AND easy shaman pogo) |  | Verified | ✓ |  |
 | SR | snipe <> DR | Top Right Door | sniping platform | none |  | Verified | ✓ |  |
 | TS | door to switch | Top Right Door | switch snipe | attack up |  | Verified | ✓ |  |
-| SS | snipe to switch | sniping platform | switch snipe | (elite ball knowledge AND (shaman attack up OR easy pimpillo use x 4 OR hard sting shard use x 4)) OR easy voltvessels use |  | Verified | ✓ |  |
+| SS | snipe to switch | sniping platform | switch snipe | (elite ball knowledge AND (shaman attack up OR easy pimpillo use x 4 OR hard sting shard use x 4 OR cbt rosary cannon use)) OR easy voltvessels use OR medium conchcutter use x 2 |  | Verified | ✓ | voltvessels aren't ebk? hmmm... i'll add one more without ebk then :) |
+| ESK | Elite Soar Knowledge | Right Shaft Top Side | Top Right Door | (elite ball knowledge AND easy silk soar cancel) |  | Verified | ✓ | Can't soar on sniping platform |
+| RLS | Right Last Stretch | sniping platform | Right Shaft Top Side | none |  | Verified | ✓ | hegale |
+| RLS | Right Last Stretch | Right Shaft Top Side | sniping platform | faydown OR (cling grip both AND dash both AND spike pogo) OR (cling grip left AND (clawline left OR (proficient movement AND spike pogo))) OR (proficient movement AND (medium shaman pogo OR hard [reaper,wanderer] pogo)) OR (drifters AND (proficient movement AND medium [hunter,beast, witch,architect] pogo)) |  | Verified | ✓ | Refined from scratch. Missing scuttlebrace logic. |
 
 ## Check Locations
 

@@ -22,7 +22,7 @@
 | MR | right2 | Top | [Shellwood Mask Shard Room (Shellwood_14)](shellwood-mask-shard-room.md) | L | None |  | Verified | ✓ |  |
 | LL | left3 | Bottom | [Shellwood Left Side Long Pond Room (Shellwood_04b)](shellwood-left-side-long-pond-room.md) | R | None |  | Verified | ✓ |  |
 | UR | right1 | Top Right | [Cling Grip Room (Shellwood_10)](cling-grip-room.md) | LL | None |  | Verified | ✓ |  |
-| LR | right3 | Bottom | [shellwood Shakra (Shellwood_16)](shellwood-shakra.md) | L | None |  | Verified | ✓ |  |
+| LR | right3 | Bottom | [Shellwood Shakra (Shellwood_16)](shellwood-shakra.md) | L | None |  | Verified | ✓ |  |
 
 ## Subroom Connections
 

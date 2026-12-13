@@ -40,8 +40,9 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Verdania Essence 2 | Statue | None |  | Verified | collectible |  |  |
-| 2 | Leaf Roller 1 | Lower Right Transition | None |  | Verified | enemy | ✓ |  |
-| 3 | Pendra 1 | Lower Enemy Pool | None |  | Verified | enemy | ✓ |  |
+| 2 | Leaf Roller 1 | Lower Right Transition | None | TODO | Verified | enemy | ✓ |  |
+| 3 | Pendra 1 | Lower Enemy Pool | None | TODO | Verified | enemy | ✓ |  |
+| 4 | Nuphar 1 |  | Invalid |  | Verified | enemy | ✓ | Disabled; no activation found. |
 
 ## Room Images
 

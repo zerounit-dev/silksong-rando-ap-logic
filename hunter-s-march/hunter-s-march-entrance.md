@@ -37,7 +37,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | shell shard cache hunter's march 1 | after door | ledge grab either OR cling grip either OR faydown cloak OR silk soar OR &#40;medium shaman pogo AND hard pale nails stall x 3&#41; OR &#40;hard beast bind stall AND hard plasmium stall&#41; OR easy &#91;voltvessels&#44;pimpillo&#44;sting shard&#44;thread storm&#44;rune rage&#93; use OR medium &#91;conchcutter&#93; use OR hard throwing ring use (see [Shell Shard Snipe](https://www.youtube.com/watch?v=Ija-qjK4v5E)) |  | Verified | collectible | ✓ | hoping that these are labeled the correct way around |
 | 2 | shell shard cache hunter's march 2 | after door | ledge grab either OR cling grip either OR faydown cloak OR silk soar OR &#40;medium shaman pogo AND hard pale nails stall x 3&#41; OR &#40;hard beast bind stall AND hard plasmium stall&#41; OR easy &#91;voltvessels&#44;pimpillo&#44;sting shard&#44;thread storm&#44;rune rage&#93; use OR medium &#91;conchcutter&#93; use OR medium beast charge OR shaman longclaw up OR &#40;medium beast bind stall AND beast longclaw up&#41; OR easy witch bind stall &#40;hit the shards with bind&#41; OR hard throwing ring use (see [Shell Shard Snipe](https://www.youtube.com/watch?v=Ija-qjK4v5E)) |  | Verified | collectible | ✓ |  |
-| 3 | Skarrgard the March Gatekeeper | before door | none |  | Verified | miniboss | ✓ | Interesting. His FSM has something about having dash in it. |
+| 3 | Skarrgard the March Gatekeeper | before door | none |  | Verified | miniboss | ✓ | Interesting. His FSM has something about having dash in it.  FSM Boolean flags: hasDash |
 
 ## Notes
 

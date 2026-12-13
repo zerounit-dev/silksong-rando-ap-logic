@@ -35,7 +35,7 @@
 | TS2 | The Shaft 2 | Bellway Door | Middle Platform | None |  | Verified | ✓ |  |
 | TS2 | The Shaft 2 | Middle Platform | Bellway Door | Hard Pogo off Spit Squit OR Silk Soar OR Faydown Cloak OR ( Cling Grip Right AND ( Ledge Grab Left OR Easy Beast Charge OR ( Easy Air Bind Stall AND Easy Beast Pogo ) OR Easy Shaman Pogo OR Cling Grip Left OR Easy Plasmium Stall OR Hard Voltvessels stall OR Medium Delvers Drill Stall ) ) |  | Verified | ✓ |  |
 | TT | The Tunnel | Middle Platform | Lower Sewage Tunnel | None |  | Verified | ✓ |  |
-| TT | The Tunnel | Lower Sewage Tunnel | Middle Platform | Silk Soar OR ( ( Faydown Cloak OR Medium Air Bind Stall OR Easy Flea Brew Stall OR Medium Plasmium stall OR Easy Thread storm Stall OR Easy Rune Rage Stall OR medium Cross stitch stall OR easy Shaman Pogo ) AND Cling Grip either ) OR ( Faydown Cloak AND Scuttlebrace ) |  | Verified | ✓ |  |
+| TT | The Tunnel | Lower Sewage Tunnel | Middle Platform | Silk Soar OR ( faydown cloak AND ( cling grip either OR Scuttlebrace ) ) |  | Verified | ✓ | incorrectly thought this was possible without faydown/ silk soar |
 
 ## Check Locations
 

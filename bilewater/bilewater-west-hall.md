@@ -35,12 +35,18 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Swamp Squit 1 | mid right | none |  | Verified | enemy | ✓ |  |
-| 2 | Swamp Squit 2 | right | none |  | Verified | enemy | ✓ |  |
-| 3 | Stilkin 1 | mid right | none |  | Verified | enemy | ✓ |  |
-| 4 | Swamp Squit 3 | mid right | none |  | Verified | enemy | ✓ |  |
-| 5 | Swamp Squit 4 | right | none |  | Verified | enemy | ✓ |  |
-| 6 | Stilkin 2 | mid right | none |  | Verified | enemy | ✓ |  |
+| 1 | Swamp Squit 1 | mid right | invalid (first stilkin encounter) |  | Verified | enemy |  | Spawn conditions: metSwampMuckmen=false |
+| 2 | Swamp Squit 2 | right | invalid (first stilkin encounter) |  | Verified | enemy |  | Spawn conditions: metSwampMuckmen=false |
+| 3 | Stilkin 1 | mid right | invalid (first stilkin encounter) |  | Verified | enemy |  | Spawn conditions: metSwampMuckmen=false |
+| 4 | Swamp Squit 3 | mid right | invalid (subsequent stilkin encounters) |  | Verified | enemy |  | Spawn conditions: metSwampMuckmen=true |
+| 5 | Swamp Squit 4 | right | invalid (subsequent stilkin encounters) |  | Verified | enemy |  | Spawn conditions: metSwampMuckmen=true |
+| 6 | Stilkin 2 | mid right | invalid (subsequent stilkin encounters) |  | Verified | enemy |  | Spawn conditions: metSwampMuckmen=true |
+| 7 | Swamp Squit Random Spawn 1 | mid right | none |  | Verified | enemy | ✓ |  |
+| 8 | Swamp Squit Random Spawn 2 | mid left | none |  | Verified | enemy | ✓ |  |
+| 9 | Swamp Squit Random Spawn 3 | mid right | none |  | Verified | enemy | ✓ |  |
+| 10 | Swamp Squit Random Spawn 4 | right | none |  | Verified | enemy | ✓ |  |
+| 11 | Stilkin Random Spawn 1 | mid left | none |  | Verified | enemy | ✓ |  |
+| 12 | Stilkin Random Spawn 2 | mid right | none |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

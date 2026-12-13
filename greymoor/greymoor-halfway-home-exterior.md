@@ -48,7 +48,7 @@
 | F1 | fall 1 | middle right section | tower platform | silk soar |  | Verified | ✓ |  |
 | F1 | fall 1 | tower platform | middle right section | none (just fall) |  | Verified | ✓ |  |
 | F2 | fall 2 | tower platform | building roof | none |  | Verified | ✓ |  |
-| F2 | fall 2 | building roof | tower platform | silk soar OR activate tower elevator OR ( medium enemy pogo off craw AND ( faydown OR ( drifters AND easy shaman pogo ))) OR ( drifters AND ((( ledge grab right OR cling grip right ) AND ( hard enemy pogo off [craw] AND medium [hunter,reaper,witch,architect] pogo )) OR ( medium enemy pogo off [craw] AND medium beast pogo ))) OR ( medium enemy pogo off craw AND easy shaman pogo AND clawline both ) |  | Verified | ✓ |  |
+| F2 | fall 2 | building roof | tower platform | silk soar OR activate tower elevator |  | Verified | ✓ | Hutyrix here, removed ALL OF THIS SKIP LOGIC.  OR ( medium enemy pogo off craw AND ( faydown OR ( drifters AND easy shaman pogo ))) OR ( drifters AND ((( ledge grab right OR cling grip right ) AND ( hard enemy pogo off [craw] AND medium [hunter,reaper,witch,architect] pogo )) OR ( medium enemy pogo off [craw] AND medium beast pogo ))) OR ( medium enemy pogo off craw AND easy shaman pogo AND clawline both )  because unfortunatelly craws disappear after crawbug clearing wish. Quite sad. |
 | LG | lake gap | building left | lower left section | progressive swift step 1 left OR clawline left x 1 OR sharpdart x 1 OR faydown cloak OR silk soar OR drifters cloak OR activate tower elevator OR swim OR easy [hunter, reaper, beast, witch, architect, shaman] pogo OR easy [flea brew, plasmium,voltvessels,flintslate,thread storm,parry,rune rage,pale nails] stall x 1 OR easy bind stall OR easy naked pogo |  | Verified | ✓ |  |
 | LG | lake gap | lower left section | building left | silk soar OR faydown cloak  OR drifters cloak  OR progressive swift step 1 right  OR sharpdart x 1 OR clawline right x 1 OR easy flea brew stall x 2  OR medium plasmium stall x 3 OR (medium [voltvessels,parry,pale nails] stall x 2 AND ledge grab right) OR (medium flintslate stall x 3 AND ledge grab right) OR easy beast pogo  OR easy architect needle strike  OR ((swim OR hard hunter pogo) AND (ledge grab right OR cling grip right)) OR (hard naked pogo AND (ledge grab right OR (hard bind stall AND cling grip right))) OR easy [hunter,wanderer] voltwater pogo x 1 |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
 | PG3 | platform gap 3 | building roof | building left | none (just fall) |  | Verified | ✓ |  |
@@ -82,11 +82,11 @@
 | 2 | Greymoor - sinner road entrance guards lunch money | upper stash | none |  | Verified | resource | ✓ |  |
 | 3 | tower elevator | tower platform | none (pressure switch) |  | Verified | switch | ✓ |  |
 | 4 | Greymoor - Orders | upper center room | nothing |  | Verified | lore | ✓ |  |
-| 5 | Craw 1 | building roof | nothing |  | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
-| 6 | Craw 2 | building roof | nothing |  | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
-| 7 | Craw 3 | building roof | nothing |  | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
-| 8 | Craw 4 | building roof | nothing |  | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
-| 9 | Craw 5 | building roof | nothing |  | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
+| 5 | Craw 1 | building roof | nothing | TODO | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
+| 6 | Craw 2 | building roof | nothing | TODO | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
+| 7 | Craw 3 | building roof | nothing | TODO | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
+| 8 | Craw 4 | building roof | nothing | TODO | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
+| 9 | Craw 5 | building roof | nothing | TODO | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
 | 10 | Dreg Catcher 1 | lower guarded platform | nothing |  | Verified | enemy | ✓ |  |
 | 11 | Fluttermite 1 | tower platform | nothing |  | Verified | enemy | ✓ |  |
 | 12 | Fluttermite 2 | tower platform | Normal World Spawn |  | Verified | enemy | ✓ |  |

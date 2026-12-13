@@ -31,7 +31,7 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | summoned savior boss fight | summoning circle | complete THE a vassal lost wish promised AND at least 3 resting sites visited AND Combat Requirements |  | Verified | boss | ✓ | this requirements don't actually apply - in ER finding yourself here will let you fight them whenever - hero, 11/2 |
+| 1 | summoned savior boss fight | summoning circle | complete THE a vassal lost wish promised AND at least 3 resting sites visited AND Combat Requirements |  | Verified | boss | ✓ | this requirements don't actually apply - in ER finding yourself here will let you fight them whenever - hero, 11/2  FSM Boolean flags: EncounteredSummonedSaviour |
 
 ## Room Images
 

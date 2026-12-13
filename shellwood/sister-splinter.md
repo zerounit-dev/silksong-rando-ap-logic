@@ -38,15 +38,10 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Boss: Sister Splinter | Arena | Combat Requirements |  | Verified | boss | ✓ |  |
-| 2 | Splinterbark 1 | Arena | None |  | Verified | enemy | ✓ | Sistersplinter summon |
-| 3 | Splinterbark 2 | Arena | None |  | Verified | enemy | ✓ | Sistersplinter summon |
-| 4 | Splinter Queen Spike 1 | Arena | None |  | Verified | enemy | ✓ | Sistersplinter summon |
-| 5 | Splinter Queen Spike (1) 1 | Arena | None |  | Verified | enemy | ✓ | Sistersplinter summon |
-| 6 | Splinter Queen Spike (2) 1 | Arena | None |  | Verified | enemy | ✓ | Sistersplinter summon |
-| 7 | Splinter Queen Spike (3) 1 | Arena | None |  | Verified | enemy | ✓ | Sistersplinter summon |
-| 8 | Splinter Queen Spike (4) 1 | Arena | None |  | Verified | enemy | ✓ | Sistersplinter summon |
-| 9 | Splinter Queen Spike (5) 1 | Arena | None |  | Verified | enemy | ✓ | Sistersplinter summon |
+| 1 | reconcile enemies |  |  |  | Needs verification |  |  |  |
+| 2 | Boss: Sister Splinter | Arena | Combat Requirements |  | Verified | boss | ✓ |  |
+| 3 | Splinterbark 1 | Arena | Invalid |  | Verified | enemy | ✓ | Sistersplinter summon |
+| 4 | Splinterbark 2 | Arena | Invalid |  | Verified | enemy | ✓ | Sistersplinter summon |
 
 ## Room Images
 

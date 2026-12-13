@@ -26,8 +26,8 @@ No subroom connections defined.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | progressive curveclaw 2 | skarr target range | act 3 AND curveclaw |  | Verified | collectible |  | NOT CURRENTLY ON TRACKER - MAY NOT BE RANDOMIZED |
 | 2 | Skarr Scout 1 | skarr target range | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 3 | Skarr Scout 2 | skarr target range | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 4 | Spear Skarr 1 | skarr target range | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 3 | Skarr Scout 2 | skarr target range | Can Miss (replaced by spear skarr after halfway through the citadel) |  | Verified | enemy | ✓ | Spawn conditions: citadelHalfwayComplete=false |
+| 4 | Spear Skarr 1 | skarr target range | Normal World Spawn AND Halfway Through The Citadel |  | Verified | enemy | ✓ | Spawn conditions: citadelHalfwayComplete=true |
 
 ## Notes
 

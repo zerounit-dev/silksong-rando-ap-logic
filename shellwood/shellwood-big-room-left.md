@@ -28,9 +28,9 @@
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | UR | right1 | Ceiling area | [Shellwood Sister Splinter Bench (Shellwood_01b)](shellwood-sister-splinter-bench.md) | LL | None |  | Verified | ✓ |  |
-| LL | left2 | Ground Left | [shellwood Shakra (Shellwood_16)](shellwood-shakra.md) | R | None |  | Verified | ✓ |  |
+| LL | left2 | Ground Left | [Shellwood Shakra (Shellwood_16)](shellwood-shakra.md) | R | None |  | Verified | ✓ |  |
 | UL | left3 | Witch Door | [Shellwood Greyroot Entrance (Shellwood_Witch)](shellwood-greyroot-entrance.md) | R | None |  | Verified | ✓ |  |
-| LR | right2 | Ground Right | [Shellwood Right Side Big room (Shellwood_01)](shellwood-right-side-big-room.md) | LL | NOne |  | Verified | ✓ |  |
+| LR | right2 | Ground Right | [Shellwood Right Side Big Room (Shellwood_01)](shellwood-right-side-big-room.md) | LL | NOne |  | Verified | ✓ |  |
 
 ## Subroom Connections
 
@@ -94,7 +94,7 @@
 | 11 | Wood Wasp 5 | Pollip | None |  | Verified | enemy | ✓ |  |
 | 12 | Pond Skipper 1 | Ground Centre | None |  | Verified | enemy | ✓ |  |
 | 13 | Pond Skipper 2 | Ground Centre | None |  | Verified | enemy | ✓ |  |
-| 14 | Pondcatcher 1 | Ground Centre | None |  | Verified | enemy | ✓ |  |
+| 14 | Pondcatcher 1 | Ground Centre | None |  | Verified | enemy | ✓ | FSM Boolean flags: pilgrimFisherPossessed |
 | 15 | Splinter 1 | Twig Platform | None |  | Verified | enemy | ✓ |  |
 | 16 | Splinterhorn 1 | Other Twig Platform | None |  | Verified | enemy | ✓ |  |
 | 17 | Void Mass 1 | Yop Left flying cocoon goomba | Black Thread World Spawn |  | Verified | enemy | ✓ |  |

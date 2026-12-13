@@ -30,18 +30,19 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Clawmaiden Killer - Breakable Ceiling | Ground | Break Wall Up |  | Verified | blockade | ✓ |  |
 | 2 | Clawmaiden Silk | Upper | (Open Airlock Left AND (spike pogo OR Faydown OR Clawline left OR Sharpdart OR (Sprint AND Dash left))) |  | Verified | logic-point | ✓ | require claw maiden soul and 1 kill |
-| 3 | Clawmaiden 1 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 4 | Clawmaiden 2 | Ground | Normal World Spawn |  | Verified | enemy | ✓ | spawn at random? |
-| 5 | Clawmaiden 3 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 6 | Clawmaiden 4 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 7 | Clawmaiden 5 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 8 | Clawmaiden 6 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 9 | Clawmaiden 7 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 10 | Clawmaiden 8 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 11 | Clawmaiden 9 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 12 | Clawmaiden 10 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 13 | Clawmaiden 11 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 14 | Clawmaiden 12 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 3 | reconcile enemies |  |  |  | Needs verification |  |  |  |
+| 4 | Clawmaiden 1 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 5 | Clawmaiden 2 | Ground | Normal World Spawn |  | Verified | enemy | ✓ | spawn at random? |
+| 6 | Clawmaiden 3 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 7 | Clawmaiden 4 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 8 | Clawmaiden 5 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 9 | Clawmaiden 6 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 10 | Clawmaiden 7 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 11 | Clawmaiden 8 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 12 | Clawmaiden 9 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 13 | Clawmaiden 10 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 14 | Clawmaiden 11 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 15 | Clawmaiden 12 | Ground | Normal World Spawn |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

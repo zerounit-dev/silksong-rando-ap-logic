@@ -32,8 +32,10 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Conchcutter | Main | None |  | Verified | collectible |  |  |
-| 2 | Sands of Karak - Lower Coral Tablet | Entrance | None |  | Verified | lore |  |  |
+| 1 | Sands of Karak - Lower Coral Tablet | Entrance | None |  | Verified | lore | ✓ |  |
+| 2 | Conchcutter | Main | None |  | Verified | collectible | ✓ |  |
+| 3 | Encrusted Heart | Main | Prereq THE Crust King Khann Boss Fight |  | Verified | collectible | ✓ |  |
+| 4 | Coral Tower Bench | Bench | None |  | Verified | bench | ✓ |  |
 
 ## Room Images
 

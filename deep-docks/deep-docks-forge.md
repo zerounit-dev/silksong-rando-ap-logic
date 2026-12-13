@@ -46,7 +46,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Deep Docks - Forge daughter's bone scraps | left entrance | clear Forge Wall |  | Verified | collectible | ✓ |  |
 | 2 | Deep Docks - Fossilized bones found by Ballow | hidden left room | none |  | Verified | collectible | ✓ | shard bundle |
-| 3 | silkshot (forge daughter) | forge daughter | own Ruined Tool AND Spend 1 Craftmetals |  | Verified | collectible | ✓ | forge daughter shop |
+| 3 | silkshot forge daughter | forge daughter | have Ruined Tool AND (Spend 1 Craftmetals OR prereq Silkshot Original IN Mount Fay Peak Bench OR prereq Twelfth Architect: Silkshot IN Underworks Twelfth Architect) |  | Verified | collectible | ✓ | forge daughter shop  Hutyrix added some logic here, shouldn't change a thing, attempt to fix craftmetal softlocks |
 | 4 | sting shard | forge daughter | Spend 1 Craftmetals |  | Verified | collectible | ✓ | forge daughter shop |
 | 5 | magma bell | forge daughter | Spend 1 Craftmetals |  | Verified | collectible | ✓ | forge daughter shop |
 | 6 | crafting kit forge daughter | forge daughter | none |  | Verified | collectible | ✓ | forge daughter shop |
@@ -55,7 +55,7 @@
 | 9 | Forge Wall | left entrance | Break Wall Left |  | Verified | blockade | ✓ |  |
 | 10 | Forge bench | forge daughter | Nothing. |  | Verified | bench | ✓ |  |
 | 11 | Ballow Move to Control Room | forge daughter | Act 3 |  | Verified | event | ✓ |  |
-| 12 | Deep Docks Forge Door | right exit platform | Own Simple Key Deep Docks |  | Verified | logic-point |  |  |
+| 12 | Deep Docks Forge Door | right exit platform | Have Simple Key Deep Docks |  | Verified | logic-point |  |  |
 | 13 | Forge Battle | gauntlet | Combat Requirements |  | Verified | gauntlet | ✓ |  |
 | 14 | Smokerock Sifter 1 | gauntlet | none |  | Verified | enemy | ✓ |  |
 | 15 | Flintstone Flyer 1 | gauntlet | none |  | Verified | enemy | ✓ |  |

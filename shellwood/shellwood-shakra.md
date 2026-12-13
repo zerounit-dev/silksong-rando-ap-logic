@@ -1,4 +1,4 @@
-# shellwood Shakra (Shellwood_16)
+# Shellwood Shakra (Shellwood_16)
 
 **Game ID:** Shellwood_16
 
@@ -29,12 +29,12 @@ No subroom connections defined.
 
 ### Connections
 
-[![Connections for shellwood Shakra (Shellwood_16)](../00-annotations/shellwood/shellwood-shakra-connections.png)](../00-annotations/shellwood/shellwood-shakra-connections.png)
+[![Connections for Shellwood Shakra (Shellwood_16)](../00-annotations/shellwood/shellwood-shakra-connections.png)](../00-annotations/shellwood/shellwood-shakra-connections.png)
 
 ### Checks
 
-[![Checks for shellwood Shakra (Shellwood_16)](../00-annotations/shellwood/shellwood-shakra-checks.png)](../00-annotations/shellwood/shellwood-shakra-checks.png)
+[![Checks for Shellwood Shakra (Shellwood_16)](../00-annotations/shellwood/shellwood-shakra-checks.png)](../00-annotations/shellwood/shellwood-shakra-checks.png)
 
 ### Scene
 
-[![Scene for shellwood Shakra (Shellwood_16)](../00-annotations/shellwood/shellwood-shakra-scene.png)](../00-annotations/shellwood/shellwood-shakra-scene.png)
+[![Scene for Shellwood Shakra (Shellwood_16)](../00-annotations/shellwood/shellwood-shakra-scene.png)](../00-annotations/shellwood/shellwood-shakra-scene.png)

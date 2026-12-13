@@ -53,19 +53,19 @@
 | 2 | Far Fields - Skull Arena - Mask Shard | mask alcove | none |  | Verified | collectible | ✓ | mask shard far fields skull cave |
 | 3 | gauntlet blast rock | arena | none (attack) |  | Verified | blockade | ✓ | cry - breaking this blast rock initiates the gauntlet |
 | 4 | Gauntlet | arena | Combat Requirements AND clear gauntlet blast rock |  | Verified | gauntlet | ✓ |  |
-| 5 | Beastfly 1 | arena | clear gauntlet blast rock |  | Verified | enemy | ✓ |  |
-| 6 | Beastfly 2 | arena | clear gauntlet blast rock |  | Verified | enemy | ✓ |  |
-| 7 | Tarmite 1 | arena | clear gauntlet blast rock |  | Verified | enemy | ✓ |  |
-| 8 | Vicious Caranid 1 | arena | clear gauntlet blast rock |  | Verified | enemy | ✓ |  |
-| 9 | Vicious Caranid 2 | arena | clear gauntlet blast rock |  | Verified | enemy | ✓ |  |
-| 10 | Tarmite 2 | arena | can miss |  | Verified | enemy | ✓ |  |
-| 11 | Tarmite 3 | arena | can miss |  | Verified | enemy | ✓ |  |
-| 12 | Tarmite 4 | dungeon descent | can miss |  | Verified | enemy | ✓ |  |
-| 13 | Tarmite 5 | dungeon descent | can miss |  | Verified | enemy | ✓ |  |
-| 14 | Tarmite 6 | dungeon descent | can miss |  | Verified | enemy | ✓ |  |
-| 15 | Tarmite 7 | dungeon descent | can miss |  | Verified | enemy | ✓ |  |
-| 16 | Tarmite 8 | dungeon descent | can miss |  | Verified | enemy | ✓ |  |
-| 17 | Tarmite 9 | entrance | complete Gauntlet AND needle any |  | Verified | enemy | ✓ |  |
+| 5 | Beastfly 1 | arena | clear gauntlet blast rock |  | Verified | enemy | ✓ | FSM Boolean flags: completedLavaChallenge |
+| 6 | Beastfly 2 | arena | clear gauntlet blast rock |  | Verified | enemy | ✓ | FSM Boolean flags: completedLavaChallenge |
+| 7 | Tarmite 1 | arena | clear gauntlet blast rock |  | Verified | enemy | ✓ | FSM Boolean flags: completedLavaChallenge |
+| 8 | Vicious Caranid 1 | arena | clear gauntlet blast rock |  | Verified | enemy | ✓ | FSM Boolean flags: completedLavaChallenge |
+| 9 | Vicious Caranid 2 | arena | clear gauntlet blast rock |  | Verified | enemy | ✓ | FSM Boolean flags: completedLavaChallenge |
+| 10 | Tarmite 2 | arena | can miss |  | Verified | enemy | ✓ | FSM Boolean flags: completedLavaChallenge |
+| 11 | Tarmite 3 | arena | can miss |  | Verified | enemy | ✓ | FSM Boolean flags: completedLavaChallenge |
+| 12 | Tarmite 4 | dungeon descent | can miss |  | Verified | enemy | ✓ | FSM Boolean flags: completedLavaChallenge |
+| 13 | Tarmite 5 | dungeon descent | can miss |  | Verified | enemy | ✓ | FSM Boolean flags: completedLavaChallenge |
+| 14 | Tarmite 6 | dungeon descent | can miss |  | Verified | enemy | ✓ | FSM Boolean flags: completedLavaChallenge |
+| 15 | Tarmite 7 | dungeon descent | can miss |  | Verified | enemy | ✓ | FSM Boolean flags: completedLavaChallenge |
+| 16 | Tarmite 8 | dungeon descent | can miss |  | Verified | enemy | ✓ | FSM Boolean flags: completedLavaChallenge |
+| 17 | Tarmite 9 | entrance | complete Gauntlet  AND needle any |  | Verified | enemy | ✓ | Post gauntlet enemy that shows up after returning.  Spawn conditions: lavaSpittersEmerge=true |
 
 ## Notes
 

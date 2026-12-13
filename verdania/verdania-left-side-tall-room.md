@@ -48,9 +48,9 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Verdania Gate | Switch Level | None |  | Verified | switch | ✓ |  |
-| 2 | Pendra 1 | Lower Level | None |  | Verified | enemy | ✓ |  |
-| 3 | Leaf Roller 1 | Level which exists cause of a single leaf roller | None |  | Verified | enemy | ✓ |  |
-| 4 | Leaf Roller 2 | Ground Level | None |  | Verified | enemy | ✓ |  |
+| 2 | Pendra 1 | Lower Level | None | TODO | Verified | enemy | ✓ |  |
+| 3 | Leaf Roller 1 | Level which exists cause of a single leaf roller | None | TODO | Verified | enemy | ✓ |  |
+| 4 | Leaf Roller 2 | Ground Level | None | TODO | Verified | enemy | ✓ |  |
 
 ## Room Images
 

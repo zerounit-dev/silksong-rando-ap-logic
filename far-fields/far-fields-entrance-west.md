@@ -44,7 +44,7 @@
 | SAS | statue alcove snipe | lower walkway | check alcove | easy curveclaw use |  | Verified | ✓ |  |
 | AS | alcove shard statue | check alcove | alcove statue | none |  | Verified | ✓ |  |
 | AS | alcove shard statue | alcove statue | check alcove | none |  | Verified | ✓ |  |
-| LFP | lower fort path | upper left platforms | exit to lower fort | ledge grab right OR faydown cloak OR cling grip left OR (cling grip right AND (easy beast pogo OR architect slash right OR flea brew)) OR (elite ball knowledge AND dash either AND (easy beast pogo OR medium [flea brew, plasmium] stall OR medium reaper needle strike OR clawline right OR sharpdart)) OR easy beast needle strike |  | Verified | ✓ |  |
+| LFP | lower fort path | upper left platforms | exit to lower fort | ledge grab right OR faydown cloak OR cling grip left OR (cling grip right AND (easy beast pogo OR architect slash right OR flea brew)) OR (elite ball knowledge AND dash either AND (easy beast pogo OR medium [flea brew, plasmium] stall OR medium reaper needle strike OR clawline right OR sharpdart)) OR easy beast needle strike OR easy shaman pogo |  | Verified | ✓ |  |
 | LFP | lower fort path | exit to lower fort | upper left platforms | none (falling) |  | Verified | ✓ |  |
 
 ## Check Locations
@@ -52,20 +52,23 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Far Fields - Entrance - Memorial Shard Statue | check alcove | none |  | Verified | collectible | ✓ | shell shard cache far fields 1 |
-| 2 | Skarr Scout 1 | lower walkway | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 3 | Skarr Stalker 1 | lower walkway | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 4 | Spear Skarr 1 | lower walkway | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 5 | Rhinogrund 1 | lower walkway | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 6 | Void Mass 1 | lower walkway | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 2 | Skarr Scout 1 | lower walkway | Thread World |  | Verified | enemy | ✓ |  |
+| 3 | Skarr Stalker 1 | lower walkway | Thread World |  | Verified | enemy | ✓ |  |
+| 4 | Spear Skarr 1 | lower walkway | Thread World |  | Verified | enemy | ✓ |  |
+| 5 | Rhinogrund 1 | lower walkway | Thread World | TODO | Verified | enemy | ✓ | FSM Boolean flags: PilgrimsRestDoorBroken, pilbyAtPilgrimsRest |
+| 6 | Void Mass 1 | lower walkway | Thread World |  | Verified | enemy | ✓ |  |
 | 7 | Skarr Stalker 2 | lower walkway | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 8 | Skarr Scout 2 | lower walkway | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 9 | Skarr Scout 3 | lower walkway | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 10 | Fertid 1 | lower walkway | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 8 | Skarr Scout 2 | lower walkway | Normal World |  | Verified | enemy | ✓ |  |
+| 9 | Skarr Scout 3 | lower walkway | Normal World |  | Verified | enemy | ✓ |  |
+| 10 | Fertid 1 | lower walkway | Normal World |  | Verified | enemy | ✓ |  |
 | 11 | Fertid 2 | upper left platforms | none |  | Verified | enemy | ✓ |  |
 | 12 | Flapping Fertid 1 | lower right exit platform | none |  | Verified | enemy | ✓ |  |
-| 13 | Flapping Fertid 2 | upper left platforms | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 14 | Fertid 3 | upper right platforms | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 15 | Flapping Fertid 3 | upper left platforms | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 13 | Flapping Fertid 2 | upper left platforms | Normal World |  | Verified | enemy | ✓ |  |
+| 14 | Fertid 3 | upper right platforms | Normal World |  | Verified | enemy | ✓ |  |
+| 15 | Flapping Fertid 3 | upper left platforms | Thread World |  | Verified | enemy | ✓ |  |
+| 16 | Brushflit 1 | lower walkway | Normal World |  | Verified | enemy | ✓ |  |
+| 17 | Brushflit 2 | lower walkway | Normal World |  | Verified | enemy | ✓ |  |
+| 18 | Brushflit 3 | lower walkway | Normal World |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

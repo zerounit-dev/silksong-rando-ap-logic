@@ -34,7 +34,7 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Stilkin Trapper 1 | left | invalid |  | Verified | enemy | ✓ | swampMuckmanTallInvades == true |
+| 1 | Stilkin Trapper 1 | left | invalid |  | Verified | enemy | ✓ | swampMuckmanTallInvades == true  Spawn conditions: swampMuckmanTallInvades=true |
 | 2 | Miremite 1 | top wall | none |  | Verified | enemy | ✓ |  |
 | 3 | Miremite 2 | left | none |  | Verified | enemy | ✓ |  |
 

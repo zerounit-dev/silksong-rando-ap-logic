@@ -26,7 +26,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RJ | running jump | middle left area | upper right area | faydown cloak  OR ( ( ledge grab right OR cling grip right ) AND ( run OR sharpdart OR clawline right ) ) |  | Verified | ✓ |  |
+| RJ | running jump | middle left area | upper right area | faydown cloak  OR ( ( ledge grab right OR cling grip right ) AND ( run OR sharpdart OR clawline right ) ) OR (run right AND medium shaman pogo) |  | Verified | ✓ |  |
 | RJ | running jump | upper right area | middle left area | run  OR dash left OR clawline left OR faydown OR drifters OR sharpdart OR easy beast pogo OR easy scuttlebrace |  | Verified | ✓ |  |
 | V1 | vertical 1 | ground floor | upper right area | silk soar |  | Verified | ✓ |  |
 | V1 | vertical 1 | upper right area | ground floor | none (falling) |  | Verified | ✓ |  |

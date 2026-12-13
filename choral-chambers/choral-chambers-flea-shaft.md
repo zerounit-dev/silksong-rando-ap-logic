@@ -68,7 +68,7 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Choral Chambers - Flea professional saws dodger | Top Section 2 | activate Choral Chambers Flea Shaft Flea Wall AND (silk soar OR (drifter's cloak AND activate Choral Chambers Flea shaft - Air current) OR (faydown cloak AND (easy [Hunter, Wanderer, Architect,Witch] pogo OR hard Beast pogo)) OR easy [reaper,shaman] pogo OR (medium wanderer pogo AND (wanderer longclaw down OR cling grip right)) OR (advanced knowledge AND hard wanderer pogo)) |  | Verified | collectible | ✓ |  |
+| 1 | Choral Chambers - Flea professional saws dodger | Top Section 2 | activate Choral Chambers Flea Shaft Flea Wall AND (silk soar OR (drifter's cloak AND activate Choral Chambers Flea shaft - Air current) OR (faydown cloak AND (easy [Hunter, Wanderer, Architect,Witch] pogo OR hard Beast pogo)) OR easy [reaper,shaman] pogo OR (medium wanderer pogo AND (wanderer longclaw down OR cling grip right)) OR (proficient movement AND (hard [wanderer,architect] pogo OR hard delvers drill stall))) |  | Verified | collectible | ✓ | Hutyrix added delvers and architect there. Also changed ebk to proficient movement |
 | 2 | Choral Chambers - Saw Flea's stolen rosaries | rosaries snipe | none |  | Verified | collectible | ✓ | rosary cache |
 | 3 | Choral Chambers - Saw Flea's bounty | rosaries snipe | none |  | Verified | collectible | ✓ | rosary cache |
 | 4 | Choral Chambers - Saw Flea's kidnappers bonus | rosaries snipe | none |  | Verified | collectible | ✓ | rosary cache |

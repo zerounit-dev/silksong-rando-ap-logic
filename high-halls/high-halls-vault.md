@@ -36,7 +36,7 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | High Halls Vault - Floor lever | Floor | Flip Lever Left OR Flip Lever Right |  | Verified | switch | ✓ |  |
-| 2 | Rosary Bank Door | Bank | Own Simple Key Rosary Bank |  | Verified | lock | ✓ |  |
+| 2 | Rosary Bank Door | Bank | Have Simple Key Rosary Bank |  | Verified | lock | ✓ |  |
 
 ## Room Images
 

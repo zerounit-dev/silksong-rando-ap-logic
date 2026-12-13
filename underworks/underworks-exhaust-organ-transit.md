@@ -2,7 +2,7 @@
 
 **Game ID:** Library_12
 
-**Contributors:** Rebel, Cry
+**Contributors:** Rebel, Cry, hutyrix
 
 ## Subrooms
 
@@ -46,7 +46,7 @@
 | CL | Center-Low | Lower Left Shelves | Center | Silk Soar OR Cling Grip Right OR Easy Scuttlebrace OR (Faydown Cloak AND ((Elite Ball Knowledge AND Dash Right) OR Ledge Grab Right OR Medium [Flea Brew, Rune Rage, Thread Storm] Stall)) |  | Verified | ✓ |  |
 | CL | Center-Low | Center | Lower Left Shelves | Silk Soar OR Faydown Cloak |  | Verified | ✓ |  |
 | SP | Shard Pillars Center | Center Spike Bend | Lower Left Shelves | Nothing. (Fall) |  | Verified | ✓ |  |
-| SP | Shard Pillars Center | Lower Left Shelves | Center Spike Bend | Cling Grip Both  OR Easy Scuttlebrace OR Clawline Right OR Easy Beast Pogo OR Easy [Beast, Architect] Needle Strike OR (Cling Grip Left AND (Easy [Hunter, Architect] Pogo)) |  | Verified | ✓ |  |
+| SP | Shard Pillars Center | Lower Left Shelves | Center Spike Bend | Cling Grip Both  OR Easy Scuttlebrace OR Clawline Right OR Easy Beast Pogo OR Easy [Beast, Architect] Needle Strike OR (Cling Grip Left AND (Easy [Hunter, Architect] Pogo OR (Easy Shaman Pogo AND Ledge Grab Right))) |  | Verified | ✓ |  |
 | SPL | Shard Pillars Left | Lower Left | Shell Shard Cache #2 | Spike Pogo |  | Verified | ✓ |  |
 | SPL | Shard Pillars Left | Shell Shard Cache #2 | Lower Left | Spike Pogo |  | Verified | ✓ |  |
 | ET | Elevator Transit | Shell Shard Cache #1 | Exhaust Organ Elevator | Activate Underworks Exhaust Organ Lever |  | Verified | ✓ | please verify subroom connections are correct - hero, 11/29 Verified and corrected. - Cry 12/5 |
@@ -59,7 +59,7 @@
 | LC2 | Left Crawl 2 | Lower Left Shelves | Lower Left Wall | Nothing. (Falling) |  | Verified | ✓ |  |
 | LC3 | Left Crawl 3 | Lower Left Shelves | Pocket of Spikes | Nothing. (Falling) |  | Verified | ✓ |  |
 | LC3 | Left Crawl 3 | Pocket of Spikes | Lower Left Shelves | Cling Grip Left OR (Faydown Cloak AND (Cling Grip Right OR Easy Pogo Off Pharlid)) OR Silk Soar OR Easy Scuttlebrace |  | Verified | ✓ |  |
-| BS | Bellway Secret | Center | Spike Stairs | (Run AND (Cling Grip Left OR Medium Scuttlebrace) AND ((Dash Left AND Ledge Grab Left) OR Spike Pogo))  OR Faydown Cloak |  | Verified | ✓ |  |
+| BS | Bellway Secret | Center | Spike Stairs | (Run AND (Cling Grip Left OR Medium Scuttlebrace) AND ((Dash Left AND Ledge Grab Left) OR Spike Pogo))  OR Faydown Cloak OR (Cling Grip Left AND Clawline Left x 2) |  | Verified | ✓ |  |
 | BS | Bellway Secret | Spike Stairs | Center | Run  OR Clawline Right OR Sharpdart OR Spike Pogo |  | Verified | ✓ |  |
 | STA | Staircase to Attic | Spike Pogos Will Work | Central Attic | Cling Grip Both OR Faydown Cloak OR (Cling Grip Right AND (Ledge Grab Left OR Flea Brew OR Run OR Dash Left OR Sharpdart OR Clawline Left OR Easy Beast Pogo OR Easy [Architect, Beast] Needle Strike)) OR (Ledge Grab Right AND (Clawline Left OR Sharpdart OR Cling Grip Left OR Dash Left OR Easy Beast Pogo OR Easy [Architect, Beast] Needle Strike OR Flea Brew)) |  | Verified | ✓ |  |
 | STA | Staircase to Attic | Central Attic | Spike Pogos Will Work | Nothing. (Falling) |  | Verified | ✓ |  |
@@ -69,9 +69,9 @@
 | SCG | Shard Cache Gap | Lower Left Wall | Shell Shard Cache #2 | Spike Pogo OR Dash Right OR Clawline Right OR Sharpdart OR Faydown Cloak OR (Cling Grip Left AND Easy Naked Pogo) |  | Verified | ✓ |  |
 | WIP | Wall in Pocket | Lower Left Wall | Pocket of Spikes | (Cling Grip Left AND (Easy Beast Pogo OR Drifter's Cloak OR (Dash Right AND (Easy Shaman Pogo)))) OR (Drifter's Cloak AND Dash Right) OR Sharpdart OR Clawline Right |  | Verified | ✓ |  |
 | WIP | Wall in Pocket | Pocket of Spikes | Lower Left Wall | (Faydown Cloak AND ((Run AND Dash Left) OR  (Run AND Proficient Movement) OR Clawline Left OR Sharpdart)) |  | Verified | ✓ |  |
-| TOP | Teeth of Pain | Center Spike Bend | Spike Pogos Will Work | Spike Pogo AND (Cling Grip Right OR Faydown Cloak OR Medium Scuttlebrace OR Easy [Beast, Shaman] Pogo) |  | Verified | ✓ |  |
+| TOP | Teeth of Pain | Center Spike Bend | Spike Pogos Will Work | (Spike Pogo AND (Cling Grip Right OR Faydown Cloak OR Medium Scuttlebrace OR Easy [Beast, Shaman] Pogo)) OR Medium Shaman Pogo |  | Verified | ✓ |  |
 | TOP | Teeth of Pain | Spike Pogos Will Work | Center Spike Bend | Run  OR Spike Pogo  OR Drifter's Cloak OR Faydown Cloak |  | Verified | ✓ |  |
-| UTB | Up the Bend | Center Spike Bend | Center | (Cling Grip Right AND (Proficient Movement AND Ledge Grab Right)) OR Faydown Cloak OR Silk Soar OR Cling Grip Both OR (Cling Grip Left AND Spike Pogo AND (Ledge Grab Left AND (Dash Left OR Drifter's Cloak OR Clawline Left OR Sharpdart))) |  | Verified | ✓ |  |
+| UTB | Up the Bend | Center Spike Bend | Center | (Cling Grip Right AND (Proficient Movement AND Ledge Grab Right)) OR Faydown Cloak OR Silk Soar OR Cling Grip Both OR (Cling Grip Left AND Spike Pogo AND (Ledge Grab Left AND (Dash Left OR Drifter's Cloak OR Clawline Left OR Sharpdart))) OR (Cling Grip Left AND (Ledge Grab Right OR Easy Shaman Pogo)) |  | Verified | ✓ |  |
 | UTB | Up the Bend | Center | Center Spike Bend | Nothing. (Falling) |  | Verified | ✓ |  |
 | CTA | Center to Attic | Center | Central Attic | (Faydown Cloak AND (Cling Grip Either OR Easy Scuttlebrace)) OR Silk Soar |  | Verified | ✓ |  |
 | CTA | Center to Attic | Central Attic | Center | Nothing. (Falling) |  | Verified | ✓ |  |
@@ -108,6 +108,7 @@
 ## Notes
 
 working on it - cry
+added a little bit of logic - hutyrix
 
 ## Room Images
 

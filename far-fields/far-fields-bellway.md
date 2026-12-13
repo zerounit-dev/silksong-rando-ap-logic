@@ -47,7 +47,7 @@
 
 ## Notes
 
-you can pogo the thorns in this room too bruh (hunter,wanderer,shaman)
+you can pogo the thorns in this room too bruh (hunter,wanderer,shaman,seafarer)
 
 ## Room Images
 

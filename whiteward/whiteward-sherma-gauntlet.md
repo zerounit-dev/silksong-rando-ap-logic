@@ -34,11 +34,11 @@
 | 4 | Balm for the Wounded Gauntlet | arena | Combat Requirements |  | Verified | gauntlet | ✓ | Completion for the wish. |
 | 5 | Surgeon 1 | arena | Black Thread World Spawn AND Defeat Balm for the Wounded Gauntlet |  | Verified | enemy | ✓ | natural spawn after wish |
 | 6 | Surgeon 2 | arena | Black Thread World Spawn AND Defeat Balm for the Wounded Gauntlet |  | Verified | enemy | ✓ | natural spawn after wish |
-| 7 | Mortician 1 | arena | none |  | Verified | enemy | ✓ | second to spawn |
-| 8 | Mortician 2 | arena | none |  | Verified | enemy | ✓ | third to spawn |
-| 9 | Surgeon 3 | arena | none |  | Verified | enemy | ✓ | fourth to spawn |
-| 10 | Surgeon 4 | arena | none |  | Verified | enemy | ✓ | first to spawn |
-| 11 | Surgeon 5 | arena | none |  | Verified | enemy | ✓ | fifth to spawn |
+| 7 | Mortician 1 | arena | none | TODO | Verified | enemy | ✓ | second to spawn |
+| 8 | Mortician 2 | arena | none | TODO | Verified | enemy | ✓ | third to spawn |
+| 9 | Surgeon 3 | arena | none | TODO | Verified | enemy | ✓ | fourth to spawn |
+| 10 | Surgeon 4 | arena | none | TODO | Verified | enemy | ✓ | first to spawn |
+| 11 | Surgeon 5 | arena | none | TODO | Verified | enemy | ✓ | fifth to spawn |
 | 12 | Surgeon 6 | arena | invalid |  | Verified | enemy | ✓ | dummy |
 
 ## Room Images

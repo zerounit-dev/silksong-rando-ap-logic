@@ -18,7 +18,7 @@
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | R | right | bench spot | [Moss Grotto Center (Tut_01)](moss-grotto-center.md) | UL | none |  | Verified | ✓ |  |
-| AR | ascend rope | chapel | [Bone Bottom Town (Bonetown)](../bone-bottom/bone-bottom-town.md) | DR | none |  | Verified | ✓ |  |
+| AR | ascend rope | chapel | [Bone Bottom Town (Bonetown)](../bone-bottom/bone-bottom-town.md) | DR | none |  | Verified | ✓ | top and ascend rope functionally reach the same place, and the tool doesn't currently support 2:1 entrances - so top has been excluded |
 | CD | chapel door | chapel | [Ruined Chapel Interior (Tut_04)](ruined-chapel-interior.md) | L | Act 3 |  | Verified | ✓ |  |
 
 ## Subroom Connections
@@ -38,25 +38,25 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | bench | bench spot | none |  | Verified | bench | ✓ |  |
 | 2 | Mister Mushroom Meeting Moss Grotto | boss arena | complete THE Passing of the Age Wish Promised AND Needolin |  | Verified | event |  |  |
-| 3 | moss mother boss fight | boss arena | Normal World Spawn AND Combat Requirements |  | Verified | boss | ✓ |  |
-| 4 | Mossgrub Summon 0 | boss arena | Normal World Spawn AND Invalid |  | Verified | enemy | ✓ | boss summon - could be missed |
-| 5 | Mossgrub Summon 1 | boss arena | Normal World Spawn AND Invalid |  | Verified | enemy | ✓ | boss summon - could be missed |
-| 6 | MossBone Cocoon 0 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 7 | MossBone Cocoon 1 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 8 | MossBone Cocoon 2 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 9 | MossBone Cocoon 3 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 10 | MossBone Cocoon 4 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 11 | MossBone Cocoon 5 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 12 | MossBone Cocoon 6 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 13 | MossBone Cocoon 7 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 14 | MossBone Cocoon 8 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 15 | MossBone Cocoon 9 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 16 | MossBone Cocoon 10 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 17 | MossBone Cocoon 11 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 18 | MossBone Cocoon 12 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 19 | MossBone Cocoon 13 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 20 | MossBone Cocoon 14 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 21 | MossBone Cocoon 15 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 3 | moss mother boss fight | boss arena | Normal World Spawn AND Combat Requirements | TODO | Verified | boss | ✓ |  |
+| 4 | Mossgrub Summon 0 | boss arena | Normal World Spawn AND Invalid |  | Verified | enemy | ✓ | boss summon - could be missed  Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 5 | Mossgrub Summon 1 | boss arena | Normal World Spawn AND Invalid |  | Verified | enemy | ✓ | boss summon - could be missed  Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 6 | MossBone Cocoon 0 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 7 | MossBone Cocoon 1 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 8 | MossBone Cocoon 2 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 9 | MossBone Cocoon 3 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 10 | MossBone Cocoon 4 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 11 | MossBone Cocoon 5 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 12 | MossBone Cocoon 6 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 13 | MossBone Cocoon 7 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 14 | MossBone Cocoon 8 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 15 | MossBone Cocoon 9 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 16 | MossBone Cocoon 10 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 17 | MossBone Cocoon 11 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 18 | MossBone Cocoon 12 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 19 | MossBone Cocoon 13 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 20 | MossBone Cocoon 14 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
+| 21 | MossBone Cocoon 15 | boss arena | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: defeatedMossMother=false FSM Boolean flags: encounteredMossMother |
 
 ## Notes
 

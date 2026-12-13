@@ -39,7 +39,8 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | High Halls - Second Sentinel Encounter | center platform | act 3 AND complete THE second sentinel activation |  | Verified | event | ✓ |  |
-| 2 | Maestro 1 | center platform | normal world spawn |  | Verified | enemy | ✓ |  |
+| 2 | reconcile enemies |  |  |  | Needs verification |  |  |  |
+| 3 | Maestro 1 | center platform | normal world spawn |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

@@ -34,11 +34,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Pollip Heart Hidden Room | Pollip Spot | None |  | Verified | collectible | ✓ |  |
 | 2 | Shellwood 15 Wall | Left Exit Area | Break Wall Left |  | Verified | blockade | ✓ |  |
-| 3 | Shellwood Goomba Flyer 1 | Pollip Spot | None |  | Verified | enemy | ✓ |  |
+| 3 | Shellwood Gnat Flying Armored 1 | Pollip Spot | None |  | Verified | enemy | ✓ |  |
 | 4 | Splinter 1 | Right Exit Area | None |  | Verified | enemy | ✓ |  |
 | 5 | Splinter 2 | Left Exit Area | Faydown Cloak OR Drifters Cloak OR Dash left OR Clawline left OR Sharpdart OR easy Beast Crest pogo OR Dash Right OR Clawline Right |  | Verified | enemy | ✓ |  |
 | 6 | Void Mass 1 | Pollip Spot | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 7 | Shellwood Gnat 1 | Pollip Spot | None |  | Verified | enemy | ✓ |  |
+| 7 | Shellwood Gnat 1 | Pollip Spot | defeat Shellwood Gnat Flying Armored 1 |  | Verified | enemy | ✓ | False positive invalid - activated by FSM upon flying armored gnat death |
 
 ## Room Images
 

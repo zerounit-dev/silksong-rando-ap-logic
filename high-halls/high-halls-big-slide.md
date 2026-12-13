@@ -35,10 +35,11 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Minister 1 | Top Platform | Nada |  | Verified | enemy | ✓ |  |
-| 2 | Minister 2 | Top Platform | Nothing |  | Verified | enemy | ✓ |  |
-| 3 | Maestro 1 | Center Platform | Free |  | Verified | enemy | ✓ |  |
-| 4 | Void Mass 1 | Top Platform | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 1 | reconcile enemies |  |  |  | Needs verification |  |  |  |
+| 2 | Minister 1 | Top Platform | Nada |  | Verified | enemy | ✓ |  |
+| 3 | Minister 2 | Top Platform | Nothing |  | Verified | enemy | ✓ |  |
+| 4 | Maestro 1 | Center Platform | Free |  | Verified | enemy | ✓ |  |
+| 5 | Void Mass 1 | Top Platform | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

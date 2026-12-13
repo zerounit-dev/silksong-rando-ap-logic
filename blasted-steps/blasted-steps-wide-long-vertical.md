@@ -76,6 +76,7 @@
 | 3C | 3Cage | Pharlid 3 | Broken Cage | None (Fall) |  | Verified | ✓ |  |
 | 3C | 3Cage | Broken Cage | Pharlid 3 | cling grip right OR silk soar |  | Verified | ✓ |  |
 | FIN | PitFinale | Broken Cage | Pit | None (Fall) |  | Verified |  |  |
+| ER1 | Entrance Randomizer 1 | Middle Left | Bottom Left | None (Fall) |  | Verified | ✓ | important for ER |
 
 ## Check Locations
 

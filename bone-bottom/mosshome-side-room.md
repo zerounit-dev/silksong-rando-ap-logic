@@ -31,7 +31,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | mosshome mossberry | ground floor | none |  | Verified | collectible | ✓ |  |
 | 2 | Aknid 1 | ground floor | None |  | Verified | enemy | ✓ |  |
-| 3 | Aknid 2 | ground floor | None |  | Verified | enemy | ✓ |  |
+| 3 | Aknid 2 | ground floor | Can Miss (linked to mossberry) |  | Verified | enemy | ✓ | This is linked to the mossberry, but shouldn't matter because the other one is also here and easy to reach.  Spawn conditions: mosstownAspidBerryCollected=false |
 
 ## Room Images
 

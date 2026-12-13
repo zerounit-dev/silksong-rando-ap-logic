@@ -25,7 +25,7 @@
 | TR | Top Right | Vertical Shaft (Upper) | [Whiteward Long Horizontal (Ward_05)](whiteward-long-horizontal.md) | L | Nothing |  | Verified | ✓ |  |
 | ML | Middle Left | Middle Third (Left) | [Whiteward Tunnel Room (Ward_02b)](whiteward-tunnel-room.md) | R | Nothing |  | Verified | ✓ |  |
 | MR | Middle Right | Middle Third (Right) | [Whiteward Silkeater (Ward_04)](whiteward-silkeater.md) | L | clear Whiteward Entrance Wall |  | Verified | ✓ |  |
-| BL | Bottom Left | Bottom Third (Left) | [Whiteward Unravelled Arena Room (Ward_02)](whiteward-unravelled-arena-room.md) | R | Nothing |  | Verified | ✓ |  |
+| BL | Bottom Left | Bottom Third (Left) | [Whiteward Unravelled Arena Room (Ward_02_boss)](whiteward-unravelled-arena-room.md) | R | Nothing |  | Verified | ✓ |  |
 | BR | Bottom Right | Vertical Shaft (Lower) | [Whiteward Descent Connection (Ward_03)](whiteward-descent-connection.md) | L | Nothing |  | Verified | ✓ |  |
 
 ## Subroom Connections

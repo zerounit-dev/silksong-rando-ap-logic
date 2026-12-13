@@ -13,6 +13,9 @@
 | S3 | left door | ✓ |
 | S4 | mid rightmost | ✓ |
 | S5 | mid | ✓ |
+| S6 | y no plat | ✓ |
+
+- **y no plat:** added to account for random enemy spawns - hero, 12/8
 
 ## Room Transitions
 
@@ -38,13 +41,13 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Stilkin 1 | mid | none |  | Verified | enemy | ✓ | These fukrs can spawn nearly anywhere in this room. Placing in mid since I don't think they can spawn in the right door area. |
-| 2 | Stilkin 2 | mid | none |  | Verified | enemy | ✓ | These fukrs can spawn nearly anywhere in this room. Placing in mid since I don't think they can spawn in the right door area. |
-| 3 | Stilkin Trapper 1 | mid | invalid |  | Verified | enemy | ✓ | swampMuckmanTallInvades == true |
-| 4 | Stilkin Trapper 2 | mid | invalid |  | Verified | enemy | ✓ | swampMuckmanTallInvades == true |
-| 5 | Swamp Squit 1 | mid rightmost | none |  | Verified | enemy | ✓ |  |
-| 6 | Swamp Squit 2 | mid | none |  | Verified | enemy | ✓ |  |
-| 7 | Miremite 1 | top floor | none |  | Verified | enemy | ✓ |  |
+| 1 | Stilkin 1 | mid | none |  | Verified | enemy | ✓ | two stilkin can spawn anywhere in a pool of six locations  drops to one that can spawn at one of six points after groal defeat |
+| 2 | Stilkin 2 | mid | invalid (before groal defeat) |  | Verified | enemy | ✓ | Spawn conditions: swampMuckmanTallInvades=false |
+| 3 | Stilkin Trapper 1 | mid | after THE boss groal the great |  | Verified | enemy | ✓ | swampMuckmanTallInvades == true  Spawn conditions: swampMuckmanTallInvades=true |
+| 4 | Stilkin Trapper 2 | mid | after THE boss groal the great |  | Verified | enemy | ✓ | swampMuckmanTallInvades == true  Spawn conditions: swampMuckmanTallInvades=true |
+| 5 | Swamp Squit 1 | mid rightmost | none (random point spawn) |  | Verified | enemy | ✓ | two squit can spawn anywhere in a pool of six locations |
+| 6 | Swamp Squit 2 | mid | none (random point spawn) |  | Verified | enemy | ✓ |  |
+| 7 | Miremite 1 | top floor | none (random point spawn) |  | Verified | enemy | ✓ |  |
 
 ## Notes
 

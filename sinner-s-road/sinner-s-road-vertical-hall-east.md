@@ -59,7 +59,7 @@
 | 3 | Sinner's Road - Eastern Sinner's Cage Rosary Tertius | upper mid cage | none |  | Verified | collectible | ✓ | Formerly: Rosary Cache: Sinner’s Road #7 |
 | 4 | Sinner's Road - Shards on Bilewater's Doorstep | bilewater door | none |  | Verified | collectible | ✓ | Formerly: Shard Bundle: Sinner’s Road |
 | 5 | Sinner's Road - Key Hoarding Roachkeeper In the Attic | upper | ((cling grip either AND faydown cloak) OR (Cling grip both AND (dash left OR drifter’s cloak OR clawline left OR sharpdart OR silk soar))) AND hit lever up |  | Verified | collectible | ✓ | Formerly: Simple Key: Roachkeeper |
-| 6 | Ahmed, the Roachkeeper | upper | ((cling grip either AND faydown cloak) OR (Cling grip both AND (dash left OR drifter’s cloak OR clawline left OR sharpdart OR silk soar))) AND hit lever up |  | Verified | enemy | ✓ | Formerly: Roachkeeper 1 |
+| 6 | Ahmed, the Roachkeeper | upper | ((cling grip either AND faydown cloak) OR (Cling grip both AND (dash left OR drifter’s cloak OR clawline left OR sharpdart OR silk soar))) AND hit lever up | TODO | Verified | enemy | ✓ | Formerly: Roachkeeper 1 |
 | 7 | Hyakinthos, the Roachfeeder | low mid cage | none |  | Verified | enemy | ✓ | Formerly: Roachfeeder 1 |
 | 8 | Dominic, the Roachfeeder | upper | none |  | Verified | enemy | ✓ | Formerly: Roachfeeder 2 |
 | 9 | Skree, the Mite | low mid cage | none |  | Verified | enemy | ✓ | Formerly: Mite 1 |

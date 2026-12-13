@@ -2,7 +2,7 @@
 
 **Game ID:** Bone_East_05
 
-**Contributors:** herounit,Rebel, Gallos
+**Contributors:** herounit,Rebel, Gallos, hutyrix
 
 ## Subrooms
 
@@ -28,7 +28,7 @@
 | SR | spire right | right exit platform | spire | Nothing. |  | Verified | ✓ |  |
 | PG | platform gaps | spire | Flea Access Lever | run OR Dash Left OR Drifter's Cloak OR Faydown Cloak OR Clawline Left x 4 OR Silk Soar OR easy Scuttlebrace OR Easy architect Charge OR Easy Beast Pogo OR Flea Brew OR Medium Voltvessels Stall OR Sharpdart x 4 |  | Verified | ✓ |  |
 | PG | platform gaps | Flea Access Lever | spire | Nothing. (fall) |  | Verified | ✓ |  |
-| FG | Flea Get | Flea Access Lever | left flea platform | Silk Soar  OR (Faydown Cloak AND (Ledge Grab Left OR Cling Grip Either OR easy scuttlebrace)) OR (Activate Deep Docks Upper Spire Flea Lever AND (Easy Scuttlebrace OR faydown OR ((run OR dash both OR Easy [Architect, Beast] Charge OR clawline both OR sharpdart x 2 OR medium [plasmium, voltvessels] stall OR (flea brew AND easy flea brew stall)) AND (Ledge Grab Left OR cling grip left)) OR (drifters AND (ledge grab both OR cling grip both OR (cling grip right AND ledge grab left) OR (cling grip left AND ledge grab both))) OR (medium rune rage stall AND cling grip both) OR (dash left AND ledge grab left AND (own Tool: Throwing Ring OR own Tool: Threefold Pin OR own Tool: Straight Pin OR own Tool: Cogwork Wheel OR Silkspear)))) |  | Verified | ✓ |  |
+| FG | Flea Get | Flea Access Lever | left flea platform | Silk Soar  OR (Faydown Cloak AND (Ledge Grab Left OR Cling Grip Either OR easy scuttlebrace)) OR (Activate Deep Docks Upper Spire Flea Lever AND (Easy Scuttlebrace OR faydown OR ((run OR dash both OR Easy [Architect, Beast] Charge OR clawline both OR sharpdart x 2 OR medium [plasmium, voltvessels] stall OR (flea brew AND easy flea brew stall)) AND (Ledge Grab Left OR cling grip left)) OR (drifters AND (ledge grab both OR cling grip both OR (cling grip right AND ledge grab left) OR (cling grip left AND ledge grab both))) OR (medium rune rage stall AND cling grip both) OR (dash left AND ledge grab left AND (easy [throwing ring,threefold pin,straight pin,cogwork wheel,silkspear] use)) OR (medium shaman pogo AND clawline left AND ledge grab right))) |  | Verified | ✓ | hutyrix added some logic here, also changed old "own" syntax into smart tool use |
 | FG | Flea Get | left flea platform | Flea Access Lever | Nothing. (Fall) |  | Verified | ✓ |  |
 
 ## Check Locations
@@ -41,11 +41,11 @@
 | 4 | Deep Docks Upper Spire Flea Lever | Flea Access Lever | Flip Switch Left |  | Verified | switch | ✓ |  |
 | 5 | Garmond and Zaza Act 3 Meeting Deep Docks | spire | Act 3 |  | Verified | event | ✓ |  |
 | 6 | Smelt Shoveller 1 | spire | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 7 | Skarr Stalker 1 | spire | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: hasBrolly=true |
-| 8 | Skarr Scout 1 | spire | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: hasBrolly=true |
-| 9 | Caranid 1 | right exit platform | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: hasBrolly=true |
-| 10 | Caranid 2 | right exit platform | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: hasBrolly=true |
-| 11 | Skarr Scout 2 | right exit platform | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: hasBrolly=true |
+| 7 | Skarr Stalker 1 | spire | Normal World Spawn AND complete THE flexible spines wish granted |  | Verified | enemy | ✓ | Spawn conditions: hasBrolly=true |
+| 8 | Skarr Scout 1 | spire | Normal World Spawn AND complete THE flexible spines wish granted |  | Verified | enemy | ✓ | Spawn conditions: hasBrolly=true |
+| 9 | Caranid 1 | right exit platform | Normal World Spawn AND complete THE flexible spines wish granted |  | Verified | enemy | ✓ | Spawn conditions: hasBrolly=true |
+| 10 | Caranid 2 | right exit platform | Normal World Spawn AND complete THE flexible spines wish granted |  | Verified | enemy | ✓ | Spawn conditions: hasBrolly=true |
+| 11 | Skarr Scout 2 | right exit platform | Normal World Spawn AND complete THE flexible spines wish granted |  | Verified | enemy | ✓ | Spawn conditions: hasBrolly=true |
 | 12 | Void Mass 1 | spire | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 | 13 | Spear Skarr 1 | spire | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 | 14 | Skarr Stalker 2 | spire | Black Thread World Spawn |  | Verified | enemy | ✓ |  |

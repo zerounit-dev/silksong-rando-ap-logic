@@ -53,34 +53,35 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Halfway Home Gauntlet | nectar section | Combat Requirements |  | Verified | gauntlet | ✓ | The enemies spawn in waves across all the room, therefore on top of enemy souls its necessary to be able to go from subroom nectar section to subroom upper section left corridor |
-| 2 | vintage nectar | nectar section | complete Halfway Home Gauntlet |  | Verified | event | ✓ |  |
-| 3 | Skarr Stalker 1 | nectar section | nothing |  | Verified | enemy | ✓ | 1st wave |
-| 4 | Skarrlid 1 | left platform above nectar | nothing |  | Verified | enemy | ✓ | 1st wave |
-| 5 | Skarr Scout 1 | left platform above nectar | nothing |  | Verified | enemy | ✓ | 1st wave  spawns in this subroom but instantly picks agro and jumps down |
-| 6 | Spear Skarr 1 | mid left platform | nothing |  | Verified | enemy | ✓ | 1st wave   he is stationed in the breakable platform but has easy agro and follows you, the reqs for SP should account for any way to reach this enemy |
-| 7 | Skarrwing 1 | big fella platform | nothing |  | Verified | enemy | ✓ | 1st wave |
-| 8 | Skarrlid 2 | big fella platform | nothing |  | Verified | enemy | ✓ | 1st wave |
-| 9 | Skarr Scout 2 | upper section mid top | nothing |  | Verified | enemy | ✓ | 1st wave   this could be changed properly and divide this subroom in 3 but i am taking advantage of needing to reach the top to clear the wave |
-| 10 | Skarrwing 2 | upper section mid top | nothing |  | Verified | enemy | ✓ | 1st wave  this could be changed properly and divide this subroom in 3 but i am taking advantage of needing to reach the top to clear the wave |
-| 11 | Skarrlid 3 | mid left platform | nothing |  | Verified | enemy | ✓ | 1st wave |
-| 12 | Skarrlid 4 | upper section mid top | nothing |  | Verified | enemy | ✓ | 1st wave |
-| 13 | Skarr Stalker 2 | upper section left corridor | nothing |  | Verified | enemy | ✓ | 1st wave |
-| 14 | Mite 1 | upper section left corridor | nothing |  | Verified | enemy | ✓ |  |
-| 15 | Fluttermite 1 | upper section low | nothing |  | Verified | enemy | ✓ |  |
-| 16 | Mite 2 | upper section mid top | nothing |  | Verified | enemy | ✓ |  |
-| 17 | Mite 3 | mid left platform | nothing |  | Verified | enemy | ✓ | on the paltform that gets destroyed |
-| 18 | Mite 4 | big fella platform | nothing |  | Verified | enemy | ✓ |  |
-| 19 | Fluttermite 2 | big fella platform | nothing |  | Verified | enemy | ✓ |  |
-| 20 | Fluttermite 3 | mid left platform | nothing |  | Verified | enemy | ✓ |  |
-| 21 | Skarr Stalker 3 | nectar section | nothing |  | Verified | enemy | ✓ | 2nd wave |
-| 22 | Spear Skarr 2 | upper section low | nothing |  | Verified | enemy | ✓ | 2nd wave |
-| 23 | Skarr Scout 3 | upper section mid top | nothing |  | Verified | enemy | ✓ | 2nd wave  After some testing depending on the position of the player when he spaws, the position of this enemy goes from this subroom or to the subroom mid left platform when the player is bellow said subroom |
-| 24 | Skarrwing 3 | mid left platform | nothing |  | Verified | enemy | ✓ | nothing |
-| 25 | Skarrgard 1 | big fella platform | nothing |  | Verified | enemy | ✓ | 2nd wave |
-| 26 | Skarrlid 5 | mid left platform | nothing |  | Verified | enemy | ✓ | 2nd wave |
-| 27 | Skarrlid 6 | left platform above nectar | nothing |  | Verified | enemy | ✓ | 2nd wave |
-| 28 | Skarr Stalker 4 | nectar section | invalid |  | Verified | enemy | ✓ | according to the scene dump it s part of a test wave so it can be archived imo - Isssma |
+| 1 | vintage nectar | nectar section | complete Halfway Home Gauntlet |  | Verified | event | ✓ |  |
+| 2 | reconcile enemies |  |  |  | Needs verification |  |  |  |
+| 3 | Halfway Home Gauntlet | nectar section | Combat Requirements |  | Verified | gauntlet | ✓ | The enemies spawn in waves across all the room, therefore on top of enemy souls its necessary to be able to go from subroom nectar section to subroom upper section left corridor |
+| 4 | Skarr Stalker 1 | nectar section | nothing |  | Verified | enemy | ✓ | 1st wave |
+| 5 | Skarrlid 1 | left platform above nectar | nothing |  | Verified | enemy | ✓ | 1st wave |
+| 6 | Skarr Scout 1 | left platform above nectar | nothing |  | Verified | enemy | ✓ | 1st wave  spawns in this subroom but instantly picks agro and jumps down |
+| 7 | Spear Skarr 1 | mid left platform | nothing |  | Verified | enemy | ✓ | 1st wave   he is stationed in the breakable platform but has easy agro and follows you, the reqs for SP should account for any way to reach this enemy |
+| 8 | Skarrwing 1 | big fella platform | nothing |  | Verified | enemy | ✓ | 1st wave |
+| 9 | Skarrlid 2 | big fella platform | nothing |  | Verified | enemy | ✓ | 1st wave |
+| 10 | Skarr Scout 2 | upper section mid top | nothing |  | Verified | enemy | ✓ | 1st wave   this could be changed properly and divide this subroom in 3 but i am taking advantage of needing to reach the top to clear the wave |
+| 11 | Skarrwing 2 | upper section mid top | nothing |  | Verified | enemy | ✓ | 1st wave  this could be changed properly and divide this subroom in 3 but i am taking advantage of needing to reach the top to clear the wave |
+| 12 | Skarrlid 3 | mid left platform | nothing |  | Verified | enemy | ✓ | 1st wave |
+| 13 | Skarrlid 4 | upper section mid top | nothing |  | Verified | enemy | ✓ | 1st wave |
+| 14 | Skarr Stalker 2 | upper section left corridor | nothing |  | Verified | enemy | ✓ | 1st wave |
+| 15 | Mite 1 | upper section left corridor | nothing |  | Verified | enemy | ✓ |  |
+| 16 | Fluttermite 1 | upper section low | nothing |  | Verified | enemy | ✓ |  |
+| 17 | Mite 2 | upper section mid top | nothing |  | Verified | enemy | ✓ |  |
+| 18 | Mite 3 | mid left platform | nothing |  | Verified | enemy | ✓ | on the paltform that gets destroyed |
+| 19 | Mite 4 | big fella platform | nothing |  | Verified | enemy | ✓ |  |
+| 20 | Fluttermite 2 | big fella platform | nothing |  | Verified | enemy | ✓ |  |
+| 21 | Fluttermite 3 | mid left platform | nothing |  | Verified | enemy | ✓ |  |
+| 22 | Skarr Stalker 3 | nectar section | nothing |  | Verified | enemy | ✓ | 2nd wave |
+| 23 | Spear Skarr 2 | upper section low | nothing |  | Verified | enemy | ✓ | 2nd wave |
+| 24 | Skarr Scout 3 | upper section mid top | nothing |  | Verified | enemy | ✓ | 2nd wave  After some testing depending on the position of the player when he spaws, the position of this enemy goes from this subroom or to the subroom mid left platform when the player is bellow said subroom |
+| 25 | Skarrwing 3 | mid left platform | nothing |  | Verified | enemy | ✓ | nothing |
+| 26 | Skarrgard 1 | big fella platform | nothing |  | Verified | enemy | ✓ | 2nd wave |
+| 27 | Skarrlid 5 | mid left platform | nothing |  | Verified | enemy | ✓ | 2nd wave |
+| 28 | Skarrlid 6 | left platform above nectar | nothing |  | Verified | enemy | ✓ | 2nd wave |
+| 29 | Skarr Stalker 4 | nectar section | invalid |  | Verified | enemy | ✓ | according to the scene dump it s part of a test wave so it can be archived imo - Isssma |
 
 ## Notes
 

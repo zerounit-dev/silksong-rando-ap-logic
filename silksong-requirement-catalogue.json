@@ -372,13 +372,43 @@
       "aliases": "use, tool use, skill use"
     },
     {
+      "id": "4a76cc58-c7f1-4d1a-b34e-aa610d8d88b8",
+      "name": "Go Fishing",
+      "category": "Ability",
+      "inputSyntax": "{predicate}",
+      "outputSyntax": "capability:fishing-normal",
+      "notes": "Implies ownership of the key item, tool, the slot to equip it, and the silk to use it.",
+      "sortOrder": 37,
+      "aliases": "go fishing"
+    },
+    {
+      "id": "806917bf-136e-42cc-ba36-d7ea210776ba",
+      "name": "Go Lava Fishing",
+      "category": "Ability",
+      "inputSyntax": "{predicate}",
+      "outputSyntax": "capability:fishing-lava",
+      "notes": "Implies ownership of the key item, tool, the slot to equip it, the necessary lure, and the silk to use it.",
+      "sortOrder": 38,
+      "aliases": "go lava fishing"
+    },
+    {
+      "id": "8641fac5-4af5-45a5-acae-d25963de1704",
+      "name": "Go Plasmium Fishing",
+      "category": "Ability",
+      "inputSyntax": "{predicate}",
+      "outputSyntax": "capability:fishing-plasmium",
+      "notes": "Implies ownership of the key item, tool, the slot to equip it, the necessary lure, and the silk to use it.",
+      "sortOrder": 39,
+      "aliases": "go plasmium fishing, go lifeblood fishing"
+    },
+    {
       "id": "68a80b71-76db-4259-948d-5f2a6a390cd7",
       "name": "Silkspear",
       "category": "Ability",
       "inputSyntax": "{predicate}",
       "outputSyntax": "capability:silkspear",
       "notes": "Implies the ability to equip it and the necessary silk to use it.",
-      "sortOrder": 37,
+      "sortOrder": 40,
       "aliases": "silkspear"
     },
     {
@@ -388,7 +418,7 @@
       "inputSyntax": "{predicate} {quantity?}",
       "outputSyntax": "capability:sharpdart:{quantity}",
       "notes": "Implies the ability to equip it and the necessary silk to use it. I will allow \u0022sharp dart\u0022 as an alias. Not without protest.",
-      "sortOrder": 38,
+      "sortOrder": 41,
       "aliases": "sharpdart, sharp dart"
     },
     {
@@ -398,7 +428,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "capability:thread-storm",
       "notes": "Implies the ability to equip it and the necessary silk to use it.",
-      "sortOrder": 39,
+      "sortOrder": 42,
       "aliases": "thread storm"
     },
     {
@@ -408,7 +438,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "capability:rune-rage",
       "notes": "Implies the ability to equip it and the necessary silk to use it.",
-      "sortOrder": 40,
+      "sortOrder": 43,
       "aliases": "rune rage"
     },
     {
@@ -418,7 +448,7 @@
       "inputSyntax": "{difficulty?} {predicate}",
       "outputSyntax": "capability:scuttlebrace:{difficulty}",
       "notes": "The unholy abomination. This implies you have the tool, dash, and the tool slot to equip scuttlebrace.",
-      "sortOrder": 41,
+      "sortOrder": 44,
       "aliases": "scuttlebrace, scuttlebug"
     },
     {
@@ -428,7 +458,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "capability:flea-brew-jump",
       "notes": "This implies you have the tool, the tool slot to equip it, and the means of getting a refill. Part of the enhanced movement logic category that can be enabled or disabled.",
-      "sortOrder": 42,
+      "sortOrder": 45,
       "aliases": "flea brew, flea brew jump"
     },
     {
@@ -438,7 +468,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "capability:silkspeed-anklets",
       "notes": "This implies you have the tool and the tool slot to equip it.",
-      "sortOrder": 43,
+      "sortOrder": 46,
       "aliases": "silkspeed anklets, silkspeed, anklets"
     },
     {
@@ -448,7 +478,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "capability:flea-brew-speed",
       "notes": "Used for the one situation where you are actually required to use Flea Brew for its speed at the Weavenest in Far Fields to unlock the secret area. Implies having the tool, being able to equip it, and access to refills. This should not be controlled by enhanced movement settings, as this is a core part of game logic.",
-      "sortOrder": 44,
+      "sortOrder": 47,
       "aliases": "flea brew speed"
     },
     {
@@ -458,7 +488,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "capability:curveclaw",
       "notes": "This implies you have the tool and the tool slot to equip it.",
-      "sortOrder": 45,
+      "sortOrder": 48,
       "aliases": "curveclaw"
     },
     {
@@ -468,7 +498,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "capability:elegy-of-the-deep",
       "notes": "Implies having the melody and the needolin to play it.",
-      "sortOrder": 46,
+      "sortOrder": 49,
       "aliases": "elegy of the deep, elegy melody, play elegy"
     },
     {
@@ -478,7 +508,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "capability:magma-bell",
       "notes": "This implies you have the tool and the tool slot to equip it.",
-      "sortOrder": 47,
+      "sortOrder": 50,
       "aliases": "magma bell"
     },
     {
@@ -488,7 +518,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "capability:needle-phial",
       "notes": "This implies you have the tool and the tool slot to equip it. Used in alchemist wishes to harvest plasmium.",
-      "sortOrder": 48,
+      "sortOrder": 51,
       "aliases": "needle phial"
     },
     {
@@ -498,7 +528,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "capability:damage-shredding",
       "notes": "Implies having and the ability to equip Sawtooth Circlet, Cogwork Wheel, Delver\u0027s Drill, Conchcutter, Beast Crest, or Architect Crest.",
-      "sortOrder": 49,
+      "sortOrder": 52,
       "aliases": "shredding damage, shred"
     },
     {
@@ -508,7 +538,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "capability:damage-skewering",
       "notes": "Implies having and being able to equip Sting Shard or Longpin. \n*Needle Phial also causes skewering damage, but should not be factored into logic because it is lost when upgrading to Plasmium Phial.",
-      "sortOrder": 50,
+      "sortOrder": 53,
       "aliases": "skewering damage, skewer"
     },
     {
@@ -518,7 +548,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "capability:damage-searing",
       "notes": "Implies having and being able to equip Flintslate, Pimpillo, Wispfire Lantern, or Voltvessels.",
-      "sortOrder": 51,
+      "sortOrder": 54,
       "aliases": "searing damage, sear"
     },
     {
@@ -528,7 +558,7 @@
       "inputSyntax": "{predicate} [{soul}]",
       "outputSyntax": "soul:{soul}",
       "notes": "",
-      "sortOrder": 52,
+      "sortOrder": 55,
       "aliases": "soul"
     },
     {
@@ -538,7 +568,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "macro:barnak-elevator",
       "notes": "Indicates an intended use of being grabbed by a barnak\u0027s vines. ",
-      "sortOrder": 53,
+      "sortOrder": 56,
       "aliases": "barnak elevator, required surprise adoption"
     },
     {
@@ -548,7 +578,7 @@
       "inputSyntax": "{difficulty} [{crest?}] {predicate}",
       "outputSyntax": "capability:fast-needle-strike-stall:{crest}:{difficulty}",
       "notes": "Implies having the required crest, having the Pin Badge, and being able to equip it.",
-      "sortOrder": 54,
+      "sortOrder": 57,
       "aliases": "fast needle strike stall, fast charge stall, fast needle strike, fast charge"
     },
     {
@@ -558,7 +588,7 @@
       "inputSyntax": "{predicate} {quantity}",
       "outputSyntax": "count:silk-hearts:{quantity}",
       "notes": "Shorthand for have {quantity} silk hearts.",
-      "sortOrder": 55,
+      "sortOrder": 58,
       "aliases": "silk hearts x, silkhearts x"
     },
     {
@@ -568,7 +598,7 @@
       "inputSyntax": "{difficulty} {predicate} [{soul}]",
       "outputSyntax": "capability:enemy-type-pogo:{soul}:{difficulty}",
       "notes": "",
-      "sortOrder": 56,
+      "sortOrder": 59,
       "aliases": "pogo off, enemy pogo off"
     },
     {
@@ -578,7 +608,7 @@
       "inputSyntax": "{difficulty} {predicate} [{soul}] {quantity?}",
       "outputSyntax": "technique:damage-boost:{soul}:{difficulty}:{quantity}",
       "notes": "Indicates the user takes advantage of a taking damage to cross a gap. Must be careful not to confuse with hazard respawn, which respawns the player. Quantity indicates masks of damage taken.",
-      "sortOrder": 57,
+      "sortOrder": 60,
       "aliases": "damage boost off enemy, damage boost off"
     },
     {
@@ -588,7 +618,7 @@
       "inputSyntax": "{difficulty} [{method}] {predicate} {quantity?}",
       "outputSyntax": "capability:stall:{method}:{difficulty}:{quantity}",
       "notes": "Implies owning and being able to execute the stall method.",
-      "sortOrder": 58,
+      "sortOrder": 61,
       "aliases": "stall"
     },
     {
@@ -598,7 +628,7 @@
       "inputSyntax": "{difficulty} [{crest?}] {predicate}",
       "outputSyntax": "capability:bind-stall:{crest}:{difficulty}",
       "notes": "Implies owning the crest and being able to execute the bind stall.",
-      "sortOrder": 59,
+      "sortOrder": 62,
       "aliases": "bind stall, heal stall, crest bind stall, crest heal stall"
     },
     {
@@ -608,7 +638,7 @@
       "inputSyntax": "{difficulty} [{crest?}] {predicate}",
       "outputSyntax": "capability:reserve-bind-stall:{crest}:{difficulty}",
       "notes": "Implies owning the crest and being able to execute the bind stall along with having reserve bind and being able to equip it with on that crest.",
-      "sortOrder": 60,
+      "sortOrder": 63,
       "aliases": "reserve bind stall"
     },
     {
@@ -618,7 +648,7 @@
       "inputSyntax": "{difficulty} [{crest}] {predicate} {quantity?}",
       "outputSyntax": "technique:{crest}:{difficulty}:{quantity}",
       "notes": "Implies having voltvessels, the specified crest and the slot to equip it.",
-      "sortOrder": 61,
+      "sortOrder": 64,
       "aliases": "voltvessels water pogo, voltwater pogo"
     },
     {
@@ -628,7 +658,7 @@
       "inputSyntax": "{difficulty} {predicate}",
       "outputSyntax": "capability:wind-skip:{difficulty}",
       "notes": "Used in windy areas in Blasted Steps. Implies owning drifter\u0027s cloak. ",
-      "sortOrder": 62,
+      "sortOrder": 65,
       "aliases": "wind skip"
     },
     {
@@ -638,7 +668,7 @@
       "inputSyntax": "{difficulty} {predicate}",
       "outputSyntax": "capability:cocoon-skip:{difficulty}",
       "notes": "\u0022We are NOT doing cocoon skip.\u0022 - Moriko Kyoho, 2026",
-      "sortOrder": 63,
+      "sortOrder": 66,
       "aliases": "cocoon skip"
     },
     {
@@ -648,7 +678,7 @@
       "inputSyntax": "{difficulty} {predicate}",
       "outputSyntax": "capability:drill-crystal-pogo:{difficulty}",
       "notes": "Implies owning tools delver\u0027s drill and memory crystal and being able to equip them both at the same time. Involves taking damage to create the crystal and then using the drill to gain vertical height from it. ",
-      "sortOrder": 64,
+      "sortOrder": 67,
       "aliases": "drill crystal pogo"
     },
     {
@@ -658,7 +688,7 @@
       "inputSyntax": "{difficulty} {predicate}",
       "outputSyntax": "capability:hazard-respawn:{difficulty}",
       "notes": "Indicates the user takes advantage of a hazard respawn to cross a gap. Must be careful not to confuse with damage boost, which does not respawn the player. Quantity indicates masks of damage taken.",
-      "sortOrder": 65,
+      "sortOrder": 68,
       "aliases": "hazard respawn"
     },
     {
@@ -668,7 +698,7 @@
       "inputSyntax": "{difficulty} {predicate} {quantity?}",
       "outputSyntax": "capability:damage-boost:{difficulty}:{quantity}",
       "notes": "Indicates the user takes advantage of a taking damage to cross a gap. Must be careful not to confuse with hazard respawn, which respawns the player. Quantity indicates masks of damage taken.",
-      "sortOrder": 66,
+      "sortOrder": 69,
       "aliases": "damage boost"
     },
     {
@@ -678,7 +708,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "capability:proficient-movement",
       "notes": "For situations that do not use a specific stall or skip technique, but the traversal requires a minimum skill level.",
-      "sortOrder": 67,
+      "sortOrder": 70,
       "aliases": "proficient movement"
     },
     {
@@ -688,7 +718,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "setting:elite-ball-knowledge-on",
       "notes": "Setting for knowledge of extremely specific techniques and unintuitive game possibilities, such as thorn pogo spots or novel silk soar locations.",
-      "sortOrder": 68,
+      "sortOrder": 71,
       "aliases": "advanced knowledge, elite ball knowledge, ponder the orb"
     },
     {
@@ -698,7 +728,7 @@
       "inputSyntax": "{difficulty} {predicate}",
       "outputSyntax": "technique:glitch:{difficulty}",
       "notes": "",
-      "sortOrder": 69,
+      "sortOrder": 72,
       "aliases": "glitch, ooo look at me vanilla tech isnt good enough"
     },
     {
@@ -708,7 +738,7 @@
       "inputSyntax": "{difficulty} {predicate}",
       "outputSyntax": "capability:shaman-scuttler:{difficulty}",
       "notes": "Implies ownership of the shaman crest, complete progressive swift step, the scuttlebrace, and the vesticrest to equip it.",
-      "sortOrder": 70,
+      "sortOrder": 73,
       "aliases": "shaman scuttle slide, shaman scuttler, scuttleglide, carpal tunnel express"
     },
     {
@@ -718,7 +748,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "macro:combat-requirements",
       "notes": "[insert combat requirements here]",
-      "sortOrder": 71,
+      "sortOrder": 74,
       "aliases": "combat requirements"
     },
     {
@@ -728,7 +758,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "state:act-1",
       "notes": "I don\u0027t think this will get used, but adding it for completeness. ",
-      "sortOrder": 72,
+      "sortOrder": 75,
       "aliases": "act i, act 1"
     },
     {
@@ -738,7 +768,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "state:act-2",
       "notes": "",
-      "sortOrder": 73,
+      "sortOrder": 76,
       "aliases": "act ii, act 2"
     },
     {
@@ -748,7 +778,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "state:act-3",
       "notes": "",
-      "sortOrder": 74,
+      "sortOrder": 77,
       "aliases": "act iii, act 3"
     },
     {
@@ -758,8 +788,8 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "state:enemy-spawn-normal-world",
       "notes": "Acts 1 and 2. Used for enemy spawn requirements. Indicates the enemy only spawns in the normal world scene.",
-      "sortOrder": 75,
-      "aliases": "normal world spawn"
+      "sortOrder": 78,
+      "aliases": "normal world spawn, normal world"
     },
     {
       "id": "435876b6-bd52-4ae3-a5d0-61a28c14dc01",
@@ -768,8 +798,8 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "state:enemy-spawn-black-thread-world",
       "notes": "Act 3. Used for enemy spawn requirements. Indicates the enemy only spawns in the black thread world scene.",
-      "sortOrder": 76,
-      "aliases": "black thread world spawn"
+      "sortOrder": 79,
+      "aliases": "black thread world spawn, thread world"
     },
     {
       "id": "293ea632-6df0-41bf-8991-b8b19114ac36",
@@ -778,7 +808,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "state:craw-summons-ready",
       "notes": "Ready to receive Craw Summons at an eligible bench spot. Created a predicate because there is not a singular spot to define the logic. Implies proper story progression, but not eligible bench access. Bench access logic is applied by using this requirement on the check location.\n\n\u0022To receive the Craw Summons, Hornet must have reached Act 3, completed the SEEK: Awaiting the End objective, and hit the lever inside the Craw house on Craw Lake.\u0022 - per the wiki",
-      "sortOrder": 77,
+      "sortOrder": 80,
       "aliases": "craw summons ready"
     },
     {
@@ -788,7 +818,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "state:visit-shellwood",
       "notes": "Used for the wish Volatile Flintbeetles.",
-      "sortOrder": 78,
+      "sortOrder": 81,
       "aliases": "visit shellwood"
     },
     {
@@ -798,7 +828,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "state:visit-greymoor",
       "notes": "Used for the wish Volatile Flintbeetles.",
-      "sortOrder": 79,
+      "sortOrder": 82,
       "aliases": "visit greymoor"
     },
     {
@@ -808,7 +838,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "state:visit-sinners-road",
       "notes": "",
-      "sortOrder": 80,
+      "sortOrder": 83,
       "aliases": "visit sinners road"
     },
     {
@@ -818,18 +848,8 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "state:visit-blasted-steps",
       "notes": "",
-      "sortOrder": 81,
+      "sortOrder": 84,
       "aliases": "visit blasted steps"
-    },
-    {
-      "id": "25a3b64e-ee31-4f41-a1e8-12300f8800b5",
-      "name": "Visit The Citadel",
-      "category": "State",
-      "inputSyntax": "{predicate}",
-      "outputSyntax": "state:visit-the-citadel",
-      "notes": "Used for the wish An Icon of Hope. In-game flag is tied to citadelWoken. Good luck.",
-      "sortOrder": 82,
-      "aliases": "visit the citadel"
     },
     {
       "id": "9dbc4d22-777b-4fa0-99be-27e9523771d8",
@@ -838,8 +858,38 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "state:visit-whiteward",
       "notes": "Used for the wish Balm for the Wounded.",
-      "sortOrder": 83,
+      "sortOrder": 85,
       "aliases": "visit whiteward"
+    },
+    {
+      "id": "25a3b64e-ee31-4f41-a1e8-12300f8800b5",
+      "name": "Visit The Citadel",
+      "category": "State",
+      "inputSyntax": "{predicate}",
+      "outputSyntax": "state:visit-the-citadel",
+      "notes": "Used for various enemy flags. In-game flag is tied to visitedCitadel. Good luck.",
+      "sortOrder": 86,
+      "aliases": "visit the citadel"
+    },
+    {
+      "id": "415a6367-f103-45c8-bb88-20951609026e",
+      "name": "Woke the Citadel",
+      "category": "State",
+      "inputSyntax": "{predicate}",
+      "outputSyntax": "state:woke-the-citadel",
+      "notes": "Used for the wish An Icon of Hope. In-game flag is tied to citadelWoken. Good luck.",
+      "sortOrder": 87,
+      "aliases": "woke the citadel"
+    },
+    {
+      "id": "d4c61284-c75b-4c98-a3c9-cdf441a8c073",
+      "name": "Halfway Through The Citadel",
+      "category": "State",
+      "inputSyntax": "{predicate}",
+      "outputSyntax": "state:halfway-through-the-citadel",
+      "notes": "Used for various enemy flags. In-game flag is tied to citadelHalfwayComplete. Good luck.",
+      "sortOrder": 88,
+      "aliases": "halfway through the citadel"
     },
     {
       "id": "1d8e373c-12c5-4eff-a68e-4255371018f2",
@@ -848,7 +898,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "setting:steel-soul-on",
       "notes": "",
-      "sortOrder": 84,
+      "sortOrder": 89,
       "aliases": "steel soul on, steel soul, ooo look at me im so good at the game"
     },
     {
@@ -858,7 +908,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "setting:steel-soul-off",
       "notes": "",
-      "sortOrder": 85,
+      "sortOrder": 90,
       "aliases": "steel soul off"
     },
     {
@@ -868,7 +918,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "setting:bellshrinesanity-on",
       "notes": "",
-      "sortOrder": 86,
+      "sortOrder": 91,
       "aliases": "bellshrinesanity on"
     },
     {
@@ -878,7 +928,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "setting:bellshrinesanity-off",
       "notes": "",
-      "sortOrder": 87,
+      "sortOrder": 92,
       "aliases": "bellshrinesanity off"
     },
     {
@@ -888,7 +938,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "setting:bossanity-on",
       "notes": "",
-      "sortOrder": 88,
+      "sortOrder": 93,
       "aliases": "bossanity on"
     },
     {
@@ -898,7 +948,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "setting:bossanity-off",
       "notes": "",
-      "sortOrder": 89,
+      "sortOrder": 94,
       "aliases": "bossanity off"
     },
     {
@@ -908,7 +958,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "setting:wishsanity-on",
       "notes": "",
-      "sortOrder": 90,
+      "sortOrder": 95,
       "aliases": "wishsanity on"
     },
     {
@@ -918,7 +968,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "setting:wishsanity-off",
       "notes": "",
-      "sortOrder": 91,
+      "sortOrder": 96,
       "aliases": "wishsanity off"
     },
     {
@@ -928,7 +978,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "setting:entrance-randomizer-on",
       "notes": "",
-      "sortOrder": 92,
+      "sortOrder": 97,
       "aliases": "entrance randomizer on"
     },
     {
@@ -938,7 +988,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "setting:entrance-randomizer-off",
       "notes": "",
-      "sortOrder": 93,
+      "sortOrder": 98,
       "aliases": "entrance randomizer off"
     },
     {
@@ -948,7 +998,7 @@
       "inputSyntax": "{predicate}",
       "outputSyntax": "capability:rosary-cannon-pogo",
       "notes": "Implies use of wanderer crest along with having rosary cannon and longclaw with the tool slots to equip them. No difficulty modifier because this is all CBT. Longclaw is optional for TAS apparently but we are making this for humans.",
-      "sortOrder": 94,
+      "sortOrder": 99,
       "aliases": "rosary cannon pogo, rosary pogo, cannon pogo"
     }
   ],
@@ -1015,6 +1065,15 @@
       "notes": "",
       "sortOrder": 6,
       "aliases": "shaman"
+    },
+    {
+      "id": "a81920c4-7cdb-447e-91ac-0dc33c276374",
+      "name": "Seafarer Crest",
+      "category": "A-Tier",
+      "outputValue": "seafarer",
+      "notes": "",
+      "sortOrder": 7,
+      "aliases": "seafarer"
     }
   ],
   "methods": [
@@ -1289,12 +1348,30 @@
       "aliases": "plasmium phial, plasmium"
     },
     {
+      "id": "945263e1-7f13-41a4-a787-3f16495c325a",
+      "name": "Saltpillo",
+      "category": "Red Tool",
+      "outputValue": "saltpillo",
+      "notes": "Implies owning and being able to equip tool.",
+      "sortOrder": 30,
+      "aliases": "saltpillo"
+    },
+    {
+      "id": "1367e48e-e91c-4bf0-9ae3-78f1dde2ad69",
+      "name": "Linecaster",
+      "category": "Red Tool",
+      "outputValue": "linecaster",
+      "notes": "Implies owning and being able to equip tool.",
+      "sortOrder": 31,
+      "aliases": "linecaster"
+    },
+    {
       "id": "f6a159e3-cf62-45d7-8b8b-8ee5e00c52a3",
       "name": "Memory Crystal",
       "category": "Blue Tool",
       "outputValue": "memory-crystal",
       "notes": "Implies owning and being able to equip tool.",
-      "sortOrder": 30,
+      "sortOrder": 32,
       "aliases": "memory crystal"
     }
   ],
@@ -1517,12 +1594,12 @@
     },
     {
       "id": "98bdb210-2f91-58b9-927e-e3edeb58a645",
-      "name": "Progressive Claw Mirror",
+      "name": "Tool: Claw Mirror",
       "category": "Tool",
       "outputValue": "progressive-claw-mirror",
       "notes": "",
       "sortOrder": 24,
-      "aliases": "Progressive Claw Mirror"
+      "aliases": "Tool Claw Mirror, Progressive Claw Mirror"
     },
     {
       "id": "94e9d961-1fdd-57f8-9f60-8a71493dcf2a",
@@ -4259,6 +4336,132 @@
       "notes": "",
       "sortOrder": 328,
       "aliases": "evolved hunter crest"
+    },
+    {
+      "id": "e7e95b7f-7f34-4002-a68a-29029f7ce175",
+      "name": "Tool: Saltpillo",
+      "category": "Tool",
+      "outputValue": "tool-saltpillo",
+      "notes": "",
+      "sortOrder": 329,
+      "aliases": "Tool Saltpillo"
+    },
+    {
+      "id": "39a33dd4-88b9-41bb-b69d-49953c2c1aa5",
+      "name": "Tool: Salt Satchel",
+      "category": "Tool",
+      "outputValue": "tool-salt-satchel",
+      "notes": "",
+      "sortOrder": 330,
+      "aliases": "Tool Salt Satchel"
+    },
+    {
+      "id": "8f580e29-d256-4c32-84e9-b40cd9ea8706",
+      "name": "Tool Linecaster",
+      "category": "Tool",
+      "outputValue": "tool-linecaster",
+      "notes": "",
+      "sortOrder": 331,
+      "aliases": "Tool Linecaster"
+    },
+    {
+      "id": "ae9ec15d-3cbf-4993-9922-96c04b2377fa",
+      "name": "Tool Deep Pearl",
+      "category": "Tool",
+      "outputValue": "tool-deep-pearl",
+      "notes": "",
+      "sortOrder": 332,
+      "aliases": "Tool Deep Pearl"
+    },
+    {
+      "id": "32df857f-b338-4722-8a87-a0fc71a4d977",
+      "name": "Tool Trextant",
+      "category": "Tool",
+      "outputValue": "tool-trextant",
+      "notes": "",
+      "sortOrder": 333,
+      "aliases": "Tool Trextant"
+    },
+    {
+      "id": "4d554970-03d0-4107-96b6-7fbaa987eceb",
+      "name": "Brig Key",
+      "category": "MajorKey",
+      "outputValue": "brig-key",
+      "notes": "",
+      "sortOrder": 334,
+      "aliases": "brig key"
+    },
+    {
+      "id": "21258c15-b3db-4a73-a84a-915cf1652cb1",
+      "name": "Groll Plume",
+      "category": "MajorKey",
+      "outputValue": "groll-plume",
+      "notes": "",
+      "sortOrder": 335,
+      "aliases": "groll plume"
+    },
+    {
+      "id": "9b88521d-cbbc-43f5-a48e-163049ea14f7",
+      "name": "Lightning Bulb",
+      "category": "MajorKey",
+      "outputValue": "lightning-bulb",
+      "notes": "",
+      "sortOrder": 336,
+      "aliases": "lightning bulb"
+    },
+    {
+      "id": "52de40e6-1d50-4799-8ebe-7add010b837d",
+      "name": "Linecaster Lure",
+      "category": "MajorKey",
+      "outputValue": "linecaster-lure",
+      "notes": "",
+      "sortOrder": 337,
+      "aliases": "linecaster lure"
+    },
+    {
+      "id": "93d48609-9444-4551-85ea-471d3fd0f21c",
+      "name": "Linecaster Net",
+      "category": null,
+      "outputValue": "linecaster-net",
+      "notes": "",
+      "sortOrder": 338,
+      "aliases": "linecaster net"
+    },
+    {
+      "id": "1b65a445-9d8e-4002-9c5f-42e17db91f41",
+      "name": "Pearl Cluster",
+      "category": "Currency",
+      "outputValue": "pearl-cluster",
+      "notes": "",
+      "sortOrder": 339,
+      "aliases": "pearl cluster"
+    },
+    {
+      "id": "477310be-5e08-4321-889a-f822529c0a34",
+      "name": "Reeler\u0027s Memento",
+      "category": "Memento",
+      "outputValue": "memento-reelers",
+      "notes": "",
+      "sortOrder": 340,
+      "aliases": "reelers memento"
+    },
+    {
+      "id": "237aca9c-6023-4d2f-b55e-42c6fad100d3",
+      "name": "Researcher\u0027s Key",
+      "category": "MajorKey",
+      "outputValue": "researchers-key",
+      "notes": "",
+      "sortOrder": 341,
+      "aliases": "researchers key"
+    },
+    {
+      "id": "a4809494-429b-43ca-a008-e39571573267",
+      "name": "Scourer\u0027s Flag",
+      "category": "MajorKey",
+      "outputValue": "scourers-flag",
+      "notes": "",
+      "sortOrder": 342,
+      "aliases": "scourers flag"
     }
   ],
   "countables": [
@@ -4630,6 +4833,33 @@
       "notes": "",
       "sortOrder": 40,
       "aliases": "verdania shards"
+    },
+    {
+      "id": "5f5d9f39-c83f-43e3-a3b4-12a53b97ce6f",
+      "name": "Squib Jigs",
+      "category": "Wish",
+      "outputValue": "squib-jigs",
+      "notes": "",
+      "sortOrder": 41,
+      "aliases": "squib jigs"
+    },
+    {
+      "id": "a8746c0e-719f-4da9-845d-a4a3df8f7060",
+      "name": "Groll Eggs",
+      "category": "Wish",
+      "outputValue": "groll-eggs",
+      "notes": "",
+      "sortOrder": 42,
+      "aliases": "groll eggs"
+    },
+    {
+      "id": "a579e6fb-ec69-4fca-9620-2a931c6c7091",
+      "name": "Unique Fish",
+      "category": "Collectible",
+      "outputValue": "unique-fish",
+      "notes": "Used in the Reeler\u0027s Rite wish. ",
+      "sortOrder": 43,
+      "aliases": "unique fish"
     }
   ],
   "souls": [
@@ -5042,8 +5272,8 @@
       "id": "271dd674-500e-4f5c-820b-ff9a5ece2fdc",
       "name": "Forebrothers Signis \u0026 Gron",
       "category": "Bosses",
-      "outputValue": "UNKNOWN [Forebrothers Signis \u0026 Gron]",
-      "notes": "",
+      "outputValue": "Forebrothers",
+      "notes": "Gron is Dock Guard Thrower. Signis is Dock Guard Slasher.",
       "sortOrder": 45,
       "aliases": "Forebrothers Signis and Gron"
     },
@@ -5159,7 +5389,7 @@
       "id": "689ef9bf-674d-43f1-b734-0b2b19b1dd23",
       "name": "Gurr the Outcast",
       "category": "Bosses",
-      "outputValue": "UNKNOWN [Gurr the Outcast]",
+      "outputValue": "Bone Hunter Trapper",
       "notes": "",
       "sortOrder": 58,
       "aliases": "Gurr the Outcast"
@@ -5177,7 +5407,7 @@
       "id": "cc670c1a-906d-4ec4-a0ea-fa978b1ff021",
       "name": "Skarrsinger Karmelita",
       "category": "Bosses",
-      "outputValue": "UNKNOWN [Skarrsinger Karmelita]",
+      "outputValue": "Hunter Queen Boss",
       "notes": "",
       "sortOrder": 60,
       "aliases": "Skarrsinger Karmelita"
@@ -5267,7 +5497,7 @@
       "id": "c8fd574d-7db8-4bd9-8663-ae511722a963",
       "name": "Father of the Flame",
       "category": "Bosses",
-      "outputValue": "UNKNOWN [Father of the Flame]",
+      "outputValue": "Wisp Pyre Effigy",
       "notes": "",
       "sortOrder": 70,
       "aliases": "Father of the Flame"
@@ -5330,7 +5560,7 @@
       "id": "96a0da0c-a49b-4781-8354-68ead4bc195c",
       "name": "Crawfather",
       "category": "Bosses",
-      "outputValue": "UNKNOWN [Crawfather]",
+      "outputValue": "Crawfather",
       "notes": "",
       "sortOrder": 77,
       "aliases": "Crawfather"
@@ -5573,7 +5803,7 @@
       "id": "c6c35f2f-07f8-489a-a22c-8ff13592557c",
       "name": "Sister Splinter",
       "category": "Bosses",
-      "outputValue": "UNKNOWN [Sister Splinter]",
+      "outputValue": "Splinter Queen",
       "notes": "",
       "sortOrder": 104,
       "aliases": "Sister Splinter"
@@ -5609,7 +5839,7 @@
       "id": "105e4d2d-bfe7-49c4-a9b4-98b7da174893",
       "name": "Shrine Guardian Seth",
       "category": "Bosses",
-      "outputValue": "UNKNOWN [Shrine Guardian Seth]",
+      "outputValue": "Seth",
       "notes": "",
       "sortOrder": 108,
       "aliases": "Shrine Guardian Seth"
@@ -5753,8 +5983,8 @@
       "id": "67d10aba-0273-4d6a-b5a0-7ec59939d35c",
       "name": "Great Conchfly",
       "category": "Bosses",
-      "outputValue": "UNKNOWN [Great Conchfly]",
-      "notes": "",
+      "outputValue": "Driller",
+      "notes": "Technically 2 - Driller A and Driller B, but same difference.",
       "sortOrder": 124,
       "aliases": "Great Conchfly"
     },
@@ -6122,7 +6352,7 @@
       "id": "e035257b-5b9b-4c24-a08c-f79b87051739",
       "name": "Second Sentinel",
       "category": "Bosses",
-      "outputValue": "UNKNOWN [Second Sentinel]",
+      "outputValue": "Song Knight",
       "notes": "",
       "sortOrder": 165,
       "aliases": "Second Sentinel"
@@ -6518,7 +6748,7 @@
       "id": "2160e123-9e5b-4899-9807-f9923defdaee",
       "name": "Palestag",
       "category": "Bosses",
-      "outputValue": "UNKNOWN [Palestag]",
+      "outputValue": "Cloverstag White Boss",
       "notes": "",
       "sortOrder": 209,
       "aliases": "Palestag"
@@ -6599,7 +6829,7 @@
       "id": "a72ac08d-2299-492a-beda-15c18d00bee7",
       "name": "Void Tendrils",
       "category": "The Abyss",
-      "outputValue": "UNKNOWN [Void Tendrils]",
+      "outputValue": "Abyss Tendril",
       "notes": "",
       "sortOrder": 218,
       "aliases": "Void Tendrils"
@@ -6626,7 +6856,7 @@
       "id": "c767b604-f93e-4a27-aa96-f88473ff71bb",
       "name": "Wingmould",
       "category": null,
-      "outputValue": "UNKNOWN [Wingmould]",
+      "outputValue": "White Palace Fly",
       "notes": "",
       "sortOrder": 221,
       "aliases": "Wingmould"
@@ -6678,12 +6908,12 @@
     },
     {
       "id": "98ee99b5-8953-4abf-bc44-f8821c2db94d",
-      "name": "Shakra",
+      "name": "Shakra Boss",
       "category": "Bosses",
-      "outputValue": "Mapper",
+      "outputValue": "Mapper Spar NPC",
       "notes": "",
       "sortOrder": 227,
-      "aliases": "Shakra, Mapper"
+      "aliases": "Shakra Boss, Mapper Spar NPC, Mapper"
     },
     {
       "id": "cd41e6e7-03da-441b-9302-445520341862",
@@ -6701,16 +6931,16 @@
       "outputValue": "Garmond",
       "notes": "",
       "sortOrder": 229,
-      "aliases": "Lost Garmond, Garmond"
+      "aliases": "Lost Garmond, Garmond Boss"
     },
     {
       "id": "8cb30e76-b610-473a-a2f4-2fbc644900eb",
-      "name": "Pinstress",
+      "name": "Pinstress Boss",
       "category": "Bosses",
-      "outputValue": "UNKNOWN [Pinstress]",
+      "outputValue": "Pinstress Boss",
       "notes": "",
       "sortOrder": 230,
-      "aliases": "Pinstress"
+      "aliases": "Pinstress Boss"
     },
     {
       "id": "43f3d79c-d0e4-4e98-93eb-da9b92438109",
@@ -6741,12 +6971,30 @@
     },
     {
       "id": "1f0a9d40-c656-491f-ab4a-7c1730c2247b",
-      "name": "Lace",
+      "name": "Lace (Deep Docks)",
       "category": "Bosses",
-      "outputValue": "UNKNOWN [Lace]",
+      "outputValue": "Lace Boss1",
       "notes": "",
       "sortOrder": 234,
-      "aliases": "Lace"
+      "aliases": "Lace 1, Lace Deep Docks"
+    },
+    {
+      "id": "b471eeb7-950e-4e4a-9d34-d9468b9226f8",
+      "name": "Lace (Cradle)",
+      "category": "Bosses",
+      "outputValue": "Lace Boss2 New",
+      "notes": "",
+      "sortOrder": 235,
+      "aliases": "Lace 2, Lace Cradle"
+    },
+    {
+      "id": "ed795d3b-84d3-4889-b430-6428f4f2839c",
+      "name": "Lost Lace",
+      "category": "Bosses",
+      "outputValue": "Lost Lace Boss",
+      "notes": "",
+      "sortOrder": 236,
+      "aliases": "Lost Lace"
     },
     {
       "id": "5c21e9f9-f723-4576-81c9-a34f48b48674",
@@ -6754,17 +7002,908 @@
       "category": "Bosses",
       "outputValue": "Silk Boss",
       "notes": "",
-      "sortOrder": 235,
+      "sortOrder": 237,
       "aliases": "Grand Mother Silk, Silk Boss"
     },
     {
-      "id": "ed795d3b-84d3-4889-b430-6428f4f2839c",
-      "name": "Lost Lace",
-      "category": "Bosses",
-      "outputValue": "Lost Lace",
+      "id": "6f543580-6bc2-4c50-bfa5-793426559f63",
+      "name": "Alchemist Zylotol",
+      "category": "NPC",
+      "outputValue": "Blue Scientist",
       "notes": "",
-      "sortOrder": 236,
-      "aliases": "Lost Lace"
+      "sortOrder": 238,
+      "aliases": "Alchemist Zylotol, Blue Scientist"
+    },
+    {
+      "id": "98053358-de36-4975-9a9f-b008db404590",
+      "name": "Ballow",
+      "category": "NPC",
+      "outputValue": "Forge Worker",
+      "notes": "",
+      "sortOrder": 239,
+      "aliases": "Ballow, Forge Worker"
+    },
+    {
+      "id": "66df604a-cd93-4c3f-9660-f421fc2f6de2",
+      "name": "Bell Hermit",
+      "category": "NPC",
+      "outputValue": "Bell Hermit",
+      "notes": "",
+      "sortOrder": 240,
+      "aliases": "Bell Hermit"
+    },
+    {
+      "id": "ccd4a0b1-7fc1-4948-888f-93cae53b2efb",
+      "name": "Benjin",
+      "category": "NPC",
+      "outputValue": "Dust Trader Small",
+      "notes": "",
+      "sortOrder": 241,
+      "aliases": "Benjin, Dust Trader Small"
+    },
+    {
+      "id": "4f21f524-cdae-410d-bf3c-db71b0161eee",
+      "name": "Caretaker",
+      "category": "NPC",
+      "outputValue": "Enclave Caretaker",
+      "notes": "",
+      "sortOrder": 242,
+      "aliases": "Caretaker, Enclave Caretaker"
+    },
+    {
+      "id": "b98fbe5d-77c3-4f6c-989f-82a8a2f8dad6",
+      "name": "Chapel Maid",
+      "category": "NPC",
+      "outputValue": "Churchkeeper",
+      "notes": "",
+      "sortOrder": 243,
+      "aliases": "Chapel Maid, Churchkeeper"
+    },
+    {
+      "id": "875f7b19-bd98-4835-a744-6fad0aa45d45",
+      "name": "Conductor Ballador",
+      "category": "NPC",
+      "outputValue": "Last Conductor NPC",
+      "notes": "",
+      "sortOrder": 244,
+      "aliases": "Conductor Ballador, Last Conductor NPC"
+    },
+    {
+      "id": "d33ab5a8-c37d-450e-9790-6a4e98e8e608",
+      "name": "Creige",
+      "category": "NPC",
+      "outputValue": "HH Bartender",
+      "notes": "",
+      "sortOrder": 245,
+      "aliases": "Creige, HH Bartender"
+    },
+    {
+      "id": "be678df4-0543-4ca6-b047-9e7381502a80",
+      "name": "Crull",
+      "category": "NPC",
+      "outputValue": "Dust Trader Large",
+      "notes": "",
+      "sortOrder": 246,
+      "aliases": "Crull, Dust Trader Large"
+    },
+    {
+      "id": "e10a3e08-015d-4e24-80ae-d0be9182acd7",
+      "name": "Eva",
+      "category": "NPC",
+      "outputValue": "Crest Upgrade Shrine",
+      "notes": "",
+      "sortOrder": 247,
+      "aliases": "Eva, Crest Upgrade Shrine"
+    },
+    {
+      "id": "acbbed63-4b83-4abe-9c5b-fa314a719927",
+      "name": "Fayforn",
+      "category": "NPC",
+      "outputValue": "Fayforn Ground Sit NPC",
+      "notes": "",
+      "sortOrder": 248,
+      "aliases": "Fayforn, Fayforn Ground Sit NPC"
+    },
+    {
+      "id": "417b2726-444e-4fc2-9fbc-56b6aa94148f",
+      "name": "Fearful Pilgrim",
+      "category": "NPC",
+      "outputValue": "Bellway Pilgrim",
+      "notes": "",
+      "sortOrder": 249,
+      "aliases": "Fearful Pilgrim, Bellway Pilgrim"
+    },
+    {
+      "id": "ecfb62c4-beec-4447-8a94-661c16dc6821",
+      "name": "Flick",
+      "category": "NPC",
+      "outputValue": "Fixer NPC Standing",
+      "notes": "",
+      "sortOrder": 250,
+      "aliases": "Flick, Fixer NPC Standing"
+    },
+    {
+      "id": "7702d4e9-265a-4752-a39b-77da2fc7f38b",
+      "name": "Forge Daughter",
+      "category": "NPC",
+      "outputValue": "Forge Daughter",
+      "notes": "",
+      "sortOrder": 251,
+      "aliases": "Forge Daughter"
+    },
+    {
+      "id": "7769893a-6784-4903-8670-69fcac1b7f40",
+      "name": "Frey",
+      "category": "NPC",
+      "outputValue": "Belltown Shop NPC",
+      "notes": "",
+      "sortOrder": 252,
+      "aliases": "Frey, Belltown Shop NPC"
+    },
+    {
+      "id": "6b506d8b-ab7b-44f5-94e0-0f93f52b91ca",
+      "name": "Garmond",
+      "category": "NPC",
+      "outputValue": "Garmond Sleep NPC",
+      "notes": "",
+      "sortOrder": 253,
+      "aliases": "Garmond, Garmond Sleep NPC"
+    },
+    {
+      "id": "482fc507-1fb5-49a8-8a88-baed8e61bb26",
+      "name": "Gilly",
+      "category": "NPC",
+      "outputValue": "Gilly",
+      "notes": "",
+      "sortOrder": 254,
+      "aliases": "Gilly"
+    },
+    {
+      "id": "4bfa724f-573d-4cf5-b7c8-115f72c15661",
+      "name": "Great Gourmand",
+      "category": "NPC",
+      "outputValue": "Great Gourmand",
+      "notes": "",
+      "sortOrder": 255,
+      "aliases": "Great Gourmand"
+    },
+    {
+      "id": "a1255f25-a607-4fb4-8788-394ad5f4689f",
+      "name": "Green Prince",
+      "category": "NPC",
+      "outputValue": "Green Prince Stand",
+      "notes": "",
+      "sortOrder": 256,
+      "aliases": "Green Prince, Green Prince Stand"
+    },
+    {
+      "id": "52a0f856-34b7-42e2-bc60-6e0a13b1fd89",
+      "name": "Greyroot",
+      "category": "NPC",
+      "outputValue": "Wood Witch",
+      "notes": "",
+      "sortOrder": 257,
+      "aliases": "Greyroot, Wood Witch"
+    },
+    {
+      "id": "a3ccb355-6687-448d-8db9-71dbda5d90b5",
+      "name": "Grindle",
+      "category": "NPC",
+      "outputValue": "Thief NPC Shop",
+      "notes": "",
+      "sortOrder": 258,
+      "aliases": "Grindle, Thief NPC Shop"
+    },
+    {
+      "id": "4ac982e9-dc0f-4766-8975-f8bbec475aaa",
+      "name": "Grishkin",
+      "category": "NPC",
+      "outputValue": "Caravan Troup Member Short",
+      "notes": "",
+      "sortOrder": 259,
+      "aliases": "Grishkin, Caravan Troup Member Short"
+    },
+    {
+      "id": "35a9e804-65c3-4ff4-ae92-7d24eb203588",
+      "name": "Huntress",
+      "category": "NPC",
+      "outputValue": "Huntress",
+      "notes": "",
+      "sortOrder": 260,
+      "aliases": "Huntress"
+    },
+    {
+      "id": "5fcbf9db-1828-4e94-b409-f08e94d47275",
+      "name": "Jubilana",
+      "category": "NPC",
+      "outputValue": "City Merchant Enclave",
+      "notes": "",
+      "sortOrder": 261,
+      "aliases": "Jubilana, City Merchant Enclave"
+    },
+    {
+      "id": "bf8a5390-8c9e-4279-bf98-4feb98191e87",
+      "name": "Kratt",
+      "category": "NPC",
+      "outputValue": "Caravan Lech",
+      "notes": "",
+      "sortOrder": 262,
+      "aliases": "Kratt, Caravan Lech"
+    },
+    {
+      "id": "e2060db1-fed8-4f21-a261-af45cf2e9f10",
+      "name": "Loam",
+      "category": "NPC",
+      "outputValue": "Understore Large Worker",
+      "notes": "",
+      "sortOrder": 263,
+      "aliases": "Loam, Understore Large Worker"
+    },
+    {
+      "id": "855f3418-9dee-46fc-bccd-0a120bc1fdc9",
+      "name": "Loddie",
+      "category": "NPC",
+      "outputValue": "Lady Bug Large",
+      "notes": "",
+      "sortOrder": 264,
+      "aliases": "Loddie, Lady Bug Large"
+    },
+    {
+      "id": "4d035c70-fb02-49c1-b30a-3393c292db53",
+      "name": "Lumble",
+      "category": "NPC",
+      "outputValue": "Dice Pilgrim",
+      "notes": "",
+      "sortOrder": 265,
+      "aliases": "Lumble, Dice Pilgrim"
+    },
+    {
+      "id": "74c5d9bb-7eec-4170-8449-b479785297d5",
+      "name": "Mask Maker",
+      "category": "NPC",
+      "outputValue": "Peak Mask Maker",
+      "notes": "",
+      "sortOrder": 266,
+      "aliases": "Mask Maker, Peak Mask Maker"
+    },
+    {
+      "id": "2806ea46-975a-4587-b4a1-da6446ca1ac8",
+      "name": "Mergwin",
+      "category": "NPC",
+      "outputValue": "Gourmand Servant",
+      "notes": "",
+      "sortOrder": 267,
+      "aliases": "Mergwin, Gourmand Servant"
+    },
+    {
+      "id": "43147613-3c51-4028-bb43-c2dad208a9b3",
+      "name": "Mooshka",
+      "category": "NPC",
+      "outputValue": "Caravan Troupe Leader Fleatopia NPC",
+      "notes": "",
+      "sortOrder": 268,
+      "aliases": "Mooshka, Caravan Troupe Leader Fleatopia NPC"
+    },
+    {
+      "id": "4470aaa8-715d-4433-851f-4f7259fd9728",
+      "name": "Mort",
+      "category": "NPC",
+      "outputValue": "Pilgrims Rest Shop",
+      "notes": "",
+      "sortOrder": 269,
+      "aliases": "Mort, Pilgrims Rest Shop"
+    },
+    {
+      "id": "a094c66b-cf05-4f1b-ab56-8b37cd28de98",
+      "name": "Moss Druid",
+      "category": "NPC",
+      "outputValue": "Moss Creep NPC",
+      "notes": "",
+      "sortOrder": 270,
+      "aliases": "Moss Druid, Moss Creep NPC"
+    },
+    {
+      "id": "30c69139-272c-4432-9daa-c87426a375c8",
+      "name": "Mottled Skarr",
+      "category": "NPC",
+      "outputValue": "Ant Merchant",
+      "notes": "",
+      "sortOrder": 271,
+      "aliases": "Mottled Skarr, Ant Merchant"
+    },
+    {
+      "id": "8edd55b9-3fb6-4050-94ae-0c872b83a221",
+      "name": "Mr Mushroom",
+      "category": "NPC",
+      "outputValue": "Mr Mushroom NPC",
+      "notes": "",
+      "sortOrder": 272,
+      "aliases": "Mr Mushroom, Mr Mushroom NPC"
+    },
+    {
+      "id": "e72ae44b-3692-4c00-8e34-a6edb0c30cd4",
+      "name": "Nuu",
+      "category": "NPC",
+      "outputValue": "Nuu",
+      "notes": "",
+      "sortOrder": 273,
+      "aliases": "Nuu"
+    },
+    {
+      "id": "43cd971e-55fb-4702-86c4-1562cebe3793",
+      "name": "Old Penitent",
+      "category": "NPC",
+      "outputValue": "Slab Prisoner",
+      "notes": "",
+      "sortOrder": 274,
+      "aliases": "Old Penitent, Slab Prisoner"
+    },
+    {
+      "id": "042125f0-339e-4a0e-b40a-107438e40d72",
+      "name": "Pavo",
+      "category": "NPC",
+      "outputValue": "Belltown Greeter NPC",
+      "notes": "",
+      "sortOrder": 275,
+      "aliases": "Pavo, Belltown Greeter NPC"
+    },
+    {
+      "id": "a90cc74c-a580-4488-bec2-0087c05aab72",
+      "name": "Pebb",
+      "category": "NPC",
+      "outputValue": "Bonechurch_Shop",
+      "notes": "",
+      "sortOrder": 276,
+      "aliases": "Pebb, Bonechurch Shop"
+    },
+    {
+      "id": "572a374f-1f1b-4139-9f26-e0f40d8ec994",
+      "name": "Pilby",
+      "category": "NPC",
+      "outputValue": "Bonetown Resident",
+      "notes": "",
+      "sortOrder": 277,
+      "aliases": "Pilby, Bonetown Resident"
+    },
+    {
+      "id": "e4b1cd3c-cc3b-4d43-9cfd-068050e20316",
+      "name": "Pill",
+      "category": "NPC",
+      "outputValue": "Courier Tall",
+      "notes": "",
+      "sortOrder": 278,
+      "aliases": "Pill, Courier Tall"
+    },
+    {
+      "id": "b4d6c0bf-dbb0-4ebd-8664-dde82fdbf4cb",
+      "name": "Pinmaster Plinney",
+      "category": "NPC",
+      "outputValue": "Plinney Inside",
+      "notes": "",
+      "sortOrder": 279,
+      "aliases": "Pinmaster Plinney, Plinney Inside"
+    },
+    {
+      "id": "f2a5859a-cf04-4df7-b436-a9100df93cbb",
+      "name": "Pinstress NPC",
+      "category": "NPC",
+      "outputValue": "Pinstress Interior NPC",
+      "notes": "",
+      "sortOrder": 280,
+      "aliases": "Pinstress, Pinstress NPC, Pinstress Interior NPC"
+    },
+    {
+      "id": "70e0c96b-b9e8-4f95-afc0-76b7fb341dd9",
+      "name": "Pondcatcher Reed",
+      "category": "NPC",
+      "outputValue": "Pilgrim Fisher NPC Walker",
+      "notes": "",
+      "sortOrder": 281,
+      "aliases": "Pondcatcher Reed, Pilgrim Fisher NPC Walker"
+    },
+    {
+      "id": "85f7c0c6-ee79-44d8-b735-aae8fb0b0ea7",
+      "name": "Runt",
+      "category": "NPC",
+      "outputValue": "Huntress Runt",
+      "notes": "",
+      "sortOrder": 282,
+      "aliases": "Runt, Huntress Runt"
+    },
+    {
+      "id": "a516daa0-5350-462f-8854-7168b3595dcc",
+      "name": "Scrounge",
+      "category": "NPC",
+      "outputValue": "Relic Dealer NPC",
+      "notes": "",
+      "sortOrder": 283,
+      "aliases": "Scrounge, Relic Dealer NPC"
+    },
+    {
+      "id": "2f90453c-7c37-470c-9923-beea039c0b5d",
+      "name": "Seamstress",
+      "category": "NPC",
+      "outputValue": "Seamstress",
+      "notes": "",
+      "sortOrder": 284,
+      "aliases": "Seamstress"
+    },
+    {
+      "id": "b6fd57a1-e338-41a4-9d5b-beb5a3514ec6",
+      "name": "Seth",
+      "category": "NPC",
+      "outputValue": "Seth Stand NPC",
+      "notes": "",
+      "sortOrder": 285,
+      "aliases": "Seth, Seth Stand NPC"
+    },
+    {
+      "id": "b690ec16-d5de-4cbc-8c04-fe46c492a3c4",
+      "name": "Shakra NPC",
+      "category": "NPC",
+      "outputValue": "Mapper NPC",
+      "notes": "",
+      "sortOrder": 286,
+      "aliases": "Shakra, Shakra NPC, Mapper NPC"
+    },
+    {
+      "id": "e969a3f6-ce42-4f94-b13b-2b5afd2123d5",
+      "name": "Sherma",
+      "category": "NPC",
+      "outputValue": "Sherma Enclave NPC",
+      "notes": "",
+      "sortOrder": 287,
+      "aliases": "Sherma, Sherma Enclave NPC"
+    },
+    {
+      "id": "512b7aae-fa09-44b2-8cbd-c7652c394847",
+      "name": "Skynx",
+      "category": "NPC",
+      "outputValue": "Grub Farmer Mimic",
+      "notes": "",
+      "sortOrder": 288,
+      "aliases": "Skynx, Grub Farmer Mimic"
+    },
+    {
+      "id": "f7819ee1-4e19-4dad-90a5-26ce772d7d43",
+      "name": "Sprintmaster Swift",
+      "category": "NPC",
+      "outputValue": "Sprintmaster Runner",
+      "notes": "",
+      "sortOrder": 289,
+      "aliases": "Sprintmaster Swift, Sprintmaster Runner"
+    },
+    {
+      "id": "96f237c8-e499-4712-b2ab-1bb94312d715",
+      "name": "Steel Seer Zi",
+      "category": "NPC",
+      "outputValue": "Steel Sentinel",
+      "notes": "",
+      "sortOrder": 290,
+      "aliases": "Steel Seer Zi, Steel Sentinel"
+    },
+    {
+      "id": "25e300f2-aa72-44ec-afa4-1c04c314c3ba",
+      "name": "Styx",
+      "category": "NPC",
+      "outputValue": "Grub Farmer NPC",
+      "notes": "",
+      "sortOrder": 291,
+      "aliases": "Styx, Grub Farmer NPC"
+    },
+    {
+      "id": "048be4c0-1662-4b7e-9d06-b6462d5ae0ca",
+      "name": "Sula",
+      "category": "NPC",
+      "outputValue": "Steel Servant NPC",
+      "notes": "",
+      "sortOrder": 292,
+      "aliases": "Sula, Steel Servant NPC"
+    },
+    {
+      "id": "40eb7fc5-0fa7-40a1-b8bf-71261fc9e87e",
+      "name": "Tipp",
+      "category": "NPC",
+      "outputValue": "Courier Short",
+      "notes": "",
+      "sortOrder": 293,
+      "aliases": "Tipp, Courier Short"
+    },
+    {
+      "id": "d856feb9-4d87-4939-a3a5-6fe1d22628f4",
+      "name": "Twelfth Architect",
+      "category": "NPC",
+      "outputValue": "Architect NPC",
+      "notes": "",
+      "sortOrder": 294,
+      "aliases": "Twelfth Architect, Architect NPC"
+    },
+    {
+      "id": "15db2f93-0e18-4552-9b37-e905b2931e32",
+      "name": "Varga",
+      "category": "NPC",
+      "outputValue": "Caravan Troup Member Tall",
+      "notes": "",
+      "sortOrder": 295,
+      "aliases": "Varga, Caravan Troup Member Tall"
+    },
+    {
+      "id": "a65ba4bb-b43d-41fe-8aef-54a44d778339",
+      "name": "Vaultkeeper Cardinius",
+      "category": "NPC",
+      "outputValue": "Librarian",
+      "notes": "",
+      "sortOrder": 296,
+      "aliases": "Vaultkeeper Cardinius, Librarian"
+    },
+    {
+      "id": "443a8baf-c53a-4988-8f9f-0efd6ffad7b8",
+      "name": "Vog",
+      "category": "NPC",
+      "outputValue": "Caravan Troupe Hunter",
+      "notes": "",
+      "sortOrder": 297,
+      "aliases": "Vog, Caravan Troupe Hunter"
+    },
+    {
+      "id": "f2e61a4e-f033-40af-9f17-25bc085b6637",
+      "name": "Yarnaby",
+      "category": "NPC",
+      "outputValue": "Doctor Fly",
+      "notes": "",
+      "sortOrder": 298,
+      "aliases": "Yarnaby, Doctor Fly"
+    },
+    {
+      "id": "838021c3-b76e-49a0-b62f-24ae35fddf7c",
+      "name": "Zaza",
+      "category": "NPC",
+      "outputValue": "Zaza Sleep NPC",
+      "notes": "",
+      "sortOrder": 299,
+      "aliases": "Zaza, Zaza Sleep NPC"
+    },
+    {
+      "id": "9386d0cc-aad7-4b3f-8a6a-89e07c6c2afe",
+      "name": "Abersham the Insatiable",
+      "category": "Bosses",
+      "outputValue": "Gull Boss",
+      "notes": "",
+      "sortOrder": 300,
+      "aliases": "Abersham the Insatiable, Gull Boss"
+    },
+    {
+      "id": "c2835973-1fbe-49d4-8922-59d5e3a05181",
+      "name": "Captain Blueblood",
+      "category": "Bosses",
+      "outputValue": "Pirate Boss",
+      "notes": "",
+      "sortOrder": 301,
+      "aliases": "Captain Blueblood, Pirate Boss"
+    },
+    {
+      "id": "5a2c7276-2b49-4624-bb16-0154591054f4",
+      "name": "Dreadclaw",
+      "category": "Bosses",
+      "outputValue": "Bay Pirate Kelp",
+      "notes": "",
+      "sortOrder": 302,
+      "aliases": "Dreadclaw, Bay Pirate Kelp"
+    },
+    {
+      "id": "b119c24d-597b-48b8-99b1-567dcd024d4f",
+      "name": "Plasmalax",
+      "category": "Bosses",
+      "outputValue": "Blueblood Whale",
+      "notes": "",
+      "sortOrder": 303,
+      "aliases": "Plasmalax, Blueblood Whale"
+    },
+    {
+      "id": "38c538a5-3a94-4523-999b-8a8a77a46ba7",
+      "name": "Plasmidia",
+      "category": "Bosses",
+      "outputValue": "Blueblood Angel",
+      "notes": "",
+      "sortOrder": 304,
+      "aliases": "Plasmidia, Blueblood Angel"
+    },
+    {
+      "id": "647cc875-4fcf-4445-ad02-cc72fd4d484b",
+      "name": "Squib",
+      "category": "Enemy",
+      "outputValue": "Prawn",
+      "notes": "",
+      "sortOrder": 305,
+      "aliases": "Squib, Prawn"
+    },
+    {
+      "id": "e1b7a283-adbf-41d5-bf9d-d1e1130b2057",
+      "name": "Kuttler",
+      "category": "Enemy",
+      "outputValue": "Squid",
+      "notes": "",
+      "sortOrder": 306,
+      "aliases": "Kuttler, Squid"
+    },
+    {
+      "id": "8ec96a50-b69f-4cd3-bdab-32428b409096",
+      "name": "Saltspore",
+      "category": "Enemy",
+      "outputValue": "Saltspore",
+      "notes": "",
+      "sortOrder": 307,
+      "aliases": "Saltspore"
+    },
+    {
+      "id": "962d3d02-2bf0-4167-9c98-6fe6028a7138",
+      "name": "Groll",
+      "category": "Enemy",
+      "outputValue": "Gull Small",
+      "notes": "",
+      "sortOrder": 308,
+      "aliases": "Groll, Gull Small"
+    },
+    {
+      "id": "ea5c9ab5-cc73-425a-a5a3-b2915d968173",
+      "name": "Heavy Groll",
+      "category": "Enemy",
+      "outputValue": "Gull Mid",
+      "notes": "",
+      "sortOrder": 309,
+      "aliases": "Heavy Groll, Gull Mid"
+    },
+    {
+      "id": "035f8924-177a-49e4-8872-a50789da8984",
+      "name": "Creeping Tokk",
+      "category": "Enemy",
+      "outputValue": "Woodtock Small",
+      "notes": "",
+      "sortOrder": 310,
+      "aliases": "Creeping Tokk, Woodtock Small"
+    },
+    {
+      "id": "74c5f71a-5831-42e5-9bff-3022b770d648",
+      "name": "Stalking Tokk",
+      "category": "Raid Boss",
+      "outputValue": "Woodtock Large",
+      "notes": "",
+      "sortOrder": 311,
+      "aliases": "Stalking Tokk, Woodtock Large"
+    },
+    {
+      "id": "ac0b2ebe-9fb5-4594-8053-f9ac63eae314",
+      "name": "Plasmified Kuttler",
+      "category": "Enemy",
+      "outputValue": "Squid Blueblood",
+      "notes": "",
+      "sortOrder": 312,
+      "aliases": "Plasmified Kuttler, Squid Blueblood"
+    },
+    {
+      "id": "c0f84a07-b21f-4566-b95c-5f8fd0d32c41",
+      "name": "Gust Clam",
+      "category": "Enemy",
+      "outputValue": "Clam Air",
+      "notes": "",
+      "sortOrder": 313,
+      "aliases": "Gust Clam, Clam Air"
+    },
+    {
+      "id": "fc911eba-46ac-4e64-a067-08408a150a03",
+      "name": "Clambeast",
+      "category": "Enemy",
+      "outputValue": "Clam Goomba",
+      "notes": "",
+      "sortOrder": 314,
+      "aliases": "Clambeast, Clam Goomba"
+    },
+    {
+      "id": "cd2fae86-2cd7-499f-b0b6-920f6db0af5c",
+      "name": "Flinnskipper",
+      "category": "Enemy",
+      "outputValue": "Flying Reelbug",
+      "notes": "",
+      "sortOrder": 315,
+      "aliases": "Flinnskipper, Flying Reelbug"
+    },
+    {
+      "id": "c7814c6a-a4cf-4b78-9ff0-cae251c9262d",
+      "name": "Hook Hermit",
+      "category": "Enemy",
+      "outputValue": "Catcher",
+      "notes": "",
+      "sortOrder": 316,
+      "aliases": "Hook Hermit, Catcher"
+    },
+    {
+      "id": "6ac7ba90-324b-4525-bcee-d664796a1164",
+      "name": "Harpoon Hermit",
+      "category": "Enemy",
+      "outputValue": "Catcher Long",
+      "notes": "",
+      "sortOrder": 317,
+      "aliases": "Harpoon Hermit, Catcher Long"
+    },
+    {
+      "id": "a60cf4ef-82ac-4d0d-951b-6c010bdeb7aa",
+      "name": "Winged Hermit",
+      "category": "Enemy",
+      "outputValue": "Catcher Fly",
+      "notes": "",
+      "sortOrder": 318,
+      "aliases": "Winged Hermit, Catcher Fly"
+    },
+    {
+      "id": "4594a082-2d7a-4511-9e6a-ab9dd504e542",
+      "name": "Scourer Hookswain",
+      "category": "Enemy",
+      "outputValue": "Pirate Hookshot",
+      "notes": "",
+      "sortOrder": 319,
+      "aliases": "Scourer Hookswain, Pirate Hookshot"
+    },
+    {
+      "id": "4ab035e4-6f54-46ed-8c18-8cbc4866d002",
+      "name": "Scourer Rigfly",
+      "category": "Enemy",
+      "outputValue": "Pirate Hookfly",
+      "notes": "",
+      "sortOrder": 320,
+      "aliases": "Scourer Rigfly, Pirate Hookfly"
+    },
+    {
+      "id": "818e5ccf-6d54-4e83-941a-9699e3f713f6",
+      "name": "Scourer Cannoneer",
+      "category": "Enemy",
+      "outputValue": "Pirate Fly",
+      "notes": "",
+      "sortOrder": 321,
+      "aliases": "Scourer Cannoneer, Pirate Fly"
+    },
+    {
+      "id": "88a1f6d7-9625-493c-b729-eb6ec3e55ece",
+      "name": "Scourer Breacher",
+      "category": "Enemy",
+      "outputValue": "Pirate Cannonball",
+      "notes": "",
+      "sortOrder": 322,
+      "aliases": "Scourer Breacher, Pirate Cannonball"
+    },
+    {
+      "id": "3266962b-ec75-45e5-a552-388e2b043a2a",
+      "name": "Scourer Pinchclaw",
+      "category": "Enemy",
+      "outputValue": "Pirate Crab",
+      "notes": "",
+      "sortOrder": 323,
+      "aliases": "Scourer Pinchclaw, Pirate Crab"
+    },
+    {
+      "id": "f69884ba-4486-4173-b501-3b66bcc61a0a",
+      "name": "Scourer Bosun",
+      "category": "Enemy",
+      "outputValue": "Pirate Huge",
+      "notes": "",
+      "sortOrder": 324,
+      "aliases": "Scourer Bosun, Pirate Huge"
+    },
+    {
+      "id": "b32a4725-5376-4c30-9ecd-e69dca840f42",
+      "name": "Greensquib",
+      "category": "Enemy",
+      "outputValue": "Prawn Kelp",
+      "notes": "",
+      "sortOrder": 325,
+      "aliases": "Greensquib, Prawn Kelp"
+    },
+    {
+      "id": "922ca084-cbf6-440f-8958-1321b6c765d2",
+      "name": "Laola",
+      "category": "Enemy",
+      "outputValue": "Jelly Tiny",
+      "notes": "",
+      "sortOrder": 326,
+      "aliases": "Laola, Jelly Tiny"
+    },
+    {
+      "id": "3e9dcc3d-8b2f-4de5-9b7a-3450dd255699",
+      "name": "Laomuu",
+      "category": "Enemy",
+      "outputValue": "Jelly Giant",
+      "notes": "",
+      "sortOrder": 327,
+      "aliases": "Laomuu, Jelly Giant"
+    },
+    {
+      "id": "de72e901-2143-45e6-9374-63acfbcfed15",
+      "name": "Brack",
+      "category": "NPC",
+      "outputValue": "Bay Greeter",
+      "notes": "",
+      "sortOrder": 328,
+      "aliases": "Brack, Bay Greeter"
+    },
+    {
+      "id": "ed1cf28d-7a12-49a3-bedf-b483934cd618",
+      "name": "Squill",
+      "category": "NPC",
+      "outputValue": "Bay Shopkeep",
+      "notes": "",
+      "sortOrder": 329,
+      "aliases": "Squill, Bay Shopkeep"
+    },
+    {
+      "id": "3d2687c9-1f3a-4dc1-af03-a1ad11430a7c",
+      "name": "Boatbug",
+      "category": "NPC",
+      "outputValue": "Boatbug",
+      "notes": "",
+      "sortOrder": 330,
+      "aliases": "Boatbug"
+    },
+    {
+      "id": "bf3edbcc-82e5-4a8b-9c82-0bb9aab4205b",
+      "name": "Peep",
+      "category": "NPC",
+      "outputValue": "Bay Tavern Lookout",
+      "notes": "",
+      "sortOrder": 331,
+      "aliases": "Peep, Bay Tavern Lookout"
+    },
+    {
+      "id": "35bdbad8-f643-4eb4-ab33-92d6011b0c98",
+      "name": "Saltservant Scratch",
+      "category": "NPC",
+      "outputValue": "Mansion Attendant",
+      "notes": "",
+      "sortOrder": 332,
+      "aliases": "Saltservant Scratch, Mansion Attendant"
+    },
+    {
+      "id": "a48ae26b-4633-4079-8214-0ac6a1093624",
+      "name": "Gurly",
+      "category": "NPC",
+      "outputValue": "temp20",
+      "notes": "",
+      "sortOrder": 333,
+      "aliases": "Gurly"
+    },
+    {
+      "id": "1c2e5e16-b13b-4996-94e4-57b21f7aafd8",
+      "name": "Sour Murlit",
+      "category": "NPC",
+      "outputValue": "temp21",
+      "notes": "",
+      "sortOrder": 334,
+      "aliases": "Sour Murlit"
+    },
+    {
+      "id": "7dec1144-ec98-4905-ac4d-cfdf2588b146",
+      "name": "Gree \u0026 Gammel",
+      "category": "NPC",
+      "outputValue": "temp22",
+      "notes": "",
+      "sortOrder": 335,
+      "aliases": "Gree Gammel"
+    },
+    {
+      "id": "454d849d-c3a5-4dae-ba77-7c4aef1ee840",
+      "name": "Garp",
+      "category": "NPC",
+      "outputValue": "temp23",
+      "notes": "",
+      "sortOrder": 336,
+      "aliases": "Garp"
+    },
+    {
+      "id": "136f3a37-d1dd-490b-9fbf-2aaca0be3961",
+      "name": "Meego",
+      "category": "NPC",
+      "outputValue": "temp24",
+      "notes": "",
+      "sortOrder": 337,
+      "aliases": "Meego"
     }
   ]
 }

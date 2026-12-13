@@ -33,7 +33,7 @@
 | RB | right boss fight | trapper's arena | trapper's den | defeat gurr the outcast boss fight |  | Verified | ✓ |  |
 | RB | right boss fight | trapper's den | trapper's arena | defeat gurr the outcast boss fight |  | Verified | ✓ |  |
 | G1 | gap 1 | left exit area | crossing | (clawline right AND silkhearts x 1) OR (sharpdart x 4 AND run AND drifter's cloak AND (cling grip right OR dash right)) OR (run AND drifter's cloak AND hard architect fast needle strike AND (cling grip right OR ledge grab right)) |  | Verified | ✓ |  |
-| G1 | gap 1 | crossing | left exit area | (clawline left AND silkhearts x 1 AND ( run OR dash left OR drifters OR faydown )) OR (sharpdart x 2 AND drifter's cloak AND (run OR cling grip left OR ledge grab left))  OR (drifter's cloak AND ((run AND (dash left OR cling grip left OR ledge grab left) AND medium architect needle strike) OR easy architect fast needle strike OR easy shaman pogo OR easy plasmium stall x 5 OR (run AND medium beast fast needle strike AND medium beast pogo))) |  | Verified | ✓ |  |
+| G1 | gap 1 | crossing | left exit area | (clawline left AND silkhearts x 1 AND ( run OR dash left OR drifters OR faydown OR medium shaman pogo)) OR (sharpdart x 2 AND drifter's cloak AND (run OR cling grip left OR ledge grab left))  OR (drifter's cloak AND ((run AND (dash left OR cling grip left OR ledge grab left) AND medium architect needle strike) OR easy architect fast needle strike OR easy shaman pogo OR easy plasmium stall x 5 OR (run AND medium beast fast needle strike AND medium beast pogo))) |  | Verified | ✓ |  |
 | G2 | gap 2 | crossing | right exit area | intended [hunter, wanderer, reaper, beast, architect, witch, shaman] pogo AND ((clawline right AND silkhearts x 1) OR (run AND dash right AND sharpdart x 3) OR (faydown cloak AND drifter's cloak)) |  | Verified | ✓ | need to pogo to let silk recharge with only 1 heart, but it isn't that bad |
 | G2 | gap 2 | right exit area | crossing | intended [hunter, wanderer, reaper, beast, architect, witch, shaman] pogo  AND ((proficient movement  AND clawline left AND silkhearts x 1 ) OR ( clawline left AND silkhearts x 1 AND ( dash left OR faydown OR drifter's cloak)) OR (faydown cloak AND drifter's cloak AND dash left)) |  | Verified | ✓ | need enough silk to clawline twice to get the distance by itself |
 | V1 | vertical 1 | crossing | ceiling exit area | ( faydown cloak AND ( cling grip right OR (easy scuttlebrace AND ((ledge grab left AND dash left) OR clawline left OR sharpdart))) )  OR ( silk soar AND ( clawline left OR drifter's cloak OR faydown cloak OR sharpdart OR ( ledge grab left AND dash left ) ) ) |  | Verified | ✓ |  |
@@ -47,10 +47,9 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | AP Minor Cache - Rosary Cache: Far Fields #19 | trapper's ledge | none |  | Verified | collectible | ✓ |  |
 | 2 | Grass Doll | trapper's ledge | none |  | Verified | collectible | ✓ |  |
-| 3 | gurr the outcast boss fight | trapper's arena | Combat Requirements AND complete THE the hidden hunter wish promised |  | Verified | boss | ✓ |  |
+| 3 | Gurr the Outcast Boss Fight | trapper's arena | Combat Requirements AND complete THE the hidden hunter wish promised |  | Verified | boss | ✓ |  |
 | 4 | Fertid 1 | left exit area | none |  | Verified | enemy | ✓ |  |
 | 5 | Flapping Fertid 1 | left exit area | none |  | Verified | enemy | ✓ |  |
-| 6 | Bone Hunter Trapper 1 | trapper's arena | Combat Requirements AND complete THE the hidden hunter wish promised |  | Verified | boss | ✓ |  |
 
 ## Room Images
 

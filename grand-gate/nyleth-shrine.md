@@ -24,6 +24,7 @@ No subroom connections defined.
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Lore |  | none |  | Verified | lore | ✓ | Not included on the map |
+| 2 | Pollen Heart |  | after THE Boss Nyleth |  | Verified | collectible | ✓ |  |
 
 ## Room Images
 

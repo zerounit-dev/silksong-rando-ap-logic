@@ -47,7 +47,7 @@
 | 4 | Skull Brute 1 | upper left platforms | None |  | Verified | enemy | ✓ |  |
 | 5 | Caranid 1 | ground floor | None |  | Verified | enemy | ✓ |  |
 | 6 | Skull Scuttler 1 | upper left platforms | None |  | Verified | enemy | ✓ |  |
-| 7 | Pilgrim Pouncer 1 | upper left platforms | None |  | Verified | enemy | ✓ |  |
+| 7 | Pilgrim Pouncer 1 | upper left platforms | after THE pebb leaves bone bottom |  | Verified | enemy | ✓ | Here lies Pebb...  Spawn conditions: BoneBottomShopKeepLeft=true |
 | 8 | Smelt Shoveller 1 | ground floor | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 9 | Smelt Shoveller 2 | ground floor | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 10 | Skull Scuttler 2 | upper left platforms | Normal World Spawn |  | Verified | enemy | ✓ |  |

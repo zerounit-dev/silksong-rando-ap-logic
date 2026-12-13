@@ -30,17 +30,18 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Memorium - Beast Shard | Everything but that one guy | none |  | Verified | collectible |  |  |
-| 2 | Rhinogrund 1 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
-| 3 | Kilik 1 | That one guy | none |  | Verified | enemy | ✓ |  |
-| 4 | Beastfly 1 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
-| 5 | Beastfly 2 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
-| 6 | Skull Brute 1 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
-| 7 | Vicious Caranid 1 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
-| 8 | Vicious Caranid 2 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
-| 9 | Vicious Caranid 3 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
-| 10 | Caranid 1 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
-| 11 | Caranid 2 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
-| 12 | Skull Scuttler 1 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
+| 2 | reconcile enemies |  |  |  | Needs verification |  |  |  |
+| 3 | Rhinogrund 1 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
+| 4 | Kilik 1 | That one guy | none |  | Verified | enemy | ✓ |  |
+| 5 | Beastfly 1 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
+| 6 | Beastfly 2 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
+| 7 | Skull Brute 1 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
+| 8 | Vicious Caranid 1 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
+| 9 | Vicious Caranid 2 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
+| 10 | Vicious Caranid 3 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
+| 11 | Caranid 1 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
+| 12 | Caranid 2 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
+| 13 | Skull Scuttler 1 | Everything but that one guy | none |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

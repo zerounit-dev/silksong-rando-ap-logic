@@ -1,4 +1,4 @@
-# Shellwood Right Side Big room (Shellwood_01)
+# Shellwood Right Side Big Room (Shellwood_01)
 
 **Game ID:** Shellwood_01
 
@@ -78,7 +78,7 @@
 | O | SP-RP | Right Platforms | Shell Platform | None |  | Verified | ✓ |  |
 | P | CFGP-RP | Central flying goomba platform | Right Platforms | Dash right OR sprint right OR ledge grab right OR cling grip either OR drifters cloak OR faydown cloak OR silk soar OR clawline right OR sharpdart x 1 OR easy hunter pogo OR easy wanderer charge OR easy reaper charge OR easy beast pogo OR easy architect pogo OR easy witch charge OR easy pale nails stall x 1 OR easy thread storm stall x 1 OR easy cross stitch stall x 1 OR easy rune rage stall x 1 OR easy plasmium stall x 1 OR easy flintslate stall x 1 OR flea brew jump OR easy voltvessels stall x 1 OR easy air heal stall |  | Verified | ✓ |  |
 | P | CFGP-RP | Right Platforms | Central flying goomba platform | Dash left OR sprint left OR  Cling grip either OR Ledge grab left OR Drifters cloak OR faydown Cloak OR Clawline left OR sharpdart x 1 OR Easy hunter pogo OR easy wanderer charge OR easy reaper pogo OR easy beast pogo OR easy architect pogo OR hard witch pogo OR Easy witch charge OR easy shaman pogo OR Silk Soar OR easy cross stitch stall x 1 OR easy thread storm stall x 1 OR easy rune rage stall x 1 OR easy pale nails stall x 1 OR easy air bind stall x 1 OR flea brew jump OR easy delvers drill stall x 1 OR easy voltvessels stall x 1 OR easy plasmium stall x 1 OR easy flintslate stall x 1 |  | Verified | ✓ |  |
-| Q | CFGP-BBP | Central flying goomba platform | Below Below Pollip | Ledge grab right OR cling grip Right OR faydown Cloak OR Silk Soar |  | Verified | ✓ | potenitally some stall combineations could be enough, but i dont have the patience to test every possible combination of stalls to see if one gets up |
+| Q | CFGP-BBP | Central flying goomba platform | Below Below Pollip | Ledge grab right OR cling grip Right OR faydown Cloak OR Silk Soar OR easy pogo off shellwood gnat |  | Verified | ✓ | potenitally some stall combineations could be enough, but i dont have the patience to test every possible combination of stalls to see if one gets up |
 | Q | CFGP-BBP | Below Below Pollip | Central flying goomba platform | None |  | Verified | ✓ |  |
 | R | RP-ND | Right Platforms | Nested Door | Easy pogo off wood wasp OR Ledge grab right OR cling grip Right OR faydown Cloak OR silk soar OR easy plasmium stall x 1 OR easy delvers drill stall OR easy shaman crest pogo OR Easy beast charge OR easy beast crest heal stall OR easy pogo off shellwood gnat |  | Verified | ✓ |  |
 | R | RP-ND | Nested Door | Right Platforms | None |  | Verified | ✓ |  |
@@ -86,7 +86,7 @@
 | S | ND-BBP | Below Below Pollip | Nested Door | None |  | Verified | ✓ |  |
 | T | BBP-RP | Below Below Pollip | Right Platforms | None |  | Verified | ✓ |  |
 | T | BBP-RP | Right Platforms | Below Below Pollip | Silk Soar |  | Verified | ✓ |  |
-| U | BBP-BP | Below Below Pollip | Below Pollip | Ledge grab either OR Cling grip Either OR Dash Left OR sprint Left OR Drifters CLoak OR Faydown Cloak OR silk soar OR Clawline left OR Easy hunter pogo OR easy wanderer charge OR Easy reaper pogo OR easy beast pogo OR easy architect pogo OR easy witch pogo OR easy shaman pogo OR easy air heal stall ( Even shaman can do this air stall ) OR Sharpdart x 1 OR Easy rune rage stall x 1 OR easy thread storm stall x 1 OR easy cross stitch stall x 1 OR easy pale nails stall x 1 OR Easy voltvessels stall x 1 OR easy flintslate stall x 1 OR easy plasmium stall x 1 OR easy delvers drill stall x 1 OR flea brew jump |  | Verified | ✓ |  |
+| U | BBP-BP | Below Below Pollip | Below Pollip | Ledge grab either OR Cling grip Either OR Dash Left OR sprint Left OR Drifters CLoak OR Faydown Cloak OR silk soar OR Clawline left OR Easy hunter pogo OR easy wanderer charge OR Easy reaper pogo OR easy beast pogo OR easy architect pogo OR easy witch pogo OR easy shaman pogo OR easy air heal stall ( Even shaman can do this air stall ) OR Sharpdart x 1 OR Easy rune rage stall x 1 OR easy thread storm stall x 1 OR easy cross stitch stall x 1 OR easy pale nails stall x 1 OR Easy voltvessels stall x 1 OR easy flintslate stall x 1 OR easy plasmium stall x 1 OR easy delvers drill stall x 1 OR flea brew jump OR medium pogo off shellwood gnat |  | Verified | ✓ |  |
 | U | BBP-BP | Below Pollip | Below Below Pollip | None |  | Verified | ✓ |  |
 | V | BP-P | Below Pollip | Pollip | Silk soar OR cling grip Right OR scuttlebrace OR  medium pogo off shellwood gnat |  | Verified | ✓ |  |
 | V | BP-P | Pollip | Below Pollip | None |  | Verified | ✓ |  |
@@ -115,38 +115,39 @@
 | 6 | Longpin Nest | Nested Door | None |  | Verified | blockade | ✓ |  |
 | 7 | Shellwood Hanging shard bundle 1 | Left Hanging shards | None |  | Verified | resource | ✓ |  |
 | 8 | Shellwood Hanging shard bundle 2 | The hanging shard platforms above Platform to the right of central platforms | None |  | Verified | resource | ✓ |  |
-| 9 | Control 1 | Nested Door | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 10 | Wood Wasp 1 | Nested Door | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 11 | Wood Wasp 2 | Nested Door | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 12 | Wood Wasp 3 | Nested Door | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 13 | Shellwood Goomba Flyer (2) 1 | next to below pollip | None |  | Verified | enemy | ✓ |  |
-| 14 | Shellwood Goomba Flyer (1) 1 | Central Platforms | None |  | Verified | enemy | ✓ |  |
-| 15 | Shellwood Goomba 1 | Goomba Platform | None |  | Verified | enemy | ✓ |  |
-| 16 | Pond Skipper 1 | Left Pond Platform | None |  | Verified | enemy | ✓ |  |
-| 17 | Pond Skipper 2 | Right pond platform | None |  | Verified | enemy | ✓ |  |
-| 18 | Shellwood Goomba (2) 1 | Top Goomba Platform | None |  | Verified | enemy | ✓ |  |
-| 19 | Pond Skipper 3 | Ground Level Left | None |  | Verified | enemy | ✓ |  |
-| 20 | Wood Wasp 4 | Pollip | None |  | Verified | enemy | ✓ |  |
-| 21 | Wood Wasp 5 | Pollip | None |  | Verified | enemy | ✓ |  |
-| 22 | Shellwood Goomba Flyer 1 | Central flying goomba platform | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 23 | Pondcatcher 1 | Left Pond Platform | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 24 | Shellwood Goomba (6) 1 | Shell Platform | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 25 | Pondcatcher 2 | Ground Level Right | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 26 | Pilgrim Hornfly 1 | Ground Level Right | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 27 | Elder Pilgrim 1 | Ground Level Right | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 28 | Pondcatcher 3 | Ground Level Right | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 29 | Shellwood Goomba Flyer (4) 1 | Below Below Pollip | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 30 | Shellwood Gnat 1 | Goomba Platform | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 31 | Shellwood Gnat 2 | Shell Platform | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 32 | Shellwood Gnat 3 | Top Goomba Platform | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 33 | Shellwood Gnat 4 | Central flying goomba platform | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 34 | Shellwood Gnat 5 | Below Below Pollip | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 35 | Shellwood Gnat 6 | next to below pollip | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 36 | Shellwood Gnat 7 | Central Platforms | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 37 | Wood Wasp 6 | Nested Door | None |  | Verified | enemy | ✓ |  |
-| 38 | Wood Wasp 7 | Nested Door | None |  | Verified | enemy | ✓ |  |
-| 39 | Shellwood Gnat 8 | Ground Level Left | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ | Dunno which one these 2 link up with |
-| 40 | Shellwood Gnat 9 | Ground Level Left | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ | Dunno which one these 2 link up with |
+| 9 | reconcile enemies |  |  |  | Needs verification |  |  |  |
+| 10 | Control 1 | Nested Door | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 11 | Wood Wasp 1 | Nested Door | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 12 | Wood Wasp 2 | Nested Door | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 13 | Wood Wasp 3 | Nested Door | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 14 | Shellwood Goomba Flyer (2) 1 | next to below pollip | None |  | Verified | enemy | ✓ |  |
+| 15 | Shellwood Goomba Flyer (1) 1 | Central Platforms | None |  | Verified | enemy | ✓ |  |
+| 16 | Shellwood Goomba 1 | Goomba Platform | None |  | Verified | enemy | ✓ |  |
+| 17 | Pond Skipper 1 | Left Pond Platform | None |  | Verified | enemy | ✓ |  |
+| 18 | Pond Skipper 2 | Right pond platform | None |  | Verified | enemy | ✓ |  |
+| 19 | Shellwood Goomba (2) 1 | Top Goomba Platform | None |  | Verified | enemy | ✓ |  |
+| 20 | Pond Skipper 3 | Ground Level Left | None |  | Verified | enemy | ✓ |  |
+| 21 | Wood Wasp 4 | Pollip | None |  | Verified | enemy | ✓ |  |
+| 22 | Wood Wasp 5 | Pollip | None |  | Verified | enemy | ✓ |  |
+| 23 | Shellwood Goomba Flyer 1 | Central flying goomba platform | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 24 | Pondcatcher 1 | Left Pond Platform | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 25 | Shellwood Goomba (6) 1 | Shell Platform | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 26 | Pondcatcher 2 | Ground Level Right | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 27 | Pilgrim Hornfly 1 | Ground Level Right | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 28 | Elder Pilgrim 1 | Ground Level Right | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 29 | Pondcatcher 3 | Ground Level Right | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 30 | Shellwood Goomba Flyer (4) 1 | Below Below Pollip | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 31 | Shellwood Gnat 1 | Goomba Platform | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
+| 32 | Shellwood Gnat 2 | Shell Platform | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
+| 33 | Shellwood Gnat 3 | Top Goomba Platform | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
+| 34 | Shellwood Gnat 4 | Central flying goomba platform | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
+| 35 | Shellwood Gnat 5 | Below Below Pollip | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
+| 36 | Shellwood Gnat 6 | next to below pollip | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
+| 37 | Shellwood Gnat 7 | Central Platforms | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
+| 38 | Wood Wasp 6 | Nested Door | None |  | Verified | enemy | ✓ |  |
+| 39 | Wood Wasp 7 | Nested Door | None |  | Verified | enemy | ✓ |  |
+| 40 | Shellwood Gnat 8 | Ground Level Left | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ | Dunno which one these 2 link up with |
+| 41 | Shellwood Gnat 9 | Ground Level Left | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ | Dunno which one these 2 link up with |
 
 ## Notes
 
@@ -156,12 +157,12 @@ And maybe some ledge grab requirements?
 
 ### Connections
 
-[![Connections for Shellwood Right Side Big room (Shellwood_01)](../00-annotations/shellwood/shellwood-right-side-big-room-connections.png)](../00-annotations/shellwood/shellwood-right-side-big-room-connections.png)
+[![Connections for Shellwood Right Side Big Room (Shellwood_01)](../00-annotations/shellwood/shellwood-right-side-big-room-connections.png)](../00-annotations/shellwood/shellwood-right-side-big-room-connections.png)
 
 ### Checks
 
-[![Checks for Shellwood Right Side Big room (Shellwood_01)](../00-annotations/shellwood/shellwood-right-side-big-room-checks.png)](../00-annotations/shellwood/shellwood-right-side-big-room-checks.png)
+[![Checks for Shellwood Right Side Big Room (Shellwood_01)](../00-annotations/shellwood/shellwood-right-side-big-room-checks.png)](../00-annotations/shellwood/shellwood-right-side-big-room-checks.png)
 
 ### Scene
 
-[![Scene for Shellwood Right Side Big room (Shellwood_01)](../00-annotations/shellwood/shellwood-right-side-big-room-scene.png)](../00-annotations/shellwood/shellwood-right-side-big-room-scene.png)
+[![Scene for Shellwood Right Side Big Room (Shellwood_01)](../00-annotations/shellwood/shellwood-right-side-big-room-scene.png)](../00-annotations/shellwood/shellwood-right-side-big-room-scene.png)

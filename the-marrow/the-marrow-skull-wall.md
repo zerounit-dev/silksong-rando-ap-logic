@@ -51,7 +51,7 @@
 | 11 | Skull Scuttler 1 | middle platform | none |  | Verified | enemy | ✓ |  |
 | 12 | Caranid 3 | ground floor | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 13 | Caranid 4 | ground floor | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 14 | Shardillard 1 | upper echelon | none |  | Verified | enemy | ✓ |  |
+| 14 | Shardillard 1 | upper echelon | after THE Boss: Lace 2 |  | Verified | enemy | ✓ | Spawn conditions: defeatedLaceTower=true |
 
 ## Room Images
 

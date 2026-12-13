@@ -31,7 +31,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | BLU | Bottom Lower to Upper | Bottom Third (Lower Half) | Bottom Third (Upper Half) | cling grip either OR Faydown OR silk soar OR easy scuttlebrace |  | Verified | ✓ |  |
 | BLU | Bottom Lower to Upper | Bottom Third (Upper Half) | Bottom Third (Lower Half) | Nothing (Falling) |  | Verified | ✓ |  |
-| BML | Bottom to Middle Lower | Bottom Third (Upper Half) | Middle Third (Lower Half) | Cling Grip both OR (easy Scuttlebrace AND (clawline right OR Faydown  OR Sharpdart)) OR silk soar OR (cling grip left AND (easy scuttlebrace OR faydown)) OR (faydown AND cling grip right) |  | Verified | ✓ | Couldn't figure out how Flea Brew stall worked here - Maya |
+| BML | Bottom to Middle Lower | Bottom Third (Upper Half) | Middle Third (Lower Half) | Cling Grip both OR (easy Scuttlebrace AND (clawline right OR Faydown  OR Sharpdart)) OR silk soar OR (cling grip left AND (easy scuttlebrace OR faydown)) OR ((faydown OR proficient movement) AND cling grip right) |  | Verified | ✓ | Couldn't figure out how Flea Brew stall worked here - Maya |
 | BML | Bottom to Middle Lower | Middle Third (Lower Half) | Bottom Third (Upper Half) | Nothing (Falling) |  | Verified | ✓ |  |
 | MLU | Middle Lower to Upper | Middle Third (Lower Half) | Middle Third (Upper Half) | Cling Grip left OR (Easy Scuttlebrace AND (easy shaman pogo OR hard air bind stall OR easy [rune rage,flea brew] stall OR faydown OR (cling grip right AND (clawline left OR sharpdart OR drifters)))) OR Silk Soar OR (cling grip right AND faydown) |  | Verified | ✓ | Swapped heal to hard because it's quite tight - Maya |
 | MLU | Middle Lower to Upper | Middle Third (Upper Half) | Middle Third (Lower Half) | Nothing (Falling) |  | Verified | ✓ |  |

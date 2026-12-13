@@ -45,9 +45,9 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | pilgrim's rest board | main floor | none (interact) |  | Verified | lore | ✓ |  |
-| 2 | Snitchfly 1 | main floor | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 3 | Snitchfly 2 | main floor | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 4 | Pilgrim Hulk 1 | main floor | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 2 | Snitchfly 1 | main floor | Thread World |  | Verified | enemy | ✓ |  |
+| 3 | Snitchfly 2 | main floor | Thread World |  | Verified | enemy | ✓ |  |
+| 4 | Pilgrim Hulk 1 | main floor | Normal World | TODO | Verified | enemy | ✓ | FSM Boolean flags: rhinoChurchUnlocked, churchRhinoKilled, rhinoRampageCompleted, pilbyAtPilgrimsRest, hasBrolly, visitedGreymoor, visitedCoral, spinnerDefeated, visitedShellwood |
 
 ## Room Images
 

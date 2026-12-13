@@ -23,7 +23,7 @@
 | MR | right3 | Upper Hidden | [Shellwood Hidden Bellhart Connection (Shellwood_15)](shellwood-hidden-bellhart-connection.md) | L | activate Shellwood 15 Wall IN Shellwood Hidden Bellhart Connection |  | Verified | ✓ |  |
 | LL | left2 | Bench Toll | [Shellwood Big Room Left (Shellwood_02)](shellwood-big-room-left.md) | UR | None |  | Verified | ✓ |  |
 | UL | left1 | Upper Main | [Shellwood Flower Pogo Upper Hall (Shellwood_20)](shellwood-flower-pogo-upper-hall.md) | R | None |  | Verified | ✓ |  |
-| LR | right2 | Above Arena | [Shellwood Right Side Big room (Shellwood_01)](shellwood-right-side-big-room.md) | UL | None |  | Verified | ✓ |  |
+| LR | right2 | Above Arena | [Shellwood Right Side Big Room (Shellwood_01)](shellwood-right-side-big-room.md) | UL | None |  | Verified | ✓ |  |
 
 ## Subroom Connections
 
@@ -38,7 +38,7 @@
 | EL | Elevator | Bench Toll | Elevator Platform | Activate Shellwood Elevator Button 2 |  | Verified | ✓ |  |
 | EL | Elevator | Elevator Platform | Bench Toll | Activate Shellwood Elevator Button 2 |  | Verified | ✓ |  |
 | CL2 | Climb 2 | Upper Main | Bench Toll | None |  | Verified | ✓ |  |
-| CL2 | Climb 2 | Bench Toll | Upper Main | Cling Grip Left OR Silk Soar |  | Verified | ✓ |  |
+| CL2 | Climb 2 | Bench Toll | Upper Main | Silk Soar  OR (cling grip left AND (cling grip right OR ledge grab left  OR faydown  OR easy [voltvessels,plasmium] stall  OR medium flea brew stall OR hard delvers drill stall OR easy beast bind stall OR easy shaman pogo OR easy beast charge OR medium beast pogo )) OR easy scuttlebrace |  | Verified | ✓ | there is a ledge you can't get up with a regular jump and can't walljump |
 | HP | Hidden Path | Upper Main | Upper Hidden | None |  | Verified | ✓ |  |
 | HP | Hidden Path | Upper Hidden | Upper Main | None |  | Verified | ✓ |  |
 | EP | Elevator Platform | Upper Main | Elevator Platform | None |  | Verified | ✓ |  |
@@ -51,24 +51,25 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Rosary String: Shellwood #1 | Upper Hidden | None |  | Verified | collectible | ✓ |  |
-| 2 | Sister Splinter Toll Bench | Bench Toll | None |  | Verified | bench | ✓ |  |
-| 3 | Craw Summons | Bench Toll | Craw Summons Ready |  | Verified | collectible |  |  |
-| 4 | Shellwood Elevator Button 2 | Elevator Platform | None |  | Verified | switch |  |  |
-| 5 | Phacia 1 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 6 | Splinter 1 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 7 | Splinterhorn 1 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 8 | Splinter 2 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 9 | Splinter 3 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 10 | Splinterhorn 2 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 11 | Phacia 2 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 12 | Phacia 3 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 13 | Phacia 4 | Upper Main | None |  | Verified | enemy | ✓ |  |
-| 14 | Gahlia 1 | Upper Main | none |  | Verified | enemy | ✓ |  |
-| 15 | Gahlia 2 | Upper Hidden | None |  | Verified | enemy | ✓ |  |
-| 16 | Gahlia 3 | Upper Hidden | None |  | Verified | enemy | ✓ |  |
-| 17 | Gahlia 4 | Upper Main | None |  | Verified | enemy | ✓ |  |
-| 18 | Void Mass 1 | Arena | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 19 | Shellwood Toll Bench Arena | Arena | Combat Requirements |  | Verified | gauntlet | ✓ |  |
+| 2 | Sister Splinter Toll Bench | Bench Toll | unlock Bench Rosary Lock |  | Verified | bench | ✓ |  |
+| 3 | Craw Summons | Bench Toll | Craw Summons Ready |  | Verified | collectible | ✓ |  |
+| 4 | Shellwood Elevator Button 2 | Elevator Platform | None |  | Verified | switch | ✓ |  |
+| 5 | Bench Rosary Lock | Bench Toll | Spend 40 Rosaries |  | Verified | lock | ✓ |  |
+| 6 | Phacia 1 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 7 | Splinter 1 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 8 | Splinterhorn 1 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 9 | Splinter 2 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 10 | Splinter 3 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 11 | Splinterhorn 2 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 12 | Phacia 2 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 13 | Phacia 3 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 14 | Phacia 4 | Upper Main | None |  | Verified | enemy | ✓ |  |
+| 15 | Gahlia 1 | Upper Main | none |  | Verified | enemy | ✓ |  |
+| 16 | Gahlia 2 | Upper Hidden | None |  | Verified | enemy | ✓ |  |
+| 17 | Gahlia 3 | Upper Hidden | None |  | Verified | enemy | ✓ |  |
+| 18 | Gahlia 4 | Upper Main | None |  | Verified | enemy | ✓ |  |
+| 19 | Void Mass 1 | Arena | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 20 | Shellwood Toll Bench Arena | Arena | Combat Requirements |  | Verified | gauntlet | ✓ |  |
 
 ## Room Images
 

@@ -44,7 +44,7 @@
 | EUC | upper to right | upper right exit | upper chain platforms | none |  | Verified | ✓ |  |
 | CUE | Upper Chain <> Right Exit | upper chain platforms | upper right exit | activate ceiling switch AND (easy pogo off Deep diver OR ((Ledge Grab left OR Cling Grip left) AND (dash right OR ledge grab right OR clawline right OR sharpdart OR easy [flea brew, plasmium, voltvessels] stall OR easy beast pogo OR easy architect needle strike OR drifter's)) OR easy Scuttlebrace OR Silk Soar OR Faydown Cloak OR (hard beast crest heal stall  AND (easy beast pogo OR easy plasmium stall x 2)) OR cling grip right) |  | Verified | ✓ | lever activated |
 | CUE | Upper Chain <> Right Exit | upper right exit | upper chain platforms | none |  | Verified | ✓ |  |
-| ME | middle exit to switch platform | middle left exit area | middle switch platform | cling grip left OR ( silk soar AND magma bell ) OR (cling grip right AND (ledge grab left OR  faydown)) OR easy scuttlebrace |  | Verified | ✓ |  |
+| ME | middle exit to switch platform | middle left exit area | middle switch platform | cling grip left OR ( silk soar AND magma bell ) OR (cling grip right AND (ledge grab left OR  faydown)) OR easy scuttlebrace |  | Verified | ✓ | Hutyrix here. Shocked by Ledge grab left + Cling grip right combination. Nice find! |
 | ME | middle exit to switch platform | middle switch platform | middle left exit area | none |  | Verified | ✓ |  |
 | MP | middle platform to lower chains | middle switch platform | lower chain platforms | Activate Ceiling Switch |  | Verified | ✓ |  |
 | MP | middle platform to lower chains | lower chain platforms | middle switch platform | Activate Ceiling Switch |  | Verified | ✓ |  |

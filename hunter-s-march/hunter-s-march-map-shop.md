@@ -24,16 +24,16 @@
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LG | left gauntlet entrance | left of gauntlet | gauntlet | none (starts gauntlet) |  | Verified | ✓ |  |
-| LG | left gauntlet entrance | gauntlet | left of gauntlet | defeat gauntlet fight |  | Verified | ✓ |  |
+| LG | left gauntlet entrance | gauntlet | left of gauntlet | ( normal world AND defeat shakra gauntlet fight ) OR ( thread world AND defeat thread gauntlet fight ) |  | Verified | ✓ | act 2/3 gauntlets both must be completed to clear them in their respective game states |
 | RG | right of gauntlet entrance | right of gauntlet | gauntlet | none (starts gauntlet) |  | Verified | ✓ |  |
-| RG | right of gauntlet entrance | gauntlet | right of gauntlet | defeat gauntlet fight |  | Verified | ✓ |  |
+| RG | right of gauntlet entrance | gauntlet | right of gauntlet | ( normal world AND defeat shakra gauntlet fight ) OR ( thread world AND defeat thread gauntlet fight ) |  | Verified | ✓ | act 2/3 gauntlets both must be completed to clear them in their respective game states |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | gauntlet fight | gauntlet | Combat Requirements |  | Verified | gauntlet | ✓ |  |
-| 2 | map purchase hunter's march | gauntlet | defeat gauntlet fight |  | Verified | collectible | ✓ |  |
+| 1 | map purchase hunter's march | gauntlet | defeat shakra gauntlet fight |  | Verified | collectible | ✓ |  |
+| 2 | shakra gauntlet fight | gauntlet | Combat Requirements |  | Verified | gauntlet | ✓ | original gauntlet fight that shakra can join |
 | 3 | Skarr Stalker 1 | gauntlet | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 4 | Skarrwing 1 | gauntlet | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 5 | Skarrwing 2 | gauntlet | Normal World Spawn |  | Verified | enemy | ✓ |  |
@@ -43,16 +43,22 @@
 | 9 | Skarr Scout 3 | gauntlet | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 10 | Skarr Stalker 2 | gauntlet | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 11 | Spear Skarr 2 | gauntlet | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 12 | Skarr Stalker 3 | gauntlet | Normal World Spawn |  | Verified | enemy | ✓ | FSM Boolean flags: ant04_enemiesReturn, visitedCitadel |
-| 13 | Spear Skarr 3 | gauntlet | Normal World Spawn |  | Verified | enemy | ✓ | FSM Boolean flags: ant04_enemiesReturn, visitedCitadel |
-| 14 | Skarr Scout 4 | gauntlet | Normal World Spawn |  | Verified | enemy | ✓ | FSM Boolean flags: ant04_enemiesReturn, visitedCitadel |
-| 15 | Skarr Scout 5 | gauntlet | Normal World Spawn |  | Verified | enemy | ✓ | FSM Boolean flags: ant04_enemiesReturn, visitedCitadel |
-| 16 | Skarr Stalker 4 | gauntlet | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 17 | Skarr Scout 6 | gauntlet | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 18 | Spear Skarr 4 | gauntlet | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 19 | Spear Skarr 5 | gauntlet | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 20 | Skarr Stalker 5 | gauntlet | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 21 | Spear Skarr 6 | gauntlet | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 12 | return gauntlet fight | gauntlet | Normal World Spawn AND After Shakra Gauntlet Fight AND Visit the Citadel |  | Verified | enemy | ✓ |  |
+| 13 | Skarr Stalker 3 | gauntlet | Normal World Spawn AND After Shakra Gauntlet Fight AND Visit the Citadel |  | Verified | enemy | ✓ | FSM Boolean flags: ant04_enemiesReturn, visitedCitadel |
+| 14 | Spear Skarr 3 | gauntlet | Normal World Spawn AND After Shakra Gauntlet Fight AND Visit the Citadel |  | Verified | enemy | ✓ | FSM Boolean flags: ant04_enemiesReturn, visitedCitadel |
+| 15 | Skarr Scout 4 | gauntlet | Normal World Spawn AND After Shakra Gauntlet Fight AND Visit the Citadel |  | Verified | enemy | ✓ | FSM Boolean flags: ant04_enemiesReturn, visitedCitadel |
+| 16 | Skarr Scout 5 | gauntlet | Normal World Spawn AND After Shakra Gauntlet Fight AND Visit the Citadel |  | Verified | enemy | ✓ | FSM Boolean flags: ant04_enemiesReturn, visitedCitadel |
+| 17 | thread gauntlet fight | gauntlet | Thread World |  | Verified | enemy | ✓ |  |
+| 18 | Skarr Stalker 4 | gauntlet | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 19 | Skarr Scout 6 | gauntlet | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 20 | Spear Skarr 4 | gauntlet | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 21 | Spear Skarr 5 | gauntlet | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 22 | Skarr Stalker 5 | gauntlet | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 23 | Spear Skarr 6 | gauntlet | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+
+## Notes
+
+This room has three gauntlets: Initial Shakra Fight, Return Gauntlet after Visiting the Citadel, and an Act 3 Gauntlet.
 
 ## Room Images
 

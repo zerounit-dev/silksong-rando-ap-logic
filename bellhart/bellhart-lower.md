@@ -60,15 +60,15 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Hermits Soul | Hermit | prereq Wish: Silk And Soul Started |  | Verified | collectible | ✓ |  |
-| 2 | Silver Bell Spawn Location #6 | Upper Hall | prereq Wish: Silver Bells Started |  | Verified | collectible | ✓ |  |
+| 2 | Silver Bell Spawn Location #8 | Under Hermit Hall | prereq Wish: Silver Bells Started |  | Verified | collectible | ✓ |  |
 | 3 | Rosary Cache: Bellhart #6 | Upper Hall | None |  | Verified | collectible | ✓ |  |
-| 4 | Silver Bell Spawn Location #7 | Upper Hall | prereq Wish: Silver Bells Started |  | Verified | collectible | ✓ |  |
-| 5 | Silver Bell Spawn Location #8 | Under Hermit Hall | prereq Wish: Silver Bells Started |  | Verified | collectible | ✓ |  |
-| 6 | Silver Bell Spawn Location #12 | Under Hermit Hall | prereq Wish: Silver Bells Started |  | Verified | collectible | ✓ |  |
+| 4 | Silver Bell Spawn Location #9 | Upper Hall | prereq Wish: Silver Bells Started |  | Verified | collectible | ✓ |  |
+| 5 | Silver Bell Spawn Location #10 | Under Hermit Hall | prereq Wish: Silver Bells Started |  | Verified | collectible | ✓ |  |
+| 6 | Silver Bell Spawn Location #14 | Under Hermit Hall | prereq Wish: Silver Bells Started |  | Verified | collectible | ✓ |  |
 | 7 | Rosary Cache: Bellhart #7 | Rosary Room | None |  | Verified | collectible | ✓ |  |
-| 8 | Silver Bell Spawn Location #9 | Passage below rosary | prereq Wish: Silver Bells Started |  | Verified | collectible | ✓ |  |
-| 9 | Silver Bell Spawn Location #10 | Lower Passage 1 | prereq Wish: Silver Bells Started |  | Verified | collectible | ✓ |  |
-| 10 | Silver Bell Spawn Location #11 | Lower Passage 2 | prereq Wish: Silver Bells Started |  | Verified | collectible | ✓ |  |
+| 8 | Silver Bell Spawn Location #11 | Passage below rosary | prereq Wish: Silver Bells Started |  | Verified | collectible | ✓ |  |
+| 9 | Silver Bell Spawn Location #12 | Lower Passage 1 | prereq Wish: Silver Bells Started |  | Verified | collectible | ✓ |  |
+| 10 | Silver Bell Spawn Location #13 | Lower Passage 2 | prereq Wish: Silver Bells Started |  | Verified | collectible | ✓ |  |
 | 11 | Rosary Cache: Bellhart #5 | Bottom Exit | None |  | Verified | collectible | ✓ |  |
 | 12 | Hermit Hole Breakable Wall | Under Hermit Hall | None |  | Verified | blockade | ✓ |  |
 | 13 | Breakable Wall Passage Breakable Wall | Breakable Wall Passage | None |  | Verified | blockade | ✓ |  |
@@ -78,10 +78,22 @@
 | 17 | Wish: Silk And Soul Started | Top Exit | None |  | Verified | event |  |  |
 | 18 | Winged Furm 1 | Rosary Room | None |  | Verified | enemy | ✓ |  |
 | 19 | Winged Furm 2 | Under Hermit Hall | None |  | Verified | enemy | ✓ |  |
-| 20 | Furm 1 | Lower Passage 1 | None |  | Verified | enemy | ✓ | Can randomly spawn near player in most sub rooms including the 4 mentioned here |
-| 21 | Furm 2 | Lower Passage 2 | None |  | Verified | enemy | ✓ | Can randomly spawn near player in most sub rooms including the 4 mentioned here |
-| 22 | Furm 3 | Passage below rosary | None |  | Verified | enemy | ✓ | Can randomly spawn near player in most sub rooms including the 4 mentioned here |
-| 23 | Furm 4 | Upper Hall | None |  | Verified | enemy | ✓ | Can randomly spawn near player in most sub rooms including the 4 mentioned here |
+| 20 | Furm 1 | Lower Passage 1 | Invalid |  | Verified | enemy |  | Can randomly spawn near player in most sub rooms including the 4 mentioned here |
+| 21 | Furm 2 | Upper Hall | Invalid |  | Verified | enemy |  | Can randomly spawn near player in most sub rooms including the 4 mentioned here |
+| 22 | Furm 3 | Passage below rosary | Invalid |  | Verified | enemy |  | Can randomly spawn near player in most sub rooms including the 4 mentioned here |
+| 23 | Furm 4 | Lower Passage 2 | Invalid |  | Verified | enemy |  | Can randomly spawn near player in most sub rooms including the 4 mentioned here |
+| 24 | Furm Random Spawn 1 | Lower Passage 2 | None |  | Verified | enemy | ✓ |  |
+| 25 | Furm Random Spawn 2 | Upper Hall | None |  | Verified | enemy | ✓ |  |
+| 26 | Furm Random Spawn 3 | Upper Hall | None |  | Verified | enemy | ✓ |  |
+| 27 | Furm Random Spawn 4 | Under Hermit Hall | None |  | Verified | enemy | ✓ |  |
+| 28 | Furm Random Spawn 5 | Under Hermit Hall | None |  | Verified | enemy | ✓ |  |
+| 29 | Furm Random Spawn 6 | Passage below rosary | None |  | Verified | enemy | ✓ |  |
+| 30 | Furm Random Spawn 7 | Lower Passage 2 | None |  | Verified | enemy | ✓ |  |
+| 31 | Furm Random Spawn 8 | Passage below rosary | None |  | Verified | enemy | ✓ |  |
+
+## Notes
+
+This room has a pool of four Furm that share eight randomized spawn points. - hero, 12/6/26
 
 ## Room Images
 

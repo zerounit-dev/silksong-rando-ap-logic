@@ -2,7 +2,7 @@
 
 **Game ID:** Ant_14
 
-**Contributors:** herounit
+**Contributors:** herounit, heric
 
 ## Subrooms
 
@@ -46,13 +46,13 @@
 | V1C | vertical 1 part C | lower right niche | below L3 | none (falling) |  | Verified | ✓ |  |
 | V1D | vertical 1 part D | lower right niche | L3 platform | run  OR dash left OR drifters  OR easy pogo off skarrwing |  | Verified | ✓ | can activate the skarrwing from below the platform |
 | F1 | fall 1 | UR platform | L3 platform | none (falling) |  | Verified | ✓ |  |
-| V2B | vertical 2 part B | lower right niche | UR platform | ledge grab right OR drifters OR faydown OR easy pogo off skarrwing |  | Verified | ✓ | no cling grip - blue collisions  oops, missed the enemy pogo to get up above, teehee - hero, 11/8 |
+| V2B | vertical 2 part B | lower right niche | UR platform | ledge grab right OR drifters OR faydown OR easy pogo off skarrwing OR medium reaper pogo OR easy shaman pogo |  | Verified | ✓ | no cling grip - blue collisions  oops, missed the enemy pogo to get up above, teehee - hero, 11/8 |
 | V2C | vertical 2 part C | below L3 | UR platform | silk soar |  | Verified | ✓ | can silk soar into the bottom of the platform and with a bit of persistent pogoing, you can make it to the ledge, even if cloakless |
-| V3 | vertical 3 | UR platform | L2 platform | ledge grab left  OR cling grip left OR silk soar  OR drifters OR faydown |  | Verified | ✓ | got it with scuttlebrace exactly once LOL |
+| V3 | vertical 3 | UR platform | L2 platform | ledge grab left  OR cling grip left OR silk soar  OR drifters OR faydown OR easy shaman pogo OR medium reaper pogo OR medium scuttlebrace |  | Verified | ✓ |  |
 | V3 | vertical 3 | L2 platform | UR platform | none (falling) |  | Verified | ✓ |  |
 | V4 | vertical 4 | L2 platform | L1 platform | ( ( ledge grab right OR cling grip right ) OR ( dash left OR ledge grab left OR cling grip left OR ( run AND proficient movement ) ) ) OR silk soar  OR drifters  OR faydown  OR easy beast pogo (no ledge grab needed) OR medium shaman pogo OR easy pogo off skarrwing OR ( easy [ hunter, wanderer, beast, reaper, witch, shaman ] pogo AND ( ( ledge grab left OR cling grip left ) OR ( run AND proficient movement AND ( ledge grab either OR cling grip either ) ) ) ) |  | Verified | ✓ | running from the right platform to the left platform works if you time it right then animation cancel out of the run with a needle attack |
 | V4 | vertical 4 | L1 platform | L2 platform | none (falling) |  | Verified | ✓ |  |
-| V5 | vertical 5 | L1 platform | the top | silk soar  OR cling grip both OR ( cling grip left AND ( faydown OR easy enemy pogo off skarrwing ) ) OR ( medium enemy pogo off skarrwing AND taunt ) |  | Verified | ✓ | saying that ledge grab is needed for convenience |
+| V5 | vertical 5 | L1 platform | the top | silk soar  OR cling grip both OR ( cling grip left AND ( faydown OR easy enemy pogo off skarrwing ) ) OR ( medium enemy pogo off skarrwing AND taunt ) OR hard shaman pogo OR cbt reaper pogo |  | Verified | ✓ |  |
 | V5 | vertical 5 | the top | L1 platform | none (falling) |  | Verified | ✓ |  |
 | LS1 | lower skarrwing access 1 | lower right niche | lower skarwings | none (can aggro from below the platform) |  | Verified | ✓ |  |
 | LS2 | lower skarrwing access 2 | UR platform | lower skarwings | none (falling) |  | Verified | ✓ |  |

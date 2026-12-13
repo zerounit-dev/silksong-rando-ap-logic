@@ -2,7 +2,7 @@
 
 **Game ID:** Wisp_06
 
-**Contributors:** Isssma
+**Contributors:** Isssma, Hutyrix
 
 ## Subrooms
 
@@ -22,7 +22,7 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Pimpillo |  | have Craftmetal |  | Verified | collectible | ✓ |  |
+| 1 | Pimpillo |  | spend 1 craftmetals |  | Verified | collectible | ✓ | changed have to spend - Hutyrix |
 
 ## Room Images
 

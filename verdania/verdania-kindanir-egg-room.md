@@ -23,9 +23,9 @@ No subroom connections defined.
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Verdania Essence 8 |  | ( Faydown Cloak OR ( ( Easy Beast Pogo OR Easy Reaper Pogo OR Easy Shaman Pogo ) AND Cling Grip Right ) ) AND ( Dash RIght OR Sprint Right OR Clawline Right OR Sharpdart OR SCuttlebrace ) |  | Verified | collectible | ✓ | Add background pogos hero |
-| 2 | Kindanir 1 |  | None |  | Verified | enemy | ✓ |  |
-| 3 | Kindanir 2 |  | None |  | Verified | enemy | ✓ |  |
-| 4 | Kindanir 3 |  | None |  | Verified | enemy | ✓ |  |
+| 2 | Kindanir 1 |  | None | TODO | Verified | enemy | ✓ |  |
+| 3 | Kindanir 2 |  | None | TODO | Verified | enemy | ✓ |  |
+| 4 | Kindanir 3 |  | None | TODO | Verified | enemy | ✓ |  |
 
 ## Room Images
 

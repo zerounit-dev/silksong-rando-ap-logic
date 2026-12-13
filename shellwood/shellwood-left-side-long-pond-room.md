@@ -38,17 +38,18 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Garmond and Zaza Act 3 Meeting Shellwood | Left Lake | Act 3 |  | Verified | event | ✓ |  |
-| 2 | Pond Skipper 1 | Right Lake | None |  | Verified | enemy | ✓ |  |
-| 3 | Pond Skipper 2 | Left Lake | None |  | Verified | enemy | ✓ |  |
-| 4 | Pond Skipper 3 | Right Lake | None |  | Verified | enemy | ✓ |  |
-| 5 | Pondcatcher 1 | Right Lake | None |  | Verified | enemy | ✓ |  |
-| 6 | Pondcatcher 2 | Left Lake | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 7 | Void Mass 1 | Left Lake | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 8 | Pilgrim Hornfly 1 | Left Lake | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 9 | Pondcatcher 3 | Left Lake | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 10 | Shellwood Gnat 1 | Left Lake | None |  | Verified | enemy | ✓ |  |
-| 11 | Shellwood Gnat 2 | Left Lake | None |  | Verified | enemy | ✓ |  |
-| 12 | Shellwood Gnat 3 | Left Lake | None |  | Verified | enemy | ✓ |  |
+| 2 | reconcile enemies |  |  |  | Needs verification |  |  |  |
+| 3 | Pond Skipper 1 | Right Lake | None |  | Verified | enemy | ✓ |  |
+| 4 | Pond Skipper 2 | Left Lake | None |  | Verified | enemy | ✓ |  |
+| 5 | Pond Skipper 3 | Right Lake | None |  | Verified | enemy | ✓ |  |
+| 6 | Pondcatcher 1 | Right Lake | None |  | Verified | enemy | ✓ |  |
+| 7 | Pondcatcher 2 | Left Lake | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 8 | Void Mass 1 | Left Lake | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 9 | Pilgrim Hornfly 1 | Left Lake | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 10 | Pondcatcher 3 | Left Lake | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 11 | Shellwood Gnat 1 | Left Lake | None |  | Verified | enemy | ✓ |  |
+| 12 | Shellwood Gnat 2 | Left Lake | None |  | Verified | enemy | ✓ |  |
+| 13 | Shellwood Gnat 3 | Left Lake | None |  | Verified | enemy | ✓ |  |
 
 ## Notes
 

@@ -32,10 +32,10 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Verdania essence 11 | Shrine | Clawline Right OR ( Swim AND ( Faydown Cloak OR Dash Right OR Drifters Cloak ) ) |  | Verified | collectible | ✓ |  |
-| 2 | Escalion 1 | Dry Ground | None |  | Verified | enemy | ✓ |  |
-| 3 | Verdanir 1 | Wet | None |  | Verified | enemy | ✓ |  |
-| 4 | Verdanir 2 | Dry Ground | None |  | Verified | enemy | ✓ |  |
-| 5 | Nuphar 1 | Dry Ground | None |  | Verified | enemy | ✓ | Dont think this one can be hostile |
+| 2 | Escalion 1 | Dry Ground | None | TODO | Verified | enemy | ✓ |  |
+| 3 | Verdanir 1 | Wet | None | TODO | Verified | enemy | ✓ |  |
+| 4 | Verdanir 2 | Dry Ground | None | TODO | Verified | enemy | ✓ |  |
+| 5 | Nuphar 1 | Dry Ground | None | TODO | Verified | enemy | ✓ | Dont think this one can be hostile |
 
 ## Room Images
 

@@ -12,7 +12,7 @@ No subrooms defined.
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L | left1 |  | [Shellwood Right Side Big room (Shellwood_01)](shellwood-right-side-big-room.md) | UR | None |  | Verified | ✓ |  |
+| L | left1 |  | [Shellwood Right Side Big Room (Shellwood_01)](shellwood-right-side-big-room.md) | UR | None |  | Verified | ✓ |  |
 
 ## Subroom Connections
 

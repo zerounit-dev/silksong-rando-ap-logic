@@ -69,11 +69,11 @@
 | 11 | Smokerock Sifter 1 | top right | none |  | Verified | enemy | ✓ |  |
 | 12 | Flintflame Flyer 1 | Top rosaries | none |  | Verified | enemy | ✓ |  |
 | 13 | Caranid 1 | Shard Bundle | none |  | Verified | enemy | ✓ |  |
-| 14 | Vicious Caranid 1 | Shard Bundle | defeat forebrothers boss fight IN deep docks forebrothers |  | Verified | enemy | ✓ |  |
+| 14 | Vicious Caranid 1 | Shard Bundle | defeat forebrothers boss fight IN deep docks forebrothers |  | Verified | enemy | ✓ | Spawn conditions: defeatedDockForemen=true |
 | 15 | Caranid 2 | Shard Bundle | none |  | Verified | enemy | ✓ |  |
 | 16 | Caranid 3 | Shard Bundle | none |  | Verified | enemy | ✓ |  |
-| 17 | Vicious Caranid 2 | lower right exit | defeat forebrothers boss fight IN deep docks forebrothers |  | Verified | enemy | ✓ |  |
-| 18 | Smokerock Sifter 2 | Top rosaries | invalid |  | Verified | enemy | ✓ |  |
+| 17 | Vicious Caranid 2 | lower right exit | defeat forebrothers boss fight IN deep docks forebrothers |  | Verified | enemy | ✓ | Spawn conditions: defeatedDockForemen=true |
+| 18 | Smokerock Sifter 2 | Top rosaries | defeat THE boss: widow |  | Verified | enemy | ✓ | Spawn conditions: spinnerDefeated=true |
 | 19 | Smelt Shoveller 1 | top left | none |  | Verified | enemy | ✓ |  |
 | 20 | Lavalug 4 | top left | none |  | Verified | enemy | ✓ |  |
 | 21 | Lavalug 5 | top right | none |  | Verified | enemy | ✓ |  |

@@ -2,7 +2,7 @@
 
 **Game ID:** Bone_East_17b
 
-**Contributors:** herounit
+**Contributors:** herounit, Cry
 
 ## Subrooms
 
@@ -12,6 +12,9 @@
 | S2 | ceiling exit area | ✓ |
 | S3 | flea rescue area | ✓ |
 | S4 | camp | ✓ |
+| S5 | fort column | ✓ |
+| S6 | camp hangoff | ✓ |
+| S7 | fort attic | ✓ |
 
 ## Room Transitions
 
@@ -24,16 +27,22 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| S1 | shaft 1 | left exit area | flea rescue area | ledge grab both  OR faydown cloak  OR silk soar  OR clawline right  OR cling grip both |  | Verified | ✓ |  |
-| S1 | shaft 1 | flea rescue area | left exit area | none (falling) |  | Verified | ✓ |  |
-| S2 | shaft 2 | left exit area | camp | faydown cloak  OR silk soar OR (easy shaman pogo AND (easy pogo off Fertid OR run OR clawline right OR sharpdart)) OR (easy scuttlebrace AND easy [flea brew, cross stitch, rune rage, thread storm] stall) OR cling grip both  OR (cling grip left AND (run OR easy beast pogo  OR sharpdart  OR clawline right  OR easy [beast, architect] needle strike)) OR (cling grip right AND (dash left OR easy beast pogo  OR sharpdart  OR clawline left OR easy [beast, architect] needle strike OR drifter's cloak OR ledge grab left)) |  | Verified | ✓ |  |
-| S2 | shaft 2 | camp | left exit area | none (falling) |  | Verified | ✓ |  |
-| FA | flea ascend | flea rescue area | ceiling exit area | ledge grab both  OR faydown cloak  OR silk soar  OR clawline left  OR cling grip either |  | Verified | ✓ |  |
-| FA | flea ascend | ceiling exit area | flea rescue area | none (falling) |  | Verified | ✓ |  |
-| CA | camp ascend | camp | ceiling exit area | (easy pogo off Skarr Scout AND (ledge grab right OR easy scuttlebrace))  OR faydown cloak  OR silk soar  OR clawline right  OR cling grip either  OR run |  | Verified | ✓ |  |
-| CA | camp ascend | ceiling exit area | camp | none (falling) |  | Verified | ✓ |  |
+| S1 | shaft 1 | left exit area | fort column | ledge grab right OR faydown cloak  OR silk soar  OR clawline right  OR cling grip right OR sharpdart OR (run AND (dash right OR easy beast pogo OR easy architect needle strike)) OR easy pogo off fertid |  | Verified | ✓ |  |
+| S1 | shaft 1 | fort column | left exit area | none (falling) |  | Verified | ✓ |  |
+| S2 | shaft 2 | camp hangoff | camp | ledge grab left OR cling grip left OR faydown cloak OR scuttlebrace |  | Verified | ✓ |  |
+| S2 | shaft 2 | camp | camp hangoff | none (falling) |  | Verified | ✓ |  |
+| FA | flea ascend | flea rescue area | fort attic | ledge grab left OR cling grip left OR (proficient movement AND cling grip right) OR faydown cloak  OR silk soar |  | Verified | ✓ |  |
+| FA | flea ascend | fort attic | flea rescue area | none (falling) |  | Verified | ✓ |  |
+| CA | camp ascend | camp | fort attic | (easy pogo off Skarr Scout AND (ledge grab right OR easy scuttlebrace))  OR faydown cloak  OR silk soar  OR cling grip left OR clawline right  OR sharpdart OR run |  | Verified | ✓ |  |
+| CA | camp ascend | fort attic | camp | none (falling) |  | Verified | ✓ |  |
 | MC | middling crossing | camp | flea rescue area | ledge grab left  OR run  OR dash right  OR sharpdart  OR drifter's cloak  OR faydown cloak  OR cling grip either  OR silk soar  OR easy scuttlebrace  OR clawline right  OR easy [shaman, beast] pogo  OR easy [beast, architect] needle strike OR architect slash right |  | Verified | ✓ |  |
 | MC | middling crossing | flea rescue area | camp | ledge grab left  OR run  OR sharpdart  OR clawline left  OR faydown cloak  OR cling grip either  OR silk soar OR scuttlebrace |  | Verified | ✓ |  |
+| FE | fort elevator | fort column | camp hangoff | ledge grab left OR cling grip left OR faydown cloak OR silk soar OR easy shaman pogo OR easy beast needle strike OR (cling grip right AND (dash left OR clawline left OR easy beast pogo OR sharpdart OR easy architect needle strike)) OR (scuttlebrace AND proficient movement AND (ledge grab right OR (elite ball knowledge AND dash left))) |  | Verified | ✓ | EBK Dash utilizes a stepjump for extra height. Proficient movement with ledge grab right marks the usage of a ledge-jump. - Cry 12/12 |
+| FE | fort elevator | camp hangoff | fort column | none (falling) |  | Verified | ✓ |  |
+| HJ | hangin jump | camp hangoff | flea rescue area | run OR clawline right OR sharpdart OR faydown cloak OR silk soar OR flea brew OR easy [beast, shaman] pogo OR easy [beast, architect, wanderer] needle strike OR (proficient movement AND architect slash right) |  | Verified | ✓ |  |
+| HJ | hangin jump | flea rescue area | camp hangoff | none (falling) |  | Verified | ✓ |  |
+| FD | fort departure | fort attic | ceiling exit area | ledge grab right OR cling grip either OR scuttlebrace OR clawline right OR sharpdart OR faydown cloak OR silk soar OR flea brew OR easy [beast, shaman] pogo OR easy [beast, architect, wanderer] needle strike OR easy [voltvessels, plasmium] stall OR medium flintslate stall OR architect slash right |  | Verified | ✓ |  |
+| FD | fort departure | ceiling exit area | fort attic | none (falling) |  | Verified | ✓ |  |
 
 ## Check Locations
 

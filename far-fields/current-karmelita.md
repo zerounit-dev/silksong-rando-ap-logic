@@ -23,7 +23,8 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | meet karmelita |  | none |  | Verified | logic-point |  | used for the hidden hunter wish |
+| 1 | meet karmelita |  | none |  | Verified | logic-point | ✓ | used for the hidden hunter wish |
+| 2 | Hunter's Heart |  | defeat THE skarrsinger karmelita boss fight |  | Verified | collectible | ✓ | lying on the floor after you wake up post battle |
 
 ## Room Images
 

@@ -13,11 +13,13 @@
 | S3 | low right door platform | ✓ |
 | S4 | up left door platform | ✓ |
 | S5 | climb start wall | ✓ |
+| S6 | trapper soup | ✓ |
 
 - **upper platform:** none
 - **low left platform:** none
 - **low right door platform:** none
 - **up left door platform:** none
+- **trapper soup:** added for the random lower spawn points in the soup
 
 ## Room Transitions
 
@@ -32,8 +34,8 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| lp | lower platform crossing | low left platform | climb start wall | dash right OR clawline right OR swim   OR (easy [hunter,wanderer] voltwater pogo AND faydown) OR (medium voltvessels stall x 2 AND faydown) |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
-| lp | lower platform crossing | climb start wall | low left platform | dash left OR clawline left OR swim  OR (easy [hunter,wanderer] voltwater pogo AND faydown) OR (medium voltvessels stall x 2 AND faydown) |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
+| LP | lower platform crossing | low left platform | climb start wall | dash right OR clawline right OR swim   OR (easy [hunter,wanderer] voltwater pogo AND faydown) OR (medium voltvessels stall x 2 AND faydown) |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
+| LP | lower platform crossing | climb start wall | low left platform | dash left OR clawline left OR swim  OR (easy [hunter,wanderer] voltwater pogo AND faydown) OR (medium voltvessels stall x 2 AND faydown) |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
 | CR | climb wall to right | climb start wall | low right door platform | swim OR (clawline right OR (sharpdart AND (ledge grab right OR cling grip right)))  OR (easy [hunter,wanderer] voltwater pogo AND faydown) OR (medium voltvessels stall x 2 AND faydown) |  | Verified | ✓ | Anything other than swim is a bit narrow of a window. Easy_skip? |
 | CR | climb wall to right | low right door platform | climb start wall | (cling grip right AND (swim OR faydown cloak)) OR (easy [hunter,wanderer] voltwater pogo AND faydown) OR (medium voltvessels stall x 2 AND faydown) OR (faydown AND medium beast pogo) |  | Verified | ✓ | faydown is a pretty narrow window. easy_skip? |
 | CUL | climb to upper left | climb start wall | up left door platform | (((clawline left x 1 OR (dash left AND drifters)) AND faydown AND cling grip right)) OR (faydown AND drifters AND (easy pogo off swamp squit)) |  | Verified | ✓ | Marked as todo, because it is 100% NOT possible to do with clawline left AND drifters (without ememy pogo offs)  (clawline left OR intended enemy pogo off Swamp Squit) AND (faydown cloak OR drifter's cloak) ^ old logic |
@@ -48,10 +50,18 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Bilewater - Some Venue Fee Rosaries For the Waterfall | upper platform | none |  | Verified | resource | ✓ | Formerly: Bilewater - Rosary Cache #4 |
 | 2 | Bilewater - More Venue Fee Rosaries For the Waterfall | upper platform | none |  | Verified | resource | ✓ | Formerly: Bilewater - Rosary Cache #5 |
-| 3 | Stilkin Trapper 1 | up left door platform | invalid |  | Verified | enemy | ✓ | swampMuckmanTallInvades == true |
+| 3 | Stilkin Trapper 1 | up left door platform | invalid (appears after groal) |  | Verified | enemy |  | Random spawn after groal defeat  Spawn conditions: swampMuckmanTallInvades=true |
 | 4 | Swamp Squit 1 | climb start wall | cling grip right AND (swim OR faydown cloak) |  | Verified | enemy | ✓ |  |
 | 5 | Swamp Squit 2 | climb start wall | cling grip right AND (swim OR faydown cloak) |  | Verified | enemy | ✓ |  |
 | 6 | Swamp Squit 3 | climb start wall | cling grip right AND (swim OR faydown cloak) |  | Verified | enemy | ✓ |  |
+| 7 | Stilkin Trapper Random Spawn 1 | trapper soup | defeat THE boss groal the great | TODO | Verified | enemy | ✓ | Spawn conditions: swampMuckmanTallInvades=true |
+| 8 | Stilkin Trapper Random Spawn 2 | trapper soup | defeat THE boss groal the great | TODO | Verified | enemy | ✓ | Spawn conditions: swampMuckmanTallInvades=true |
+| 9 | Stilkin Trapper Random Spawn 3 | trapper soup | defeat THE boss groal the great | TODO | Verified | enemy | ✓ | Spawn conditions: swampMuckmanTallInvades=true |
+| 10 | Swamp Squit Random Spawn 1 |  | none |  | Verified | enemy | ✓ |  |
+| 11 | Swamp Squit Random Spawn 2 |  | none |  | Verified | enemy | ✓ |  |
+| 12 | Swamp Squit Random Spawn 3 |  | none |  | Verified | enemy | ✓ |  |
+| 13 | Swamp Squit Random Spawn 4 |  | none |  | Verified | enemy | ✓ |  |
+| 14 | Swamp Squit Random Spawn 5 |  | none |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

@@ -33,7 +33,7 @@
 | HD | Hidden Shaft | Upper Left Platform | Hidden Exit | Silk Soar |  | Verified | ✓ |  |
 | HD | Hidden Shaft | Hidden Exit | Upper Left Platform | None |  | Verified | ✓ |  |
 | RN | Right Nut Platforming | Centre Platform | Right Exit | ( Cling Grip Both OR ( Cling grip Right AND Faydown Cloak ) )AND ( Dash Right OR Drifters Cloak OR Clawline Right OR Sharpdart OR ( Faydown Cloak AND easy Beast Crest pogo ) ) |  | Verified | ✓ |  |
-| RN | Right Nut Platforming | Right Exit | Centre Platform | ( Clawline Left AND ( Dash Left OR Drifters Cloak OR Faydown Cloak OR Sharpdart ) ) OR ( Drifters Cloak AND Sharpdart x 4 ) |  | Verified | ✓ |  |
+| RN | Right Nut Platforming | Right Exit | Centre Platform | ( Clawline Left AND ( Dash Left OR Drifters Cloak OR Faydown Cloak OR Sharpdart OR Hard Shaman Pogo) ) OR ( Drifters Cloak AND Sharpdart x 4 ) |  | Verified | ✓ |  |
 
 ## Check Locations
 

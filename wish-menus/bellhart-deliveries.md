@@ -27,6 +27,7 @@ No subroom connections defined.
 | 5 | liquid lacquer wish promised |  | have faydown AND after THE Play Threefold Melody |  | Verified | event |  |  |
 | 6 | fleatopia supplies wish promised |  | after THE flea caravan move to fleatopia |  | Verified | event |  |  |
 | 7 | survivors camp supplies wish promised |  | act 3 |  | Verified | event |  | doesn't seem to require having saved the couriers? might cause problems later, because this room is locked behind that requirement, teehee |
+| 8 | pharloom bay supplies wish promised |  |  |  | Needs verification | event |  |  |
 
 ## Notes
 

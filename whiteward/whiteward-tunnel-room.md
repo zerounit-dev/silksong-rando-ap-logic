@@ -19,7 +19,7 @@
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| B | Bottom | Lower Tunnels | [Whiteward Unravelled Arena Room (Ward_02)](whiteward-unravelled-arena-room.md) | T | Nothing |  | Verified | ✓ |  |
+| B | Bottom | Lower Tunnels | [Whiteward Unravelled Arena Room (Ward_02_boss)](whiteward-unravelled-arena-room.md) | T | Nothing |  | Verified | ✓ |  |
 | R | Right | Pickup Section | [Whiteward Entrance (Ward_01)](whiteward-entrance.md) | ML | clear Whiteward Tunnel Room - Wall 4 |  | Verified | ✓ | There are four walls. |
 
 ## Subroom Connections

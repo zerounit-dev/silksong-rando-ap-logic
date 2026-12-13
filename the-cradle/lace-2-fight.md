@@ -30,7 +30,7 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Silk Heart: Lace 2 | Arena | prereq Boss: Lace 2 |  | Verified | collectible | ✓ |  |
-| 2 | Boss: Lace 2 | Arena | Combat Requirements |  | Verified | enemy | ✓ |  |
+| 2 | Boss: Lace 2 | Arena | Combat Requirements |  | Verified | boss | ✓ | Spawn conditions: defeatedLaceTower=false FSM Boolean flags: encounteredLaceTower |
 
 ## Notes
 

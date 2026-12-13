@@ -102,6 +102,10 @@
 | 17 | Flapping Fertid 1ffde | plains upper right platform | none |  | Verified | enemy | ✓ | shell shards |
 | 18 | Flapping Fertid 2ffde | plains upper right platform | none |  | Verified | enemy | ✓ | shell shards |
 
+## Notes
+
+thorn pogo has been patched in this room as of 1.1 (SoS)
+
 ## Room Images
 
 ### Connections

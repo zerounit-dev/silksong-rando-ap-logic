@@ -28,16 +28,14 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | hunter's heart | arena | defeat skarrsinger karmelita boss fight |  | Verified | collectible |  |  |
-| 2 | skarrsinger karmelita boss fight | arena | Combat Requirements |  | Verified | boss | ✓ |  |
-| 3 | NPC 1 | arena | none |  | Verified | enemy | ✓ |  |
-| 4 | Skarr Stalker 1 | arena | none |  | Verified | enemy | ✓ |  |
-| 5 | Skarr Scout 1 | arena | none |  | Verified | enemy | ✓ |  |
-| 6 | Skarr Scout 2 | arena | none |  | Verified | enemy | ✓ |  |
-| 7 | Spear Skarr 1 | arena | none |  | Verified | enemy | ✓ |  |
-| 8 | Skarr Stalker 2 | arena | none |  | Verified | enemy | ✓ |  |
-| 9 | Last Claw 1 | arena | none |  | Verified | enemy | ✓ |  |
-| 10 | Last Claw 2 | arena | none |  | Verified | enemy | ✓ |  |
+| 1 | skarrsinger karmelita boss fight | arena | Combat Requirements |  | Verified | boss | ✓ |  |
+| 2 | Skarr Stalker 1 | arena | none |  | Verified | enemy | ✓ |  |
+| 3 | Skarr Scout 1 | arena | none |  | Verified | enemy | ✓ |  |
+| 4 | Skarr Scout 2 | arena | none |  | Verified | enemy | ✓ |  |
+| 5 | Spear Skarr 1 | arena | none |  | Verified | enemy | ✓ |  |
+| 6 | Skarr Stalker 2 | arena | none |  | Verified | enemy | ✓ |  |
+| 7 | Last Claw 1 | arena | none |  | Verified | enemy | ✓ |  |
+| 8 | Last Claw 2 | arena | none |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

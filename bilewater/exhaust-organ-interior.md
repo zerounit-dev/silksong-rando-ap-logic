@@ -2,7 +2,7 @@
 
 **Game ID:** Organ_01
 
-**Contributors:** Herchey's cool "KING" hat with spikes on it
+**Contributors:** Hutyrix, Herchey's cool "KING" hat with spikes on it
 
 ## Subrooms
 
@@ -32,27 +32,27 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TE | top to elevator | top layer | elevator | complete Boss: Phantom |  | Verified | ✓ |  |
-| TE | top to elevator | elevator | top layer | complete Boss: Phantom |  | Verified | ✓ |  |
-| GBE | ground to broken elevator | ground floor | broken elevator | (cling grip either AND complete Exhaust Organ - Fix The Broken Elevator) OR (faydown cloak AND easy enemy pogo off Drapefly AND attack up) OR silk soar |  | Verified | ✓ |  |
+| TE | top to elevator | top layer | elevator | complete Boss: Phantom |  | Verified | ✓ | Silken |
+| TE | top to elevator | elevator | top layer | complete Boss: Phantom |  | Verified | ✓ | Sister |
+| GBE | ground to broken elevator | ground floor | broken elevator | ((cling grip either OR (faydown AND scuttlebrace)) AND complete Exhaust Organ - Fix The Broken Elevator) OR silk soar OR ((cling grip either OR scuttlebrace) AND faydown AND easy pogo off drapefly) |  | Verified | ✓ | Voided (faydown cloak AND easy enemy pogo off Drapefly AND attack up) syntax. Feels impossible with most crests, not easy. |
 | GBE | ground to broken elevator | broken elevator | ground floor | complete Exhaust Organ - Fix The Broken Elevator |  | Verified | ✓ |  |
-| GRC | ground to right column | ground floor | right column | silk soar OR cling grip right OR ledge grab right OR faydown OR scuttlebrace |  | Verified | ✓ |  |
+| GRC | ground to right column | ground floor | right column | silk soar OR cling grip right OR ledge grab right OR faydown OR scuttlebrace OR easy pogo off drapefly OR easy [plasmium,delvers drill] stall OR easy shaman pogo OR easy beast charge OR easy beast heal stall OR medium flea brew stall |  | Verified | ✓ | With anything from this list, cling grip left is enough to reach everything in this room, if you're not naked |
 | GRC | ground to right column | right column | ground floor | none |  | Verified | ✓ |  |
-| MRC | maze to right column | junction | right column | (cling grip either AND faydown cloak) OR  ((easy [hunter, reaper, wanderer, architect, shaman] pogo OR medium witch pogo) AND spike pogo) |  | Verified | ✓ |  |
-| MRC | maze to right column | right column | junction | cling grip both OR (cling grip right AND (spike pogo AND (easy [reaper, architect, shaman] pogo OR faydown cloak))) OR (cling grip left AND (proficient movement OR (spike pogo AND easy [hunter, reaper, wanderer, witch, architect, shaman] pogo) OR faydown)) |  | Verified | ✓ |  |
+| MRC | maze to right column | junction | right column | (faydown cloak AND (cling grip either OR ledge grab right OR proficient movement)) OR easy [hunter, reaper, wanderer, architect, shaman] pogo OR medium witch pogo OR cbt beast pogo OR easy delvers drill stall OR (proficient movement AND cling grip right AND (run right OR dash right OR cling grip left OR cbt naked pogo)) |  | Verified | ✓ | Always possible w/ cloak |
+| MRC | maze to right column | right column | junction | cling grip both OR (cling grip right AND (easy [reaper, wanderer, architect, shaman] pogo OR hard [hunter,witch] pogo (backpogos) OR (spike pogo AND faydown cloak) OR clawline right 3)) OR (cling grip left AND (medium hazard respawn (3rd checkpoint on the way) OR easy [hunter, reaper, wanderer, witch, architect, shaman] pogo OR medium beast pogo OR faydown OR clawline left)) OR ((cling grip either OR medium scuttlebrace) AND (medium [reaper,shaman] pogo OR medium delvers drill stall)) OR (hard scuttlebrace AND hard [hunter,wanderer, beast, witch, architect] pogo (all those crests are difficult in their own ways. If not the bench nearby, skip would be unbearable. Good Luck!)) |  | Verified | ✓ |  |
 | GB | ground to bench room | ground floor | bench room | silk soar OR cling grip either OR scuttlebrace |  | Verified | ✓ |  |
 | GB | ground to bench room | bench room | ground floor | none |  | Verified | ✓ |  |
-| MBE | maze to broken elevator | junction | broken elevator | attack left |  | Verified | ✓ |  |
+| MBE | maze to broken elevator | junction | broken elevator | attack left OR attack down |  | Verified | ✓ | old logic: attack left. All pogos can destroy it |
 | MBE | maze to broken elevator | broken elevator | junction | none |  | Verified | ✓ |  |
 | NA | nursery access | junction | cocoon nursery | none |  | Verified | ✓ |  |
 | NA | nursery access | cocoon nursery | junction | scuttlebrace OR silk soar OR cling grip either |  | Verified | ✓ |  |
 | EU | elevator to upper | broken elevator | upper junction | silk soar OR cling grip left OR scuttlebrace OR (cling grip right AND faydown) |  | Verified | ✓ |  |
-| EU | elevator to upper | upper junction | broken elevator | none |  | Verified | ✓ |  |
+| EU | elevator to upper | upper junction | broken elevator | none |  | Verified | ✓ | Before breaking elevator, go through junction, still free |
 | UDA | upper door access | upper junction | upper door | none |  | Verified | ✓ |  |
 | UDA | upper door access | upper door | upper junction | scuttlebrace OR cling grip either |  | Verified | ✓ |  |
-| UT | upper to stop | upper junction | quick stop | ledge grab right OR cling grip right OR dash right OR sharpdart OR clawline right OR scuttlebrace OR faydown OR drifter's OR easy beast pogo OR (spike pogo AND (easy [hunter, reaper, wanderer, witch, architect, shaman] pogo)) |  | Verified | ✓ |  |
-| UT | upper to stop | quick stop | upper junction | cling grip left OR (faydown AND (ledge grab left OR cling grip right)) OR (spike pogo AND  (easy [hunter, reaper, wanderer, witch, architect, shaman] pogo)) |  | Verified | ✓ |  |
-| STT | stop to top | quick stop | top layer | cling grip both OR  (faydown AND cling grip either) OR (spike pogo AND  ((easy [hunter, reaper, wanderer, architect, shaman] pogo) OR medium witch pogo)) |  | Verified | ✓ |  |
+| UT | upper to stop | upper junction | quick stop | ledge grab right OR cling grip right OR dash right OR sharpdart OR clawline right OR scuttlebrace OR faydown OR drifter's OR easy beast pogo OR (easy [hunter, reaper, wanderer, witch, architect, shaman] pogo (spike pogo))  OR proficient movement |  | Verified | ✓ |  |
+| UT | upper to stop | quick stop | upper junction | cling grip left OR scuttlebrace OR (faydown AND (proficient movement OR ledge grab left OR cling grip right)) OR (easy [hunter, reaper, wanderer, witch, architect, shaman] pogo OR medium beast pogo)  OR (spike pogo AND proficient movement) |  | Verified | ✓ | Added medium beast pogo (hug the wall and pogo INTO the wall to ricochet into spikes) -Hutyrix |
+| STT | stop to top | quick stop | top layer | cling grip both OR  (faydown AND cling grip either) OR (easy [hunter, reaper, wanderer, architect, shaman] pogo OR medium [witch,beast] pogo (spike pogo))  OR (spike pogo AND proficient movement) |  | Verified | ✓ | Soar would also work without steam. Not included because already always possible when cloaked. |
 | STT | stop to top | top layer | quick stop | none |  | Verified | ✓ |  |
 | JT | junction transfer | junction | upper junction | cling grip left OR scuttlebrace OR (faydown AND cling grip right) |  | Verified | ✓ |  |
 | JT | junction transfer | upper junction | junction | none |  | Verified | ✓ |  |
@@ -65,10 +65,14 @@
 | 2 | Exhaust Organ - Backstage Organ Bench | bench room | none |  | Verified | bench | ✓ | Formerly: Organ Bench |
 | 3 | Exhaust Organ - Fix The Broken Elevator | broken elevator | none |  | Verified | blockade | ✓ |  |
 | 4 | Boss: Phantom | top layer | ( dash either OR run ) AND Combat Requirements |  | Verified | boss | ✓ |  |
-| 5 | Phantom 1 | top layer | (dash either OR run) AND Combat Requirements |  | Verified | enemy | ✓ |  |
+| 5 | Phantom 1 | top layer | (dash either OR run) AND Combat Requirements |  | Verified | enemy | ✓ | FSM Boolean flags: defeatedPhantom |
 | 6 | Drapefly 1 | ground floor | none |  | Verified | enemy | ✓ |  |
 | 7 | Drapefly 2 | ground floor | none |  | Verified | enemy | ✓ |  |
 | 8 | Drapefly 3 | cocoon nursery | none |  | Verified | enemy | ✓ |  |
+
+## Notes
+
+New skips added from ground floor to Phantom: soar+beast, faydown and cling grip right, drapefly + cling grip left, and scuttle only! Hutyrix 12/08/26
 
 ## Room Images
 

@@ -13,13 +13,15 @@
 | S3 | ground left | ✓ |
 | S4 | spire platforms | ✓ |
 | S5 | silkspear passage | ✓ |
+| S6 | wall | ✓ |
+| S7 | behind wall | ✓ |
 
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LF | left floor | ground left | [Mosshome Middle (Mosstown_01)](mosshome-middle.md) | C | none |  | Verified | ✓ |  |
-| L | left | ground left | [The Big Fall (Aspid_01)](the-big-fall.md) | MR | clear left exit breakable wall |  | Verified | ✓ |  |
+| L | left | behind wall | [The Big Fall (Aspid_01)](the-big-fall.md) | MR | none |  | Verified | ✓ |  |
 | RF | right floor | ground right | [Mosshome Side Room (Bone_05b)](mosshome-side-room.md) | C | none |  | Verified | ✓ |  |
 | R | right | ground right | [Mosshome Druid (Mosstown_02c)](mosshome-druid.md) | L | none |  | Verified | ✓ |  |
 
@@ -39,6 +41,10 @@
 | V1 | vertical 1 | spire platforms | center platforms | none (falling) |  | Verified | ✓ |  |
 | V2 | vertical 2 | ground left | spire platforms | cling grip left |  | Verified | ✓ |  |
 | V2 | vertical 2 | spire platforms | ground left | none (falling) |  | Verified | ✓ |  |
+| W1 | Wall1left | behind wall | wall | break wall left |  | Verified | ✓ |  |
+| W2 | Wall2right | ground left | wall | break wall right |  | Verified | ✓ |  |
+| BW | Breakable Wall | behind wall | ground left | prereq Mosshome - Commandment Relic Wall |  | Verified | ✓ |  |
+| BW | Breakable Wall | ground left | behind wall | prereq Mosshome - Commandment Relic Wall |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -50,7 +56,7 @@
 | 4 | mosshome rosary cache 4 | spire platforms | none |  | Verified | collectible | ✓ |  |
 | 5 | frayed rosary string bone bottom silkspear passage | silkspear passage | none |  | Verified | collectible | ✓ |  |
 | 6 | rope platform blockade | silkspear passage | cut rope down OR cut rope left OR cut rope right OR cut rope up |  | Verified | blockade | ✓ |  |
-| 7 | left exit breakable wall | ground left | break wall left |  | Verified | blockade | ✓ |  |
+| 7 | Mosshome - Commandment Relic Wall | wall | none |  | Verified | blockade | ✓ |  |
 | 8 | Aknid 1 | silkspear passage | None |  | Verified | enemy | ✓ |  |
 | 9 | Pilgrim Groveller 1 | center platforms | None |  | Verified | enemy | ✓ |  |
 | 10 | Pilgrim Pouncer 1 | spire platforms | None |  | Verified | enemy | ✓ |  |
@@ -67,8 +73,8 @@
 ## Notes
 
 known silk blockade breakers = silk spear, sharpdart, rune rage, weaver silkshot, pimpillo, and needle strikes from hunter, reaper, beast, and shaman
-
 also all other silk skills with Shaman (cross stitch needs to lure an enemy)
+hutyrix here, just added breakable wall syntax for ER support
 
 ## Room Images
 

@@ -66,7 +66,7 @@
 | DR | Drop | Shell Shard Ledge | Upper Middle Left Exit | Silk Soar AND &#40;faydown OR medium damage boost 2 &#41; (see [Mount Fay &#45; Silk Soar to Top](https://youtu.be/WZreNF402bI)) |  | Verified | ✓ | changed to upper middle left exit - Hutyrix |
 | CE | Celing Exits | Upper Left Exit | Ceiling Exits | ( Cling Grip Left AND ( ( Clawline Right AND Clawline Left ) OR ( Faydown Cloak AND DRifters Cloak AND Dash Right ) OR ( Drifters Cloak AND Sharpdart AND ( Proficient Movement AND Spike Pogo ) AND Hard air bind Stall AND Hard Cocoon Skip ) ) AND intended Pogo off driftlin ) OR Silk Soar |  | Verified | ✓ |  |
 | CE | Celing Exits | Ceiling Exits | Upper Left Exit | dash left OR Faydown Cloak OR Easy Hunter pogo OR ( ( ( ( Hard plasmium stall OR Hard Cross stitch stall x 5 OR Hard Pale Nails stall x 5) AND Ledge grab Left ) OR Easy Flea Brew Stall OR Easy VoltVessels Stall ) AND intended pogo off driftlin ) OR Clawline left OR Drifters Cloak OR Easy Beast pogo OR Medium Architect pogo |  | Verified | ✓ |  |
-| FA | Fallin | Ceiling Exits | Upper Middle Left Exit | None |  | Verified | ✓ |  |
+| FA | Fallin | Ceiling Exits | Upper Middle Left Exit | None |  | Verified | ✓ | possible to not get freeze damage while naked from warm bench |
 | CS1 | Cursed skip 1 | Upper Middle Left Exit | God cursed me to add more subrooms | Clawline Right AND Drifters cloak AND Cling grip right AND easy Flea brew stall AND Proficient movement |  | Verified | ✓ |  |
 | CS1 | Cursed skip 1 | God cursed me to add more subrooms | Upper Middle Left Exit | clawline left |  | Verified | ✓ |  |
 | NCS | Not Cursed skip | Upper Left Exit | God cursed me to add more subrooms | Clawline right x 5 OR ( Sharpdart x 2 AND Drifters cloak ) |  | Verified | ✓ |  |

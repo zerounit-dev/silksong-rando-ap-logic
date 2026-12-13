@@ -53,12 +53,12 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | the marrow shell shard cache 1 | above gauntlet | none |  | Verified | collectible |  |  |
-| 2 | volatile flintbeetle 1 | above gauntlet | complete THE volatile flintbeetles wish promised |  | Verified | miniboss | ✓ | stable position |
+| 2 | volatile flintbeetle 1 | above gauntlet | complete THE volatile flintbeetles wish promised |  | Verified | miniboss | ✓ | stable position 	 Spawn conditions: Rock Rollers accepted=true, Rock Rollers completed=false FSM Boolean flags: bone01shortcutPlat |
 | 3 | gauntlet fight | gauntlet arena | Combat Requirements |  | Verified | gauntlet | ✓ |  |
 | 4 | sherma door switch | passage right | flip switch up |  | Verified | switch |  |  |
 | 5 | the marrow rosary cache 1 | passage right | none |  | Verified | collectible |  |  |
 | 6 | the marrow rosary cache 2 | passage right | none |  | Verified | collectible |  |  |
-| 7 | Skull Scuttler 1 | above gauntlet | None |  | Verified | enemy | ✓ |  |
+| 7 | Skull Scuttler 1 | above gauntlet | can miss (goes away when platform in room above is lowered) |  | Verified | enemy | ✓ | Spawn conditions: bone01shortcutPlat=false |
 | 8 | Skull Brute 1 | above gauntlet | None |  | Verified | enemy | ✓ |  |
 | 9 | Beastfly 1 | gauntlet arena | None |  | Verified | enemy | ✓ |  |
 | 10 | Beastfly 2 | gauntlet arena | None |  | Verified | enemy | ✓ |  |
@@ -66,7 +66,7 @@
 | 12 | Skull Scuttler 2 | gauntlet arena | None |  | Verified | enemy | ✓ |  |
 | 13 | Skull Scuttler 3 | gauntlet arena | None |  | Verified | enemy | ✓ |  |
 | 14 | Skull Brute 2 | gauntlet arena | None |  | Verified | enemy | ✓ |  |
-| 15 | Beastfly 4 | gauntlet arena | None |  | Verified | enemy | ✓ |  |
+| 15 | Beastfly 4 | gauntlet arena | complete THE bell beast boss fight |  | Verified | enemy | ✓ | shouldn't matter because other beastfly enemies will be available in this subroom before this condition is met  Spawn conditions: defeatedBellBeast=true |
 | 16 | Beastfly 5 | above gauntlet | None |  | Verified | enemy | ✓ |  |
 | 17 | Skull Scuttler 4 | middle left | None |  | Verified | enemy | ✓ |  |
 | 18 | Skull Scuttler 5 | middle left | None |  | Verified | enemy | ✓ |  |

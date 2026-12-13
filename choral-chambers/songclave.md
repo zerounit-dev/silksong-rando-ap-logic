@@ -38,7 +38,7 @@
 | 3 | Meet the Caretaker | Base | activate Bellshrine Enclave - lever  IN bellshrine-enclave |  | Verified | logic-point | ✓ |  |
 | 4 | Reach Songclave | Base | none |  | Verified | logic-point |  | Used for Savage Beastfly wish. |
 | 5 | Songclave - bench | Base | none |  | Verified | bench | ✓ |  |
-| 6 | Songclave Spawn | Base | none |  | Verified | spawn |  |  |
+| 6 | Songclave Spawn | Base | none |  | Verified | start |  |  |
 | 7 | Ascendant's Grip | Base | after THE The Wandering Merchant Wish Granted AND spend 350 rosaries |  | Verified | collectible |  |  |
 | 8 | Mask Shard | Base | after THE The Wandering Merchant Wish Granted AND spend 750 rosaries |  | Verified | collectible |  |  |
 | 9 | Simple Key | Base | after THE The Wandering Merchant Wish Granted AND  spend 650 rosaries |  | Verified | collectible |  |  |

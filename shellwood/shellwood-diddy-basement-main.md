@@ -37,16 +37,16 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Rosary String: Shellwood #2 | Left Puddles | Cling Grip left OR Cling Grip Right OR Silk Soar OR ( Faydown Cloak AND Easy Shaman Crest pogo ) OR Scuttlebrace |  | Verified | collectible | ✓ |  |
 | 2 | Relic: Weaver effigy (Keelal, Shellwood) | Right Corridor | Cling Grip Right AND Swim AND ( Clawline Right OR Faydown Cloak OR Drifters Cloak OR Sharpdart OR Easy Beast Crest pogo OR Sprint Right OR Dash Right ) |  | Verified | collectible | ✓ |  |
-| 3 | Shellwood Goomba Flyer 1 | Left Puddles | None |  | Verified | enemy | ✓ |  |
+| 3 | Shellwood Gnat Flying Armored 1 | Left Puddles | None |  | Verified | enemy | ✓ |  |
 | 4 | Pond Skipper 1 | Left Puddles | None |  | Verified | enemy | ✓ |  |
 | 5 | Pond Skipper 2 | Right Puddles | None |  | Verified | enemy | ✓ |  |
 | 6 | Pond Skipper 3 | Right Corridor | None |  | Verified | enemy | ✓ |  |
-| 7 | Shellwood Goomba 1 | Right Corridor | None |  | Verified | enemy | ✓ |  |
-| 8 | Shellwood Gnat 1 | Right Corridor | prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 9 | Shellwood Gnat 2 | Left Corridor | prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 10 | Shellwood Gnat 3 | Left Corridor | prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 11 | Shellwood Gnat 4 | Left Corridor | prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 12 | Shellwood Gnat 5 | Left Corridor | prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
+| 7 | Shellwood Gnat Walking Armored 1 | Right Corridor | None |  | Verified | enemy | ✓ |  |
+| 8 | Shellwood Gnat 1 | Left Corridor | defeat Shellwood Gnat Flying Armored 1 |  | Verified | enemy | ✓ | Spawns upon death of Flying Armored Gnat.  False positive marked as invalid by the tool. |
+| 9 | Shellwood Gnat 2 | Right Corridor | defeat Shellwood Gnat Flying Armored 1 |  | Verified | enemy | ✓ | Spawns upon death of Walking Armored Gnat.  False positive marked as invalid by the tool. |
+| 10 | Shellwood Gnat 3 | Left Puddles | Invalid AND defeat Pond Skipper 1 |  | Verified | enemy | ✓ | Designed to spawn upon death of Pond Skipper, but FSM never activates it. |
+| 11 | Shellwood Gnat 4 | Right Puddles | Invalid AND defeat Pond Skipper 2 |  | Verified | enemy | ✓ | Designed to spawn upon death of Pond Skipper, but FSM never activates it. |
+| 12 | Shellwood Gnat 5 | Right Corridor | Invalid AND defeat Pond Skipper 3 |  | Verified | enemy | ✓ | Designed to spawn upon death of Pond Skipper, but FSM never activates it. |
 
 ## Room Images
 
