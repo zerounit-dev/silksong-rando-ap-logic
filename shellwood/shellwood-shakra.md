@@ -14,6 +14,7 @@ No subrooms defined.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L | left1 |  | [Shellwood Lower Left Tall Room (Shellwood_03)](shellwood-lower-left-tall-room.md) | LR | None |  | Verified | ✓ |  |
 | R | right1 |  | [Shellwood Big Room Left (Shellwood_02)](shellwood-big-room-left.md) | LL | None |  | Verified | ✓ |  |
+| MS | map shop |  | [Shakra Shop](../wish-shop-menus/shakra-shop.md) | SW | None |  | Verified | ✓ | not a real transition - virtual transition to represent shakra shop access  all shop requirements within, including soul |
 
 ## Subroom Connections
 
@@ -23,7 +24,7 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Map: Shellwood |  | None |  | Verified | collectible | ✓ |  |
+| 1 | Fishing Spot 1 — Shellwood Low |  | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

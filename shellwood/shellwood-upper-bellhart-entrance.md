@@ -14,6 +14,7 @@
 | S4 | Upper Area | ✓ |
 | S5 | Right Exit Area | ✓ |
 | S6 | Upper left exit | ✓ |
+| S7 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -39,12 +40,15 @@
 | AAA | top left | Upper left exit | Upper Area | dash right OR clawline right x 1 OR drifters OR faydown OR sharpdart x 1 OR easy [hunter,reaper,beast,architect] pogo OR (medium [wanderer,witch,shaman] pogo AND ledge grab right) OR easy naked pogo OR easy [thread storm, parry, rune rage, pale nails, flea brew, voltvessels, plasmium, flintslate] stall x 1 OR easy [wanderer,witch] heal stall OR hard [witch,shaman] pogo OR cbt wanderer pogo |  | Verified | ✓ | old logic: none  almost impossible with wanderer, hard with witch and shaman  created 22/11 by Hutyrix |
 | PD | Pond Drop | Upper Area | Left Pond | clawline left x 1 OR dash left OR drifters OR sharpdart x 1 OR faydown OR easy [beast,architect] pogo OR easy flea brew stall x 2 OR easy plasmium stall x 3 OR medium hunter pogo OR medium voltvessels stall x 2 OR medium flintslate stall x 5 OR medium [hunter,wanderer] voltwater pogo x 1 OR medium [thread storm,parry,pale nails] stall x 3 OR (ledge grab left AND (medium [thread storm,parry,pale nails] stall x 2)) OR easy naked pogo |  | Verified | ✓ | You can always reach first platform from upper area. Refined 22/11/26 |
 | PD | Pond Drop | Left Pond | Upper Area | cbt bind stall AND clawline right x 2 AND cbt wanderer voltwater pogo x 2 |  | Verified | ✓ | One random cursed syntax to make this bidirectional. It will be required for someone someday ~Hutyrix 17/11/26 |
+| GF1 | go fish 1 | Left Pond | Fishing Spot 1 | None (Fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | Right Pond | Fishing Spot 1 | None (Fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Shard Bundle: Shellwood | Upper Area | Silk Soar OR ( ( Cling Grip Left OR Scuttlebrace ) AND ( Faydown Cloak OR ( ( Cling Grip Right OR Faydown Cloak OR Silk soar OR Scuttlebrace ) AND ( Drifters Cloak OR Clawline Left OR ( Dash Left AND Sprint Left ) OR Sharpdart OR (Sprint left AND Easy Beast pogo AND ( medium air bind stall OR medium flea brew stall OR medium plasmium phial stall OR Medium flintslate stall) ) ) )  ) ) |  | Verified | collectible | ✓ |  |
+| 2 | Fishing Spot 1 — Shellwood High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

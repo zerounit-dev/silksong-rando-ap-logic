@@ -13,6 +13,7 @@
 | S3 | Button LR | ✓ |
 | S4 | Button UR | ✓ |
 | S5 | Button L | ✓ |
+| S6 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -46,16 +47,17 @@
 | 7 | Verdania Essence 15 | Shrine | prereq big button |  | Verified | collectible | ✓ |  |
 | 8 | Verdania Essence 16 | Shrine | prereq big button |  | Verified | collectible | ✓ |  |
 | 9 | Verdania Essence 17 | Shrine | prereq big button |  | Verified | collectible | ✓ |  |
-| 10 | Pendra 1 | Entrance | Clawline RIght OR Swim | TODO | Verified | enemy | ✓ |  |
-| 11 | Pendragor 1 | Button L | None | TODO | Verified | enemy | ✓ |  |
-| 12 | Pendragor 2 | Button LR | None | TODO | Verified | enemy | ✓ |  |
-| 13 | Pendragor 3 | Shrine | None | TODO | Verified | enemy | ✓ |  |
-| 14 | Leaf Glider 1 | Entrance | None | TODO | Verified | enemy | ✓ |  |
-| 15 | Leaf Glider 2 | Button LR | None | TODO | Verified | enemy | ✓ |  |
-| 16 | Leaf Glider 3 | Button LR | None | TODO | Verified | enemy | ✓ |  |
-| 17 | Leaf Glider 4 | Button LR | None | TODO | Verified | enemy | ✓ |  |
-| 18 | Leaf Glider 5 | Entrance | None | TODO | Verified | enemy | ✓ |  |
-| 19 | Leaf Glider 6 | Button LR | None | TODO | Verified | enemy | ✓ |  |
+| 10 | Pendra 1 | Entrance | Clawline Right OR Swim |  | Verified | enemy | ✓ |  |
+| 11 | Pendragor 1 | Button L | None |  | Verified | enemy | ✓ |  |
+| 12 | Pendragor 2 | Button LR | None |  | Verified | enemy | ✓ |  |
+| 13 | Pendragor 3 | Shrine | None |  | Verified | enemy | ✓ |  |
+| 14 | Leaf Glider 1 | Entrance | None |  | Verified | enemy | ✓ |  |
+| 15 | Leaf Glider 2 | Button LR | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
+| 16 | Leaf Glider 3 | Button LR | None |  | Verified | enemy | ✓ |  |
+| 17 | Leaf Glider 4 | Button LR | None |  | Verified | enemy | ✓ |  |
+| 18 | Leaf Glider 5 | Entrance | None |  | Verified | enemy | ✓ |  |
+| 19 | Leaf Glider 6 | Button LR | None |  | Verified | enemy | ✓ |  |
+| 20 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

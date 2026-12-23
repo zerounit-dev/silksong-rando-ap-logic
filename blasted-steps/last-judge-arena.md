@@ -26,8 +26,7 @@ No subroom connections defined.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Five Bellshrines Rung |  | get 5 bellshrines activated |  | Verified | event | ✓ |  |
 | 2 | flea caravan move to fleatopia |  | after THE flea caravan move to blasted steps AND get 22 fleas AND after THE reached pale lake |  | Verified | event |  |  |
-| 3 | reconcile enemies |  |  |  | Needs verification |  |  |  |
-| 4 | Boss: Last Judge |  | prereq Five Bellshrines Rung AND (dash both OR Faydown) AND Combat Requirements |  | Verified | boss | ✓ |  |
+| 3 | Boss: Last Judge |  | prereq Five Bellshrines Rung AND (dash both OR Faydown) AND Combat Requirements |  | Verified | boss | ✓ | FSM Boolean flags: encounteredLastJudge, defeatedLastJudge, visitedCitadel, SeenLastJudgeGateOpen |
 
 ## Room Images
 

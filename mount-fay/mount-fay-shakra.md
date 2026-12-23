@@ -2,7 +2,7 @@
 
 **Game ID:** Peak_02
 
-**Contributors:** Pyxl and Shakra and Sauron
+**Contributors:** Pyxl, Hutyrix and Kamehameha apprentice
 
 ## Subrooms
 
@@ -15,6 +15,7 @@
 | S5 | Upper Left Ledge | ✓ |
 | S6 | Upper Hallway | ✓ |
 | S7 | Upper Middle Hallway | ✓ |
+| S8 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -27,13 +28,14 @@
 | UMR | right1 | Upper Middle Hallway | [Mount Fay Entrance (Peak_01)](mount-fay-entrance.md) | UML | None |  | Verified | ✓ |  |
 | LMR | right2 | Lower Middle Hallway | [Mount Fay Entrance (Peak_01)](mount-fay-entrance.md) | LML | None |  | Verified | ✓ |  |
 | UL | left3 | Upper Left Ledge | [Mount Fay Magnetite Outcropping (Peak_05e)](mount-fay-magnetite-outcropping.md) | LR | None |  | Verified | ✓ |  |
+| MS | map shop | Shakra | [Shakra Shop](../wish-shop-menus/shakra-shop.md) | MF | None |  | Verified | ✓ | not a real transition - virtual transition to represent shakra shop access  all shop requirements within, including soul |
 
 ## Subroom Connections
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| IL | Ice Lake | Shakra | Lower Left Ledge | Faydown Cloak OR Clawline Left OR Sharpdart x 2 OR ( Easy Air Bind Stall AND Cling Grip Left AND Swim ) OR ( Dash left AND Drifters Cloak ) OR medium [hunter,wanderer] voltwater pogo x 2 OR (proficient movement AND run left AND (easy [reaper,sha)) |  | Verified | ✓ |  |
-| IL | Ice Lake | Lower Left Ledge | Shakra | Dash Right OR Sprint Right OR Swim OR Drifters Cloak OR Faydown Cloak OR Clawline Right OR Sharpdart x 2 OR medium [hunter,wanderer] voltwater pogo x 2 |  | Verified | ✓ |  |
+| IL | Ice Lake | Shakra | Lower Left Ledge | Faydown Cloak OR Clawline Left 2 OR Sharpdart x 2 OR (( Easy Air Bind Stall OR proficient movement) AND Cling Grip Left AND Swim AND easy damage boost 2) OR (Dash left AND (Drifters Cloak OR ledge grab left OR proficient movement)) OR medium [hunter,wanderer] voltwater pogo x 2 OR (run left AND easy beast pogo) OR (elite ball knowledge AND run left AND (ledge grab left OR easy shaman pogo OR hard [reaper,seafarer] pogo (ice cube pogo, room reload if in bad location))) |  | Verified | ✓ | Not sure about second jump without ledge grab, dashless sprint works weird sometimes with short platforms. I'll check those in the next 24 hours -Hutyrix  potential logic: (elite ball knowledge AND run left AND (medium [reaper,beast,shaman,seafarer] pogo (ice cube pogo, romm reload if in bad location))) |
+| IL | Ice Lake | Lower Left Ledge | Shakra | Dash Right OR Sprint Right OR (Swim AND easy damage boost 2) OR Drifters Cloak OR Faydown Cloak OR Clawline Right OR Sharpdart x 2 OR easy beast pogo OR medium [hunter,wanderer] voltwater pogo x 2 |  | Verified | ✓ |  |
 | PL | Platforms | Shakra | Lower Middle Hallway | Faydown Cloak OR ( Clawline Both AND ( Dash Left OR Ledge Grab Left OR Drifters Cloak ) ) OR Silk Soar |  | Verified | ✓ |  |
 | PL | Platforms | Lower Middle Hallway | Shakra | None |  | Verified | ✓ |  |
 | TS1 | Tall Shaft 1 | Middle Left Ledge | Lower Left Ledge | None |  | Verified | ✓ |  |
@@ -45,12 +47,14 @@
 | JD2 | Jump Down 2 | Upper Middle Hallway | Upper Left Ledge | Faydown Cloak |  | Verified | ✓ | Not sure if current patch  (cbt sting shard use AND Soul servitor boran AND cbt heal stall AND ledge grab left AND drifters) |
 | GP | Gap | Upper Left Ledge | Upper Hallway | Sprint Right OR Dash Right OR Drifters Cloak OR Faydown Cloak OR Clawline Right OR Sharpdart OR Easy Hunter Crest Pogo OR Easy Beast Crest pogo OR Easy Architect Crest pogo OR ( Ledge Grab Right AND ( Easy Reaper Crest Pogo OR ( Easy Wanderer Crest Pogo AND Easy needle strike ) OR Easy Witch Crest Pogo OR Easy Shaman Crest Pogo ) ) OR Easy Scuttlebrace |  | Verified | ✓ |  |
 | GP | Gap | Upper Hallway | Upper Left Ledge | Sprint Left OR Dash Left OR Drifters Cloak OR Faydown Cloak OR Clawline Left OR Sharpdart OR Easy Hunter Crest Pogo OR Easy Beast Crest pogo OR Easy Architect Crest pogo OR ( Ledge Grab Left AND ( Easy Reaper Crest Pogo OR ( Easy Wanderer Crest Pogo AND Easy needle strike ) OR Easy Witch Crest Pogo OR Easy Shaman Crest Pogo ) ) OR Easy Scuttlebrace |  | Verified | ✓ |  |
+| F1 | Fishing one | Shakra | Fishing Spot 1 | none |  | Verified | ✓ |  |
+| F2 | Fishing two | Middle Left Ledge | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Mount Fay - Map Purchase | Shakra | None |  | Verified | collectible | ✓ |  |
+| 1 | Mount Fay Shakra Bench | Shakra | none |  | Verified | bench | ✓ |  |
 | 2 | Mnemonid 1 | Upper Middle Hallway | None |  | Verified | enemy | ✓ |  |
 | 3 | Mnemonid 2 | Middle Left Ledge | None |  | Verified | enemy | ✓ |  |
 | 4 | Mnemonid 3 | Upper Middle Hallway | None |  | Verified | enemy | ✓ |  |
@@ -60,8 +64,9 @@
 | 8 | Mnemonid 7 | Middle Left Ledge | None |  | Verified | enemy | ✓ |  |
 | 9 | Weaver Servitor Broken 1 | Upper Hallway | None |  | Verified | enemy | ✓ |  |
 | 10 | Servitor Boran 1 | Upper Hallway | None |  | Verified | enemy | ✓ |  |
-| 11 | Mnemonid 8 | Middle Left Ledge | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 12 | Mnemonid 9 | Middle Left Ledge | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 11 | Mnemonid 8 | Middle Left Ledge | Normal World Spawn |  | Verified | enemy | ✓ | new subroom? |
+| 12 | Mnemonid 9 | Middle Left Ledge | Black Thread World Spawn |  | Verified | enemy | ✓ | new subroom? |
+| 13 | Fishing Spot 1 — Peak Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

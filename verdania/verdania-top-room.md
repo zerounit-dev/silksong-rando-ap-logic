@@ -12,6 +12,7 @@
 | S2 | Lilypads rng | ✓ |
 | S3 | Right exit tunnel | ✓ |
 | S4 | Shrine | ✓ |
+| S5 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -36,13 +37,16 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Verdania Essence 12 | Shrine | Cling Grip Left AND Faydown Cloak |  | Verified | collectible | ✓ |  |
-| 2 | Pendra 1 | Lilypads rng | None | TODO | Verified | enemy | ✓ |  |
-| 3 | Pendra 2 | Lilypads rng | None | TODO | Verified | enemy | ✓ |  |
-| 4 | Cloverstag 1 | Dry land | None | TODO | Verified | enemy | ✓ |  |
-| 5 | Leaf Glider 1 | Lilypads rng | None | TODO | Verified | enemy | ✓ |  |
-| 6 | Nuphar 1 | Lilypads rng | None | TODO | Verified | enemy | ✓ |  |
-| 7 | Nuphar 2 | Lilypads rng | None | TODO | Verified | enemy | ✓ |  |
-| 8 | Nuphar 3 | Lilypads rng | None | TODO | Verified | enemy | ✓ |  |
+| 2 | Lost Silkgrapefruit Plant 3 | Right exit tunnel | none |  | Verified | resource | ✓ |  |
+| 3 | Lost Silkgrapefruit Plant 4 | Right exit tunnel | none |  | Verified | resource | ✓ |  |
+| 4 | Pendra 1 | Lilypads rng | None |  | Verified | enemy | ✓ |  |
+| 5 | Pendra 2 | Lilypads rng | None |  | Verified | enemy | ✓ |  |
+| 6 | Cloverstag 1 | Dry land | None |  | Verified | enemy | ✓ |  |
+| 7 | Leaf Glider 1 | Lilypads rng | None |  | Verified | enemy | ✓ |  |
+| 8 | Nuphar 1 | Lilypads rng | None |  | Verified | enemy | ✓ |  |
+| 9 | Nuphar 2 | Lilypads rng | None |  | Verified | enemy | ✓ |  |
+| 10 | Nuphar 3 | Lilypads rng | None |  | Verified | enemy | ✓ |  |
+| 11 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

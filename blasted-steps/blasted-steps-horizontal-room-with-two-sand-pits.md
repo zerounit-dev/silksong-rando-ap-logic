@@ -30,7 +30,11 @@
 
 ## Check Locations
 
-No check locations defined.
+| No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Sandcarver 1 | Left of Sand Pits | Combat requirements |  | Verified | enemy |  |  |
+| 2 | Sandcarver 2 | Right of Sand Pits | Combat requirements |  | Verified | enemy |  |  |
+| 3 | Sandcarver 3 | Sand Pits | Combat requirements |  | Verified | enemy |  |  |
 
 ## Room Images
 

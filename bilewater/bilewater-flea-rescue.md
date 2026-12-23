@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | S1 | upper | ✓ |
 | S2 | lower | ✓ |
+| S3 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -32,6 +33,7 @@
 | 2 | Snitchfly 1 | upper | none |  | Verified | enemy | ✓ | Not going to mark this as anything special special given that the thieves return - hero, 12/6  Spawn conditions: SavedFlea_Shadow_28=false |
 | 3 | Snitchfly 2 | upper | none |  | Verified | enemy | ✓ | Spawn conditions: SavedFlea_Shadow_28=false |
 | 4 | Snitchfly 3 | upper | none |  | Verified | enemy | ✓ | Spawn conditions: thievesReturnedToShadow28=true |
+| 5 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

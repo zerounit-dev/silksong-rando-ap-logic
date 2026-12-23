@@ -13,6 +13,10 @@
 | S3 | left lower | ✓ |
 | S4 | under upper | ✓ |
 | S5 | upper | ✓ |
+| S6 | Fishing Spot 1 | ✓ |
+| S7 | Fishing Spot 2 | ✓ |
+| S8 | Fishing Spot 3 | ✓ |
+| S9 | Fishing Spot 4 | ✓ |
 
 ## Room Transitions
 
@@ -44,6 +48,13 @@
 | 1 | Greg, the Stilkin | left lower | none |  | Verified | enemy | ✓ | Formerly: Stilkin 1 |
 | 2 | Abraham, the Stilkin | upper | none |  | Verified | enemy | ✓ | Formerly: Stilkin 2 |
 | 3 | Charlotte, the Stilkin | under upper | none |  | Verified | enemy | ✓ | Formerly: Stilkin 3 |
+| 4 | muckmaggot 1 | upper | Combat requirements |  | Verified | enemy |  |  |
+| 5 | muckmaggot 2 | left platform | Combat requirements |  | Verified | enemy |  |  |
+| 6 | muckmaggot 3 | right hall | Combat requirements |  | Verified | enemy |  |  |
+| 7 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 8 | Fishing Spot 2 — Swamp Bilewater Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 9 | Fishing Spot 3 — Swamp Bilewater Low | Fishing Spot 3 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 10 | Fishing Spot 4 — Swamp Bilewater Low | Fishing Spot 4 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

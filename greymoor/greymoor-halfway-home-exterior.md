@@ -2,7 +2,7 @@
 
 **Game ID:** Greymoor_03
 
-**Contributors:** Isssma
+**Contributors:** Isssma, hutyrix
 
 ## Subrooms
 
@@ -21,6 +21,7 @@
 | S11 | lower guarded platform | ✓ |
 | S12 | upper guarded plaform | ✓ |
 | S13 | hidden passage | ✓ |
+| S14 | halfway fishing | ✓ |
 
 ## Room Transitions
 
@@ -73,6 +74,8 @@
 | PG4 | platform gap 4 | sinner road entrance | upper guarded plaform | nothing |  | Verified | ✓ |  |
 | BW | breakable wall | upper right section | hidden passage | break wall right OR break wall up |  | Verified | ✓ |  |
 | BW | breakable wall | hidden passage | upper right section | break wall left OR break wall up |  | Verified | ✓ |  |
+| GF1 | go fish 1 | lower left section | halfway fishing | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | building left | halfway fishing | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -82,11 +85,11 @@
 | 2 | Greymoor - sinner road entrance guards lunch money | upper stash | none |  | Verified | resource | ✓ |  |
 | 3 | tower elevator | tower platform | none (pressure switch) |  | Verified | switch | ✓ |  |
 | 4 | Greymoor - Orders | upper center room | nothing |  | Verified | lore | ✓ |  |
-| 5 | Craw 1 | building roof | nothing | TODO | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
-| 6 | Craw 2 | building roof | nothing | TODO | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
-| 7 | Craw 3 | building roof | nothing | TODO | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
-| 8 | Craw 4 | building roof | nothing | TODO | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
-| 9 | Craw 5 | building roof | nothing | TODO | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
+| 5 | Craw 1 | building roof | nothing |  | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted  ======================== TODOS of five craws unmarked by Hutyrix. All craw skips in this room were removed, but as far as I am aware, it's impossible to complete crawbug clearing with access to big guys without access to small guys. If it is possible, everything should be changed here to "can miss". ============== |
+| 6 | Craw 2 | building roof | nothing |  | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
+| 7 | Craw 3 | building roof | nothing |  | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
+| 8 | Craw 4 | building roof | nothing |  | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
+| 9 | Craw 5 | building roof | nothing |  | Verified | enemy | ✓ | Random chance of appearing, 2 minimun  They will despawn once Crawbug clearing wish has been Granted |
 | 10 | Dreg Catcher 1 | lower guarded platform | nothing |  | Verified | enemy | ✓ |  |
 | 11 | Fluttermite 1 | tower platform | nothing |  | Verified | enemy | ✓ |  |
 | 12 | Fluttermite 2 | tower platform | Normal World Spawn |  | Verified | enemy | ✓ |  |
@@ -96,6 +99,7 @@
 | 16 | Fluttermite 5 | upper center room | silk soar OR hard pogo off fluttermite |  | Verified | enemy | ✓ |  |
 | 17 | Fluttermite 6 | upper center room | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 18 | Dreg Catcher 2 | upper guarded plaform | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 19 | Fishing Spot 1 — Greymoor High | halfway fishing | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

@@ -2,6 +2,8 @@
 
 **Game ID:** Bay_Shop
 
+**Contributors:** Pyxl
+
 ## Subrooms
 
 No subrooms defined.
@@ -10,7 +12,7 @@ No subrooms defined.
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L | left1 |  | [Pharloom Bay Dock Town (Bay_01)](pharloom-bay-dock-town.md) | D1 |  |  |  | ✓ |  |
+| L | left1 |  | [Pharloom Bay Dock Town (Bay_01)](pharloom-bay-dock-town.md) | D1 | none |  | Verified | ✓ |  |
 
 ## Subroom Connections
 

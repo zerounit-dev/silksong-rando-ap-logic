@@ -47,7 +47,7 @@
 | 1 | pilgrim's rest board | main floor | none (interact) |  | Verified | lore | ✓ |  |
 | 2 | Snitchfly 1 | main floor | Thread World |  | Verified | enemy | ✓ |  |
 | 3 | Snitchfly 2 | main floor | Thread World |  | Verified | enemy | ✓ |  |
-| 4 | Pilgrim Hulk 1 | main floor | Normal World | TODO | Verified | enemy | ✓ | FSM Boolean flags: rhinoChurchUnlocked, churchRhinoKilled, rhinoRampageCompleted, pilbyAtPilgrimsRest, hasBrolly, visitedGreymoor, visitedCoral, spinnerDefeated, visitedShellwood |
+| 4 | Pilgrim Hulk 1 | main floor | Normal World |  | Verified | enemy | ✓ | FSM Boolean flags: rhinoChurchUnlocked, churchRhinoKilled, rhinoRampageCompleted, pilbyAtPilgrimsRest, hasBrolly, visitedGreymoor, visitedCoral, spinnerDefeated, visitedShellwood |
 
 ## Room Images
 

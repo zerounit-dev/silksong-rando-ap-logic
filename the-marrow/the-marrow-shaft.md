@@ -32,7 +32,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DS | door switch | upper middle shaft | the bridge | activate door switch AND (  ( ledge grab right OR cling grip either OR faydown OR silk soar ) OR ( ledge grab left AND ( run OR dash left OR easy [beast, shaman] pogo OR drifters OR faydown OR clawline either OR sharpdart ) ) ) |  | Verified | ✓ |  |
+| DS | door switch | upper middle shaft | the bridge | activate door switch AND (  ( ledge grab right OR cling grip either OR faydown OR silk soar x 2 ) OR ( ledge grab left AND ( run OR dash left OR easy [beast, shaman] pogo OR drifters OR faydown OR clawline either OR sharpdart ) ) ) |  | Verified | ✓ |  |
 | DS | door switch | the bridge | upper middle shaft | activate door switch |  | Verified | ✓ |  |
 | V1 | vertical 1 | bottom shaft | lower middle shaft | ledge grab left OR easy enemy pogo off caranid OR cling grip left OR faydown OR silk soar |  | Verified | ✓ |  |
 | V1 | vertical 1 | lower middle shaft | bottom shaft | none (falling) |  | Verified | ✓ |  |

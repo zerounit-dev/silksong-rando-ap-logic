@@ -23,7 +23,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| U1 | Up 1 | Floor | Enemy 1 | Silk Soar OR (Clawline either AND Faydown Cloak AND (Cling Grip either OR  easy [Wanderer, Reaper, Beast, Architect, Witch, Shaman] pogo)) |  | Verified | ✓ |  |
+| U1 | Up 1 | Floor | Enemy 1 | Silk Soar OR (Clawline either AND Faydown Cloak AND (Cling Grip either OR  easy [ Reaper, Beast, Shaman] pogo OR medium architect pogo)) |  | Verified | ✓ |  |
 | U1 | Up 1 | Enemy 1 | Floor | Nothing. (Fall) |  | Verified | ✓ |  |
 | U2 | Up 2 | Enemy 1 | Enemy 2 | Clawline either AND (Faydown Cloak OR easy pogo off Minister) |  | Verified | ✓ |  |
 | U2 | Up 2 | Enemy 2 | Enemy 1 | Clawline either |  | Verified | ✓ |  |

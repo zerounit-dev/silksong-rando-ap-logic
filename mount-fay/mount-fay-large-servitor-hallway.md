@@ -2,7 +2,7 @@
 
 **Game ID:** Peak_04d
 
-**Contributors:** Pyxl and Sparky
+**Contributors:** Pyxl and Samus's Charge Beam follower
 
 ## Subrooms
 

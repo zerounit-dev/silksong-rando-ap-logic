@@ -17,6 +17,7 @@
 | S7 | bone bridge | ✓ |
 | S8 | drifter ledge | ✓ |
 | S9 | last rites beads | ✓ |
+| S10 | Fishing Spot 1 | ✓ |
 
 ## Explanations
 
@@ -57,6 +58,10 @@
 | LRC | last rites cache | upper left alcove | last rites beads | none |  | Verified | ✓ | One-way for consistency w/ Tool snipe connections. - Cry 11/29 |
 | RBS | rites beads snipe | bone bridge | last rites beads | easy curveclaw use OR (faydown cloak AND (easy threefold pin use OR easy pale nails use)) |  | Verified | ✓ | threefold pin also works |
 | DSG | drifter's sniper galley | drifter ledge | last rites beads | (run AND (easy straight pin use OR (faydown cloak AND medium conchcutter use) OR (faydown cloak AND dash right AND medium voltvessels use))) |  | Verified | ✓ | Connection for Tool Snipes. |
+| FB1 | bridge fihing | bone bridge | Fishing Spot 1 | none |  | Verified | ✓ |  |
+| FB2 | bridge plat fihing | lower left side | Fishing Spot 1 | none |  | Verified | ✓ |  |
+| BF1 | boss fihing | boss arena | Fishing Spot 1 | none |  | Verified | ✓ |  |
+| RF1 | righ side fihing | lower right side | Fishing Spot 1 | none |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -67,6 +72,7 @@
 | 3 | Far Fields Chorus - Horn Fragment | boss arena | defeat savage beastfly 2 boss fight |  | Verified | collectible |  |  |
 | 4 | fourth chorus boss fight | boss arena | Combat Requirements AND complete THE flexible spines wish granted |  | Verified | boss |  |  |
 | 5 | savage beastfly 2 boss fight | boss arena | Combat Requirements AND complete THE savage beastfly wish promised |  | Verified | boss |  |  |
+| 6 | Fishing Spot 1 — Lava Fields_Mid | Fishing Spot 1 | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

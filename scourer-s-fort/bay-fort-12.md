@@ -21,27 +21,29 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 2 | Scourer Hookswain 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 3 | Scourer Cannoneer 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 4 | Scourer Rigfly 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 5 | Scourer Breacher 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 6 | Scourer Breacher 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 7 | Scourer Breacher 3 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 8 | Scourer Cannoneer 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 9 | Scourer Cannoneer 3 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 10 | Scourer Pinchclaw 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 11 | Groll 1 |  |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true FSM Boolean flags: defeatedBayTownAssault |
-| 12 | Groll 2 |  |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true FSM Boolean flags: defeatedBayTownAssault |
-| 13 | Groll 3 |  |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true FSM Boolean flags: defeatedBayTownAssault |
-| 14 | Groll 4 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 15 | Groll 5 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 16 | Groll 6 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 17 | Groll 7 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 18 | Groll 8 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 19 | Groll 9 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 20 | Groll 10 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
-| 21 | RestBench (1) |  |  |  |  |  | ✓ |  |
+| 1 | RestBench (1) |  |  |  |  |  | ✓ |  |
+| 2 | Sea of Sorrow Wish Meego Request |  |  |  |  | event |  |  |
+| 3 | Sea of Sorrow Wish Meego Looks at Lodestone |  |  |  |  | event |  |  |
+| 4 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
+| 5 | Scourer Hookswain 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
+| 6 | Scourer Cannoneer 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
+| 7 | Scourer Rigfly 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
+| 8 | Scourer Breacher 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
+| 9 | Scourer Breacher 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
+| 10 | Scourer Breacher 3 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
+| 11 | Scourer Cannoneer 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
+| 12 | Scourer Cannoneer 3 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
+| 13 | Scourer Pinchclaw 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
+| 14 | Groll 1 |  |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true FSM Boolean flags: defeatedBayTownAssault |
+| 15 | Groll 2 |  |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true FSM Boolean flags: defeatedBayTownAssault |
+| 16 | Groll 3 |  |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true FSM Boolean flags: defeatedBayTownAssault |
+| 17 | Groll 4 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
+| 18 | Groll 5 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
+| 19 | Groll 6 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
+| 20 | Groll 7 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
+| 21 | Groll 8 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
+| 22 | Groll 9 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
+| 23 | Groll 10 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |
 
 ## Room Images
 

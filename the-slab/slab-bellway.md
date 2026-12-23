@@ -33,10 +33,10 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Flea: The Slab - Bellway | Bench | silk soar OR (faydown AND (cling grip either OR (easy scuttlebrace AND (easy shaman pogo OR (medium [reaper] pogo AND medium bind stall) OR (easy beast pogo AND medium beast bind stall))))) OR (proficient movement AND ((cling grip right AND dash right) OR (cling grip left AND dash left))) |  | Verified | collectible | ✓ |  |
-| 2 | Bellway The Slab | Bellway | Unlock Bellway Rosary Lock |  | Verified | travel | ✓ |  |
-| 3 | Bellway Rosary Lock | Bellway | spend 40 rosaries |  | Verified | lock |  |  |
-| 4 | Slab - Bellway Bench | Bench | none |  | Verified | bench | ✓ |  |
+| 1 | Flea: The Slab - Bellway | Bench | silk soar OR (faydown AND (cling grip either OR (easy scuttlebrace AND (easy shaman pogo OR (medium [reaper] pogo AND medium bind stall) OR (easy beast pogo AND medium beast bind stall))))) OR (proficient movement AND ((cling grip right AND (dash right OR hard flea brew stall OR rosary pogo)) OR (cling grip left AND dash left AND easy flea brew stall (I'm nerfing this one, room geometry is asymmetrical)))) |  | Verified | collectible | ✓ |  |
+| 2 | Bellway The Slab | Bellway | Unlock Slab Bellway Rosary Lock |  | Verified | travel | ✓ |  |
+| 3 | Slab Bellway Rosary Lock | Bellway | spend 40 rosaries |  | Verified | lock | ✓ |  |
+| 4 | Slab Bellway Bench | Bench | none |  | Verified | bench | ✓ |  |
 
 ## Room Images
 

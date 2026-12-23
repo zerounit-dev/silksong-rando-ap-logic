@@ -11,6 +11,7 @@
 | S1 | Top | ✓ |
 | S2 | Fragment | ✓ |
 | S3 | Bottom | ✓ |
+| S4 | Fishing Spot 1 | ✓ |
 
 ## Explanations
 
@@ -32,6 +33,7 @@
 | tf | top/fragment | Top | Fragment | &#40;Faydown cloak AND &#40;easy scuttlebrace AND &#40;clawline both x 3&#41;&#41;&#41;   OR  &#40;Faydown cloak AND &#40;cling grip right AND &#40;elite ball knowledge (see [thorn jump](https://www.youtube.com/watch?v=Nh4Qq1tLJEU)) OR&#40;proficient movement AND  &#40;run right OR clawline right x 1 &#41; AND &#40;clawline left x 1 OR dash left&#41;&#41;&#41;&#41;&#41; |  | Verified | ✓ |  |
 | fb | fragment/bottom | Fragment | Bottom | nada |  | Verified | ✓ |  |
 | fb | fragment/bottom | Bottom | Fragment | silk soar OR cling grip left OR (faydown cloak AND ledge grab either AND easy shaman pogo) OR(easy scuttlebrace AND (faydown cloak OR ledge  grab either OR easy [reaper, shaman, wanderer,architect,witch,beast] pogo OR medium hunter pogo OR easy plasmium stall)) |  | Verified | ✓ | Room is blind unless dark stuff is removed |
+| F | Gone fishin' | Top | Fishing Spot 1 | None |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -42,6 +44,7 @@
 | 3 | Massive Mossgrub 1 | Bottom | none |  | Verified | enemy | ✓ |  |
 | 4 | Mossgrub 1 | Bottom | nada |  | Verified | enemy | ✓ |  |
 | 5 | Massive Mossgrub 2 | Bottom | zilch |  | Verified | enemy | ✓ |  |
+| 6 | Fishing Spot 1 — Memorium Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

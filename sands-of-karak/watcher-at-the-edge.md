@@ -22,8 +22,9 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Watcher at the Edge |  | Needolin AND Combat requirements |  | Verified | boss | ✓ |  |
-| 2 | Grey Memento |  | Needolin |  | Verified | collectible | ✓ |  |
+| 1 | Grey Memento |  | Needolin |  | Verified | collectible | ✓ |  |
+| 2 | Watcher at the Edge |  | Needolin AND Combat requirements |  | Verified | boss | ✓ |  |
+| 3 | sandcarver |  | Combat requirements |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

@@ -22,6 +22,7 @@
 | S12 | Below Pollip | ✓ |
 | S13 | Pollip | ✓ |
 | S14 | Ground other old centre | ✓ |
+| S15 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -64,7 +65,7 @@
 | TWP | Twig drop | Below Pollip | Other Twig Platform | Silk Soar OR ( ( cling grip Right OR Scuttlebrace ) AND ( Clawline left OR Sharpdart OR faydown Cloak ) ) |  | Verified | ✓ |  |
 | LON | Other Route To Pollip | Lower Left Long Platform | Below Pollip | Cling grip left OR Scuttlebrace OR silk soar OR faydown Cloak |  | Verified | ✓ |  |
 | LON | Other Route To Pollip | Below Pollip | Lower Left Long Platform | None |  | Verified | ✓ |  |
-| P | Pollip | Below Pollip | Pollip | ( easy pogo off shellwood gnat AND easy pogo off wood wasp ) OR ( ( Ledge grab right OR easy shaman pogo ) AND ( ledge grab left OR ( cling grip both AND easy hazard respawn ) ) ) OR ( CBT Shaman pogo AND Elite ball Knowledge ) OR Faydown Cloak OR silk soar |  | Verified | ✓ |  |
+| P | Pollip | Below Pollip | Pollip | ( easy pogo off shellwood gnat AND ( easy pogo off wood wasp OR ledge grab either OR medium damage boost off shellwood gnat ) ) OR ( ( Ledge grab right OR easy shaman pogo ) AND ( ledge grab left OR ( cling grip both AND easy hazard respawn ) ) ) OR ( CBT Shaman pogo AND Elite ball Knowledge ) OR Faydown Cloak OR silk soar |  | Verified | ✓ |  |
 | P | Pollip | Pollip | Below Pollip | None |  | Verified | ✓ |  |
 | SS | Silk Soar | Ground Right | Below Pollip | Silk Soar |  | Verified | ✓ |  |
 | SS | Silk Soar | Below Pollip | Ground Right | None |  | Verified | ✓ |  |
@@ -76,6 +77,8 @@
 | PC | Pond Centre | Ground Centre | Ground other old centre | Swim OR Sprint left OR dash Left OR Drifters Cloak OR Faydown Cloak OR Clawline left OR easy pogo off pond skipper OR Silk Soar OR Easy hunter pogo OR easy wanderer charge OR ( Easy reaper charge AND easy reaper pogo ) OR Easy beast pogo OR easy Architect pogo OR Easy Witch charge OR easy rune rage stall OR easy thread storm stall OR easy pale nails stall x 2 OR Easy cross stitch stall x 2 OR sharpdart OR easy flintslate stall x 2 OR Easy heal stall OR Easy voltvessels stall OR Flea brew jump OR Easy plasmium stall |  | Verified | ✓ |  |
 | SWU | Swim Under | Ground Right | Ground other old centre | Swim |  | Verified | ✓ |  |
 | SWU | Swim Under | Ground other old centre | Ground Right | Swim AND ( Easy pogo off pond skipper OR Faydown Cloak OR Easy shaman pogo OR Cling grip right OR ledge grab right ) |  | Verified | ✓ |  |
+| GF1 | go fish 1 | Ground Left | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | Ground Right | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -84,8 +87,8 @@
 | 1 | Pollip Heart Left Big Room | Pollip | None |  | Verified | collectible | ✓ |  |
 | 2 | Elevator Button | Ceiling area | None |  | Verified | switch | ✓ |  |
 | 3 | Big Door Button | Ground Right | None |  | Verified | switch | ✓ |  |
-| 4 | Shellwood Goomba Flyer (3) 1 | Below Pollip | None |  | Verified | enemy | ✓ |  |
-| 5 | Shellwood Goomba Flyer 1 | Yop Left flying cocoon goomba | None |  | Verified | enemy | ✓ |  |
+| 4 | Shellwood Gnat Flying Armored 1 | Below Pollip | None |  | Verified | enemy | ✓ |  |
+| 5 | Shellwood Gnat Flying Armored 2 | Yop Left flying cocoon goomba | None |  | Verified | enemy | ✓ |  |
 | 6 | Control 1 | Wood Wasp Nest | None |  | Verified | enemy | ✓ | The nest counts as an enemy? |
 | 7 | Wood Wasp 1 | Wood Wasp Nest | None |  | Verified | enemy | ✓ |  |
 | 8 | Wood Wasp 2 | Wood Wasp Nest | None |  | Verified | enemy | ✓ |  |
@@ -98,17 +101,16 @@
 | 15 | Splinter 1 | Twig Platform | None |  | Verified | enemy | ✓ |  |
 | 16 | Splinterhorn 1 | Other Twig Platform | None |  | Verified | enemy | ✓ |  |
 | 17 | Void Mass 1 | Yop Left flying cocoon goomba | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 18 | Shellwood Gnat 1 | Yop Left flying cocoon goomba | None |  | Verified | enemy | ✓ |  |
-| 19 | Shellwood Gnat 2 | Below Pollip | None |  | Verified | enemy | ✓ |  |
-| 20 | Shellwood Gnat 3 | Ground Centre | None |  | Verified | enemy | ✓ | Dunno where these 2 are |
-| 21 | Shellwood Gnat 4 | Ground Centre | None |  | Verified | enemy | ✓ | Dunno where these 2 are |
-| 22 | Wood Wasp 6 | Wood Wasp Nest | None |  | Verified | enemy | ✓ |  |
-| 23 | Wood Wasp 7 | Wood Wasp Nest | None |  | Verified | enemy | ✓ |  |
+| 18 | Wood Wasp 6 | Wood Wasp Nest | None |  | Verified | enemy | ✓ |  |
+| 19 | Wood Wasp 7 | Wood Wasp Nest | None |  | Verified | enemy | ✓ |  |
+| 20 | Fishing Spot 1 — Shellwood Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 
 Add more subrooms and checks,
 the hanging shellshard things need to be added and gotta split platforms up and fix logic so faydown or the elevator isnt required
+
+All the shellwood gnats in this scene are either tied to the walking/flying armored variants, which share a journal definition, or are attached to a pondskipper that has it disabled in the FSM.
 
 ## Room Images
 

@@ -53,6 +53,9 @@
 | 6 | Pokenabbin 1 | Right Exit | None |  | Verified | enemy | ✓ |  |
 | 7 | Pokenabbin 2 | Right Exit | None |  | Verified | enemy | ✓ |  |
 | 8 | Driznarga 1 | Lower Centre Platform | none |  | Verified | enemy | ✓ |  |
+| 9 | Sandcarver 1 | Left Exit | Combat requirements |  | Verified | enemy |  |  |
+| 10 | Sandcarver 2 | Lower Centre Platform | Combat requirements |  | Verified | enemy |  |  |
+| 11 | Sandcarver 3 | Right Exit | Combat requirements |  | Verified | enemy |  |  |
 
 ## Room Images
 

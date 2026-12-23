@@ -19,6 +19,7 @@
 | S9 | Clawline Shrine Rafter | ✓ |
 | S10 | Cogfly Airspace 1 | ✓ |
 | S11 | Cogfly Airspace 2 | ✓ |
+| S12 | Fishing Spot 1 | ✓ |
 
 - **Arena:** Arena activated by Clawline Ring
 
@@ -74,24 +75,26 @@
 | 2 | Underworks: Shard Bundle #2 | Shard Bundle Check | Nothing. |  | Verified | collectible | ✓ |  |
 | 3 | Clawline Ring | Arena | Clawline Either |  | Verified | switch | ✓ |  |
 | 4 | Silk Spools | Clawline Entrance Rafter | none (attack) |  | Verified | resource | ✓ |  |
-| 5 | Underworks Clawline Gauntlet | Arena | Activate Clawline Ring AND Combat Requirements |  | Verified | gauntlet | ✓ |  |
-| 6 | Cogwork Underfly 1 | Cogfly Airspace 2 | Prereq Clawline Pickup |  | Verified | enemy | ✓ | Spawn conditions: hasHarpoonDash=true |
-| 7 | Cogwork Underfly 2 | Cogfly Airspace 1 | Prereq Clawline Pickup |  | Verified | enemy | ✓ | Spawn conditions: hasHarpoonDash=true |
-| 8 | Cogwork Underfly 3 | Cogfly Airspace 2 | Prereq Clawline Pickup |  | Verified | enemy | ✓ | Spawn conditions: hasHarpoonDash=true |
-| 9 | Underscrub 1 | Arena | none |  | Verified | enemy | ✓ |  |
-| 10 | Undersweep 1 | Arena | none |  | Verified | enemy | ✓ |  |
-| 11 | Underloft 1 | Arena | none |  | Verified | enemy | ✓ |  |
-| 12 | Underpoke 1 | Arena | none |  | Verified | enemy | ✓ |  |
-| 13 | Undercrank 1 | Arena | none |  | Verified | enemy | ✓ |  |
-| 14 | Cogwork Hauler 1 | Arena | none |  | Verified | enemy | ✓ |  |
-| 15 | Cogwork Hauler 2 | Arena | none |  | Verified | enemy | ✓ |  |
-| 16 | Cogwork Hauler 3 | Arena | none |  | Verified | enemy | ✓ |  |
-| 17 | Cogwork Hauler 4 | Arena | none |  | Verified | enemy | ✓ |  |
-| 18 | Cogwork Hauler 5 | Arena | none |  | Verified | enemy | ✓ |  |
-| 19 | Underpoke 2 | Clawline Shrine Rafter | none |  | Verified | enemy | ✓ |  |
-| 20 | Void Mass 1 | Clawline Statue | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 21 | Underpoke 3 | Clawline Statue | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 22 | Underloft 2 | Clawline Statue | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 5 | Fishing Spot 1 — Lava Cauldron Core | Fishing Spot 1 | go lava fishing |  |  | reelbugs | ✓ |  |
+| 6 | Pristine Core | Metalwork Barge | go lava fishing | TODO | Needs verification | collectible |  |  |
+| 7 | Underworks Clawline Gauntlet | Arena | Activate Clawline Ring AND Combat Requirements |  | Verified | gauntlet | ✓ |  |
+| 8 | Cogwork Underfly 1 | Cogfly Airspace 2 | Prereq Clawline Pickup |  | Verified | enemy | ✓ | Spawn conditions: hasHarpoonDash=true |
+| 9 | Cogwork Underfly 2 | Cogfly Airspace 1 | Prereq Clawline Pickup |  | Verified | enemy | ✓ | Spawn conditions: hasHarpoonDash=true |
+| 10 | Cogwork Underfly 3 | Cogfly Airspace 2 | Prereq Clawline Pickup |  | Verified | enemy | ✓ | Spawn conditions: hasHarpoonDash=true |
+| 11 | Underscrub 1 | Arena | none |  | Verified | enemy | ✓ |  |
+| 12 | Undersweep 1 | Arena | none |  | Verified | enemy | ✓ |  |
+| 13 | Underloft 1 | Arena | none |  | Verified | enemy | ✓ |  |
+| 14 | Underpoke 1 | Arena | none |  | Verified | enemy | ✓ |  |
+| 15 | Undercrank 1 | Arena | none |  | Verified | enemy | ✓ |  |
+| 16 | Cogwork Hauler 1 | Arena | none |  | Verified | enemy | ✓ |  |
+| 17 | Cogwork Hauler 2 | Arena | none |  | Verified | enemy | ✓ |  |
+| 18 | Cogwork Hauler 3 | Arena | none |  | Verified | enemy | ✓ |  |
+| 19 | Cogwork Hauler 4 | Arena | none |  | Verified | enemy | ✓ |  |
+| 20 | Cogwork Hauler 5 | Arena | none |  | Verified | enemy | ✓ |  |
+| 21 | Underpoke 2 | Clawline Shrine Rafter | none |  | Verified | enemy | ✓ |  |
+| 22 | Void Mass 1 | Clawline Statue | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 23 | Underpoke 3 | Clawline Statue | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 24 | Underloft 2 | Clawline Statue | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 
 ## Notes
 

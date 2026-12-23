@@ -20,7 +20,7 @@
 | B | bot1 | Base | [Whispering Vaults Hell (Library_04)](../whispering-vaults/whispering-vaults-hell.md) | T | activate Whispering Vaults: Break Wall #5 Up IN whispering vaults hub area |  | Verified | ✓ | only breakable in whispering vaults |
 | T | top1 | Top Platform | [Songclave Tube (Song_Enclave_Tube)](songclave-tube.md) | B | none |  | Verified | ✓ |  |
 | D | door1 | Base | [Songclave Bellshrine (Bellshrine_Enclave)](songclave-bellshrine.md) | L | none |  | Verified | ✓ |  |
-| WW | wish wall | Base | [Songclave Wish Wall](../wish-menus/songclave-wish-wall.md) | SC | complete Meet the Caretaker AND ((prereq Lace Second Encounter IN choral chambers eastern shaft) OR (prereq Lace Second Encounter IN grand bellway shaft)) |  | Verified | ✓ |  |
+| WW | wish wall | Base | [Songclave Wish Wall](../wish-shop-menus/songclave-wish-wall.md) | SC | complete Meet the Caretaker AND ((prereq Lace Second Encounter IN choral chambers eastern shaft) OR (prereq Lace Second Encounter IN grand bellway shaft)) |  | Verified | ✓ |  |
 
 ## Subroom Connections
 

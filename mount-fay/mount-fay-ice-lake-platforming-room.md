@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | S1 | Left Ledge | ✓ |
 | S2 | Right Ledge | ✓ |
+| S3 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -24,6 +25,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | IL | Ice Lake | Left Ledge | Right Ledge | ( ( Clawline Left AND ( Swim OR Faydown Cloak OR Drifters Cloak OR Cling Grip Left ) ) AND intended Pogo off mnemonid )  OR (hard [wanderer,hunter] voltwater pogo x 5 AND faydown AND drifters AND (cbt [hunter,wanderer] pogo AND dash left)) |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11  Ledge grabs are not accounted, same as easy, but viable damage boosts. -Hutyrix 18/11 |
 | IL | Ice Lake | Right Ledge | Left Ledge | ( ( Clawline Right AND ( Swim OR Faydown Cloak OR Drifters Cloak OR Cling Grip Right ) ) AND intended Pogo OFF Mnemonid )  OR (hard [hunter,wanderer] voltwater pogo x 5 AND faydown AND drifters AND attack right AND (cbt [hunter,wanderer] pogo OR dash right)) |  | Verified | ✓ | ( Clawline Right AND ( Swim OR Faydown Cloak OR Drifters Cloak OR Cling Grip Right ) ) AND easy Pogo off mnemonid |
+| F1 | Fishing one | Left Ledge | Fishing Spot 1 | none |  | Verified | ✓ |  |
+| F2 | Fishing two | Right Ledge | Fishing Spot 1 | None |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -36,6 +39,7 @@
 | 5 | Mnemonid 5 | Right Ledge | ( Clawline Right AND ( Swim OR Faydown Cloak OR Drifters Cloak OR Cling Grip Right ) ) AND intended Pogo OFF Mnemonid |  | Verified | enemy | ✓ |  |
 | 6 | Mnemonid 6 | Right Ledge | ( Clawline Right AND ( Swim OR Faydown Cloak OR Drifters Cloak OR Cling Grip Right ) ) AND intended Pogo OFF Mnemonid |  | Verified | enemy | ✓ |  |
 | 7 | Mnemonid 7 | Left Ledge | none |  | Verified | enemy | ✓ | old syntax: ( Clawline Left AND ( Swim OR Faydown Cloak OR Drifters Cloak OR Cling Grip Left ) ) AND intended Pogo off mnemonid |
+| 8 | Fishing Spot 1 — Peak Mid | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

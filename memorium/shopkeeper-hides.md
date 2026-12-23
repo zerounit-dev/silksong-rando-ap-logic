@@ -29,7 +29,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| H | hidden area | Entrance | Main Area | silk soar OR (faydown cloak AND (cling grip either OR easy scuttlebrace)) |  | Verified | ✓ |  |
+| H | hidden area | Entrance | Main Area | silk soar OR (faydown cloak AND (cling grip either OR easy scuttlebrace)) OR (cling grip right AND flea brew AND proficient movement) |  | Verified | ✓ |  |
 | H2 | hidden area other way | Main Area | Entrance | (cling grip left AND (proficient movement OR faydown cloak OR medium enemy pogo off drapemite))  OR (faydown cloak AND (medium pogo off drapemite OR easy scuttlebrace)) |  | Verified | ✓ | prob could do a scuttle and enemy pogo here |
 | F | fall | Memorium exit | Main Area | nada |  | Verified | ✓ |  |
 | C | climb | Main Area | Memorium exit | silk soar x 1 OR (cling grip  right AND (faydown OR hard pogo off drapemite)) |  | Verified | ✓ | this could use some improvements but im focusing on memorium karak rn and will come back later for this - heric |

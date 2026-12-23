@@ -30,16 +30,20 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PS | platform switch | middle area | upper left area | activate platform switch OR (faydown AND cling grip left) OR silk soar |  | Verified | ✓ |  |
+| PS | platform switch | middle area | upper left area | activate platform switch OR ((faydown OR hard flea brew stall 2) AND cling grip left) OR silk soar |  | Verified | ✓ |  |
 | PS | platform switch | upper left area | middle area | none (falling) |  | Verified | ✓ |  |
 | L1 | ledges 1 | check alcove | middle area | ledge grab either OR cling grip either OR faydown OR easy scuttlebrace OR silk soar |  | Verified | ✓ |  |
 | L1 | ledges 1 | middle area | check alcove | none (falling) |  | Verified | ✓ |  |
-| L2 | ledges 2 | jail area | check alcove | cling grip left OR ( ledge grab left AND ( ledge grab right OR cling grip right ) ) OR faydown OR easy scuttlebrace OR silk soar OR easy shaman pogo |  | Verified | ✓ |  |
+| L2 | ledges 2 | jail area | check alcove | cling grip left OR ( ledge grab left AND ( ledge grab right OR cling grip right ) ) OR faydown OR easy scuttlebrace OR silk soar OR easy [seafarer,shaman] pogo OR ( elite ball knowledge AND cling grip right ) OR medium delvers drill stall x 3 |  | Verified | ✓ | updated Dec 22, 2026 ~Hutyrix |
 | L2 | ledges 2 | check alcove | jail area | none (falling) |  | Verified | ✓ |  |
 | SL | switch access left | upper left area | upper switch | none |  | Verified | ✓ |  |
 | SR | switch access right | upper right area | upper switch | none |  | Verified | ✓ |  |
-| UC | upper crossing | upper left area | upper right area | activate platform switch OR run OR dash right OR drifters OR faydown OR ledge grab right OR clawline right OR sharpdart OR easy [ beast, reaper, hunter, architect ] pogo OR easy [ wanderer ] charge OR flea brew |  | Verified | ✓ | cling grip is really fussy when jumping from this direction. couldn't get it to work - hero, 10/29 |
-| UC | upper crossing | upper right area | upper left area | activate platform switch OR run OR dash left OR drifters OR faydown OR ledge grab left OR cling grip right OR clawline left OR sharpdart OR easy [ beast, reaper, hunter, architect ] pogo OR easy [ wanderer ] charge OR flea brew |  | Verified | ✓ | a million stalls probably work across the gap, but it doesn't matter until switch rando |
+| UC | upper crossing | upper left area | upper right area | activate platform switch OR run OR dash right OR drifters OR faydown OR ledge grab right OR clawline right OR sharpdart OR easy [ beast, reaper, hunter, architect, seafarer] pogo OR easy [ wanderer ] charge OR flea brew |  | Verified | ✓ | cling grip is really fussy when jumping from this direction. couldn't get it to work - hero, 10/29 |
+| UC | upper crossing | upper right area | upper left area | activate platform switch OR run OR dash left OR drifters OR faydown OR ledge grab left OR cling grip right OR clawline left OR sharpdart OR easy [ beast, reaper, hunter, architect, seafarer ] pogo OR easy [ wanderer ] charge OR flea brew |  | Verified | ✓ | a million stalls probably work across the gap, but it doesn't matter until switch rando |
+| ASL | ascendleft | jail area | upper left area | silk soar |  | Verified |  |  |
+| ASR | ascendright | jail area | upper right area | silk soar |  | Verified |  |  |
+| ASL | ascendleft | upper left area | jail area | none |  | Verified |  |  |
+| ASR | ascendright | upper right area | jail area | none |  | Verified |  |  |
 
 ## Check Locations
 

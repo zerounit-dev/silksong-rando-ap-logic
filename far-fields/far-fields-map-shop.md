@@ -15,6 +15,7 @@
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L | left1 | shakra's far off bazaar | [Far Fields Wind Shaft (Bone_East_07)](far-fields-wind-shaft.md) | R5 | none |  | Verified | ✓ |  |
+| MS | map shop | shakra's far off bazaar | [Shakra Shop](../wish-shop-menus/shakra-shop.md) | FF | none |  | Verified | ✓ | not a real transition - virtual transition to represent shakra shop access  all shop requirements within, including soul |
 
 ## Subroom Connections
 
@@ -22,9 +23,7 @@ No subroom connections defined.
 
 ## Check Locations
 
-| No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | map purchase far fields | shakra's far off bazaar | none |  | Verified | collectible | ✓ | shakra shop |
+No check locations defined.
 
 ## Room Images
 

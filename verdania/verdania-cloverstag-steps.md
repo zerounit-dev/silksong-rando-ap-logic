@@ -18,6 +18,10 @@
 | S8 | Upper Cloverstag Steps | ✓ |
 | S9 | Top Exit | ✓ |
 | S10 | Cloverstag Wall | ✓ |
+| S11 | Fishing Spot 1 | ✓ |
+| S12 | Fishing Spot 2 | ✓ |
+| S13 | Fishing Spot 3 | ✓ |
+| S14 | Fishing Spot 4 | ✓ |
 
 - **Cloverstag Wall:** Why on earth did i need to make this its own subroom team cherry
 
@@ -62,21 +66,26 @@
 | 1 | Verdania Essence 9 | Essence Shrine | easy pogo off nuphar OR Faydown Cloak OR Swim OR Clawline Right |  | Verified | collectible | ✓ |  |
 | 2 | Verdania Essence 10 | Hidden Room | Swim AND ( Silk Soar OR Faydown Cloak ) |  | Verified | collectible | ✓ |  |
 | 3 | Cloverstag Wall | Cloverstag Wall | Needle down OR Needle up OR needle Right |  | Verified | blockade | ✓ |  |
-| 4 | Leaf Roller 1 | Upper Cloverstag Steps | None | TODO | Verified | enemy | ✓ |  |
-| 5 | Pendra 1 | Lower Pendra Plaforms | None | TODO | Verified | enemy | ✓ |  |
-| 6 | Pendra 2 | Lower Pendra Plaforms | None | TODO | Verified | enemy | ✓ |  |
-| 7 | Leaf Roller 2 | Leaf Roller Platform | None | TODO | Verified | enemy | ✓ |  |
-| 8 | Pendra 3 | Upper Pendra Platform | None | TODO | Verified | enemy | ✓ |  |
-| 9 | Cloverstag 1 | Ground Level Left | None | TODO | Verified | enemy | ✓ | Seems to kill itself often before player can |
-| 10 | Cloverstag 2 | Upper Cloverstag Steps | None | TODO | Verified | enemy | ✓ |  |
-| 11 | Cloverstag 3 | Leaf Roller Platform | Invalid | TODO | Verified | enemy | ✓ | Just doesnt exist even on several reloads to check rng |
-| 12 | Cloverstag 4 | Ground Level Right | None | TODO | Verified | enemy | ✓ |  |
-| 13 | Nuphar 1 | Ground Level Right | None | TODO | Verified | enemy | ✓ |  |
-| 14 | Nuphar 2 | Ground Level Left | None | TODO | Verified | enemy | ✓ |  |
-| 15 | Nuphar 3 | Ground Level Left | None | TODO | Verified | enemy | ✓ |  |
-| 16 | Nuphar 4 | Hidden Room | None | TODO | Verified | enemy | ✓ | think this one is scripted not to be hostile |
-| 17 | Leaf Glider 1 | Ground Level Right | None | TODO | Verified | enemy | ✓ |  |
-| 18 | Leaf Glider 2 | Ground Level Right | None | TODO | Verified | enemy | ✓ |  |
+| 4 | Lost Silkgrapefruit Plant 5 | Leaf Roller Platform | ledge grab right OR cling grip right OR faydown OR silk soar OR medium pogo off leaf roller |  | Verified | resource | ✓ |  |
+| 5 | Leaf Roller 1 | Upper Cloverstag Steps | None |  | Verified | enemy | ✓ |  |
+| 6 | Pendra 1 | Lower Pendra Plaforms | None |  | Verified | enemy | ✓ |  |
+| 7 | Pendra 2 | Lower Pendra Plaforms | None |  | Verified | enemy | ✓ |  |
+| 8 | Leaf Roller 2 | Leaf Roller Platform | None |  | Verified | enemy | ✓ |  |
+| 9 | Pendra 3 | Upper Pendra Platform | None |  | Verified | enemy | ✓ |  |
+| 10 | Cloverstag 1 | Ground Level Left | None |  | Verified | enemy | ✓ | Seems to kill itself often before player can |
+| 11 | Cloverstag 2 | Upper Cloverstag Steps | None |  | Verified | enemy | ✓ |  |
+| 12 | Cloverstag 3 | Leaf Roller Platform | Invalid |  | Verified | enemy | ✓ | Just doesnt exist even on several reloads to check rng |
+| 13 | Cloverstag 4 | Ground Level Right | None |  | Verified | enemy | ✓ |  |
+| 14 | Nuphar 1 | Ground Level Right | None |  | Verified | enemy | ✓ |  |
+| 15 | Nuphar 2 | Ground Level Left | None |  | Verified | enemy | ✓ |  |
+| 16 | Nuphar 3 | Ground Level Left | None |  | Verified | enemy | ✓ |  |
+| 17 | Nuphar 4 | Hidden Room | None |  | Verified | enemy | ✓ | think this one is scripted not to be hostile |
+| 18 | Leaf Glider 1 | Ground Level Right | None |  | Verified | enemy | ✓ |  |
+| 19 | Leaf Glider 2 | Ground Level Right | None |  | Verified | enemy | ✓ |  |
+| 20 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 21 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 22 | Fishing Spot 3 — Verdania | Fishing Spot 3 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 23 | Fishing Spot 4 — Verdania | Fishing Spot 4 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

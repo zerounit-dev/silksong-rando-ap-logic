@@ -33,8 +33,8 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | forebrothers boss fight | boss area | Combat Requirements |  | Verified | boss | ✓ |  |
-| 2 | Dock Guard Thrower 1 | boss area | none |  | Verified | boss | ✓ | last to spawn  FSM Boolean flags: defeatedDockForemen, encounteredDockForemen |
-| 3 | Dock Guard Slasher 1 | boss area | none |  | Verified | boss | ✓ | first to spawn  FSM Boolean flags: defeatedDockForemen, encounteredDockForemen |
+| 2 | Dock Guard Thrower 1 | boss area | none |  | Verified | miniboss | ✓ | last to spawn  FSM Boolean flags: defeatedDockForemen, encounteredDockForemen |
+| 3 | Dock Guard Slasher 1 | boss area | none |  | Verified | miniboss | ✓ | first to spawn  FSM Boolean flags: defeatedDockForemen, encounteredDockForemen |
 | 4 | Flintstone Flyer 1 | boss area | none |  | Verified | enemy | ✓ | second to spawn  FSM Boolean flags: defeatedDockForemen, encounteredDockForemen |
 | 5 | Smokerock Sifter 1 | boss area | none |  | Verified | enemy | ✓ | third to spawn  FSM Boolean flags: defeatedDockForemen, encounteredDockForemen |
 | 6 | Flintstone Flyer 2 | boss area | none |  | Verified | enemy | ✓ | fourth to spawn  FSM Boolean flags: defeatedDockForemen, encounteredDockForemen |

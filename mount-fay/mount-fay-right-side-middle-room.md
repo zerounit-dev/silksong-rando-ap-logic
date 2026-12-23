@@ -23,14 +23,14 @@
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| C1 | top1 | Top | [FayForn (Peak_08b)](fayforn.md) | F1 | None |  | Verified | ✓ |  |
 | C2 | top2 | Top | [FayForn (Peak_08b)](fayforn.md) | F2 | Silk Soar |  | Verified | ✓ |  |
-| F5 | bot5 | Bottom | [Mount Fay Entrance (Peak_01)](mount-fay-entrance.md) | DU | INVALID |  | Verified | ✓ | Doesnt Have an inverse |
 | C3 | top3 | Top | [FayForn (Peak_08b)](fayforn.md) | F3 | Silk Soar |  | Verified | ✓ |  |
 | F1 | bot1 | Bottom | [Mount Fay Entrance (Peak_01)](mount-fay-entrance.md) | C1 | None |  | Verified | ✓ |  |
-| C1 | top1 | Top | [FayForn (Peak_08b)](fayforn.md) | F1 | None |  | Verified | ✓ |  |
 | F2 | bot2 | Bottom | [Mount Fay Entrance (Peak_01)](mount-fay-entrance.md) | C2 | None |  | Verified | ✓ |  |
-| F4 | bot4 | Bottom | [Mount Fay Entrance (Peak_01)](mount-fay-entrance.md) | C4 | None |  | Verified | ✓ |  |
 | F3 | bot3 | Bottom | [Mount Fay Entrance (Peak_01)](mount-fay-entrance.md) | C3 | None |  | Verified | ✓ |  |
+| F4 | bot4 | Bottom | [Mount Fay Entrance (Peak_01)](mount-fay-entrance.md) | C4 | None |  | Verified | ✓ |  |
+| F5 | bot5 | Bottom | [Mount Fay Entrance (Peak_01)](mount-fay-entrance.md) | DU | INVALID |  | Verified | ✓ | Doesnt Have an inverse |
 
 ## Subroom Connections
 
@@ -56,8 +56,8 @@
 | 5 | Pinstress Boss Fight | Pinstress Arena | ( complete Fatal Resolve Wish Promised IN Windy Pinstress Room OR (  complete Fatal Resolve Wish Promised IN Bellhart Wish Wall AND complete Read Pinstress Note IN Windy Pinstress Room ) ) AND Combat Requirements |  | Verified | boss | ✓ | confirmed that you need to read the note if you start from the wish wall  Spawn conditions: Pinstress Battle accepted=true, Pinstress Battle completed=false FSM Boolean flags: visitedIceCore |
 | 6 | Fatal Resolve Wish Granted | Pinstress Arena | defeat Pinstress Boss Fight |  | Verified | event | ✓ |  |
 | 7 | Pin Badge | Pinstress Arena | complete Pinstress Boss Fight |  | Verified | collectible | ✓ |  |
-| 8 | Driftlin 1 | Pinstress Arena | None | TODO | Verified | enemy | ✓ | FSM Boolean flags: visitedIceCore |
-| 9 | Driftlin 2 | Pinstress Arena | None | TODO | Verified | enemy | ✓ | FSM Boolean flags: visitedIceCore |
+| 8 | Driftlin 1 | Pinstress Arena | None |  | Verified | enemy | ✓ | FSM Boolean flags: visitedIceCore  doesn't seem to affect logic - hero, 12/19 |
+| 9 | Driftlin 2 | Pinstress Arena | None |  | Verified | enemy | ✓ | FSM Boolean flags: visitedIceCore  doesn't seem to affect logic - hero, 12/19 |
 | 10 | Driftlin 3 | Top | None |  | Verified | enemy | ✓ |  |
 | 11 | Driftlin 4 | Top | None |  | Verified | enemy | ✓ |  |
 | 12 | Driftlin 5 | Pinstress Arena | None |  | Verified | enemy | ✓ |  |

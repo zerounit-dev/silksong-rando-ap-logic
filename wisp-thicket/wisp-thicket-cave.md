@@ -44,7 +44,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Wisp Thicket - Shell shard Cache that is a bit shy hidden from the others | lower platform | nothing |  | Verified | collectible | ✓ |  |
 | 2 | Wisp Thicket - Shell shard Cache doesnt respect shy cache space | lower platform | nothing |  | Verified | collectible | ✓ |  |
-| 3 | wisp Thicket - Tc thgouth it was funny and added many in this silver room | silver room | nothing |  | Verified | collectible | ✓ |  |
+| 3 | wisp Thicket - Tc thought it was funny and added many in this silver room | silver room | nothing |  | Verified | collectible | ✓ |  |
 | 4 | wisp Thicket - The other shellshard cache | silver room | nothing |  | Verified | collectible | ✓ |  |
 | 5 | wisp Thicket - The other other shellshard cache | silver room | nothing |  | Verified | collectible | ✓ |  |
 | 6 | wisp Thicket - The other other other shellshard cache | silver room | nothing |  | Verified | collectible | ✓ |  |

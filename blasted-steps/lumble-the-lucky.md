@@ -2,7 +2,7 @@
 
 **Game ID:** Coral_33
 
-**Contributors:** skai
+**Contributors:** skai, hutyrix
 
 ## Subrooms
 
@@ -22,14 +22,18 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Magnetite Dice |  | ( Complete Bankrupt Lumble OR Prereq Clawline Pickup IN Underworks Clawline Room OR Prereq THE cogwork dancers boss fight ) AND ( Act 1 OR Act 2 ) |  | Verified | collectible | ✓ |  |
-| 2 | Bankrupt Lumble |  | None |  | Verified | event | ✓ |  |
-| 3 | Lost Garmond Boss Fight |  | complete THE Hero's Call Wish Promised AND Combat Requirements | TODO | Verified | boss | ✓ |  |
+| 1 | Magnetite Dice |  | Normal World  AND ( Complete Bankrupt Lumble OR Prereq Clawline Pickup IN Underworks Clawline Room OR Prereq THE cogwork dancers boss fight ) |  | Verified | collectible | ✓ | sold by grindle if not picked up before act 3 |
+| 2 | Bankrupt Lumble |  | spend 4 rosaries |  | Verified | event | ✓ | gambling |
+| 3 | Lost Garmond Boss Fight |  | complete THE Hero's Call Wish Promised AND Combat Requirements |  | Verified | boss | ✓ |  |
 | 4 | Hero's Call Wish Granted |  | defeat Lost Garmond Boss Fight |  | Verified | event |  |  |
-| 5 | Hero's Memento |  | defeat Lost Garmond Boss Fight |  | Verified | collectible |  |  |
-| 6 | Elder Pilgrim 1 |  | act 3 |  | Verified | enemy | ✓ |  |
-| 7 | Winged Pilgrim 1 |  | act 3 |  | Verified | enemy | ✓ |  |
-| 8 | Pilgrim Hiker 1 |  | act 3 |  | Verified | enemy | ✓ |  |
+| 5 | Hero's Memento |  | defeat Lost Garmond Boss Fight |  | Verified | collectible | ✓ |  |
+| 6 | Elder Pilgrim 1 |  | Thread World |  | Verified | enemy | ✓ |  |
+| 7 | Winged Pilgrim 1 |  | Thread World |  | Verified | enemy | ✓ |  |
+| 8 | Pilgrim Hiker 1 |  | Thread World |  | Verified | enemy | ✓ |  |
+
+## Notes
+
+Magnetite dice gambling now requires Renewable Rosaries flag - Hutyrix, Dec 14 2026.
 
 ## Room Images
 

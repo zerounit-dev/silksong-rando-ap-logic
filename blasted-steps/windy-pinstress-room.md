@@ -25,6 +25,7 @@ No subroom connections defined.
 | 1 | Needle Strike |  | Nothing |  | Verified | collectible | ✓ |  |
 | 2 | Read Pinstress Note |  | act 3 AND have needle strike AND have silk soar |  | Verified | logic-point | ✓ | technically lore, but not really |
 | 3 | Fatal Resolve Wish Promised |  | after Read Pinstress Note |  | Verified | event | ✓ | can be accepted at the wish wall, but hornet has to read the note first anyway, so functionally it doesn't matter |
+| 4 | Pinstress Bench |  | none |  | Verified | bench | ✓ |  |
 
 ## Room Images
 

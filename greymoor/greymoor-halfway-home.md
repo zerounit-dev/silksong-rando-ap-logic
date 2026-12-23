@@ -26,14 +26,15 @@ No subroom connections defined.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Halfwat Home - Memory Locket |  | silk soar OR (faydown cloak AND (ledge grab left OR cling grip left OR easy beast needle strike OR proficient movement)) |  | Verified | collectible | ✓ |  |
 | 2 | Bugs of Pharloom - Tool Pouch |  | complete Wish: Bugs of Pharloom |  | Verified | event | ✓ |  |
-| 3 | Greymoor - Nuu's Scrolls |  | silk soar OR faydown cloak OR ledge grab both OR cling grip both |  | Verified | lore | ✓ | Nuu must not be present in halfway home, according to the wiki she has a 50% chance to not appear but its garanteed that she leaves after certain bosses are defeated: the Skull Tyrant in the Marrow, one of the Great Conchflies in Blasted Steps, Sister Splinter in Shellwood, and Voltvyrm in Voltnest |
-| 4 | Wish: Bugs of Pharloom |  | silk soar OR faydown cloak OR ledge grab both OR cling grip both |  | Verified | event | ✓ |  |
+| 3 | Greymoor - Nuu's Scrolls |  | silk soar OR faydown cloak OR ledge grab right OR cling grip right OR easy shaman pogo OR medium delvers drill stall |  | Verified | lore | ✓ | Nuu must not be present in halfway home, according to the wiki she has a 50% chance to not appear but its garanteed that she leaves after certain bosses are defeated: the Skull Tyrant in the Marrow, one of the Great Conchflies in Blasted Steps, Sister Splinter in Shellwood, and Voltvyrm in Voltnest |
+| 4 | Wish: Bugs of Pharloom |  | silk soar OR faydown cloak OR ledge grab right OR cling grip right OR easy shaman pogo OR medium delvers drill stall |  | Verified | event | ✓ |  |
 | 5 | pressure plate |  | none (pressure switch) |  | Verified | switch | ✓ |  |
-| 6 | Crawbug Clearing Wish Promised |  | defeat THE boss widow |  | Verified | event |  | can be accepted here or at the wish board |
+| 6 | Crawbug Clearing Wish Promised |  | defeat THE boss widow |  | Verified | event | ✓ | can be accepted here or at the wish board |
 | 7 | Crawbug Clearing Wish Granted |  | complete Crawbug Clearing Wish Promised AND Get 25 Ragpelts |  | Verified | event |  |  |
-| 8 | Greymoor Crafting Kit |  | complete Crawbug Clearing Wish Granted |  | Verified | collectible |  |  |
-| 9 | Creige Thread memory |  | normal world spawn AND needolin |  | Verified | lore | ✓ |  |
-| 10 | sad Creige Thread memory |  | black thread world spawn AND needolin |  | Verified | lore | ✓ |  |
+| 8 | Greymoor Crafting Kit |  | complete Crawbug Clearing Wish Granted |  | Verified | collectible | ✓ |  |
+| 9 | Creige Thread memory |  | normal world spawn AND needolin |  | Verified | lore |  |  |
+| 10 | sad Creige Thread memory |  | black thread world spawn AND needolin |  | Verified | lore |  |  |
+| 11 | Halfway Home Bench |  | silk soar OR faydown OR ledge grab right OR cling grip right OR easy shaman pogo OR medium delvers drill stall  OR medium beast heal stall |  | Verified | bench | ✓ |  |
 
 ## Room Images
 

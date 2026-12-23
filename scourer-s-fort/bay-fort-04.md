@@ -33,7 +33,7 @@ No subroom connections defined.
 | 10 | Scourer Rigfly 3 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
 | 11 | Scourer Cannoneer 4 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
 | 12 | Scourer Hookswain 5 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
-| 13 | Silk Grub Large Cocoon |  |  |  |  |  | ✓ |  |
+| 13 | Silk Grub Large Cocoon |  |  | TODO |  |  | ✓ | ??? it's just a silkeater |
 
 ## Room Images
 

@@ -33,11 +33,12 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Putrified Ducts - Bellway Bench | Bellway | None |  | Verified | bench | ✓ |  |
+| 1 | Ducts Bellway Bench | Bellway | prereq Ducts Bellway Bench Lock |  | Verified | bench | ✓ |  |
 | 2 | Flea: Putrified Ducts - Vog | Vog Camp | None |  | Verified | collectible | ✓ |  |
-| 3 | Bellway: Putrified Ducts | Bellway | Unlock Bellway Rosary Lock |  | Verified | travel | ✓ |  |
+| 3 | Bellway: Putrified Ducts | Bellway | Unlock Putrified Ducts Bellway Lock |  | Verified | travel | ✓ |  |
 | 4 | Vog Floor | Vog Camp | None |  | Verified | blockade | ✓ |  |
-| 5 | Bellway Rosary Lock | Bellway | Spend 80 Rosaries |  | Verified | lock | ✓ |  |
+| 5 | Putrified Ducts Bellway Lock | Bellway | Spend 80 Rosaries |  | Verified | lock | ✓ |  |
+| 6 | Ducts Bellway Bench Lock | Bellway | Spend 60 Rosaries |  | Verified | lock | ✓ |  |
 
 ## Room Images
 

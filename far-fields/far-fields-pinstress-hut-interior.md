@@ -22,7 +22,7 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | bench |  | none |  | Verified | bench | ✓ |  |
+| 1 | Seamstress Bench |  | none |  | Verified | bench | ✓ |  |
 | 2 | flexible spines wish promised |  | none |  | Verified | event |  |  |
 | 3 | flexible spines wish granted |  | complete flexible spines wish promised AND get 25 flexible spines |  | Verified | event |  |  |
 | 4 | drifters cloak |  | complete flexible spines wish granted |  | Verified | collectible |  |  |

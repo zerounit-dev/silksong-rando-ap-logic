@@ -31,6 +31,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Pokenabbin 1 | Left Exit | Cling grip both AND ( Clawline left OR ( Faydown Cloak AND ( Dash left OR Sharpdart OR Drifters Cloak ) ) ) |  | Verified | enemy | ✓ |  |
 | 2 | Pokenabbin 2 | Right Exit | Clawline Right AND ( Drifters Cloak OR easy Shaman Crest pogo ) AND ( Cling grip either OR Silk Soar ) |  | Verified | enemy | ✓ |  |
+| 3 | Sandcarver 1 | Right Exit | Combat requirements |  | Verified | enemy |  |  |
+| 4 | Sandcarver 2 | Left Exit | Combat requirements |  | Verified | enemy |  |  |
 
 ## Room Images
 

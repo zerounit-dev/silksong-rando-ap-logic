@@ -56,7 +56,7 @@
 | F2 | fall 2 | tiny platform | middle section | nothing |  | Verified | ✓ |  |
 | F2 | fall 2 | middle section | tiny platform | silk soar |  | Verified | ✓ |  |
 | H1 | hanging rosaries 1 | rosaries room | hanging rosaries | none |  | Verified |  |  |
-| H2 | hanging rosaries 2 | lower section | hanging rosaries | elite ball knowledge AND CBT glitch AND cbt curveclaw use (see [Curveclaw glitched tool snipe](https://youtu.be/oQgKAf0Nm7o)) |  | Verified |  | Thank you, Nio |
+| H2 | hanging rosaries 2 | lower section | hanging rosaries | elite ball knowledge AND hard glitch AND hard curveclaw use (see [Curveclaw glitched tool snipe](https://youtu.be/oQgKAf0Nm7o)) |  | Verified |  | Thank you, Nio |
 
 ## Check Locations
 

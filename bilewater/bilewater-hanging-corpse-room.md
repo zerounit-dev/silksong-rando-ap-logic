@@ -11,6 +11,8 @@
 | S1 | left | ✓ |
 | S2 | right | ✓ |
 | S3 | top wall | ✓ |
+| S4 | Fishing Spot 1 | ✓ |
+| S5 | Fishing Spot 2 | ✓ |
 
 ## Room Transitions
 
@@ -37,6 +39,9 @@
 | 1 | Stilkin Trapper 1 | left | invalid |  | Verified | enemy | ✓ | swampMuckmanTallInvades == true  Spawn conditions: swampMuckmanTallInvades=true |
 | 2 | Miremite 1 | top wall | none |  | Verified | enemy | ✓ |  |
 | 3 | Miremite 2 | left | none |  | Verified | enemy | ✓ |  |
+| 4 | muckmaggot | left | Combat requirements |  | Verified | enemy |  |  |
+| 5 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 6 | Fishing Spot 2 — Swamp Bilewater High | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

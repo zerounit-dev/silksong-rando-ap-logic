@@ -14,6 +14,7 @@
 | S4 | check platform | ✓ |
 | S5 | short platform | ✓ |
 | S6 | long platform | ✓ |
+| S7 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -40,6 +41,8 @@
 | LP | lower pasage | left section | right section | swim |  | Verified | ✓ |  |
 | BG | big gap | left section | long platform | progressive swift step 1 right OR clawline right x 1 OR sharpdart x 1 OR faydown cloak OR drifters cloak OR easy beast pogo OR ((flea brew OR swim OR easy architect needle strike) AND ledge grab right) OR medium pogo off roachcatcher |  | Verified | ✓ |  |
 | BG | big gap | long platform | left section | progressive swift step 1 left OR clawline left x 1 OR sharpdart x 1 OR faydown cloak OR drifters cloak OR easy [beast, hunter, architect, witch, reaper, shaman] pogo OR flea brew OR swim OR (medium pogo off roachcatcher) |  | Verified | ✓ |  |
+| GF1 | go fish 1 | left section | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | right section | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -56,6 +59,7 @@
 | 9 | Roachcatcher 3 | upper platform section | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 | 10 | Void Mass 1 | upper platform section | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 | 11 | Roachcatcher 4 | left section | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 12 | Fishing Spot 1 — Greymoor High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

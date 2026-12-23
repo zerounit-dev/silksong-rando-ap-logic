@@ -23,6 +23,7 @@ No subroom connections defined.
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Kratt Peeping |  | Needle UP |  | Verified | event |  |  |
+| 2 | Flea Spa |  | go fishing OR go plasmium fishing |  | Verified | reelbugs |  | junk only fishing group |
 
 ## Room Images
 

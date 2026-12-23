@@ -39,6 +39,7 @@
 | 6 | Coral Furm 3 | End | None |  | Verified | enemy | ✓ |  |
 | 7 | Coral Furm 4 | End | None |  | Verified | enemy | ✓ |  |
 | 8 | Driznit 1 | Shard Platform | None |  | Verified | enemy | ✓ |  |
+| 9 | Sandcarver | Start | Combat requirements |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

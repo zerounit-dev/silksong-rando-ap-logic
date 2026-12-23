@@ -80,8 +80,8 @@
 | 3 | Shell Shard Cache: Blasted Steps #2 | Shell Shards | proficient movement OR spike pogo OR ledge grab right OR easy beast needle strike OR easy beast pogo OR clawline right x 1 OR sharpdart x 1 OR run OR flea brew OR faydown cloak OR drifter's cloak |  | Verified | collectible | ✓ |  |
 | 4 | Shell Shard Cache: Blasted Steps #3 | Shell Shards | proficient movement OR spike pogo OR ledge grab right OR easy beast needle strike OR easy beast pogo OR clawline right x 1 OR sharpdart x 1 OR run OR flea brew OR faydown cloak OR drifter's cloak |  | Verified | collectible | ✓ |  |
 | 5 | Top Right Pit Lever | Switch | None |  | Verified | switch | ✓ |  |
-| 6 | Blasted Steps Toll Bench | Bottom Right | unlock Blasted Steps Toll Bench Lock |  | Verified | bench | ✓ |  |
-| 7 | Blasted Steps Toll Bench Lock | Bottom Right | spend 60 rosaries |  | Verified | lock | ✓ |  |
+| 6 | Lower Blasted Steps Toll Bench | Bottom Right | unlock Lower Blasted Steps Toll Bench Lock |  | Verified | bench | ✓ |  |
+| 7 | Lower Blasted Steps Toll Bench Lock | Bottom Right | spend 60 rosaries |  | Verified | lock | ✓ |  |
 | 8 | Garmond Act 3 Encounter | Platform C | Act 3 |  | Verified | event | ✓ |  |
 | 9 | Judge 1 | Platform F | none |  | Verified | enemy | ✓ |  |
 | 10 | Judge 2 | Platform G | none |  | Verified | enemy | ✓ |  |
@@ -94,6 +94,10 @@
 | 17 | Judge 3 | Platform C | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 18 | Pilgrim Hiker 1 | Platform D | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 19 | Pilgrim Hiker 2 | Left Corner | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 20 | Sandcarver 1 | Locket | Combat requirements |  | Verified | enemy |  |  |
+| 21 | Sandcarver 2 | Bottom Right | Combat requirements |  | Verified | enemy |  |  |
+| 22 | Sandcarver 3 | Platform A | Combat requirements |  | Verified | enemy |  |  |
+| 23 | Sandcarver 4 | Above Shell Shards | Combat requirements |  | Verified | enemy |  |  |
 
 ## Notes
 

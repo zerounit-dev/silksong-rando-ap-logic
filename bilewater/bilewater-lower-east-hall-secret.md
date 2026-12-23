@@ -10,6 +10,8 @@
 | --- | --- | --- |
 | S1 | lower area | ✓ |
 | S2 | upper area | ✓ |
+| S3 | Fishing Spot 1 | ✓ |
+| S4 | Fishing Spot 2 | ✓ |
 
 ## Room Transitions
 
@@ -29,10 +31,13 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Wardenfly | upper area | ( act 1 AND act 2 ) AND defeat THE Bell Beast Boss Fight AND (  after Lace Second Encounter IN Choral Chambers Eastern Shaft OR after Lace Second Encounter IN Grand Bellway Shaft ) |  | Verified | enemy | ✓ | per the wiki |
-| 2 | Get Kidnapped | upper area | after Wardenfly |  | Verified | logic-point | ✓ |  |
+| 1 | Get Kidnapped | upper area | after Wardenfly |  | Verified | logic-point | ✓ |  |
+| 2 | Wardenfly | upper area | ( act 1 AND act 2 ) AND defeat THE Bell Beast Boss Fight AND (  after Lace Second Encounter IN Choral Chambers Eastern Shaft OR after Lace Second Encounter IN Grand Bellway Shaft ) |  | Verified | enemy | ✓ | per the wiki |
 | 3 | Stilkin 1 | upper area | act 3 |  | Verified | enemy | ✓ |  |
 | 4 | Miremite 1 | lower area | none |  | Verified | enemy | ✓ |  |
+| 5 | muckmaggot | lower area | Combat requirements |  | Verified | enemy |  |  |
+| 6 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 7 | Fishing Spot 2 — Swamp Bilewater Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

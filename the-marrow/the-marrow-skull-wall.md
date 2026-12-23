@@ -29,7 +29,7 @@
 | V1 | vertical 1 | middle platform | ground floor | none (falling) |  | Verified | ✓ |  |
 | V2 | vertical 2 | middle platform | upper echelon | ledge grab either OR cling grip either OR faydown OR silk soar OR easy enemy pogo off [ caranid ] OR easy shaman pogo OR ( easy enemy pogo off skull scuttler AND easy [ reaper, architect ] pogo ) |  | Verified | ✓ |  |
 | V2 | vertical 2 | upper echelon | middle platform | none (falling) |  | Verified | ✓ |  |
-| FD | flea drop | flea platform | upper echelon | silk soar OR ( faydown AND ( ledge grab left OR cling grip either ) ) |  | Verified | ✓ |  |
+| FD | flea drop | flea platform | upper echelon | faydown AND ( ledge grab left OR cling grip either ) |  | Verified | ✓ | If you want to reach flintbeetle with soar, just go via V1 -> V2. |
 | FD | flea drop | upper echelon | flea platform | none (falling) |  | Verified | ✓ |  |
 | FC | flea crossing | ground floor | flea platform | silk soar OR ( clawline right AND easy enemy pogo off caranid ) |  | Verified | ✓ | can clawline across this gap with the help of a very cooperative enemy |
 | FC | flea crossing | flea platform | ground floor | none (falling) |  | Verified | ✓ |  |

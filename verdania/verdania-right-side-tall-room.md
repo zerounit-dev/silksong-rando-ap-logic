@@ -13,6 +13,7 @@
 | S3 | Lower Right Transition | ✓ |
 | S4 | Upper Left Transtions | ✓ |
 | S5 | Statue | ✓ |
+| S6 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -30,7 +31,7 @@
 | LL | Lower Ledge | Lower Right Transition | Lower Left Entrance | Ledge Grab Left OR Cling Grip Left OR Faydown Cloak OR Silk Soar |  | Verified | ✓ |  |
 | EP | Enemy Pool | Lower Right Transition | Lower Enemy Pool | None |  | Verified | ✓ |  |
 | EP | Enemy Pool | Lower Enemy Pool | Lower Right Transition | ( Swim AND Silk Soar ) OR Cling Grip left OR ( Faydown Cloak AND ( Easy pogo off pendra OR Ledge Grab Right OR Scuttlebrace ) ) |  | Verified | ✓ |  |
-| LC | Lower Climb | Lower Left Entrance | Upper Left Transtions | Silk Soar OR ( Cling Grip both AND ( Faydown Cloak OR ( Hard Shaman Crest Pogo AND ( clawline both OR Sharpdart ) ) ) ) |  | Verified | ✓ |  |
+| LC | Lower Climb | Lower Left Entrance | Upper Left Transtions | Silk Soar OR ( Cling Grip both AND ( (Proficient Movement AND Dash both) OR Faydown Cloak OR ( Hard Shaman Crest Pogo AND ( clawline both OR Sharpdart ) ) ) ) |  | Verified | ✓ |  |
 | LC | Lower Climb | Upper Left Transtions | Lower Left Entrance | None |  | Verified | ✓ |  |
 | UC | Upper Climb | Upper Left Transtions | Statue | Faydown Cloak OR ( Cling Grip left AND ( Hard Shaman Pogo OR Dash right OR Clawline right OR Sharpdart ) ) |  | Verified | ✓ |  |
 | UC | Upper Climb | Statue | Upper Left Transtions | None |  | Verified | ✓ |  |
@@ -40,9 +41,12 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Verdania Essence 2 | Statue | None |  | Verified | collectible |  |  |
-| 2 | Leaf Roller 1 | Lower Right Transition | None | TODO | Verified | enemy | ✓ |  |
-| 3 | Pendra 1 | Lower Enemy Pool | None | TODO | Verified | enemy | ✓ |  |
-| 4 | Nuphar 1 |  | Invalid |  | Verified | enemy | ✓ | Disabled; no activation found. |
+| 2 | Lost Silkgrapefruit Plant 1 | Lower Enemy Pool | None |  | Verified | resource | ✓ |  |
+| 3 | Lost Silkgrapefruit Plant 2 | Lower Enemy Pool | None |  | Verified | resource | ✓ |  |
+| 4 | Leaf Roller 1 | Lower Right Transition | None |  | Verified | enemy | ✓ |  |
+| 5 | Pendra 1 | Lower Enemy Pool | None |  | Verified | enemy | ✓ |  |
+| 6 | Nuphar 1 | Lower Enemy Pool | Invalid |  | Verified | enemy | ✓ | Disabled; no activation found. |
+| 7 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

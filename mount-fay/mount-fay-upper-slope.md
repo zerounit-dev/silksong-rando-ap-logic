@@ -29,7 +29,7 @@
 | LM | Lower Maker Path | Lower Exit | Mask Maker Path | None |  | Verified | ✓ |  |
 | LM | Lower Maker Path | Mask Maker Path | Lower Exit | None |  | Verified | ✓ |  |
 | BS | Big Slide | Lower Exit | Upper Entrance | faydown AND proficient movement |  | Verified | ✓ | Two Way Slide (boring) |
-| MM | Mask Maker Path | Mask Maker Path | Mask Maker Entrance | (cling grip left OR proficient movement) AND faydown AND intended pogo off driftlin AND ((intended [hunter,reaper,wanderer,beast,architect,shaman] pogo) OR (intended witch pogo AND (ledge grab right OR cling grip right))) |  | Verified | ✓ | old logic: ( Cling Grip Left OR Scuttlebrace OR Faydown Cloak OR Silk Soar ) AND intended pogo off driftlin  ngl, quite terrible  could be wrong, but faydown is hard required? -Hutyrix 11/23/26 |
+| MM | Mask Maker Path | Mask Maker Path | Mask Maker Entrance | (cling grip left OR proficient movement) AND faydown AND intended pogo off driftlin AND ((intended [hunter,reaper,wanderer,beast,architect,seafarer,shaman] pogo) OR (intended witch pogo AND (ledge grab right OR cling grip right))) |  | Verified | ✓ | old logic: ( Cling Grip Left OR Scuttlebrace OR Faydown Cloak OR Silk Soar ) AND intended pogo off driftlin  ngl, quite terrible  could be wrong, but faydown is hard required? -Hutyrix 11/23/26 |
 | MM | Mask Maker Path | Mask Maker Entrance | Mask Maker Path | None |  | Verified | ✓ |  |
 
 ## Check Locations

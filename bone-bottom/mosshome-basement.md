@@ -2,7 +2,7 @@
 
 **Game ID:** Bone_11b
 
-**Contributors:** herounit
+**Contributors:** herounit, heric
 
 ## Subrooms
 
@@ -22,7 +22,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| V1 | vertical 1 | lower level | upper level | ledge grab either OR cling grip either OR faydown OR silk soar OR easy shaman pogo |  | Verified | ✓ |  |
+| V1 | vertical 1 | lower level | upper level | ledge grab either OR cling grip either OR faydown OR silk soar OR easy [shaman,seafarer] pogo |  | Verified | ✓ |  |
 | V1 | vertical 1 | upper level | lower level | none (falling) |  | Verified | ✓ |  |
 
 ## Check Locations

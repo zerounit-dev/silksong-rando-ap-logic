@@ -44,6 +44,9 @@
 | 10 | Conchfly 7 | Left Ledge | None |  | Verified | enemy | ✓ | Boss summon |
 | 11 | Conchfly 8 | Left Ledge | None |  | Verified | enemy | ✓ | Boss summon |
 | 12 | Driznarga 1 | Left Ledge | None |  | Verified | enemy | ✓ |  |
+| 13 | Sandcarver 1 | Right Ledge | Combat requirements |  | Verified | enemy |  |  |
+| 14 | Sandcarver 2 | Shell Ledge | Combat requirements |  | Verified | enemy |  |  |
+| 15 | Sandcarver 3 | Left Ledge | prereq Boss: raging conchfly AND Combat requirements |  | Verified | enemy |  |  |
 
 ## Room Images
 

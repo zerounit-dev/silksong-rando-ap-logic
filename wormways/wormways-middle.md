@@ -2,7 +2,7 @@
 
 **Game ID:** Crawl_03b
 
-**Contributors:** herounit, cry
+**Contributors:** herounit, cry, heric
 
 ## Subrooms
 
@@ -23,7 +23,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RJ | running jump | main tunnel | wormways west scaffold | ((ledge grab left OR spike pogo) AND (run OR dash right OR faydown cloak OR drifter's cloak OR clawline right OR silk soar OR sharpdart OR flea brew)) OR (run OR dash both OR faydown cloak OR drifter's cloak OR clawline right OR silk soar OR sharpdart) OR (cling grip both AND proficient movement AND (architect slash right OR easy shaman pogo OR flea brew OR easy naked pogo OR easy [voltvessels, flintslate, rune rage] stall))  OR easy beast pogo  OR easy [beast, architect] needle strike |  | Verified | ✓ |  |
+| RJ | running jump | main tunnel | wormways west scaffold | ((ledge grab left OR spike pogo) AND (run right OR dash right OR faydown cloak OR drifter's cloak OR clawline right OR sharpdart OR flea brew)) OR (run both OR dash both OR faydown cloak OR drifter's cloak OR clawline right OR silk soar OR sharpdart) OR (cling grip both AND proficient movement AND (architect slash right OR easy shaman pogo OR flea brew OR easy naked pogo OR easy [voltvessels, flintslate, rune rage] stall))  OR easy beast pogo  OR easy [beast, architect,seafarer] needle strike OR ((ledge grab right OR hard shaman pogo) AND entrance randomizer off AND medium cocoon skip AND (medium [reaper,architect,seafarer,shaman] pogo OR medium [hunter,wanderer,seafarer] heal stall (low% route))) OR (CBT shaman pogo AND ledge grab right) |  | Verified | ✓ |  |
 | RJ | running jump | wormways west scaffold | main tunnel | easy naked pogo OR spike pogo OR dash right |  | Verified | ✓ |  |
 
 ## Check Locations

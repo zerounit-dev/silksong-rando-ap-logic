@@ -12,6 +12,7 @@
 | S2 | right room | ✓ |
 | S3 | bench room | ✓ |
 | S4 | bench entrance | ✓ |
+| S5 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -38,6 +39,9 @@
 | 1 | Bilewater - Storeroom Record | bench room | none |  | Verified | lore | ✓ |  |
 | 2 | Bilewater East Bench | bench room | none |  | Verified | bench | ✓ |  |
 | 3 | Bilewater East Bench Left Exit Wall | bench entrance | break wall left |  | Verified | blockade |  |  |
+| 4 | muckmaggot 1 | top right | Combat requirements |  | Verified | enemy |  |  |
+| 5 | muckmaggot 2 | right room | Combat requirements |  | Verified | enemy |  |  |
+| 6 | Fishing Spot 1 — Swamp Bilewater Pens Outer | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

@@ -19,6 +19,7 @@
 | S9 | upper right exit | ✓ |
 | S10 | Flintslate | ✓ |
 | S11 | bone shards snipe | ✓ |
+| S12 | gron leave me alone im trying to fish | ✓ |
 
 ## Room Transitions
 
@@ -64,6 +65,8 @@
 | LL | lower to lower chain | lower chain platforms | lower right area | activate ceiling switch |  | Verified | ✓ |  |
 | MS | mid to snipe | middle side room | bone shards snipe | none |  | Verified | ✓ |  |
 | LS | lower to snipe | lower left area | bone shards snipe | Elite ball knowledge AND medium curveclaw use AND medium threefold pin use AND medium pogo off caranid |  | Verified | ✓ |  |
+| GF1 | go fish 1 | lower right area | gron leave me alone im trying to fish | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | lower left area | gron leave me alone im trying to fish | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -89,6 +92,7 @@
 | 18 | Smelt Shoveller 2 | upper chain platforms | normal world spawn |  | Verified | enemy | ✓ |  |
 | 19 | Lavalug 4 | middle switch platform | normal world spawn |  | Verified | enemy | ✓ |  |
 | 20 | Lavalug 5 | middle switch platform | normal world spawn |  | Verified | enemy | ✓ |  |
+| 21 | Gron, Leave Me Alone, I'm Trying To Fish — Lava Dock Mid | gron leave me alone im trying to fish | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

@@ -18,7 +18,9 @@ No subroom connections defined.
 
 ## Check Locations
 
-No check locations defined.
+| No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Use Scourer's Fort Telescope |  | none |  | Verified | event |  |  |
 
 ## Room Images
 

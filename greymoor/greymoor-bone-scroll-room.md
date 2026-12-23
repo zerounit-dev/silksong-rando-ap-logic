@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | S1 | entrance section | ✓ |
 | S2 | bug resting place | ✓ |
+| S3 | stagnant pool | ✓ |
 
 ## Room Transitions
 
@@ -23,6 +24,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ST | swim transition | entrance section | bug resting place | swim OR (clawline right x 2 AND (hard [flintslate] stall OR hard [hunter, reaper, wanderer, beast, architect, witch] bind stall)) |  | Verified | ✓ | i do not habe the skill to test more stalls in here |
 | ST | swim transition | bug resting place | entrance section | swim AND (ledge grab left OR cling grip left OR faydown cloak) |  | Verified | ✓ |  |
+| GF | go fish | entrance section | stagnant pool | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -30,6 +32,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Relic: Bone Scroll (Greymoor) at bugs lonely resting place | bug resting place | nothing |  | Verified | collectible | ✓ |  |
 | 2 | Lone Bug Thread Memory | bug resting place | needolin |  | Verified | lore | ✓ |  |
+| 3 | Stagnant Pool — Greymoor Low | stagnant pool | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

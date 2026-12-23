@@ -33,6 +33,7 @@
 | MR | middle right | middle section right | [Greymoor Craw Lake Entrance (Greymoor_15)](greymoor-craw-lake-entrance.md) | UL | none |  | Verified | ✓ |  |
 | BL | bridge left | bridge section | [Greymoor West Bellshrine Room (Greymoor_01)](greymoor-west-bellshrine-room.md) | TR | none |  | Verified | ✓ |  |
 | HR | hidden right | hidden exit | [Greymoor Silver Shells Room (Greymoor_17)](greymoor-silver-shells-room.md) | L | none |  | Verified | ✓ |  |
+| MS | map shop | lower section right | [Shakra Shop](../wish-shop-menus/shakra-shop.md) | GM | none |  | Verified | ✓ | not a real transition - virtual transition to represent shakra shop access  all shop requirements within, including soul |
 
 ## Subroom Connections
 
@@ -62,7 +63,7 @@
 | G3 | gap 3 | top left | top right | faydown cloak OR (ledge grab right AND (clawline right x 1 OR progressive swift step 1 right OR sharpdart x 1)) |  | Verified | ✓ |  |
 | G3 | gap 3 | top right | top left | nothing |  | Verified | ✓ |  |
 | B | blockade | top right | hidden exit | break wall right OR break wall up |  | Verified | ✓ |  |
-| B | blockade | hidden exit | top right | break wall left OR break wall up |  | Verified | ✓ |  |
+| B | blockade | hidden exit | top right | break wall left OR break wall up OR break wall down |  | Verified | ✓ |  |
 | S2 | shaft 2 | stupid platform | top right | silk soar OR (cling grip right AND (progressive swift step 1 right OR clawline right x 1 OR sharpdart x 1 OR drifters cloak OR (medium pogo off craw OR medium pogo off squatcraw))) |  | Verified | ✓ |  |
 | S2 | shaft 2 | top right | stupid platform | nothing |  | Verified | ✓ |  |
 | PG2 | platform gap 2 | craw gang hangout place | upper craw nest | silk soar OR faydown cloak OR cling grip right OR (ledge grab left AND (cling grip left OR easy shaman pogo)) OR (medium pogo off craw OR medium pogo off squatcraw) |  | Verified | ✓ |  |
@@ -79,11 +80,11 @@
 | 1 | Greymoor - Spool Fragment | top left | nothing |  | Verified | collectible | ✓ |  |
 | 2 | Greymoor - Craw gang lunch money | craw gang hangout place | nothing |  | Verified | resource | ✓ |  |
 | 3 | Greymoor - Craw gang savings | craw gang hangout place | nothing |  | Verified | resource | ✓ |  |
-| 4 | Greeymoor - map purchase | lower section right | nothing |  | Verified | collectible | ✓ |  |
-| 5 | balloon switch | middle section right | flip lever up OR flip lever right OR flip lever left |  | Verified | switch | ✓ |  |
-| 6 | bridge lever | bridge section | flip lever up OR flip lever right OR flip lever left |  | Verified | switch | ✓ |  |
-| 7 | cooler bridge lever | bridge section | flip lever up OR flip lever right OR flip lever left |  | Verified | switch | ✓ |  |
-| 8 | Seth Meeting Greymoor | lower section right | defeat THE Boss: Shrine Guardian Seth AND (  have everbloom OR have encrusted heart OR have hunters heart OR have conjoined heart ) |  | Verified | event | ✓ | requirements per the wiki |
+| 4 | balloon switch | middle section right | flip lever up OR flip lever right OR flip lever left |  | Verified | switch | ✓ |  |
+| 5 | bridge lever | bridge section | flip lever up OR flip lever right OR flip lever left |  | Verified | switch | ✓ |  |
+| 6 | cooler bridge lever | bridge section | flip lever up OR flip lever right OR flip lever left |  | Verified | switch | ✓ |  |
+| 7 | Seth Meeting Greymoor | lower section right | defeat THE Boss: Shrine Guardian Seth AND (  have everbloom OR have encrusted heart OR have hunters heart OR have conjoined heart ) |  | Verified | event | ✓ | requirements per the wiki |
+| 8 | Greymoor Shakra Bench | lower section right | none |  | Verified | bench | ✓ |  |
 | 9 | Craw 1 | craw gang hangout place | nothing |  | Verified | enemy | ✓ | FSM Boolean flags: CrowCourtInSession |
 | 10 | Mite 1 | upper craw nest | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 11 | Tallcraw 1 | lone crow platform | Normal World Spawn |  | Verified | enemy | ✓ | Spawn conditions: CrowCourtInSession=false |

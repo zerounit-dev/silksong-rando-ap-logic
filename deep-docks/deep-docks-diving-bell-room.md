@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | S1 | diving bell platform | ✓ |
 | S2 | diving bell control room | ✓ |
+| S3 | diving pond | ✓ |
 
 ## Room Transitions
 
@@ -24,6 +25,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CL | climb | diving bell platform | diving bell control room | silk soar OR easy scuttlebrace OR cling grip right OR (cling grip left AND faydown) |  | Verified | ✓ |  |
 | CL | climb | diving bell control room | diving bell platform | none (falling) |  | Verified | ✓ |  |
+| GF | go fish | diving bell platform | diving pond | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -32,6 +34,7 @@
 | 1 | diving bell lock | diving bell platform | have diving bell key |  | Verified | lock | ✓ |  |
 | 2 | diving bell key | diving bell control room | after Ballow in Diving Bell Control Room |  | Verified | collectible | ✓ |  |
 | 3 | Ballow in Diving Bell Control Room | diving bell control room | complete THE Ballow Move to Control Room |  | Verified | event | ✓ |  |
+| 4 | Diving Pond — Lava Dock Low | diving pond | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

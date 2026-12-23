@@ -19,6 +19,8 @@
 | S9 | right keeper plat | ✓ |
 | S10 | left area upper | ✓ |
 | S11 | two way breakable wall | ✓ |
+| S12 | Fishing Spot 1 | ✓ |
+| S13 | Fishing Spot 2 | ✓ |
 
 ## Room Transitions
 
@@ -76,6 +78,12 @@
 | 11 | Aneurysm, the Muckroach | low right | none |  | Verified | enemy | ✓ | Formerly: Muckroach 2 |
 | 12 | Tumor, the Muckroach | low right | none |  | Verified | enemy | ✓ | Formerly: Muckroach 3 |
 | 13 | Leech, the Muckroach | low right | Normal World Spawn |  | Verified | enemy | ✓ | Formerly: Muckroach 4 |
+| 14 | muckmaggot 1 | left area | Combat requirements |  | Verified | enemy |  |  |
+| 15 | muckmaggot 2 | middle area | Combat requirements |  | Verified | enemy |  |  |
+| 16 | muckmaggot 3 | right plat | Combat requirements |  | Verified | enemy |  |  |
+| 17 | muckmaggot 4 | right door | Combat requirements |  | Verified | enemy |  |  |
+| 18 | Fishing Spot 1 — Swamp Sinners High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 19 | Fishing Spot 2 — Swamp Sinners High | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

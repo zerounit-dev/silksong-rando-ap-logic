@@ -37,6 +37,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Pokenabbin 1 | Bottom | None |  | Verified | enemy | ✓ |  |
 | 2 | Pokenabbin 2 | Bottom | None |  | Verified | enemy | ✓ |  |
+| 3 | Sandcarver | Bottom | Combat requirements |  | Verified | enemy |  |  |
 
 ## Room Images
 

@@ -12,6 +12,8 @@
 | S2 | right | ✓ |
 | S3 | center ground | ✓ |
 | S4 | behind wall | ✓ |
+| S5 | Fishing Spot 1 | ✓ |
+| S6 | Fishing Spot 2 | ✓ |
 
 ## Room Transitions
 
@@ -37,16 +39,21 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Bilewater - Locket At The End of A LONG Hallway of Moths | right | none |  | Verified | collectible | ✓ | Formerly: Bilewater East - Memory Locket |
 | 2 | Bilewater East - Breakable Wall | behind wall | prereq Bilewater East Bench Left Exit Wall IN Bilewater East Bench |  | Verified | blockade | ✓ |  |
-| 3 | Mothleaf Lagnia 1 | center ground | none |  | Verified | enemy | ✓ |  |
-| 4 | Mothleaf Lagnia 2 | center ground | none |  | Verified | enemy | ✓ |  |
-| 5 | Mothleaf Lagnia 3 | center ground | none |  | Verified | enemy | ✓ |  |
-| 6 | Mothleaf Lagnia 4 | center ground | none |  | Verified | enemy | ✓ |  |
-| 7 | Mothleaf Lagnia 5 | left | none |  | Verified | enemy | ✓ |  |
-| 8 | Mothleaf Lagnia 6 | left | none |  | Verified | enemy | ✓ |  |
-| 9 | Mothleaf Lagnia 7 | center ground | none |  | Verified | enemy | ✓ |  |
-| 10 | Mothleaf Lagnia 8 | left | none |  | Verified | enemy | ✓ |  |
-| 11 | Mothleaf Lagnia 9 | left | none |  | Verified | enemy | ✓ |  |
-| 12 | Mothleaf Lagnia 10 | left | none |  | Verified | enemy | ✓ |  |
+| 3 | Fishing Spot 1 — Swamp Bilewater Pens Outer | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 4 | Fishing Spot 2 — Swamp Bilewater Pens Outer | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 5 | Frayed Rosary String | Fishing Spot 2 | go fishing OR go plasmium fishing | TODO | Needs verification | collectible |  |  |
+| 6 | Mothleaf Lagnia 1 | center ground | none |  | Verified | enemy | ✓ |  |
+| 7 | Mothleaf Lagnia 2 | center ground | none |  | Verified | enemy | ✓ |  |
+| 8 | Mothleaf Lagnia 3 | center ground | none |  | Verified | enemy | ✓ |  |
+| 9 | Mothleaf Lagnia 4 | center ground | none |  | Verified | enemy | ✓ |  |
+| 10 | Mothleaf Lagnia 5 | left | none |  | Verified | enemy | ✓ |  |
+| 11 | Mothleaf Lagnia 6 | left | none |  | Verified | enemy | ✓ |  |
+| 12 | Mothleaf Lagnia 7 | center ground | none |  | Verified | enemy | ✓ |  |
+| 13 | Mothleaf Lagnia 8 | left | none |  | Verified | enemy | ✓ |  |
+| 14 | Mothleaf Lagnia 9 | left | none |  | Verified | enemy | ✓ |  |
+| 15 | Mothleaf Lagnia 10 | left | none |  | Verified | enemy | ✓ |  |
+| 16 | muckmaggot 1 | left | Combat requirements |  | Verified | enemy |  |  |
+| 17 | muckmaggot 2 | right | Combat requirements |  | Verified | enemy |  |  |
 
 ## Room Images
 

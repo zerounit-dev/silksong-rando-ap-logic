@@ -22,6 +22,7 @@
 | S12 | The Floor is Hot | ✓ |
 | S13 | GBJ | ✓ |
 | S14 | Worker's Hub | ✓ |
+| S15 | Fishing Spot 1 | ✓ |
 
 - **The Floor is Hot:**  
 
@@ -88,6 +89,7 @@
 | 12 | Cogwork Hauler 2 | Bottom Right Entrance | none |  | Verified | enemy | ✓ |  |
 | 13 | Cogwork Underfly 10 | Upper Central Shaft | none |  | Verified | enemy | ✓ |  |
 | 14 | Underscrub 1 | Worker's Hub | none |  | Verified | enemy | ✓ |  |
+| 15 | Fishing Spot 1 — Lava Cauldron | Fishing Spot 1 | go lava fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

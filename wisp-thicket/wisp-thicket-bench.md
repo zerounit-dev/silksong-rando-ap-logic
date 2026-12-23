@@ -35,7 +35,7 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Bench | Bench | none |  | Verified | bench | ✓ |  |
+| 1 | Wisp Thicket Bench | Bench | none |  | Verified | bench | ✓ |  |
 | 2 | Craw Summons | Bench | Craw Summons Ready |  | Verified | collectible | ✓ |  |
 
 ## Notes

@@ -16,12 +16,16 @@
 | S6 | spike hall 4 | ✓ |
 | S7 | end | ✓ |
 | S8 | rosary plat | ✓ |
+| S9 | Fishing Spot 1 | ✓ |
+| S10 | Fishing Spot 2 | ✓ |
+| S11 | Fishing Spot 3 | ✓ |
 
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | R | right | door | [Sinner's Road Vertical Hall West (Dust_02)](sinner-s-road-vertical-hall-west.md) | ML | none |  | Verified | ✓ |  |
+| MS | map shop | bench | [Shakra Shop](../wish-shop-menus/shakra-shop.md) | SR | none |  | Verified | ✓ | not a real transition - virtual transition to represent shakra shop access  all shop requirements within, including soul |
 
 ## Subroom Connections
 
@@ -44,13 +48,16 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Sinner's Road - Rosaries Looking Over The Sinner's Bench | rosary plat | none |  | Verified | collectible | ✓ | Formerly: Rosary Cache: Sinner’s Road #8 |
-| 2 | Sinner's Road - Map Purchase | bench | none |  | Verified | collectible | ✓ |  |
-| 3 | Sinner's Road - Please Help Me Fix This Bench, Shakra | bench | Spend 40 Rosaries AND complete Unclogging The Overly Complicated Bench |  | Verified | bench | ✓ | Formerly: Sinner's Road Bench |
-| 4 | Craw Summons | bench | Craw Summons Ready |  | Verified | collectible |  |  |
-| 5 | Unclogging The Overly Complicated Bench | end | break vines right |  | Verified | blockade | ✓ | Formerly: Sinner's Road Bench |
-| 6 | Sinner's - Bench full up | bench | Spend 40 Rosaries AND complete Unclogging The Overly Complicated Bench |  | Verified | logic-point |  | used for skips |
-| 7 | Sinner's - Spike hell end wall | end | break wall up |  | Verified | blockade | ✓ |  |
-| 8 | Sinner's - Bench wall | bench | break wall left |  | Verified | blockade | ✓ |  |
+| 2 | Sinner's Road - Please Help Me Fix This Bench, Shakra | bench | Spend 40 Rosaries AND complete Unclogging The Overly Complicated Bench |  | Verified | bench | ✓ | Formerly: Sinner's Road Bench |
+| 3 | Craw Summons | bench | Craw Summons Ready |  | Verified | collectible | ✓ |  |
+| 4 | Unclogging The Overly Complicated Bench | end | break vines right |  | Verified | blockade | ✓ | Formerly: Sinner's Road Bench |
+| 5 | Sinner's - Bench full up | bench | Spend 40 Rosaries AND complete Unclogging The Overly Complicated Bench |  | Verified | logic-point |  | used for skips |
+| 6 | Sinner's - Spike hell end wall | end | break wall up |  | Verified | blockade | ✓ |  |
+| 7 | Sinner's - Bench wall | bench | break wall left |  | Verified | blockade | ✓ |  |
+| 8 | muckmaggot | door | Combat requirements |  | Verified | enemy |  |  |
+| 9 | Fishing Spot 1 — Swamp Sinners Mid | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 10 | Fishing Spot 2 — Swamp Sinners Mid | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 11 | Fishing Spot 3 — Swamp Sinners Mid | Fishing Spot 3 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

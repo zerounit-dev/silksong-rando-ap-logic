@@ -38,8 +38,8 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | rosary cache the marrow 10 | ground floor | none |  | Verified | collectible | ✓ |  |
-| 2 | shell shard cache the marrow 5 | right upper area | none |  | Verified | collectible | ✓ |  |
-| 3 | shell shard cache the marrow 6 | right upper area | none |  | Verified | collectible | ✓ |  |
+| 2 | shell shard cache the marrow 5 | right upper area | attack up   OR silk soar 2 OR faydown OR easy pogo off caranid |  | Verified | collectible | ✓ |  |
+| 3 | shell shard cache the marrow 6 | right upper area | attack up   OR silk soar 2 OR faydown OR easy pogo off caranid |  | Verified | collectible | ✓ |  |
 | 4 | Shardillard 1 | right upper area | None |  | Verified | miniboss | ✓ |  |
 | 5 | Skull Brute 1 | ground floor | None |  | Verified | enemy | ✓ |  |
 | 6 | Caranid 1 | ground floor | None |  | Verified | enemy | ✓ |  |

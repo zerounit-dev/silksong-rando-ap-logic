@@ -12,6 +12,7 @@
 | S2 | elevated platforms | ✓ |
 | S3 | upper right exit | ✓ |
 | S4 | ground floor | ✓ |
+| S5 | igneous lake | ✓ |
 
 ## Room Transitions
 
@@ -36,6 +37,7 @@
 | V2 | vertical 2 | elevated platforms | ground floor | none (falling) |  | Verified | ✓ |  |
 | V3 | vertical 3 | ground floor | upper right exit | silk soar |  | Verified | ✓ |  |
 | V3 | vertical 3 | upper right exit | ground floor | none (falling) |  | Verified | ✓ |  |
+| GF | go fish | ground floor | igneous lake | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -54,6 +56,7 @@
 | 11 | Skull Scuttler 3 | ground floor | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 12 | Void Mass 1 | elevated platforms | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 | 13 | Smelt Shoveller 3 | ground floor | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 14 | Igneous Lake — Lava Marrow Right | igneous lake | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

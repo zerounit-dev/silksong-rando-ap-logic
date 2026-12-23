@@ -11,6 +11,7 @@
 | S1 | Right Exit | ✓ |
 | S2 | Main | ✓ |
 | S3 | Right Exit Hangoff | ✓ |
+| S4 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -38,6 +39,7 @@
 | 3 | Cogwork Hauler 1 | Main | none |  | Verified | enemy | ✓ |  |
 | 4 | Cogwork Hauler 2 | Right Exit | none |  | Verified | enemy | ✓ |  |
 | 5 | Underscrub 1 | Main | none |  | Verified | enemy | ✓ |  |
+| 6 | Fishing Spot 1 — Lava Cauldron | Fishing Spot 1 | go lava fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

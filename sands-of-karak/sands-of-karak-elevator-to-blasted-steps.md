@@ -32,7 +32,7 @@
 | SH | Shaft | Bottom | Shardilard Ledge | Silk Soar OR ( Cling grip Both AND ( Faydown Cloak OR Drifters Cloak OR Clawline Right OR Sharpdart OR ( Dash RIght AND ( ( easy Beast Crest pogo OR easy Shaman Crest pogo ) OR ( easy Architect crest pogo AND easy Needle Strike stall ) ) ) ) ) OR ( easy Scuttlebrace AND faydown ) OR (medium scuttlebrace AND clawline right)  OR (faydown AND cling grip right AND (ledge grab left OR (hard beast reserve bind stall AND (medium plasmium stall OR hard voltvessels stall OR hard beast pogo))) AND (flea brew OR easy [voltvessels,flintslate,plasmium,pale nails,rune rage,cross stitch,thread storm] stall OR easy bind stall OR drifters OR sprint right OR dash right OR easy [beast,architect] charge OR sharpdart OR clawline right OR easy shaman pogo)) |  | Verified | ✓ |  |
 | SH | Shaft | Shardilard Ledge | Bottom | None |  | Verified | ✓ |  |
 | DR | Drop | Right | Shardilard Ledge | Prereq Elevator Switch karak |  | Verified | ✓ |  |
-| DR | Drop | Shardilard Ledge | Right |  | TODO |  | ✓ |  |
+| DR | Drop | Shardilard Ledge | Right | Prereq Elevator Switch karak |  | Verified | ✓ | You can't go there with locked elevator |
 
 ## Check Locations
 
@@ -42,13 +42,14 @@
 | 2 | Sands of Karak - Shellshard Cache #6 | Shardilard Ledge | None |  | Verified | resource | ✓ |  |
 | 3 | Sands of Karak - Shellshard Cache #7 | Shardilard Ledge | None |  | Verified | resource | ✓ |  |
 | 4 | Sands of Karak - Shellshard Cache #8 | Shardilard Ledge | None |  | Verified | resource | ✓ |  |
-| 5 | Shardilard | Shardilard Ledge | None |  | Verified | enemy | ✓ | Should these be included? Well enemy rando asnwwered that question. |
-| 6 | Elevator Switch karak | Right | None |  | Verified | switch |  |  |
+| 5 | Elevator Switch karak | Right | None |  | Verified | switch |  |  |
+| 6 | Shardilard | Shardilard Ledge | None |  | Verified | enemy | ✓ | Should these be included? Well enemy rando asnwwered that question. |
 | 7 | Conchfly 1 | Right | None |  | Verified | enemy | ✓ |  |
 | 8 | Conchfly 2 | Right | None |  | Verified | enemy | ✓ |  |
 | 9 | Conchfly 3 | Right | None |  | Verified | enemy | ✓ |  |
 | 10 | Conchfly 4 | Right | None |  | Verified | enemy | ✓ |  |
 | 11 | Coral Furm 1 | Bottom | None |  | Verified | enemy | ✓ |  |
+| 12 | Sandcarver | Bottom | Combat requirements |  | Verified | enemy |  |  |
 
 ## Room Images
 

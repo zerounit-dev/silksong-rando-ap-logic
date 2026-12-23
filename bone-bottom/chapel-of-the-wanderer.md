@@ -2,7 +2,7 @@
 
 **Game ID:** Chapel_Wanderer
 
-**Contributors:** herounit
+**Contributors:** herounit, heric
 
 ## Subrooms
 
@@ -36,13 +36,13 @@
 | GL | gauntlet left | gauntlet arena | lower left shaft 2 | clear gauntlet fight |  | Verified | ✓ |  |
 | GL | gauntlet left | lower left shaft 2 | gauntlet arena | none (starts gauntlet) |  | Verified | ✓ | need to verify this with noclip, but probably doesn't matter |
 | L1 | left 1 | door platform | upper left | none (falling) |  | Verified | ✓ |  |
-| L1 | left 1 | upper left | door platform | ledge grab left  OR cling grip left OR faydown OR silk soar OR easy scuttlebrace OR easy shaman pogo |  | Verified | ✓ |  |
+| L1 | left 1 | upper left | door platform | ledge grab left  OR cling grip left OR faydown OR silk soar OR easy scuttlebrace OR easy [shaman,seafarer] pogo |  | Verified | ✓ |  |
 | BW | break wall | lower left shaft 1 | upper left | clear one way wall |  | Verified | ✓ |  |
 | BW | break wall | upper left | lower left shaft 1 | clear one way wall |  | Verified | ✓ |  |
 | L2 | left 2 | lower left shaft 1 | lower left shaft 2 | none (falling) |  | Verified | ✓ |  |
-| L2 | left 2 | lower left shaft 2 | lower left shaft 1 | ledge grab right OR cling grip either OR faydown cloak OR silk soar OR easy scuttlebrace OR easy shaman pogo |  | Verified | ✓ |  |
+| L2 | left 2 | lower left shaft 2 | lower left shaft 1 | ledge grab right OR cling grip either OR faydown cloak OR silk soar OR easy scuttlebrace OR easy [shaman,seafarer] pogo |  | Verified | ✓ |  |
 | L3 | left 3 | lower left shaft 2 | crest room | none (falling) |  | Verified | ✓ |  |
-| L3 | left 3 | crest room | lower left shaft 2 | ledge grab right OR cling grip either OR faydown cloak OR silk soar OR easy scuttlebrace OR easy shaman pogo |  | Verified | ✓ |  |
+| L3 | left 3 | crest room | lower left shaft 2 | ledge grab right OR cling grip either OR faydown cloak OR silk soar OR easy scuttlebrace OR easy [shaman,seafarer] pogo |  | Verified | ✓ |  |
 
 ## Check Locations
 

@@ -25,7 +25,7 @@ No subroom connections defined.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Underworks Elevator Entrance Lever |  | Flip Switch Right |  | Verified | switch | ✓ |  |
 | 2 | Underworks Elevator Left Toll |  | spend 15 rosaries |  | Verified | lock | ✓ |  |
-| 3 | Underworks Elevator Left Toll Bench |  | Unlock Underworks Elevator Left Toll |  | Verified | bench | ✓ | Temporary, requires the toll be purchased each use |
+| 3 | Underworks Elevator Left Toll Bench |  | Unlock Underworks Elevator Left Toll |  | Verified | bench | ✓ | Temporary, requires the toll be purchased each use  This one is used by benchwarp! |
 | 4 | Underworks Elevator Right Toll |  | spend 15 rosaries |  | Verified | lock | ✓ |  |
 | 5 | Underworks Elevator Right Toll Bench |  | Unlock Underworks Elevator Right Toll |  | Verified | bench | ✓ | Temporary, requires the toll be purchased each use |
 

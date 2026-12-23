@@ -15,6 +15,7 @@
 | S5 | Exit Platform | ✓ |
 | S6 | Ceiling Tunnel | ✓ |
 | S7 | Ceiling Exit | ✓ |
+| S8 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -29,7 +30,7 @@
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LB | Left Bridge | Left Bridge | Left Entrance | None |  | Verified | ✓ |  |
-| LB | Left Bridge | Left Entrance | Left Bridge | Hard pogo off spit squit OR  ( Silk Soar AND ( Cling Grip either OR Sprint Right OR Dash Right OR Drifters Cloak OR Faydown Cloak OR Clawline RIght OR Sharpdart OR Scuttlebrace OR Ledge grab Right OR Easy Hunter Pogo OR Easy Reaper Pogo OR Easy Beast Pogo OR Easy Architect pogo OR Easy Shaman Pogo OR Architect Attack Right OR medium witch charge OR Easy Wanderer Charge OR Easy plasmium stall OR Easy Delvers drill stall OR Easy Flintslate stall OR Easy Voltvessels stall OR Easy flea brew stall OR Flea brew jump OR Easy Air Bind Stall OR Easy rune rage stall OR easy Cross stitch stall OR easy Thread storm stall OR Easy Pale nails stall ) ) OR ( Faydown Cloak AND ( Ledge grab either OR Cling grip either ) ) OR ( Cling grip Right AND ( Swim OR Dash Right OR Sprint Right OR Drifters Cloak OR Clawline Right OR Sharpdart OR Easy hunter pogo OR ( ( easy reaper charge OR Easy Wanderer charge OR Easy Witch charge ) AND Easy Air Bind stall ) OR Easy Beast pogo OR Hard shaman pogo OR easy thread storm stall OR Easy cross stitch stall OR Easy Pale nails stall OR Easy Flintslate stall OR Easy voltvessels stall OR easy Plasmium stall OR Flea brew jump OR Easy Flea brew stall ) AND ( Clawline left AND ( Ledge grab Left OR Cling grip left ) ) ) |  | Verified | ✓ |  |
+| LB | Left Bridge | Left Entrance | Left Bridge | Hard pogo off spit squit OR  ( Silk Soar AND ( Cling Grip either OR Sprint Right OR Dash Right OR Drifters Cloak OR Faydown Cloak OR Clawline Right OR Sharpdart OR Scuttlebrace OR Ledge grab Right OR Easy Hunter Pogo OR Easy Reaper Pogo OR Easy Beast Pogo OR Easy Architect pogo OR Easy Shaman Pogo OR Easy Seafarer Pogo OR Architect Attack Right OR medium witch charge OR Easy Wanderer Charge OR Easy plasmium stall OR Easy Delvers drill stall OR Easy Flintslate stall OR Easy Voltvessels stall OR Easy flea brew stall OR Flea brew jump OR Easy Air Bind Stall OR Easy rune rage stall OR easy Cross stitch stall OR easy Thread storm stall OR Easy Pale nails stall ) ) OR ( Faydown Cloak AND ( Ledge grab either OR Cling grip either ) ) OR ( Cling grip Right AND ( Swim OR Dash Right OR Sprint Right OR Drifters Cloak OR Clawline Right OR Sharpdart OR Easy hunter pogo OR ( ( easy reaper charge OR Easy Wanderer charge OR Easy Witch charge ) AND Easy Air Bind stall ) OR Easy Beast pogo OR Hard shaman pogo OR easy thread storm stall OR Easy cross stitch stall OR Easy Pale nails stall OR Easy Flintslate stall OR Easy voltvessels stall OR easy Plasmium stall OR Flea brew jump OR Easy Flea brew stall ) AND ( Clawline left AND ( Ledge grab Left OR Cling grip left ) ) ) |  | Verified | ✓ |  |
 | CBT | Centre bridge traversal | Left Bridge | Centre Bridge | Drifters Cloak OR Clawline Right OR ( medium drill crystal pogo ( needs soul of spit squit ) ) OR Medium pogo off spit squit OR Sprint Right OR Sharpdart OR ( Dash Right AND ( Easy voltvessels stall OR easy plasmium stall OR easy flea brew stall OR Faydown Cloak ) ) OR ( Swim AND Cling grip Right AND Medium Air Bind Stall ) OR ( Faydown Cloak AND ( Easy Hunter Pogo OR ( Easy reaper charge AND Easy Reaper Pogo ) OR Easy wanderer charge OR Easy beast pogo OR Easy witch charge OR Easy Architect charge OR Medium shaman pogo OR Easy thread storm stall OR Easy Rune rage stall OR Easy Cross stitch stall OR Easy pale nails stall OR flea brew jump OR easy Plasmium stall OR easy flintslate stall OR easy voltvessels stall ) ) |  | Verified | ✓ |  |
 | CBT | Centre bridge traversal | Centre Bridge | Left Bridge | ( Silk Soar AND ( Clawline Left OR Sharp dart OR Drifters Cloak OR Medium pogo off spit squit OR Hard Voltvessels stall OR Easy Flea brew stall OR ( Swim AND Faydown Cloak ) ) ) OR ( Faydown Cloak AND (  Easy Hunter Pogo OR ( Easy reaper charge AND Easy Reaper Pogo ) OR Easy wanderer charge OR Easy beast pogo OR Easy witch charge OR Easy Architect charge OR Medium shaman pogo OR Easy thread storm stall OR Easy Rune rage stall OR Easy Cross stitch stall OR Easy pale nails stall OR flea brew jump OR easy Plasmium stall OR easy flintslate stall OR easy voltvessels stall ) AND ( Silk Soar OR Cling Grip Left OR Ledge grab left ) ) |  | Verified | ✓ |  |
 | CBR | Centre bridge Right | Centre Bridge | Right Bridge | Dash Right OR Sprint Right OR Ledge grab Right OR Drifters Cloak OR Faydown Cloak OR Cling grip right OR Silk Soar OR Clawline RIght OR Sharpdart OR Scuttlebrace OR Easy Air Bind Stall OR Easy Beast pogo OR Easy shaman pogo OR Easy Delvers drill stall OR Easy Voltvessels stall OR Easy Flea brew stall OR Easy Plasmium stall OR Easy Rune rage stall OR Easy Cross stitch stall OR Easy Thread storm stall |  | Verified | ✓ |  |
@@ -40,8 +41,12 @@
 | SE | Secret Exit | Ceiling Tunnel | Right Bridge | prereq breakable wall |  | Verified | ✓ |  |
 | TUP | Tunnel & Platforms | Ceiling Tunnel | Ceiling Exit | Clawline Left OR ( Drifters Cloak AND ( easy Air Bind stall OR easy Pale nails stall OR easy Cross stitch stall OR Easy Rune Rage Stall OR Easy Thread storm Stall OR Easy flea brew stall OR easy Flintslate stall OR easy Plasmium stall OR ( ( easy voltvessels stall OR Cling grip Right ) AND ( Hard Hazard respawn OR Cling grip Left ) ) OR Dash left OR Faydown Cloak OR Sharpdart OR Easy Reaper Charge OR Easy Beast pogo OR easy shaman Pogo ) ) |  | Verified | ✓ |  |
 | TUP | Tunnel & Platforms | Ceiling Exit | Ceiling Tunnel | Clawline Right OR ( Drifters Cloak AND ( easy Air Bind stall OR easy Pale nails stall OR easy Cross stitch stall OR Easy Rune Rage Stall OR Easy Thread storm Stall OR Easy flea brew stall OR easy Flintslate stall OR easy Plasmium stall OR ( ( easy voltvessels stall OR Cling grip Right ) AND ( Hard Hazard respawn OR Cling grip Left ) ) OR Dash right OR Faydown Cloak OR Sharpdart OR Easy Reaper Charge OR Easy Beast pogo OR easy shaman Pogo ) ) |  | Verified | ✓ | Rushed this one, any errors in room will probs be this transition |
-| SS | Silk Soar | Centre Bridge | Ceiling Exit | Silk Soar OR CBT pogo off spit squit |  | Verified | ✓ |  |
+| SS | Silk Soar | Centre Bridge | Ceiling Exit | Silk Soar OR CBT pogo off spit squit |  | Verified | ✓ | WDYM CBT POGO OFF SPIT SQUIT HELL NAH |
 | SS | Silk Soar | Ceiling Exit | Centre Bridge | None |  | Verified | ✓ |  |
+| F1 | Fishing 1 | Left Bridge | Fishing Spot 1 | None |  | Verified |  |  |
+| F2 | Fishing 2 | Centre Bridge | Fishing Spot 1 | None |  | Verified |  |  |
+| F3 | Fishing 3 | Right Bridge | Fishing Spot 1 | None |  | Verified |  |  |
+| F4 | Fishing 4 | Exit Platform | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -61,6 +66,10 @@
 | 12 | Spit Squit 4 | Exit Platform | None |  | Verified | enemy | ✓ |  |
 | 13 | Spit Squit 5 | Left Entrance | None |  | Verified | enemy | ✓ |  |
 | 14 | Spit Squit 6 | Centre Bridge | None |  | Verified | enemy | ✓ |  |
+| 15 | muckmaggot 1 | Exit Platform | Combat requirements |  | Verified | enemy |  |  |
+| 16 | muckmaggot 2 | Left Entrance | Combat requirements |  | Verified | enemy |  |  |
+| 17 | muckmaggot 3 | Centre Bridge | Combat requirements |  | Verified | enemy |  |  |
+| 18 | Fishing Spot 1 — Swamp Aqueduct Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

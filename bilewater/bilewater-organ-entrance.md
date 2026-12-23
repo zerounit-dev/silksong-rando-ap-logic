@@ -14,6 +14,7 @@
 | S4 | lower right | ✓ |
 | S5 | wall | ✓ |
 | S6 | behind wall | ✓ |
+| S7 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -48,6 +49,9 @@
 | 3 | Swamp Squit 2 | ceiling | none |  | Verified | enemy | ✓ |  |
 | 4 | Miremite 1 | up right | none |  | Verified | enemy | ✓ |  |
 | 5 | Miremite 2 | up right | none |  | Verified | enemy | ✓ |  |
+| 6 | muckmaggot 1 | lower right | Combat requirements |  | Verified | enemy |  |  |
+| 7 | muckmaggot 2 | left | Combat requirements |  | Verified | enemy |  |  |
+| 8 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

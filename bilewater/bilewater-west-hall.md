@@ -12,6 +12,9 @@
 | S2 | right | ✓ |
 | S3 | mid left | ✓ |
 | S4 | mid right | ✓ |
+| S5 | Fishing Spot 1 | ✓ |
+| S6 | Fishing Spot 2 | ✓ |
+| S7 | Fishing Spot 3 | ✓ |
 
 ## Room Transitions
 
@@ -47,6 +50,11 @@
 | 10 | Swamp Squit Random Spawn 4 | right | none |  | Verified | enemy | ✓ |  |
 | 11 | Stilkin Random Spawn 1 | mid left | none |  | Verified | enemy | ✓ |  |
 | 12 | Stilkin Random Spawn 2 | mid right | none |  | Verified | enemy | ✓ |  |
+| 13 | muckmaggot 1 | right | Combat requirements |  | Verified | enemy |  |  |
+| 14 | muckmaggot 2 | left | Combat requirements |  | Verified | enemy |  |  |
+| 15 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 16 | Fishing Spot 2 — Swamp Bilewater Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 17 | Fishing Spot 3 — Swamp Bilewater Low | Fishing Spot 3 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

@@ -12,6 +12,8 @@
 | S2 | down and under | ✓ |
 | S3 | right section | ✓ |
 | S4 | left section | ✓ |
+| S5 | Fishing Spot 1 | ✓ |
+| S6 | Fishing Spot 2 | ✓ |
 
 ## Room Transitions
 
@@ -33,6 +35,10 @@
 | WG2 | water gap 2 | center section | right section | swim OR clawline right x 1 OR sharpdart x 1 OR drifters cloak OR faydown cloak OR ((ACT 1 OR ACT 2) AND (progressive swift step 1 right OR ((easy hunter pogo OR cling grip left) AND ledge grab right) OR easy [beast, architect] pogo OR (easy shaman pogo) OR easy voltvessels stall x 1)) OR (ACT 3 AND (progressive swift step 2 right OR (progressive swift step 1 right AND (easy [beast, architect] pogo OR (easy hunter pogo AND ledge grab right))) OR ((easy [hunter, architect, beast] pogo OR medium shaman pogo OR (easy reaper pogo AND ledge grab right))))) |  | Verified | ✓ | I think in ACT 3 this is always free? There are 2 convinient courier-swag-like objects to pogo ~Hutyrix 17/11 ============ Had a look, act 3 doesnt make it 3 but them objects may add new routes which werent written down already - Pyxl 23/11 ============ After some testing i added the crest pogo inside their own block at the end of act 3, in the act 2 block it also allows shaman pogo to clear the platform    - Isssma 25/11 |
 | G2 | gap 2 | down and under | right section | swim OR ((normal world spawn AND ((clawline right x 1 AND (faydown cloak AND progressive swift step 2 right AND ledge grab right)))) OR (ACT 3 AND ((faydown cloak AND (clawline right x 2 OR sharpdart x 2 OR ((drifters cloak OR progressive swift step 2 right OR easy [hunter, reaper, wanderer, beast, architect, shaman] pogo) AND (clawline left x 1 OR sharpdart x 1))))))) |  | Verified | ✓ |  |
 | G2 | gap 2 | right section | down and under | swim OR ((normal world spawn AND ((clawline left x 1 AND (ledge grab left OR faydown cloak OR cling grip left)) OR (ACT 3 AND ((clawline left x 1 AND faydown cloak) OR (clawline left x 1 AND (ledge grab left OR cling grip left) AND (easy [hunter, wanderer, beast,architect, witch, shaman] pogo OR progressive swift step 1 left OR drifters cloak OR sharpdart x 1))))))) |  | Verified | ✓ |  |
+| GF1 | go fish 1 | left section | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | center section | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
+| GF3 | go fish 3 | center section | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF4 | go fish 4 | right section | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -47,6 +53,8 @@
 | 7 | Pilgrim Guide 2 | left section | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 | 8 | Mite 1 | center section | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 | 9 | Winged Pilgrim Bellbearer 1 | left section | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 10 | Fishing Spot 1 — Greymoor High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 11 | Fishing Spot 2 — Greymoor High | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

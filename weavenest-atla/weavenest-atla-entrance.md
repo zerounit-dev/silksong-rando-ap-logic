@@ -2,7 +2,7 @@
 
 **Game ID:** Weave_04
 
-**Contributors:** herounit
+**Contributors:** herounit,heric
 
 ## Subrooms
 
@@ -23,7 +23,7 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Servitor Ignim 1 |  | faydown cloak  OR silk soar OR reaper attack up OR beast attack up OR architect attack up OR witch attack up OR shaman attack up |  | Verified | enemy | ✓ | lil bugger is on the ceiling - need reach to get him  something like rune rage would probably reach, but not sure I want to add that |
+| 1 | Servitor Ignim 1 |  | faydown cloak  OR silk soar OR reaper attack up OR beast attack up OR architect attack up OR witch attack up OR shaman attack up OR seafarer attack up OR easy [thread storm,pale nails,curveclaw,voltvessels,rosary cannon] use x 1 OR easy sting shard use x 2 |  | Verified | enemy | ✓ | lil bugger is on the ceiling - need reach to get him  something like rune rage would probably reach, but not sure I want to add that |
 
 ## Room Images
 

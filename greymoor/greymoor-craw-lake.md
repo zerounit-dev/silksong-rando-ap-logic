@@ -2,7 +2,7 @@
 
 **Game ID:** Greymoor_15b
 
-**Contributors:** Isssma, hutyrix (like 3%)
+**Contributors:** Isssma, hutyrix (like 5%)
 
 ## Subrooms
 
@@ -28,6 +28,7 @@
 | S18 | stupid space behind stupid wall | ✓ |
 | S19 | flea room upper | ✓ |
 | S20 | spike room lower entrance | ✓ |
+| S21 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -65,7 +66,9 @@
 | D3 | drop 3 | middle craw nest | craw building roof | none (just fall) |  | Verified | ✓ |  |
 | D3 | drop 3 | craw building roof | middle craw nest | silk soar OR prereq balloon lever IN greymoor craw nest |  | Verified | ✓ |  |
 | D4 | drop 4 | small ass platform | middle craw nest | prereq balloon lever IN greymoor craw nest |  | Verified | ✓ |  |
-| D4 | drop 4 | middle craw nest | small ass platform | clawline left x 1 OR sharpdart x 1 OR progressive swift step 2 left OR faydown cloak OR drifters cloak OR (progressive swift step 1 left AND (ledge grab left OR flea brew OR silkspeed anklets)) |  | Verified | ✓ |  |
+| D4 | drop 4 | middle craw nest | small ass platform | clawline left x 1 OR sharpdart x 1 OR progressive swift step 2 left OR faydown cloak OR drifters cloak OR (progressive swift step 1 left AND (ledge grab left OR flea brew OR silkspeed anklets OR proficient movement)) OR easy [hunter,beast, architect] pogo OR medium naked pogo |  | Verified | ✓ |  |
+| D5 | drop 5 | middle craw nest left | small ass platform | easy [reaper,witch, seafarer,shaman] pogo OR easy wanderer charge OR easy wanderer heal stall OR flea brew OR easy [thread storm,parry, rune rage,pale nails, voltvessels,flea brew, plasmium] stall   OR CBT rosary cannon stall OR easy naked pogo |  | Verified | ✓ | Do not add items that can reach this by D4  Rosary cannon stall is NOT using pogos of any kind. Just try to start sliding early and cut short upper ledge. You can surely do this in 80 tries with F4 room entrance warp |
+| D5 | Drop 5 | small ass platform | middle craw nest left | faydown AND cling grip left |  | Verified | ✓ |  |
 | H | hatch | lower flea room | flea room middle | prereq flea airlock OR (faydown cloak AND ledge grab right AND proficient movement) OR (elite ball knowledge AND (faydown cloak OR ledge grab either OR cling grip either) AND ([hunter, wanderer, reaper, beast, architect, witch, shaman] needle right OR easy [hunter, wanderer, reaper, beast, architect, witch, shaman] needle strike)) |  | Verified | ✓ |  |
 | H | hatch | flea room middle | lower flea room | prereq flea airlock |  | Verified | ✓ |  |
 | SL | spike lower | spike room lower entrance | upper craw nest | clawline right x 1 AND faydown cloak AND (ledge grab left OR progressive swift step 1) |  | Verified | ✓ |  |
@@ -109,7 +112,7 @@
 | LG4 | lage gap 4 | craw building roof | verdania ledge | drifters cloak OR clawline right x 2 OR sharpdart x 2 OR (faydown cloak AND (clawline right x 1 OR sharpdart x 1 OR progressive swift step 2 right OR (progressive swift step 1 AND (easy [beast, architect] pogo OR (easy reaper pogo AND ledge grab right))))) OR (clawline right x 1 AND (progressive swift step 1 OR easy [hunter, beast, architect] pogo)) OR (sharpdart x 1 AND (easy [beast, hunter] pogo OR progressive swift step 1)) |  | Verified | ✓ |  |
 | LG4 | lage gap 4 | verdania ledge | craw building roof | faydown cloak AND (clawline left x 2 OR sharpdart x 2 OR ((clawline left x 1 OR sharpdart x 1) AND (progressive swift step 1 OR (drifters cloak AND ledge grab left)))) |  | Verified | ✓ |  |
 | F7 | fall 7 | small ass platform | lower left section | nothing |  | Verified | ✓ |  |
-| F7 | fall 7 | lower left section | small ass platform | (easy Silk Soar Cancel AND faydown) OR (faydown AND cling grip left AND (hard [hunter,wanderer] voltwater pogo x 1 OR hard pogo off craw)) |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
+| F7 | fall 7 | lower left section | small ass platform | (easy Silk Soar Cancel AND faydown) OR (faydown AND cling grip left AND (hard [hunter,wanderer] voltwater pogo x 1 OR hard pogo off craw)) OR (faydown AND drifters AND hard pogo off craw) |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
 | F8 | fall 8 | middle craw nest left | lower left section | none (falling) |  | Verified | ✓ | important for ER |
 | SR | stupid room | verdania ledge | stupid space behind stupid wall | ACT 3 AND have Simple Key Green Prince AND activate Bellshrine Enclave - Lever IN bellshrine-enclave AND defeat Cogwork Dancers Boss Fight IN cog dancers AND prereq Cog dancers - Green prince meeting IN cog dancers |  | Verified | ✓ |  |
 | SR | stupid room | stupid space behind stupid wall | verdania ledge | ACT 3 AND have Simple Key Green Prince AND activate Bellshrine Enclave - Lever IN bellshrine-enclave AND defeat Cogwork Dancers Boss Fight IN cog dancers AND prereq Cog dancers - Green prince meeting IN cog dancers |  | Verified | ✓ |  |
@@ -119,6 +122,9 @@
 | SMD | spike metal door | spike room lower entrance | spiked room | clear spike room lever |  | Verified | ✓ |  |
 | GL | geo leap | stupid platform i hate | spike room lower entrance | (faydown cloak AND ((((sharpdart x 2 OR clawline left x 2) AND (progressive swift step 1 OR ledge grab left))) OR (clawline left x 1 AND (progressive swift step 2 left OR (drifters cloak AND ledge grab left))) OR (sharpdart x 1 AND progressive swift step 2 left (Hutyrix added one word here: left) AND ledge grab left))) OR prereq balloon lever IN greymoor craw nest |  | Verified | ✓ |  |
 | GL | geo leap | spike room lower entrance | stupid platform i hate | (((clawline right x 1 OR sharpdart x 1) AND (drifters cloak OR progressive swift step 2 right))) OR (drifters cloak AND (progressive swift step 2 right OR (faydown cloak AND ledge grab right (Hutyrix added one word here: right)))) OR clawline right x 2 OR sharpdart x 2  OR prereq balloon lever IN greymoor craw nest |  | Verified | ✓ |  |
+| FI1 | Gone craw fishin | lower left section | Fishing Spot 1 | None |  | Verified |  |  |
+| FI2 | How Many Craws | craw building lower left | Fishing Spot 1 | None |  | Verified |  |  |
+| FI3 | Blimey the craws in this place | craw building lower right | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -158,6 +164,7 @@
 | 32 | Squatcraw 1 | craw building roof | prereq balloon lever IN greymoor craw nest |  | Verified | enemy | ✓ | Spawn conditions: CrowCourtInSession=false, hitCrowCourtSwitch=true |
 | 33 | Squatcraw 2 | left top craw nest | prereq balloon lever IN greymoor craw nest |  | Verified | enemy | ✓ | Spawn conditions: CrowCourtInSession=false, hitCrowCourtSwitch=true |
 | 34 | Mite 1 | flea room middle | nothing |  | Verified | enemy | ✓ |  |
+| 35 | Fishing Spot 1 — Greymoor Craw | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

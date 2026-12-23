@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | S1 | Australian Bug Goes to Store | ✓ |
 | S2 | 7 Years Worth the Wait | ✓ |
+| S3 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -33,6 +34,7 @@
 | 3 | Underloft 1 | Australian Bug Goes to Store | none |  | Verified | enemy | ✓ |  |
 | 4 | Cogwork Hauler 1 | Australian Bug Goes to Store | none |  | Verified | enemy | ✓ |  |
 | 5 | Undercrank 1 | Australian Bug Goes to Store | none |  | Verified | enemy | ✓ |  |
+| 6 | Fishing Spot 1 — Lava Cauldron | Fishing Spot 1 | go lava fishing |  |  | reelbugs | ✓ |  |
 
 ## Notes
 

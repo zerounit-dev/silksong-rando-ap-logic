@@ -31,6 +31,7 @@
 | S21 | Poodle Bottom | ✓ |
 | S22 | Window | ✓ |
 | S23 | Almost Bottom | ✓ |
+| S24 | Fishing Spot 1 | ✓ |
 
 - **Why2:** Entering via WHY will block you behind a door you can't open from that side
 
@@ -50,7 +51,7 @@
 | F2T | left5 | Bridge Center | [Slab Infleatween Top (Slab_04)](slab-infleatween-top.md) | R | none |  | Verified | ✓ |  |
 | ENT | right5 | Bridge Center | [Slab Entrance (Slab_02)](slab-entrance.md) | L | activate slab entrance switch IN slab entrance |  | Verified | ✓ |  |
 | F2B | left6 | Flea2 | [Slab Infleatween Bottom (Slab_05)](slab-infleatween-bottom.md) | R | have Key of Apostate |  | Verified | ✓ |  |
-| CAV | right8 | Cavern | [Slab Cave Entrance (Slab_08)](slab-cave-entrance.md) | L | none |  | Verified | ✓ |  |
+| CAV | right8 | Cavern | [Slab Cave Entrance (Slab_08)](slab-cave-entrance.md) | L | none |  | Verified | ✓ | Hutyrix here, even as hornet is slitghly glitching, this transition could work in ER! |
 | PRL | right7 | Prelude1 | [Slab Prelude (Slab_19b)](slab-prelude.md) | L | unlock heretic door first sinner |  | Verified | ✓ |  |
 | PDT | left7 | Poodle Top | [Slab Poodle (Slab_07)](slab-poodle.md) | R1 | none |  | Verified | ✓ |  |
 | PDB | left8 | Poodle Bottom | [Slab Poodle (Slab_07)](slab-poodle.md) | R2 | none |  | Verified | ✓ |  |
@@ -103,13 +104,15 @@
 | U | PreludePoodle | Almost Bottom | Prelude1 | (cling grip any OR scuttlebrace) |  | Verified | ✓ |  |
 | V | PreludeBottom | Almost Bottom | Window | swim OR dash right OR clawline right OR faydown OR drifters OR sharpdart |  | Verified | ✓ |  |
 | W | PoodleBottom | Almost Bottom | Poodle Bottom | swim OR dash left OR clawline left OR faydown OR drifters OR sharpdart |  | Verified | ✓ |  |
-| W | PoodleBottom | Poodle Bottom | Almost Bottom | (proficient movement AND faydown AND dash left AND cling grip left) OR (cling grip either AND ((faydown AND easy [hunter,wanderer] voltwater pogo) OR medium wanderer voltwater pogo)) OR (cling grip left AND medium hunter voltwater pogo x 2) |  | Verified | ✓ |  |
+| W | PoodleBottom | Poodle Bottom | Almost Bottom | (proficient movement AND faydown AND dash left AND cling grip left) OR (elite ball knowledge AND faydown AND cling grip left)  OR ((cling grip either OR medium scuttlebrace) AND ((faydown AND easy [hunter,wanderer] voltwater pogo) OR medium wanderer voltwater pogo)) OR (cling grip left AND dash left AND medium hunter voltwater pogo x 2) OR (cling grip left AND hard hunter voltwater pogo x 2) |  | Verified | ✓ | Geometry can still be abused in SoS patch 1. Also added scuttlebrace to voltwater pogos. |
 | X | PoodleBB | Poodle Bottom | Window | swim  OR sprint right  OR clawline right  OR faydown  OR drifters OR easy beast pogo OR easy [architect,beast] charge OR (ledge grab right AND (medium architect pogo OR easy voltvessels stall x 2 OR ((medium hunter pogo OR hard shaman pogo) AND cling grip left AND proficient movement))) OR (easy [hunter,architect] pogo AND medium [voltvessels,silkshot original] stall) OR easy [hunter,wanderer] voltwater pogo |  | Verified | ✓ |  |
 | X | PoodleBB | Window | Poodle Bottom | swim  OR sprint left  OR clawline left  OR faydown  OR drifters  OR easy beast pogo  OR ((ledge grab left OR cling grip left) AND (easy architect charge)) OR (easy [hunter,architect] pogo AND medium [voltvessels,silkshot original] stall) OR easy [hunter,wanderer] voltwater pogo |  | Verified | ✓ |  |
 | PRE | PreludeInternal | Prelude1 | Prelude2 | unlock heretic door first sinner |  | Verified |  |  |
 | PRE | PreludeInternal | Prelude2 | Prelude1 | unlock heretic door first sinner |  | Verified |  |  |
 | Y | PoodleTopCross | Poodle Top | Almost Bottom | unlock poodle blockade |  | Verified | ✓ |  |
 | Y | PoodleTopCross | Almost Bottom | Poodle Top | unlock poodle blockade |  | Verified | ✓ |  |
+| F1 | Fishing1 | Poodle Bottom | Fishing Spot 1 | None |  | Verified |  |  |
+| F2 | Fishing2 | Window | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -124,6 +127,7 @@
 | 7 | upper bridge key | Bridge Upper | have key of heretic |  | Verified | lock | ✓ |  |
 | 8 | Guardfly 1 | Before Indolent | none |  | Verified | enemy | ✓ |  |
 | 9 | Guardfly 2 | Flea2 | none |  | Verified | enemy | ✓ |  |
+| 10 | Fishing Spot 1 — Slab | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

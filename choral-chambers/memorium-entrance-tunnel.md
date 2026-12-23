@@ -25,8 +25,8 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| V | Vertical Secret | Base | Secret Platform | ACT 3 AND silk soar |  | Verified |  |  |
-| V | Vertical Secret | Secret Platform | Base | ACT 3 |  | Verified |  | falling |
+| V | Vertical Secret | Base | Secret Platform | ACT 3 AND silk soar |  | Verified | ✓ |  |
+| V | Vertical Secret | Secret Platform | Base | ACT 3 |  | Verified | ✓ | falling  can miss in act 2 after breaking vines - ebk out of bounds (SEE Memorium Entrance Escape, in the room above) -Hutyrix |
 
 ## Check Locations
 

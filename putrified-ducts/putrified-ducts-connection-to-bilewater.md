@@ -18,6 +18,7 @@
 | S8 | Upper Platform | ✓ |
 | S9 | Upper Hub Zone | ✓ |
 | S10 | Hutledge | ✓ |
+| S11 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -52,6 +53,9 @@
 | HHW | HutHub | Hub Area | Hutledge | Prereq Breakable Wall From Hut Door OR cbt silkspear use (ghost spear) |  | Verified | ✓ |  |
 | HHH | Hubhub | Hub Area | Upper Hub Zone | Silk Soar OR ( Faydown Cloak AND ( Scuttlebrace OR Cling grip Either ) ) OR ( Cling grip Both AND Clawline left ) |  | Verified | ✓ |  |
 | HHH | Hubhub | Upper Hub Zone | Hub Area | None |  | Verified | ✓ |  |
+| F1 | Fishing 1 | Lower Shell Ledge | Fishing Spot 1 | None |  | Verified |  |  |
+| F2 | Fishing 2 | Hut Door | Fishing Spot 1 | None |  | Verified |  |  |
+| F3 | Fishing 3 | Hutledge | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -70,6 +74,9 @@
 | 11 | Barnak 2 | Upper Hub Zone | None |  | Verified | enemy | ✓ |  |
 | 12 | Barnak 3 | Shell Shard Platform | None |  | Verified | enemy | ✓ |  |
 | 13 | Ductsucker 1 | Upper Platform | None |  | Verified | enemy | ✓ |  |
+| 14 | muckmaggot 1 | Hut Door | Combat requirements |  | Verified | enemy |  |  |
+| 15 | muckmaggot 2 | Lower Shell Ledge | Combat requirements |  | Verified | enemy |  |  |
+| 16 | Fishing Spot 1 — Swamp Aqueduct Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

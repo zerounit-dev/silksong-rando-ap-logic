@@ -10,6 +10,8 @@
 | --- | --- | --- |
 | S1 | Entrance | ✓ |
 | S2 | Right Side | ✓ |
+| S3 | Fishing Spot 1 | ✓ |
+| S4 | Fishing Spot 2 | ✓ |
 
 ## Room Transitions
 
@@ -31,6 +33,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Pendra 1 | Entrance | None |  | Verified | enemy | ✓ |  |
 | 2 | Pendra 2 | Right Side | None |  | Verified | enemy | ✓ |  |
+| 3 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 4 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

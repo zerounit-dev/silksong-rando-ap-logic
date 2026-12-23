@@ -6,23 +6,30 @@
 
 ## Subrooms
 
-No subrooms defined.
+| No. | Subroom | Annotated |
+| --- | --- | --- |
+| S1 | fishing spot 1 | ✓ |
+| S2 | left entrance | ✓ |
+| S3 | kratt rescue | ✓ |
 
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L | left |  | [Greymoor Halfway Home Exterior (Greymoor_03)](greymoor-halfway-home-exterior.md) | HR | nothing |  | Verified | ✓ |  |
+| L | left | left entrance | [Greymoor Halfway Home Exterior (Greymoor_03)](greymoor-halfway-home-exterior.md) | HR | nothing |  | Verified | ✓ |  |
 
 ## Subroom Connections
 
-No subroom connections defined.
+| Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| VS | vertical shaft | left entrance | kratt rescue | silk soar OR cling grip either OR easy scuttlebrace |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Flea Greymoor - Kratt |  | silk soar OR cling grip either OR easy scuttlebrace |  | Verified | collectible | ✓ | RIP Kraft - had to keep the name consistent for other checks that reference it - hero, 10/27 |
+| 1 | Flea Greymoor - Kratt | kratt rescue | none |  | Verified | collectible | ✓ | RIP Kraft - had to keep the name consistent for other checks that reference it - hero, 10/27 |
+| 2 | Fishing Spot 1 — Greymoor High | fishing spot 1 | go fishing OR go plasmium fishing |  | Needs verification | reelbugs | ✓ | can't tell from image if there is water here or not - hero, 12-21 |
 
 ## Room Images
 

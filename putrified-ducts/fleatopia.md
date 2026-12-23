@@ -16,6 +16,8 @@
 | S6 | Above Fleatopia | ✓ |
 | S7 | Below Herald | ✓ |
 | S8 | Lake Middle | ✓ |
+| S9 | Fishing Spot 1 | ✓ |
+| S10 | Fishing Spot 2 | ✓ |
 
 ## Explanations
 
@@ -38,9 +40,9 @@
 | MP | Maggot Puddle | Entrance | Fleatopia | (Swim AND (easy shaman pogo OR ledge grab right OR cling grip right))  OR Clawline right x 1 OR Drifters Cloak OR dash right OR Sharpdart x 1 OR easy beast pogo OR easy [wanderer,hunter] voltwater pogo x 2 OR medium [wanderer,hunter] voltwater pogo OR ( Faydown AND (run right OR flea brew jump OR easy architect pogo OR medium hunter pogo OR medium plasmium stall x 2 OR (ledge grab right AND (medium flintslate stall x 3 OR medium thread storm stall x 2)) OR (cling grip right AND (medium [thread storm,parry,rune rage,pale nails] stall x 2)) OR hard shaman pogo )) OR ( Sprint Right AND (medium architect pogo OR medium [voltvessels,flea brew] stall x 2)) OR ( Cling grip right AND (medium voltvessels stall x 4)) OR ( Ledge grab right AND (medium flea brew stall x 4 OR medium [voltvessels,plasmium] stall x 5 )) OR medium flea brew stall x 5 OR medium plasmium stall x 6  OR (medium flintslate stall x 3 AND (medium flea brew stall x 3)) OR (hard architect pogo AND hard voltvessels stall x 1) OR (hard [reaper,shaman] pogo AND run right AND cling grip right) OR ((hard hunter pogo OR hard naked pogo) AND run right AND ledge grab right) |  | Verified | ✓ | Complete overhaul -Hutyrix 11/18/26 |
 | MP | Maggot Puddle | Fleatopia | Entrance | ( Swim AND Cling Grip left ) OR ( Faydown cloak AND ( Clawline left OR ( Sprint left AND Dash left ) ) ) OR medium [wanderer,hunter] voltwater pogo x 2 | TODO | Verified | ✓ | Syntax is very incomplete, but it's useless even with ER.  Sea of sorrow happened, i'll expand it -Hutyrix |
 | PL1 | PaleLake1 | Fleatopia | Lake Middle | swim OR (silk soar x 1 AND clawline right x 6) OR ( silk soar x 1 AND easy [hunter,beast] pogo AND clawline right x 5 ) OR (drifters AND clawline right x 5) OR (medium shaman pogo AND clawline right x 7 AND ledge grab right) OR (hard shaman pogo AND clawline right x 8) OR (clawline right x 7 AND ((medium flintslate stall x 3 AND medium flea brew stall x 3) OR (medium flintslate stall x 3 AND medium plasmium stall x 3) OR (medium flea brew stall x 3 AND medium plasmium stall x 3 ))) OR (medium flea brew stall x 5 AND clawline right x 6) OR (hard voltvessels stall x 5 AND faydown AND clawline right x 5) OR medium [hunter,wanderer] voltwater pogo x 6 OR hard hunter voltwater pogo x 5 OR cbt hunter voltwater pogo x 4  OR (hard glitch AND hard parry use x 1 AND drifters AND dash right AND cling grip right (pilky skip, sent in AP batsong discord Nov 10)) |  | Verified | ✓ |  |
-| PL1 | PaleLake1 | Lake Middle | Fleatopia | swim | TODO | Verified | ✓ | Syntax is very incomplete, but it's useless even with ER.  Going from right to left is also slightly easier  Sea of sorrow happened, i'll expand it -Hutyrix |
+| PL1 | PaleLake1 | Lake Middle | Fleatopia | swim OR (silk soar AND clawline left 6 AND medium voltvessels stall 4) | TODO | Verified | ✓ | Syntax is very incomplete, but it's useless even with ER.  Going from right to left is also slightly easier  Sea of sorrow happened, i'll expand it -Hutyrix |
 | PL2 | PaleLake2 | Lake Middle | Craftmetal | &#40;Swim AND Faydown Cloak AND &#40; Cling Grip either OR easy Scuttlebrace &#41;&#41;  OR &#40;Faydown AND clawline right x 2 AND  &#40;&#40;hard &#91;hunter&#44;wanderer&#93; voltwater pogo OR &#40;medium hunter voltwater pogo x 2 AND medium flintslate stall x 1&#41;&#41; AND &#40;Cling Grip either OR medium Scuttlebrace OR ledge grab right OR hard hunter voltwater pogo x 1&#41;&#41;&#41; (see [Craftmetal Voltwater Pogo](https://www.youtube.com/watch?v=uTa0gWDnYos))  OR &#40;cbt hunter voltwater pogo x 2 AND faydown&#41;  OR cbt hunter voltwater pogo x 3 |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
-| PL2 | PaleLake2 | Craftmetal | Lake Middle | swim | TODO | Verified | ✓ | Sea of sorrow happened, i'll expand it -Hutyrix |
+| PL2 | PaleLake2 | Craftmetal | Lake Middle | swim OR  (proficient movement AND ((ledge grab left OR cling grip left) AND  ((clawline left AND sharpdart) OR (clawline left 2 AND ((medium [air bind,thread storm,parry,rune rage,pale nails,flintslate,flea brew,plasmium] stall) OR (hard [hunter,wanderer] voltwater pogo 2))))))OR  (cling grip left AND clawline left 2 AND medium shaman pogo) OR (hard flintslate stall AND sharpdart 2 AND cling grip left) | TODO | Verified | ✓ | Sea of sorrow happened, i'll expand it -Hutyrix |
 | VL | Volt Lake | Fleatopia | Upper Ledge | (silk soar x 1 AND clawline right x 5 AND faydown AND ((drifters AND (ledge grab left OR medium [flintslate,flea brew] stall x 3)) OR medium flintslate stall x 5 OR medium flea brew stall x 4))  OR (medium [hunter,wanderer] voltwater pogo x 5 AND clawline right x 5 AND faydown AND ledge grab right) OR (hard [hunter,wanderer] voltwater pogo x 5 AND (dash right OR clawline right x 5) AND faydown)  OR (after Festival of the Flea AND   ( (silk soar x 1 AND clawline right x 5 AND faydown AND ((drifters AND (ledge grab left OR medium [flintslate,flea brew] stall x 3)) OR medium flintslate stall x 5 OR medium flea brew stall x 4))  OR (medium [hunter,wanderer] voltwater pogo x 5 AND clawline right x 5 AND faydown AND ledge grab right) OR (hard [hunter,wanderer] voltwater pogo x 5 AND (dash right OR clawline right x 5) AND faydown)))  OR ( Rosary cannon pogo AND Faydown cloak ) |  | Verified | ✓ | Could make some improvement with Festival of Flea active. (Raft) |
 | VL | Volt Lake | Upper Ledge | Fleatopia | Clawline left x 4 OR ( Drifters Cloak AND Sprint left AND Faydown Cloak ) OR swim OR medium [hunter,wanderer] voltwater pogo x 5 | TODO | Verified | ✓ | Voltvessel water pogo crusade was here 17/11  Sea of sorrow happened, i'll expand it -Hutyrix |
 | HS | Hidden Shaft | Upper Ledge | The Herald | Silk Soar x 1 OR ( Faydown cloak AND Rosary cannon pogo ) |  | Verified | ✓ |  |
@@ -51,6 +53,11 @@
 | BL4 | Break Lake4 | Upper Ledge | Above Fleatopia | ((attack up OR easy thread storm use) AND (((drifters OR easy flea brew stall x 3) AND clawline left x 4) OR ((faydown OR medium plasmium stall x 3 OR medium voltvessels stall x 4) AND clawline left x 5 AND proficient movement) OR (faydown AND drifters AND dash left AND sharpdart x 2) OR (drifters AND sharpdart x 3) OR (faydown AND drifters AND dash left AND (medium flea brew stall x 3 AND medium plasmium stall x 3 AND proficient movement)))) |  | Verified | ✓ |  |
 | LU | LaketoUpper | Lake Middle | Upper Ledge | cling grip right OR easy scuttlebrace OR ((easy [hunter,wanderer] voltwater pogo x 1 OR faydown cloak) AND cling grip left) |  | Verified | ✓ |  |
 | LU | LaketoUpper | Upper Ledge | Lake Middle | none (falling) |  | Verified | ✓ |  |
+| F1 | Fishing 1 | Entrance | Fishing Spot 1 | None |  | Verified |  |  |
+| F2 | Fishing 2 | Fleatopia | Fishing Spot 1 | None |  | Verified |  |  |
+| F3 | Fishing 3 | Fleatopia | Fishing Spot 2 | None |  | Verified |  |  |
+| F4 | Fishing 4 | Lake Middle | Fishing Spot 2 | None |  | Verified |  |  |
+| F5 | Fishing 5 | Craftmetal | Fishing Spot 2 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -82,13 +89,17 @@
 | 24 | Passing Of The Age Wish Promised | The Herald | after Passing Of The Age Lore Tablet |  | Verified | event | ✓ | Reading the lore tablet starts the wish. |
 | 25 | Fleatopia Bench | Fleatopia | none |  | Verified | bench | ✓ | Apparently this bench exists even after caravan arrives?  I feel like something can break with this in bench rando...  Nah, everything should be fine |
 | 26 | Craftmetal wall | Craftmetal | None |  | Verified | blockade | ✓ | Apparently you can enter from other side and break this without being pushed back damn |
+| 27 | Muckmaggot 1 | Entrance | Combat requirements |  | Verified | enemy |  |  |
+| 28 | muckmaggot 2 | Fleatopia | Combat requirements |  | Verified | enemy |  |  |
+| 29 | Fishing Spot 1 — Swamp Aqueduct High | Fishing Spot 1 | go fishing OR go plasmium fishing | TODO |  | reelbugs | ✓ | Need the other fishing spot here |
+| 30 | Fishing Spot 2 — White Lake | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Notes
 
 MASSIVE OVERHAUL. Still there's more to uncover - there's potential for Festival of the Flea specifc skips, because of raft and flea dodge platforms 
 -Hutyrix 11/18/26
 Check all your voltwater pogos to see if seafarer crest can do em too
-- Pyxl 13/12/26
+-Pyxl 13/12/26 (Hutyrix see this message and will do it eventually)
 
 ## Room Images
 

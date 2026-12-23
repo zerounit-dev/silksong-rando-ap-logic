@@ -28,6 +28,7 @@
 | S18 | next to below pollip | ✓ |
 | S19 | Below Top Exit | ✓ |
 | S20 | Top Exit | ✓ |
+| S21 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -42,7 +43,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LP | Left Pond | Ground Level Left | Left Pond Platform | Swim OR Sprint Right OR Dash RIght OR Faydown Cloak OR Drifters Cloak OR Clawline RIght OR sharpdart  OR Easy beast pogo OR ( Flea brew jump AND Easy flea brew stall x 1 ) OR Easy voltvessels stall OR Easy plasmium stall x 2 OR Easy flintslate stall x 6 OR ( medium rune rage stall x 2 AND medium thread storm stall x 2 ) OR easy cross stitch stall x 4 OR hard pale nails stall x 5 OR easy pogo off pond skipper OR easy pogo off pondcatcher OR easy shaman scuttle slide |  | Verified | ✓ |  |
+| LP | Left Pond | Ground Level Left | Left Pond Platform | Swim OR Sprint Right OR Dash RIght OR Faydown Cloak OR Drifters Cloak OR Clawline RIght OR sharpdart  OR Easy beast pogo OR ( Flea brew jump AND Easy flea brew stall x 1 ) OR Easy voltvessels stall OR Easy plasmium stall x 2 OR Easy flintslate stall x 6 OR ( medium rune rage stall x 2 AND medium thread storm stall x 2 ) OR easy cross stitch stall x 4 OR medium pale nails stall x 4 OR easy pogo off pond skipper OR easy pogo off pondcatcher OR easy shaman scuttle slide |  | Verified | ✓ |  |
 | LP | Left Pond | Left Pond Platform | Ground Level Left | Swim OR Sprint Left OR Dash Left OR Faydown Cloak OR Drifters Cloak OR Clawline Left OR sharpdart  OR Easy beast pogo OR ( Flea brew jump AND Easy flea brew stall x 1 ) OR Easy voltvessels stall OR Easy plasmium stall x 2 OR Easy flintslate stall x 6 OR ( medium rune rage stall x 2 AND medium thread storm stall x 2 ) OR easy cross stitch stall x 4 OR hard pale nails stall x 5 OR easy pogo off pond skipper OR easy pogo off pondcatcher OR easy shaman scuttle slide |  | Verified | ✓ |  |
 | CP | Central Pond | Left Pond Platform | Right pond platform | Swim OR Drifters Cloak OR Sharpdart OR clawline RIght OR ( ( Dash right OR Sprint Right OR Faydown Cloak OR flea brew jump ) AND ( flea brew jump OR Dash right OR sprint Right OR Faydown Cloak ) ) OR easy pogo off pond skipper OR medium plasmium stall x 5 OR ( Flea brew jump AND medium flea brew stall x 5 ) OR ( Elite ball knowledge AND ( Hard cross stitch stall x 11 OR CBT Pale nails stall x 14 ( requires a use of a silk eater mid jump ) ) ) OR easy [hunter,wanderer] voltwater pogo x 1 OR easy shaman scuttle slide |  | Verified | ✓ |  |
 | CP | Central Pond | Right pond platform | Left Pond Platform | Swim OR Drifters Cloak OR Sharpdart OR clawline Left OR ( ( Dash Left OR Sprint Left OR Faydown Cloak OR flea brew jump ) AND ( flea brew jump OR Dash Left OR sprint left OR Faydown Cloak ) ) OR easy pogo off pond skipper OR medium plasmium stall x 6 OR ( Flea brew jump AND medium flea brew stall x 6 ) OR ( Elite ball knowledge AND steel soul off AND ( Hard cross stitch stall x 12 OR CBT Pale nails stall x 15 ( requires a use of a silk eater mid jump ) ) )   OR (medium voltvessels stall x 1 AND medium architect pogo) OR easy [hunter,wanderer] voltwater pogo x 1 OR easy shaman scuttle slide |  | Verified | ✓ | If a Silkeater is consumed while no Cocoon exists, it does nothing. per wiki.   Between 8 and 14 skips have to be steel soul off  booo no fun allowed smh |
@@ -52,11 +53,11 @@
 | A | GLL-GP | Goomba Platform | Ground Level Left | None |  | Verified | ✓ |  |
 | C | LPP-CP | Left Pond Platform | Central Platforms | Cbt pogo off pondcatcher OR SILK Soar OR ( Faydown Cloak AND Medium pogo off pondcatcher ) |  | Verified | ✓ |  |
 | C | LPP-CP | Central Platforms | Left Pond Platform | None |  | Verified | ✓ |  |
-| D | GP-CP | Goomba Platform | Central Platforms | Sprint Right OR dash RIght OR Drifters cloak OR faydown Cloak OR clawline Right OR sharpdart OR easy beast pogo OR easy voltvessels stall x 3 OR medium flintslate stall x 6 OR easy flea brew stall x 2 OR Easy plasmium stall x 3 OR ( medium thread storm stall x 3 AND medium rune rage stall x 2 ) OR medium cross stitch stall x 5 OR medium pale nails stall x 6 |  | Verified | ✓ |  |
+| D | GP-CP | Goomba Platform | Central Platforms | Sprint Right OR dash RIght OR Drifters cloak OR faydown Cloak OR clawline Right OR sharpdart OR easy beast pogo OR easy voltvessels stall x 3 OR medium flintslate stall x 6 OR easy flea brew stall x 2 OR Easy plasmium stall x 3 OR ( medium thread storm stall x 3 AND medium rune rage stall x 2 ) OR medium cross stitch stall x 5 OR medium pale nails stall x 6  OR (cling grip left AND (easy naked pogo OR easy [hunter,architect] pogo OR medium reaper pogo OR hard [witch,shaman] pogo OR medium [wanderer,seafarer] charge ( NOT F subroomtransition! ))) |  | Verified | ✓ | Update Dec 17, 2026: Now alwayys possible with cling grip left and needle strike! -Hutyrix |
 | D | GP-CP | Central Platforms | Goomba Platform | Sprint Left OR ( dash left AND Ledge grab left ) OR Drifters cloak OR faydown Cloak OR clawline left OR sharpdart OR easy beast pogo OR easy voltvessels stall x 3 OR medium flintslate stall x 6 OR easy flea brew stall x 2 OR Easy plasmium stall x 3 OR ( medium thread storm stall x 3 AND medium rune rage stall x 2 ) OR medium cross stitch stall x 5 OR medium pale nails stall x 6 |  | Verified | ✓ |  |
 | E | GP-LHS | Goomba Platform | Left Hanging shards | Easy pogo off shellwood gnat OR ledge grab either OR cling grip either OR faydown cloak OR silk soar OR easy shaman pogo OR Easy plasmium stall x 1 OR easy voltvessels stall x 1 OR easy delvers drill stall x 1 OR easy flea brew stall x 1 OR easy beast crest bind stall OR easy beast charge |  | Verified | ✓ |  |
 | E | GP-LHS | Left Hanging shards | Goomba Platform | None |  | Verified | ✓ |  |
-| F | LHS-TGP | Left Hanging shards | Top Goomba Platform | Silk Soar OR faydown Cloak OR easy beast charge OR Cling grip right OR ( Cling grip left AND Ledge grab right ) OR Silk soar OR ( ( Cling grip either OR scuttlebrace OR Ledge grab right OR easy shaman pogo OR easy delvers drill stall x 1 OR easy plasmium stall x 1 OR ( ( easy flea brew stall x 1 OR easy air bind stall x 1 OR easy thread storm stall x 1 OR easy rune rage stall x 1 ) AND easy voltvessels stall x 1 ) OR easy beast crest bind stall ) AND ( Dash right OR sprint right OR drifters cloak OR clawline right OR flea brew jump OR Easy voltvessels stall x 2 OR easy plasmium stall x 2 OR ( medium rune rage stall x 2 AND medium thread storm stall x 1 ) OR easy cross stitch stall x 3 OR easy pale nails stall x 4 ) )  OR easy shaman scuttle slide |  | Verified | ✓ |  |
+| F | LHS-TGP | Left Hanging shards | Top Goomba Platform | Silk Soar OR faydown Cloak OR easy beast charge OR Cling grip right OR ( Cling grip left AND Ledge grab right ) OR Silk soar OR ( ( Cling grip either OR scuttlebrace OR Ledge grab right OR easy shaman pogo OR easy delvers drill stall x 1 OR easy plasmium stall x 1 OR ( ( easy flea brew stall x 1 OR easy air bind stall x 1 OR easy thread storm stall x 1 OR easy rune rage stall x 1 ) AND easy voltvessels stall x 1 ) OR easy beast crest bind stall ) AND ( Dash right OR sprint right OR drifters cloak OR clawline right OR flea brew jump OR Easy voltvessels stall x 2 OR easy plasmium stall x 2 OR ( medium rune rage stall x 2 AND medium thread storm stall x 1 ) OR easy cross stitch stall x 3 OR easy pale nails stall x 4 ) )  OR easy shaman scuttle slide |  | Verified | ✓ | Pale nails x 4 still possible after SoS |
 | F | LHS-TGP | Top Goomba Platform | Left Hanging shards | None |  | Verified | ✓ |  |
 | G | GP-TGP | Goomba Platform | Top Goomba Platform | Silk soar AND Cling grip left |  | Verified | ✓ |  |
 | G | GP-TGP | Top Goomba Platform | Goomba Platform | None |  | Verified | ✓ |  |
@@ -88,7 +89,7 @@
 | T | BBP-RP | Right Platforms | Below Below Pollip | Silk Soar |  | Verified | ✓ |  |
 | U | BBP-BP | Below Below Pollip | Below Pollip | Ledge grab either OR Cling grip Either OR Dash Left OR sprint Left OR Drifters CLoak OR Faydown Cloak OR silk soar OR Clawline left OR Easy hunter pogo OR easy wanderer charge OR Easy reaper pogo OR easy beast pogo OR easy architect pogo OR easy witch pogo OR easy shaman pogo OR easy air heal stall ( Even shaman can do this air stall ) OR Sharpdart x 1 OR Easy rune rage stall x 1 OR easy thread storm stall x 1 OR easy cross stitch stall x 1 OR easy pale nails stall x 1 OR Easy voltvessels stall x 1 OR easy flintslate stall x 1 OR easy plasmium stall x 1 OR easy delvers drill stall x 1 OR flea brew jump OR medium pogo off shellwood gnat |  | Verified | ✓ |  |
 | U | BBP-BP | Below Pollip | Below Below Pollip | None |  | Verified | ✓ |  |
-| V | BP-P | Below Pollip | Pollip | Silk soar OR cling grip Right OR scuttlebrace OR  medium pogo off shellwood gnat |  | Verified | ✓ |  |
+| V | BP-P | Below Pollip | Pollip | Silk soar OR cling grip Right OR scuttlebrace OR  medium pogo off shellwood gnat OR (faydown AND medium pogo off wood wasp) |  | Verified | ✓ |  |
 | V | BP-P | Pollip | Below Pollip | None |  | Verified | ✓ |  |
 | W | BP-NTBP | Below Pollip | next to below pollip | Ledge grab left OR cling grip left OR faydown Cloak OR silk soar OR easy delvers drill stall x 1 OR easy plasmium stall x 1 OR easy voltvessels stall x 1 OR easy shaman pogo OR easy beast crest heal stall OR scuttlebrace |  | Verified | ✓ | Someone do this with a flea brew stall cause i swear this is possible but im always a pixel off |
 | W | BP-NTBP | next to below pollip | Below Pollip | None |  | Verified | ✓ |  |
@@ -99,9 +100,11 @@
 | Z | TE-NTBP | Top Exit | next to below pollip | None |  | Verified | ✓ |  |
 | Z | TE-NTBP | next to below pollip | Top Exit | Cling grip left OR silk soar OR scuttlebrace |  | Verified | ✓ |  |
 | 1 | BTE-SPAPTTROCP | Below Top Exit | The hanging shard platforms above Platform to the right of central platforms | None |  | Verified | ✓ |  |
-| 1 | BTE-SPAPTTROCP | The hanging shard platforms above Platform to the right of central platforms | Below Top Exit | easy Scuttlebrace OR silk soar OR cling grip right |  | Verified | ✓ |  |
+| 1 | BTE-SPAPTTROCP | The hanging shard platforms above Platform to the right of central platforms | Below Top Exit | easy Scuttlebrace OR silk soar OR cling grip right OR (cling grip left AND proficient movement AND (flea brew OR hard shaman pogo)) |  | Verified | ✓ |  |
 | 2 | forgot about this | Ground Level Right | Right Platforms | Silk soar |  | Verified | ✓ |  |
 | 2 | forgot about this | Right Platforms | Ground Level Right | None |  | Verified | ✓ |  |
+| GF1 | go fish 1 | Ground Level Left | Fishing Spot 1 | None (Fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | Ground Level Right | Fishing Spot 1 | None (Fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -115,43 +118,36 @@
 | 6 | Longpin Nest | Nested Door | None |  | Verified | blockade | ✓ |  |
 | 7 | Shellwood Hanging shard bundle 1 | Left Hanging shards | None |  | Verified | resource | ✓ |  |
 | 8 | Shellwood Hanging shard bundle 2 | The hanging shard platforms above Platform to the right of central platforms | None |  | Verified | resource | ✓ |  |
-| 9 | reconcile enemies |  |  |  | Needs verification |  |  |  |
-| 10 | Control 1 | Nested Door | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 11 | Wood Wasp 1 | Nested Door | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 12 | Wood Wasp 2 | Nested Door | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 13 | Wood Wasp 3 | Nested Door | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 14 | Shellwood Goomba Flyer (2) 1 | next to below pollip | None |  | Verified | enemy | ✓ |  |
-| 15 | Shellwood Goomba Flyer (1) 1 | Central Platforms | None |  | Verified | enemy | ✓ |  |
-| 16 | Shellwood Goomba 1 | Goomba Platform | None |  | Verified | enemy | ✓ |  |
-| 17 | Pond Skipper 1 | Left Pond Platform | None |  | Verified | enemy | ✓ |  |
-| 18 | Pond Skipper 2 | Right pond platform | None |  | Verified | enemy | ✓ |  |
-| 19 | Shellwood Goomba (2) 1 | Top Goomba Platform | None |  | Verified | enemy | ✓ |  |
-| 20 | Pond Skipper 3 | Ground Level Left | None |  | Verified | enemy | ✓ |  |
-| 21 | Wood Wasp 4 | Pollip | None |  | Verified | enemy | ✓ |  |
-| 22 | Wood Wasp 5 | Pollip | None |  | Verified | enemy | ✓ |  |
-| 23 | Shellwood Goomba Flyer 1 | Central flying goomba platform | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 24 | Pondcatcher 1 | Left Pond Platform | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 25 | Shellwood Goomba (6) 1 | Shell Platform | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 9 | Wood Wasp Hive | Nested Door | Normal World Spawn |  | Verified | spawner | ✓ |  |
+| 10 | Wood Wasp 1 | Nested Door | Invalid (spawner controlled) |  | Verified | enemy |  |  |
+| 11 | Wood Wasp 2 | Nested Door | Invalid (spawner controlled) |  | Verified | enemy |  |  |
+| 12 | Wood Wasp 3 | Nested Door | Invalid (spawner controlled) |  | Verified | enemy |  |  |
+| 13 | Shellwood Gnat Flying Armored 1 | next to below pollip | None |  | Verified | enemy | ✓ |  |
+| 14 | Shellwood Gnat Flying Armored 2 | Central Platforms | None |  | Verified | enemy | ✓ |  |
+| 15 | Shellwood Gnat Flying Armored 3 | Below Below Pollip | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 16 | Shellwood Gnat Flying Armored 4 | Central flying goomba platform | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 17 | Shellwood Gnat Walking Armored 1 | Goomba Platform | None |  | Verified | enemy | ✓ |  |
+| 18 | Shellwood Gnat Walking Armored 2 | Top Goomba Platform | None |  | Verified | enemy | ✓ |  |
+| 19 | Shellwood Gnat Walking Armored 3 | Shell Platform | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 20 | Pond Skipper 1 | Left Pond Platform | None |  | Verified | enemy | ✓ |  |
+| 21 | Pond Skipper 2 | Right pond platform | None |  | Verified | enemy | ✓ |  |
+| 22 | Pond Skipper 3 | Ground Level Left | None |  | Verified | enemy | ✓ |  |
+| 23 | Wood Wasp 4 | Pollip | None |  | Verified | enemy | ✓ |  |
+| 24 | Wood Wasp 5 | Pollip | None |  | Verified | enemy | ✓ |  |
+| 25 | Pondcatcher 1 | Left Pond Platform | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 26 | Pondcatcher 2 | Ground Level Right | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 | 27 | Pilgrim Hornfly 1 | Ground Level Right | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 | 28 | Elder Pilgrim 1 | Ground Level Right | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 | 29 | Pondcatcher 3 | Ground Level Right | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 30 | Shellwood Goomba Flyer (4) 1 | Below Below Pollip | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 31 | Shellwood Gnat 1 | Goomba Platform | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 32 | Shellwood Gnat 2 | Shell Platform | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 33 | Shellwood Gnat 3 | Top Goomba Platform | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 34 | Shellwood Gnat 4 | Central flying goomba platform | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 35 | Shellwood Gnat 5 | Below Below Pollip | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 36 | Shellwood Gnat 6 | next to below pollip | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 37 | Shellwood Gnat 7 | Central Platforms | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 38 | Wood Wasp 6 | Nested Door | None |  | Verified | enemy | ✓ |  |
-| 39 | Wood Wasp 7 | Nested Door | None |  | Verified | enemy | ✓ |  |
-| 40 | Shellwood Gnat 8 | Ground Level Left | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ | Dunno which one these 2 link up with |
-| 41 | Shellwood Gnat 9 | Ground Level Left | Prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ | Dunno which one these 2 link up with |
+| 30 | Wood Wasp 6 | Nested Door | None |  | Verified | enemy | ✓ |  |
+| 31 | Wood Wasp 7 | Nested Door | None |  | Verified | enemy | ✓ |  |
+| 32 | Fishing Spot 1 — Shellwood Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 
 And maybe some ledge grab requirements?
+
+All the shellwood gnats in this scene are either tied to the walking/flying armored variants, which share a journal definition, or are attached to a pondskipper that has it disabled in the FSM.
 
 ## Room Images
 

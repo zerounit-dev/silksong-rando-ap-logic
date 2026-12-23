@@ -24,7 +24,7 @@ No subroom connections defined.
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | bellshrine switch |  | flip switch down |  | Verified | switch |  | this opens the right exit |
-| 2 | bench |  | activate bellshrine switch |  | Verified | bench |  |  |
+| 2 | Marrow Bellshrine Bench |  | activate bellshrine switch |  | Verified | bench |  |  |
 | 3 | bell the marrow |  | activate bellshrine switch |  | Verified | collectible |  |  |
 
 ## Room Images

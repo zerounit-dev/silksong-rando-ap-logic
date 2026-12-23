@@ -14,6 +14,8 @@
 | S4 | waterfall | ✓ |
 | S5 | low hall right | ✓ |
 | S6 | mechanical room | ✓ |
+| S7 | Fishing Spot 1 | ✓ |
+| S8 | Fishing Spot 2 | ✓ |
 
 ## Room Transitions
 
@@ -48,6 +50,9 @@
 | 4 | Servitor Ignim 1 | left hall | none |  | Verified | enemy | ✓ |  |
 | 5 | Weaver Servitor Broken 1 | low hall right | none |  | Verified | enemy | ✓ |  |
 | 6 | Servitor Ignim 2 | low hall left | none |  | Verified | enemy | ✓ |  |
+| 7 | muckmaggot | left hall | Combat requirements |  | Verified | enemy |  |  |
+| 8 | Fishing Spot 1 — Swamp Bilewater Weavehome Salt | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 9 | Fishing Spot 2 — Swamp Bilewater Weavehome | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

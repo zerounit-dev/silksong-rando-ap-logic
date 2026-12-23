@@ -12,6 +12,7 @@
 | S2 | Middle | ✓ |
 | S3 | Low | ✓ |
 | S4 | Bottom | ✓ |
+| S5 | Bottomerer Pool | ✓ |
 
 ## Room Transitions
 
@@ -34,6 +35,7 @@
 | TM | Top <> Middle | Middle | Top | (ACT 1 OR ACT 2) AND (Ledge Grab both OR Cling Grip either OR easy Scuttlebrace OR Faydown Cloak OR Silk Soar OR easy shaman pogo OR ((easy beast crest heal stall OR easy beast needle strike) AND easy beast pogo) OR (((flea brew AND easy flea brew stall) OR easy [voltvessels,plasmium] stall x 3) AND (easy [hunter,architect,reaper ,beast, wanderer] pogo OR easy damage boost off lavalug )) OR medium plasmium stall x 4 OR easy pogo off flintstone flyer OR ((easy beast crest heal stall OR ledge grab left) AND  easy damage boost off lavalug AND easy pogo off lavalug)) |  | Verified | ✓ |  |
 | TM2 | Top <> Middle ACT 3 | Middle | Top | ACT 3 AND (faydown OR silk soar OR (cling grip left AND (clawline right OR sharpdart OR dash right)) OR (easy pogo off flintstone flyer AND (Ledge Grab both OR easy Scuttlebrace  OR easy shaman pogo OR ((easy beast crest heal stall OR easy beast needle strike) AND easy beast pogo) OR (((flea brew AND easy flea brew stall) OR easy [voltvessels,plasmium] stall x 3) AND (easy [hunter,architect,reaper ,beast, wanderer] pogo OR easy damage boost off lavalug )) OR medium plasmium stall x 4 OR ((easy beast crest heal stall OR ledge grab left) AND  easy damage boost off lavalug AND easy pogo off lavalug)))) |  | Verified | ✓ |  |
 | TM2 | Top <> Middle ACT 3 | Top | Middle | none |  | Verified | ✓ |  |
+| GF | go fish | Bottom | Bottomerer Pool | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -48,6 +50,7 @@
 | 7 | Void Mass 1 | Top | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 | 8 | Flintstone Flyer 3 | Top | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 | 9 | Smelt Shoveller 2 | Middle | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 10 | Fishing Spot 1 — Lava Dock Mid | Bottomerer Pool | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

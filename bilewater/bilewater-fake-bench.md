@@ -11,6 +11,7 @@
 | S1 | upper | ✓ |
 | S2 | lower | ✓ |
 | S3 | fall | ✓ |
+| S4 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -36,6 +37,9 @@
 | 2 | Mothleaf Lagnia 1 | fall | Attack Up OR Activate Fake Bench collapser |  | Verified | enemy | ✓ |  |
 | 3 | Mothleaf Lagnia 2 | fall | Attack Up OR Activate Fake Bench collapser |  | Verified | enemy | ✓ |  |
 | 4 | Mothleaf Lagnia 3 | fall | Attack Up OR Activate Fake Bench collapser |  | Verified | enemy | ✓ |  |
+| 5 | muckmaggot 1 | fall | Combat requirements |  | Verified | enemy |  |  |
+| 6 | muckmaggot 2 | lower | Combat requirements |  | Verified | enemy |  |  |
+| 7 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Notes
 

@@ -36,6 +36,9 @@
 | 2 | Conchcutter | Main | None |  | Verified | collectible | ✓ |  |
 | 3 | Encrusted Heart | Main | Prereq THE Crust King Khann Boss Fight |  | Verified | collectible | ✓ |  |
 | 4 | Coral Tower Bench | Bench | None |  | Verified | bench | ✓ |  |
+| 5 | Sandcarver 1 | Bench | Combat requirements |  | Verified | enemy |  |  |
+| 6 | Sandcarver 2 | Entrance | Combat requirements |  | Verified | enemy |  |  |
+| 7 | Sandcarver 3 | Main | Combat requirements |  | Verified | enemy |  |  |
 
 ## Room Images
 

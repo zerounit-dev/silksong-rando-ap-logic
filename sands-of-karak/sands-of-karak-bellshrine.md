@@ -22,7 +22,8 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Simple key: Sands of Karak east bench |  | None |  | Verified | collectible | ✓ |  |
+| 1 | Simple key: Karak Balcony Bench |  | None |  | Verified | collectible | ✓ |  |
+| 2 | Karak Balcony Bench |  | None |  | Verified | bench | ✓ |  |
 
 ## Room Images
 

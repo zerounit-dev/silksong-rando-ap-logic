@@ -23,7 +23,10 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Choral Chambers Outside Underworks - bench |  | none |  | Verified | bench | ✓ |  |
+| 1 | Choral Chambers Outside Underworks Bench |  | none |  | Verified | bench | ✓ |  |
+| 2 | Fishing Spot 1 — Citadel Fountain |  | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 3 | Fishing Spot 2 — Citadel Fountain |  | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 4 | Rosary Necklace |  | go fishing OR go plasmium fishing |  | Verified | collectible |  | this might actually require some movement to get to this fishing spot - verify that  nah can just jump up |
 
 ## Room Images
 

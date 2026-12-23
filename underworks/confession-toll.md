@@ -47,7 +47,7 @@
 | 4 | Whiteward Side Breakable Wall | Whiteward Entrance | Break Wall Left |  | Verified | blockade | ✓ |  |
 | 5 | Whiteward Side Scaffold Wall | Whiteward Entrance | Break Wall Left |  | Verified | blockade | ✓ |  |
 | 6 | The Three Toll Bench Musketeers (Youngest) | Base | Unlock Toll Bench Musketeer Arming Fees - Youngest |  | Verified | bench | ✓ |  |
-| 7 | The Three Toll Bench Musketeers (Middle) | Base | Unlock Toll Bench Musketeer Arming Fees - Middle |  | Verified | bench | ✓ |  |
+| 7 | The Three Toll Bench Musketeers (Middle) | Base | Unlock Toll Bench Musketeer Arming Fees - Middle |  | Verified | bench | ✓ | The leftmost one is used by benchwarp, wait, no, the other one! Or the other one! Not the middle one for sure! |
 | 8 | The Three Toll Bench Musketeers (Oldest) | Base | Unlock Toll Bench Musketeer Arming Fees - Oldest |  | Verified | bench | ✓ |  |
 | 9 | Toll Bench Musketeer Arming Fees - Youngest | Base | Spend 15 Rosaries |  | Verified | lock |  |  |
 | 10 | Toll Bench Musketeer Arming Fees - Middle | Base | Spend 15 Rosaries |  | Verified | lock |  |  |

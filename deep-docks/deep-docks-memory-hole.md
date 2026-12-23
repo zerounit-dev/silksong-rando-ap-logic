@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | S1 | entrance | ✓ |
 | S2 | pit of despair | ✓ |
+| S3 | pool of despair | ✓ |
 
 ## Room Transitions
 
@@ -23,12 +24,14 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TP | the pit | entrance | pit of despair | Proficient Movement (git gud lmao) OR Drifter's Cloak OR Spike Pogo OR Cling Grip both |  | Verified | ✓ | this is possible but a massive pain, also a one-way softlock potential |
 | TP | the pit | pit of despair | entrance | (cling grip both AND Proficient Movement) OR (Cling Grip both AND (Faydown Cloak OR Clawline both OR Spike Pogo)) |  | Verified | ✓ |  |
+| GF | go fish | pit of despair | pool of despair | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | memory locket deep docks | pit of despair | none |  | Verified | collectible | ✓ |  |
+| 2 | Pool of Despair — Lava Dock Low | pool of despair | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

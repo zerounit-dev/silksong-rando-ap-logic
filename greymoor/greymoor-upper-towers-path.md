@@ -2,7 +2,7 @@
 
 **Game ID:** Greymoor_11
 
-**Contributors:** Isssma
+**Contributors:** Isssma, hutyrix
 
 ## Subrooms
 
@@ -26,7 +26,7 @@
 | S1 | shaft 1 | main section | upper corridor | silk soar OR cling grip left OR medium scuttlebrace OR (faydown cloak AND (hard pogo off Roachcatcher OR (cling grip right AND easy [wanderer, reaper, shaman] pogo))) |  | Verified | ✓ |  |
 | S1 | shaft 1 | upper corridor | main section | none (just fall) |  | Verified | ✓ |  |
 | D1 | drop 1 | main section | airstream lever | none (just fall) |  | Verified | ✓ |  |
-| D1 | drop 1 | airstream lever | main section | spike pogo OR silk soar OR ledge grab right OR (easy pogo off mite) OR cling grip right OR faydown cloak |  | Verified | ✓ |  |
+| D1 | drop 1 | airstream lever | main section | spike pogo OR ledge grab right OR easy pogo off mite OR cling grip right |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -34,8 +34,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Greymoor - another smaller hanging rosary string at the left side of the room | main section | none |  | Verified | collectible | ✓ |  |
 | 2 | Greymoor - Rosary Cache hanging at the left side of the room | main section | none |  | Verified | collectible | ✓ |  |
-| 3 | Greymoor - Someones rosary pocket change above the airstream | main section | drifters cloak OR (silk soar AND (progressive swift step 2 right OR sharpdart x 1 OR clawline right x 1 OR faydown cloak OR hard pogo off roachcatcher)) |  | Verified | collectible | ✓ |  |
-| 4 | airstream | airstream lever | hit lever right OR hit lever up |  | Verified | switch | ✓ |  |
+| 3 | Greymoor - Someones rosary pocket change above the airstream | main section | (prereq Pocket change airstream below Wisp Thicket AND drifters cloak) OR  (silk soar AND (progressive swift step 2 right OR sharpdart x 1 OR clawline right x 1 OR faydown cloak OR hard pogo off roachcatcher OR (hard silk soar cancel AND elite ball knowledge (map tech)))) OR  (cling grip left AND clawline right 2 AND (ledge grab right OR cling grip right)) OR (cling grip right AND clawline left 2 AND (ledge grab left OR cling grip left OR proficient movement) AND medium voltvessels use) OR  (faydown AND (easy shaman pogo OR medium pogo off roachcatcher)) OR   easy [straight pin,threefold pin,throwing ring,mt fay silkshot, underworks silkshot, deep docks silkshot] use OR medium [pale nails,rosary cannon] use x 4 OR hard curveclaw use OR cbt sting shard use (from left balloons) |  | Verified | collectible | ✓ | Quadrupled previous syntax -Hutyrix, Dec 22 2026 Btw conchutter despawns, sad |
+| 4 | Pocket change airstream below Wisp Thicket | airstream lever | hit lever right OR hit lever up OR hit lever down |  | Verified | switch | ✓ |  |
 | 5 | Roachcatcher 1 | main section | nothing |  | Verified | enemy | ✓ |  |
 | 6 | Fluttermite 1 | main section | nothing |  | Verified | enemy | ✓ |  |
 | 7 | Fluttermite 2 | main section | nothing |  | Verified | enemy | ✓ |  |

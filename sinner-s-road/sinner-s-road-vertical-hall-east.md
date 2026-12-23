@@ -17,6 +17,7 @@
 | S7 | low mid cage | ✓ |
 | S8 | low door | ✓ |
 | S9 | above bw door | ✓ |
+| S10 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -59,12 +60,14 @@
 | 3 | Sinner's Road - Eastern Sinner's Cage Rosary Tertius | upper mid cage | none |  | Verified | collectible | ✓ | Formerly: Rosary Cache: Sinner’s Road #7 |
 | 4 | Sinner's Road - Shards on Bilewater's Doorstep | bilewater door | none |  | Verified | collectible | ✓ | Formerly: Shard Bundle: Sinner’s Road |
 | 5 | Sinner's Road - Key Hoarding Roachkeeper In the Attic | upper | ((cling grip either AND faydown cloak) OR (Cling grip both AND (dash left OR drifter’s cloak OR clawline left OR sharpdart OR silk soar))) AND hit lever up |  | Verified | collectible | ✓ | Formerly: Simple Key: Roachkeeper |
-| 6 | Ahmed, the Roachkeeper | upper | ((cling grip either AND faydown cloak) OR (Cling grip both AND (dash left OR drifter’s cloak OR clawline left OR sharpdart OR silk soar))) AND hit lever up | TODO | Verified | enemy | ✓ | Formerly: Roachkeeper 1 |
+| 6 | Ahmed, the Roachkeeper | upper | ((cling grip either AND faydown cloak) OR (Cling grip both AND (dash left OR drifter’s cloak OR clawline left OR sharpdart OR silk soar))) AND hit lever up |  | Verified | miniboss | ✓ | Formerly: Roachkeeper 1  Spawn conditions: CollectedDustCageKey=false  does not respawn once you have gotten his key |
 | 7 | Hyakinthos, the Roachfeeder | low mid cage | none |  | Verified | enemy | ✓ | Formerly: Roachfeeder 1 |
 | 8 | Dominic, the Roachfeeder | upper | none |  | Verified | enemy | ✓ | Formerly: Roachfeeder 2 |
 | 9 | Skree, the Mite | low mid cage | none |  | Verified | enemy | ✓ | Formerly: Mite 1 |
 | 10 | Pretzel, the Mite | above bw door | none |  | Verified | enemy | ✓ | Formerly: Mite 2 |
 | 11 | Pockets, the Mite | low door | none |  | Verified | enemy | ✓ | Formerly: Mite 3 |
+| 12 | muckmaggot | low door | Combat requirements |  | Verified | enemy |  |  |
+| 13 | Fishing Spot 1 — Swamp Sinners High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

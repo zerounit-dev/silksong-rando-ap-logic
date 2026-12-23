@@ -4,13 +4,17 @@
 
 ## Subrooms
 
-No subrooms defined.
+| No. | Subroom | Annotated |
+| --- | --- | --- |
+| S1 | Fishing Spot 1 | ✓ |
+| S2 | Fishing Spot 2 | ✓ |
+| S3 | TBD |  |
 
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R | right1 |  | [Bay_Cave_03 (Bay_Cave_03)](bay-cave-03.md) | L |  |  |  | ✓ |  |
+| R | right1 | TBD | [Bay_Cave_03 (Bay_Cave_03)](bay-cave-03.md) | L |  |  |  | ✓ |  |
 
 ## Subroom Connections
 
@@ -20,13 +24,15 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: HasBayKelpForestMap, enemiesReturnedToBay_Cave_08 |
-| 2 | Scourer Rigfly 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: HasBayKelpForestMap, enemiesReturnedToBay_Cave_08 |
-| 3 | Scourer Hookswain 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: HasBayKelpForestMap, enemiesReturnedToBay_Cave_08 |
-| 4 | Scourer Rigfly 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: HasBayKelpForestMap, enemiesReturnedToBay_Cave_08 |
-| 5 | Laola 1 |  |  |  |  | enemy | ✓ |  |
-| 6 | Greensquib 1 |  |  |  |  | enemy | ✓ |  |
-| 7 | Scourer Cannoneer 1 |  |  |  |  | enemy | ✓ |  |
+| 1 | Scourer Hookswain 1 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: HasBayKelpForestMap, enemiesReturnedToBay_Cave_08 |
+| 2 | Scourer Rigfly 1 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: HasBayKelpForestMap, enemiesReturnedToBay_Cave_08 |
+| 3 | Scourer Hookswain 2 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: HasBayKelpForestMap, enemiesReturnedToBay_Cave_08 |
+| 4 | Scourer Rigfly 2 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: HasBayKelpForestMap, enemiesReturnedToBay_Cave_08 |
+| 5 | Laola 1 | TBD |  |  |  | enemy | ✓ |  |
+| 6 | Greensquib 1 | TBD |  |  |  | enemy | ✓ |  |
+| 7 | Scourer Cannoneer 1 | TBD |  |  |  | enemy | ✓ |  |
+| 8 | Fishing Spot 1 — Bay Kelp West | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 9 | Fishing Spot 2 — Bay Kelp West | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

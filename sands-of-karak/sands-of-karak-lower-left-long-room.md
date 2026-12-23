@@ -14,6 +14,10 @@
 | S4 | Hidden Exit | ✓ |
 | S5 | Right Exit | ✓ |
 
+- **Lower Entrance:** Can kill sandcarver here
+- **Centre Platform:** Can kill sandcarver here
+- **Right Exit:** Can kill sandcarver here
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -44,6 +48,9 @@
 | 3 | Coral Furm 2 | Right Exit | None |  | Verified | enemy | ✓ |  |
 | 4 | Driznarga 1 | Right Exit | None |  | Verified | enemy | ✓ |  |
 | 5 | Driznarga 2 | Upper Left Platform | None |  | Verified | enemy | ✓ | Burn in hell i hate this guy so damn much |
+| 6 | Sandcarver 1 | Lower Entrance | Combat requirements |  | Verified | enemy | ✓ |  |
+| 7 | Sandcarver 2 | Centre Platform | Combat requirements |  | Verified | enemy | ✓ |  |
+| 8 | Sandcarver 3 | Right Exit | Combat requirements |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

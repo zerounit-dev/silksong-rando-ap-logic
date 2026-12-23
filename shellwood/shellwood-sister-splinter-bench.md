@@ -31,7 +31,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AD | Arena Drop | Above Arena | Arena | None |  | Verified | ✓ |  |
 | AD | Arena Drop | Arena | Above Arena | Silk Soar |  | Verified | ✓ |  |
-| AE | Arena Exit | Arena | Bench Toll | Ledge Grab Right OR Scuttlebrace OR Cling Grip Right OR Cling Grip Left OR Faydown Cloak OR Silk Soar |  | Verified | ✓ |  |
+| AE | Arena Exit | Arena | Bench Toll | Ledge Grab Right OR Scuttlebrace OR Cling Grip Right OR Cling Grip Left OR Faydown Cloak OR Silk Soar OR easy seafarer pogo |  | Verified | ✓ |  |
 | AE | Arena Exit | Bench Toll | Arena | None |  | Verified | ✓ |  |
 | CL1 | Climb 1 | Bench Toll | Upper Hidden | ( Cling Grip Right AND CLing Grip Left AND ( Clawline Left OR Dash Left OR Sharpdart OR Drifters Cloak OR Faydown Cloak OR easy Beast Crest pogo ) ) OR Silk Soar |  | Verified | ✓ |  |
 | CL1 | Climb 1 | Upper Hidden | Bench Toll | None |  | Verified | ✓ |  |

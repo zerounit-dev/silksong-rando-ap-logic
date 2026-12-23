@@ -12,6 +12,7 @@
 | S2 | shards | ✓ |
 | S3 | effigy | ✓ |
 | S4 | center | ✓ |
+| S5 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -29,6 +30,7 @@
 | FJ | First Jump | center | left | (sprint left OR faydown OR drifters OR ledge grab left OR cling grip either OR clawline left OR easy scuttlebrace OR sharpdart)  AND clear Slab - Window Spikes wall 1 AND clear Slab - Window Spikes wall 2 |  | Verified | ✓ |  |
 | SJ | Second Jump | center | effigy | (sharpdart OR clawline right OR drifters OR easy shaman scuttle slide OR (sprint right AND (dash right OR easy beast pogo OR easy beast charge OR (medium architect charge AND ledge grab right)))  OR (faydown AND (proficient movement OR flea brew OR cling grip right OR easy [voltvessels,plasmium,flintslate,pale nails,thread storm,rune rage,cross stitch] stall OR easy bind stall OR easy [hunter,beast,architect,shaman,reaper,witch] pogo OR easy [beast,architect,wanderer] charge))  OR (cling grip right AND (flea brew OR easy voltvessels stall OR easy [hunter,beast,reaper,architect] pogo OR easy [flintslate,thread storm,cross stitch,pale nails] stall x 2))  OR (ledge grab right AND (easy beast charge OR medium beast pogo))) AND clear Slab - Window Spikes wall 4 AND clear Slab - Window Spikes wall 5 |  | Verified | ✓ |  |
 | SJ | Second Jump | effigy | center | (clawline left OR sharpdart OR medium shaman scuttle slide OR (sprint left AND (dash left OR faydown)) OR (cling grip right AND faydown))  AND clear Slab - Window Spikes wall 4 AND clear Slab - Window Spikes wall 5 |  | Verified | ✓ |  |
+| F1 | Fishing | shards | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -44,6 +46,7 @@
 | 8 | Slab - Window Spikes wall 5 | center | break wall right |  | Verified | blockade | ✓ |  |
 | 9 | Slab - Window Breakable floor | left | none |  | Verified | blockade | ✓ |  |
 | 10 | Slab - Window Breakable floor 2 | center | none |  | Verified | blockade | ✓ |  |
+| 11 | Fishing Spot 1 — Slab | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

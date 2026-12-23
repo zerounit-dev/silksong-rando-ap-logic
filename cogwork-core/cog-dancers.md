@@ -36,7 +36,7 @@
 | R | RightSide | BossArena | BaseRight | defeat Cogwork Dancers Boss Fight |  | Verified | ✓ |  |
 | L | LeftSide | BossArena | BaseLeft | defeat Cogwork Dancers Boss Fight |  | Verified | ✓ |  |
 | L | LeftSide | BaseLeft | BossArena | none |  | Verified | ✓ |  |
-| PM | post mechanism | Top | post mechanism | activate Cog dancers - clawline mechanism 2 AND (cling grip left OR easy scuttlebrace OR (faydown AND (ledge grab right OR easy [reaper,architect,beast,shaman] pogo))) |  | Verified | ✓ |  |
+| PM | post mechanism | Top | post mechanism | activate Cog dancers - clawline mechanism 2 AND (cling grip left OR easy scuttlebrace OR (faydown AND (ledge grab right OR easy [reaper,architect,beast,seafarer,shaman] pogo))) |  | Verified | ✓ |  |
 | PM | post mechanism | post mechanism | Top | activate Cog dancers - clawline mechanism 2 |  | Verified | ✓ |  |
 
 ## Check Locations
@@ -52,6 +52,8 @@
 ## Notes
 
 Boss needs only any crest to be beatable. The big line attack can be parried with appropriate timing.
+
+Traversal through top left to right is always possible, either by spike pogo or easy naked pogo.
 
 ## Room Images
 

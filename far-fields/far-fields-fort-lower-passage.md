@@ -2,7 +2,7 @@
 
 **Game ID:** Bone_East_16
 
-**Contributors:** herounit, Cry
+**Contributors:** herounit, Cry, Hutyrix
 
 ## Subrooms
 
@@ -33,9 +33,9 @@
 | MJ | massive jump | the highest highs | the pit of despair | none (falling) |  | Verified | ✓ |  |
 | MJ | massive jump | the pit of despair | the highest highs | ledge grab right OR cling grip right OR easy scuttlebrace OR easy shaman pogo OR (easy pogo off Fertid AND easy reaper pogo) OR silk soar OR faydown cloak |  | Verified | ✓ |  |
 | RC | rosary connection | the highest highs | rosary threads | none |  | Verified |  |  |
-| RC | rosary connection | rosary threads | the highest highs | none |  | Verified |  |  |
-| RTS | rosary thread snipe | the pit of despair | rosary threads | easy &#91;curveclaw&#44; conchcutter&#93; use  OR medium pimpillo use (see [Pimpillo Rosary Snipe](https://www.youtube.com/watch?v=CIS4dYgk0ZU)) |  | Verified | ✓ |  |
-| SRS | sentry rosaries snipe | the pit of despair | this god damn single thread | easy &#91;curveclaw&#44; conchcutter&#93; use  OR hard pimpillo use (see [Pimpillo Rosary Snipe](https://www.youtube.com/watch?v=CIS4dYgk0ZU)) |  | Verified | ✓ |  |
+| SRC | sentry rosaries connection | the highest highs | this god damn single thread | none |  | Verified |  | Made all transitions to rosary an one-way. If subroom transition is made for breakable check using oneways, all possible ways to reach particular check should be labeled as oneway. -Hutyrix, Dec 19 2026 |
+| RTS | rosary thread snipe | the pit of despair | rosary threads | easy &#91;curveclaw&#44; conchcutter&#44;voltvessels&#93; use  OR medium pimpillo use (see [Pimpillo Rosary Snipe](https://www.youtube.com/watch?v=CIS4dYgk0ZU)) |  | Verified | ✓ | Added voltvessels! Use them on left wall - they will attack diagonally |
+| SRS | sentry rosaries snipe | the pit of despair | this god damn single thread | easy &#91;curveclaw&#44; conchcutter&#44;voltvessels&#93; use  OR hard pimpillo use (see [Pimpillo Rosary Snipe](https://www.youtube.com/watch?v=CIS4dYgk0ZU)) |  | Verified | ✓ | Added voltvessels! Use them on left wall - they will attack diagonally |
 
 ## Check Locations
 

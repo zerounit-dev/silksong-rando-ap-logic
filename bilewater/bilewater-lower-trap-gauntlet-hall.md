@@ -17,6 +17,15 @@
 | S7 | up left plat | ✓ |
 | S8 | low hall | ✓ |
 | S9 | top plat | ✓ |
+| S10 | mid top | ✓ |
+| S11 | Fishing Spot 1 | ✓ |
+| S12 | Fishing Spot 2 | ✓ |
+| S13 | Fishing Spot 3 | ✓ |
+| S14 | Fishing Spot 4 | ✓ |
+| S15 | Fishing Spot 5 | ✓ |
+| S16 | Fishing Spot 6 | ✓ |
+| S17 | Fishing Spot 7 | ✓ |
+| S18 | Fishing Spot 8 | ✓ |
 
 ## Room Transitions
 
@@ -32,20 +41,24 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LM | left to mid | left door plat | up left plat | swim OR run OR clawline right x 1 OR sharpdart OR faydown cloak OR drifter's cloak OR easy beast pogo OR easy voltvessels stall x 1 |  | Verified | ✓ |  |
 | LM | left to mid | up left plat | left door plat | swim OR run OR clawline left x 1 OR sharpdart OR faydown cloak OR drifter's cloak OR easy beast pogo |  | Verified | ✓ |  |
-| MF | mid to flea | below flea | flea room | cling grip left OR (faydown cloak AND cling grip right) OR scuttlebrace |  | Verified | ✓ |  |
+| MF | mid to flea | below flea | flea room | cling grip left OR (faydown cloak AND cling grip right) OR scuttlebrace OR (medium flea brew stall 2 AND dash both AND cling grip right) |  | Verified | ✓ |  |
 | MF | mid to flea | flea room | below flea | none |  | Verified | ✓ |  |
 | MBR | mid to bottom right | below flea | bottom | break wall right |  | Verified | ✓ |  |
 | MBR | mid to bottom right | bottom | below flea | cling grip either OR scuttlebrace |  | Verified | ✓ |  |
-| MRP | mid to right plat | below flea | right door plat | faydown cloak AND cling grip right |  | Verified | ✓ |  |
-| MRP | mid to right plat | right door plat | below flea | none |  | Verified | ✓ | falling |
 | WB | wall breakthrough | bottom | bottom right | break wall right AND ((swim OR (proficient movement AND clawline right AND (faydown OR ledge grab right OR cling grip right)))  OR ((hard [hunter,wanderer] voltwater pogo x 2 OR drifters) AND faydown AND cling grip right AND proficient movement)) |  | Verified | ✓ |  |
 | WB | wall breakthrough | bottom right | bottom | break wall left AND (swim OR (proficient movement AND faydown AND (clawline left OR sharpdart))) |  | Verified | ✓ |  |
 | UL | up to low | up left plat | low hall | (swim OR dash right OR scuttlebrace OR clawline right OR sharpdart OR faydown cloak OR drifter's cloak OR easy voltvessels stall x 1) |  | Verified | ✓ |  |
 | UL | up to low | low hall | up left plat | cling grip left OR (faydown cloak AND cling grip right) OR scuttlebrace |  | Verified | ✓ |  |
 | LOM | low to mid | low hall | below flea | cling grip right OR (faydown cloak AND cling grip left) OR scuttlebrace OR (cling grip left AND proficient movement) |  | Verified | ✓ |  |
-| LOM | low to mid | below flea | low hall | swim OR dash left OR clawline left OR sharpdart OR faydown cloak OR drifter's cloak OR easy beast pogo |  | Verified | ✓ |  |
-| RT | right to top | right door plat | top plat | (faydown cloak AND (cling grip either OR ledge grab either)) OR (proficient movement AND scuttlebrace AND clawline left AND (ledge grab left OR elite ball knowledge)) OR (silk soar AND dash left) |  | Verified | ✓ |  |
-| RT | right to top | top plat | right door plat | none |  | Verified | ✓ | falling |
+| LOM | low to mid | below flea | low hall | swim OR dash left OR clawline left OR sharpdart OR faydown cloak OR drifter's cloak OR easy beast pogo OR medium [flintslate, voltvessels,flea brew,plasmium] stall OR (proficient movement AND cling grip left) OR medium [hunter,reaper,architect,shaman] pogo OR ((hard damage boost OR ledge grab left ) AND medium witch pogo) OR CBT damage boost |  | Verified | ✓ |  |
+| RT | right to top | right door plat | top plat | (silk soar AND (dash left OR clawline left)) OR easy silk soar cancel OR  (faydown cloak AND (cling grip either OR ledge grab left OR easy shaman pogo OR medium [delvers drill,plasmium] stall)) OR easy shaman scuttle slide OR (medium scuttlebrace AND (sharpdart OR clawline left)) OR  (cling grip right AND (clawline left OR sharpdart OR ((cling grip left OR (proficient movement AND ledge grab left)) AND (dash left OR easy beast pogo)))) OR (cling grip left AND rosary pogo) OR medium [hunter,wanderer] voltwater pogo |  | Verified | ✓ | Refined, Dec 14 2026. |
+| RT | right to top | top plat | right door plat | none (falling) |  | Verified | ✓ |  |
+| FM | flea to mid | below flea | mid top | (faydown AND (cling grip right OR scuttlebrace)) OR  (hard scuttlebrace AND hard pogo off stilkin AND (hard [beast,shaman] pogo OR (hard [hunter,reaper,wanderer,architect,seafarer] pogo AND (clawline right OR sharpdart)))) OR (medium pogo off stilkin AND (clawline right OR sharpdart OR dash right) AND cling grip right) OR (silk soar AND (clawline right OR sharpdart) AND (cling grip right OR medium scuttlebrace)) OR (elite ball knowledge AND hard silk soar cancel AND (faydown OR cling grip right OR easy scuttlebrace OR (clawline right AND ledge grab right) OR (sharpdart AND ledge grab right))) |  | Verified | ✓ | Complete overhaul. Old logic hard required faydown and cling grip right.  ledge grab rights are not required for EBK clawline/sharpdart silk soar cancels, but i can't really do this consistently without them. |
+| FM | flea to mid | mid top | below flea | none (falling) |  | Verified | ✓ |  |
+| MT | mid to top | mid top | top plat | silk soar OR (faydown AND (cling grip either OR ledge grab right OR easy shaman pogo OR medium [delvers drill,plasmium] stall)) OR (rosary pogo AND cling grip right) |  | Verified | ✓ |  |
+| MT | mid to top | top plat | mid top | none (falling) |  | Verified | ✓ |  |
+| MR | mid to right | mid top | right door plat | swim OR (clawline right AND (faydown OR drifters OR sharpdart)) OR medium shaman scuttle slide OR (clawline right AND sharpdart) OR medium hunter voltwater pogo 2 OR medium wanderer voltwater pogo 3 OR ((clawline right 2 OR sharpdart 2) AND (ledge grab right OR medium [air bind,thread storm,parry,rune rage,pale nails,flintslate,flea brew,plasmium] stall)) OR (clawline right 2 AND proficient movement) |  | Verified | ✓ |  |
+| MR | mid to right | right door plat | mid top | swim OR (clawline left AND (faydown OR drifters  OR sharpdart OR easy beast pogo)) OR ((clawline left x 2 OR sharpdart 2)AND (ledge grab left OR cling grip left OR medium shaman pogo OR medium [air bind,thread storm,parry,rune rage,pale nails,flintslate,flea brew,plasmium] stall)) OR (ledge grab left AND drifters AND (easy shaman pogo OR easy [voltvessels,plasmium,flea brew] stall)) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -58,6 +71,17 @@
 | 5 | Stilkin 2 | top plat | none |  | Verified | enemy | ✓ |  |
 | 6 | Stilkin 3 | up left plat | none |  | Verified | enemy | ✓ |  |
 | 7 | Stilkin 4 | low hall | none |  | Verified | enemy | ✓ |  |
+| 8 | muckmaggot 1 | right door plat | Combat requirements |  | Verified | enemy |  |  |
+| 9 | muckmaggot 2 | left door plat | Combat requirements |  | Verified | enemy |  |  |
+| 10 | muckmaggot 3 | bottom right | Combat requirements |  | Verified | enemy |  |  |
+| 11 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 12 | Fishing Spot 2 — Swamp Bilewater High | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 13 | Fishing Spot 3 — Swamp Bilewater High | Fishing Spot 3 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 14 | Fishing Spot 4 — Swamp Bilewater High | Fishing Spot 4 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 15 | Fishing Spot 5 — Swamp Bilewater High | Fishing Spot 5 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 16 | Fishing Spot 6 — Swamp Bilewater High | Fishing Spot 6 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 17 | Fishing Spot 7 — Swamp Bilewater High | Fishing Spot 7 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 18 | Fishing Spot 8 — Swamp Bilewater High | Fishing Spot 8 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Notes
 

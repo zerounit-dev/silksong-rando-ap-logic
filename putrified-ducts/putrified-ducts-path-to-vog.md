@@ -11,6 +11,7 @@
 | S1 | Main | ✓ |
 | S2 | Camp | ✓ |
 | S3 | Top | ✓ |
+| S4 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -28,6 +29,7 @@
 | VA | Vine Acsent | Top | Main | Clawline both AND Faydown Cloak |  | Verified | ✓ |  |
 | TC | Thorn Crossing | Main | Camp | Clawline Right OR Sharpdart OR ( Swim AND ( Dash Right OR Sprint Right OR Drifters Cloak OR Faydown Cloak OR ( intended pogo off barnak AND ( Easy hunter pogo OR Hard reaper pogo OR ( ledge grab right AND Easy reaper pogo ) OR easy beast pogo OR easy architect pogo OR Easy shaman pogo OR Easy plasmium stall OR easy Flintslate stall OR easy voltvessels stall OR flea brew jump OR easy thread storm stall OR easy cross stitch stall OR easy rune rage stall OR easy pale nails stall ) ) ) ) OR ( sprint right AND faydown cloak ) |  | Verified | ✓ |  |
 | TC | Thorn Crossing | Camp | Main | ( Faydown Cloak AND ( easy Hunter Crest pogo OR Swim OR easy Reaper Crest pogo OR easy Beast Crest pogo OR easy Architect Crest pogo OR Sprint left OR Dash left OR ( Ledge Grab left AND Hard Air Bind stall ) ) ) OR Sharpdart OR Clawline left OR Drifters Cloak OR ( Sprint left AND Dash left ) |  | Verified | ✓ |  |
+| F2 | Gone fishing again | Camp | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -40,6 +42,8 @@
 | 5 | Barnak 3 | Main | Intended pogo off barnak AND ( ( Clawline both AND ( Cling grip Both  OR Drifters Cloak ) ) OR ( drifters cloak AND ( Easy shaman pogo OR Easy flea brew stall OR easy Voltvessels stall OR easy flintslate stall OR easy plasmium stall ) ) ) |  | Verified | enemy | ✓ |  |
 | 6 | Barnak 4 | Top | None |  | Verified | enemy | ✓ |  |
 | 7 | Barnak 5 | Main | Intended pogo off barnak AND ( ( Clawline both AND ( Cling grip Both  OR Drifters Cloak ) ) OR ( drifters cloak AND ( Easy shaman pogo OR Easy flea brew stall OR easy Voltvessels stall OR easy flintslate stall OR easy plasmium stall ) ) ) |  | Verified | enemy | ✓ |  |
+| 8 | muckmaggot | Camp | Combat requirements |  | Verified | enemy |  |  |
+| 9 | Fishing Spot 1 — Swamp Aqueduct High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

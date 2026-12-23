@@ -18,6 +18,7 @@
 | S8 | lever room | ✓ |
 | S9 | above lever | ✓ |
 | S10 | green cell | ✓ |
+| S11 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -46,10 +47,10 @@
 | URT | upper right to top | top | upper right | none |  | Verified | ✓ |  |
 | MRR | mid right to rosaries | middle right | rosary cage | silk soar OR (easy enemy pogo off roachcatcher AND (drifters OR faydown OR (easy shaman pogo AND (cling grip either OR scuttlebrace)))) OR (medium enemy pogo off roachcatcher AND easy shaman pogo) |  | Verified | ✓ |  |
 | MRR | mid right to rosaries | rosary cage | middle right | none |  | Verified | ✓ |  |
-| MLR | mid left to rosaries | middle left | rosary cage | faydown cloak OR cling grip right OR easy scuttlebrace  OR (cling grip left  AND (easy [beast,hunter,architect,shaman] pogo  OR easy [beast,architect,wanderer] charge  OR medium [reaper,witch] charge  OR sharpdart OR flea brew OR clawline right OR dash right OR medium [pale nails,cross stitch,rune rage,thread storm,flintslate] stall OR easy [plasmium,voltvessels] stall OR easy flintslate stall x 2 OR (ledge grab right AND (medium [witch,reaper] pogo OR easy [pale nails,cross stitch,rune rage,thread storm] stall OR medium silkspear stall OR (hard beast bind stall AND (clawline right)) OR (medium shaman pogo AND (sprint right OR hard pale nails stall)))))) OR (hard shaman pogo AND hard pale nails stall x 5)  OR drifters |  | Verified | ✓ |  |
+| MLR | mid left to rosaries | middle left | rosary cage | faydown cloak OR cling grip right OR easy scuttlebrace  OR (cling grip left  AND (easy [beast,hunter,architect,shaman] pogo  OR easy [beast,architect,wanderer] charge  OR medium [reaper,witch] charge  OR sharpdart OR flea brew OR clawline right OR dash right OR medium [pale nails,cross stitch,rune rage,thread storm,flintslate] stall OR easy [plasmium,voltvessels] stall OR easy flintslate stall x 2 OR (ledge grab right AND (medium [witch,reaper] pogo OR easy [pale nails,cross stitch,rune rage,thread storm] stall OR medium silkspear stall OR (hard beast bind stall AND (clawline right))))))  OR drifters |  | Verified | ✓ |  |
 | MLR | mid left to rosaries | rosary cage | middle left | faydown cloak OR cling grip either OR ledge grab either OR easy shaman pogo OR easy beast charge OR (medium beast bind stall AND (easy beast pogo OR activate Lever That Gets You A Shortcut To The Bullshit Bench Door)) OR silk soar |  | Verified | ✓ |  |
 | TL | top to lever | top | above lever | none |  | Verified | ✓ |  |
-| TL | top to lever | above lever | top | silk soar OR faydown cloak OR (cling grip right AND (drifter's cloak OR (dash left AND proficient movement) OR (dash left AND ledge grab left) OR sharpdart OR clawline left OR easy beast pogo)) OR ((medium shaman pogo OR medium scuttlebrace) AND (clawline left x 1 OR sharpdart) AND (ledge grab left OR cling grip left)) OR (hard shaman pogo AND ((hard scuttlebrace AND hard pale nails stall x 2) OR hard pale nails stall x 3)) |  | Verified | ✓ |  |
+| TL | top to lever | above lever | top | silk soar OR faydown cloak OR (cling grip right AND (drifter's cloak OR (dash left AND proficient movement) OR (dash left AND ledge grab left) OR sharpdart OR clawline left OR easy beast pogo)) OR ((medium shaman pogo OR medium scuttlebrace) AND (clawline left x 1 OR sharpdart) AND (ledge grab left OR cling grip left)) |  | Verified | ✓ | rip (hard shaman pogo AND ((hard scuttlebrace AND hard pale nails stall x 2) OR hard pale nails stall x 3)) |
 | LR | lever room | above lever | lever room | none |  | Verified | ✓ |  |
 | LR | lever room | lever room | above lever | silk soar OR cling grip either OR scuttlebrace |  | Verified | ✓ |  |
 | URL | upper right to lever | upper right | above lever | cling grip right OR scuttlebrace |  | Verified | ✓ |  |
@@ -74,6 +75,8 @@
 | 9 | Liam, the Roachfeeder | rosary cage | Normal World Spawn |  | Verified | enemy | ✓ | Formerly: Roachfeeder 2 |
 | 10 | Aiden, the Roachfeeder | rosary cage | Black Thread World Spawn |  | Verified | enemy | ✓ | Formerly: Roachfeeder 3 |
 | 11 | Creed, the Roachfeeder | upper right | Black Thread World Spawn |  | Verified | enemy | ✓ | Formerly: Roachfeeder 4 |
+| 12 | muckmaggot | basement | Combat requirements |  | Verified | enemy |  |  |
+| 13 | Fishing Spot 1 — Swamp Sinners Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

@@ -43,6 +43,8 @@
 | 4 | Mothleaf Lagnia 4 | low left door | none |  | Verified | enemy | ✓ |  |
 | 5 | Mothleaf Lagnia 5 | up left door | none |  | Verified | enemy | ✓ |  |
 | 6 | Miremite 1 | up left door | invalid |  | Verified | enemy | ✓ |  |
+| 7 | muckmaggot 1 | low right door | Combat requirements |  | Verified | enemy |  |  |
+| 8 | muckmaggot 2 | low left door | Combat requirements |  | Verified | enemy |  |  |
 
 ## Room Images
 

@@ -2,7 +2,7 @@
 
 **Game ID:** Aspid_01
 
-**Contributors:** herounit, Super EpicGuy
+**Contributors:** herounit, Super EpicGuy, heric
 
 ## Subrooms
 
@@ -72,7 +72,7 @@
 | RC | resting site climb | shellwood platform | resting site ledge | silk soar OR ( cling grip right AND faydown ) |  | Verified | ✓ |  |
 | WC | wish climb | wish ledge | wormways upper platform | silk soar  OR cling grip left OR ( easy scuttlebrace AND ( ledge grab left OR faydown ) ) |  | Verified | ✓ |  |
 | LW | lower to wish climb | mosshome lower platform | wish ledge | silk soar  OR ( hard enemy pogo off aknid AND ( spike pogo AND proficient movement ) AND ( ( run AND ledge grab left ) OR dash left ) AND cling grip right AND faydown cloak AND drifters cloak AND clawline left ) |  | Verified | ✓ | Super EpicGuy has a clip of doing this skip from the lower right exit to the wish ledge. Insane.  Need to verify the directionals against the clip - hero, 11/2 |
-| LM | lower to middle climb | mosshome lower platform | mosshome upper platform | silk soar  OR ( proficient movement AND hard enemy pogo off aknid AND spike pogo AND ( hard cocoon skip OR hard flintslate  stall OR hard flea brew stall OR hard plasmium stall ) AND cling grip right AND drifters )  OR ( proficient movement AND medium enemy pogo off aknid AND spike pogo AND cling grip right AND faydown cloak ) |  | Verified | ✓ |  |
+| LM | lower to middle climb | mosshome lower platform | mosshome upper platform | silk soar  OR ( proficient movement AND hard enemy pogo off aknid AND spike pogo AND (hard cocoon skip OR  hard flintslate  stall OR hard flea brew stall OR hard plasmium stall ) AND cling grip right AND drifters )  OR ( proficient movement AND medium enemy pogo off aknid AND spike pogo AND cling grip right AND faydown cloak ) |  | Verified | ✓ |  |
 | LC | lower crossing | wormways lower platform | mosshome lower platform | silk soar OR faydown OR medium scuttlebrace (due to risk of falling) OR ( ( ledge grab right OR cling grip right ) AND ( easy enemy pogo off aknid OR run OR dash right OR clawline right OR sharpdart x 2 OR drifters ) ) |  | Verified | ✓ |  |
 | LC | lower crossing | mosshome lower platform | wormways lower platform | silk soar OR faydown OR medium scuttlebrace (due to risk of falling) OR easy enemy pogo off aknid OR run  OR dash left OR clawline left  OR sharpdart x 1 OR drifters |  | Verified | ✓ |  |
 | BLL | bottom to lower left | bottom left area | wormways lower platform | ledge grab left OR cling grip either OR faydown cloak OR silk soar |  | Verified | ✓ |  |
@@ -80,7 +80,7 @@
 | RA | right aknid access | mosshome lower platform | right aknids | ledge grab left OR cling grip left OR silk soar |  | Verified | ✓ |  |
 | UG1 | upper gap 1 | wormways upper platform | upper corpse ledge | ledge grab right OR cling grip right OR sharpdart OR clawline right OR faydown OR run OR dash right OR easy scuttlebrace |  | Verified | ✓ |  |
 | UG1 | upper gap 1 | upper corpse ledge | wormways upper platform | none (falling) |  | Verified | ✓ |  |
-| UG2 | upper gap 2 | upper corpse ledge | upper chain passage | run  OR dash right OR clawline right OR drifters OR faydown OR sharpdart OR easy scuttlebrace OR easy beast pogo OR easy [ wanderer, architect ] charge |  | Verified | ✓ |  |
+| UG2 | upper gap 2 | upper corpse ledge | upper chain passage | run  OR dash right OR clawline right OR drifters OR faydown OR sharpdart OR easy scuttlebrace OR easy beast pogo OR easy [ wanderer, architect, seafarer ] charge |  | Verified | ✓ |  |
 | UG2 | upper gap 2 | upper chain passage | upper corpse ledge | none (jump) |  | Verified | ✓ |  |
 | UV1 | upper vertical 1 | upper chain passage | shellwood platform | silk soar OR cling grip either OR easy scuttlebrace OR medium pogo off caranid OR ( ledge grab both AND dash right ) OR ( ( easy pogo off caranid OR ledge grab left ) AND ( clawline right OR sharpdart OR easy [ shaman, beast ] pogo ) ) |  | Verified | ✓ |  |
 | UV1 | upper vertical 1 | shellwood platform | upper chain passage | none (falling) |  | Verified | ✓ |  |

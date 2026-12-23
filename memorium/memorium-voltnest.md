@@ -35,8 +35,8 @@
 | 1 | Materium | stuff | none |  | Verified | collectible | ✓ |  |
 | 2 | Voltvessels | arena | complete Memoria gauntlet |  | Verified | collectible | ✓ |  |
 | 3 | Memoria gauntlet | arena | Combat Requirements |  | Verified | gauntlet | ✓ | custom name |
-| 4 | Memoria 1 | arena | Soul Memoria |  | Verified | enemy | ✓ |  |
-| 5 | Memoria 2 | arena | Soul Memoria |  | Verified | enemy | ✓ |  |
+| 4 | Memoria 1 | arena | Soul of Memoria |  | Verified | enemy | ✓ |  |
+| 5 | Memoria 2 | arena | Soul of Memoria |  | Verified | enemy | ✓ |  |
 
 ## Notes
 

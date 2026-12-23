@@ -13,7 +13,8 @@ No subrooms defined.
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L | left |  | [Bilewater Lower Bloatroach Tower (Shadow_02)](bilewater-lower-bloatroach-tower.md) | MR | none |  | Verified | ✓ |  |
-| R | right |  | [Bay_04 (Bay_04)](../pharloom-bay/bay-04.md) | L | prereq shakra plank IN bay-04 |  | Verified | ✓ |  |
+| R | right |  | [Return to Bilewater (Bay_04)](../pharloom-bay/return-to-bilewater.md) | L | prereq THE Pharloom Bay Return to Bilewater Wall |  | Verified | ✓ |  |
+| MS | map shop |  | [Shakra Shop](../wish-shop-menus/shakra-shop.md) | BW | none |  | Verified | ✓ | not a real transition - virtual transition to represent shakra shop access  all shop requirements within, including soul |
 
 ## Subroom Connections
 
@@ -23,8 +24,7 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Bilewater - Map Purchase |  | none |  | Verified | collectible | ✓ |  |
-| 2 | Dave, The Covetous Pilgrim Who Was Also Looking For Shakra |  | defeat THE Boss: Groal the Great | TODO | Verified | enemy | ✓ | Formerly: Covetous Pilgrim 1  Spawn conditions: DefeatedSwampShaman=true  Spawn conditions: shadow23_rosaryPilgrimAppeared=true  need to verify which is right. might have changed with DLC - hero, 12/12 |
+| 1 | Dave, The Covetous Pilgrim Who Was Also Looking For Shakra |  | defeat THE Boss: Groal the Great AND clear THE Pharloom Bay Return to Bilewater Wall |  | Verified | enemy | ✓ | Formerly: Covetous Pilgrim 1  Spawn conditions: DefeatedSwampShaman=true  Spawn conditions: shadow23_rosaryPilgrimAppeared=true  need to verify which is right. might have changed with DLC - hero, 12/12 |
 
 ## Room Images
 

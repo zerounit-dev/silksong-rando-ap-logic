@@ -14,6 +14,8 @@
 | S4 | mid rightmost | ✓ |
 | S5 | mid | ✓ |
 | S6 | y no plat | ✓ |
+| S7 | Fishing Spot 1 | ✓ |
+| S8 | Fishing Spot 2 | ✓ |
 
 - **y no plat:** added to account for random enemy spawns - hero, 12/8
 
@@ -21,8 +23,8 @@
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R | right | right door | [Bilewater Vertical Sac Pogo Room (Shadow_19)](bilewater-vertical-sac-pogo-room.md) | UL | run OR clawline right x 6 OR (sharpdart x 3 AND soul swamp squit) OR drifter's cloak OR faydown cloak OR swim |  | Verified | ✓ | Sharpdart requires 6 uses == 24 silk, so you'd need to farm the little shits to get across with ONLY this. ============== Add which enemy souls  you can farm the silk with, Pyxl 23/11 |
-| L | left | left door | [Bilewater Groal Arena (Shadow_18)](bilewater-groal-arena.md) | R | faydown cloak OR ((ledge grab left OR cling grip left OR silk soar) AND (run OR clawline left OR sharpdart x 6 OR (sharpdart x 3 AND soul swamp squit) OR drifter's cloak OR swim)) |  | Verified | ✓ | Sharpdart requires 6 uses == 24 silk, so you'd need to farm the little shits to get across with ONLY this. ============== Add which enemy souls  you can farm the silk with, Pyxl 23/11 |
+| R | right | right door | [Bilewater Vertical Sac Pogo Room (Shadow_19)](bilewater-vertical-sac-pogo-room.md) | UL | run OR clawline right x 6 OR sharpdart x 6 OR drifter's cloak OR faydown cloak OR swim |  | Verified | ✓ | Sharpdart requires 6 uses == 24 silk, so you'd need to farm the little shits to get across with ONLY this. ============== Add which enemy souls  you can farm the silk with, Pyxl 23/11 |
+| L | left | left door | [Bilewater Groal Arena (Shadow_18)](bilewater-groal-arena.md) | R | faydown cloak OR ((ledge grab left OR cling grip left OR silk soar) AND (run OR clawline left OR sharpdart x 6 OR sharpdart x 6 OR drifter's cloak OR swim)) |  | Verified | ✓ | Sharpdart requires 6 uses == 24 silk, so you'd need to farm the little shits to get across with ONLY this. ============== Add which enemy souls  you can farm the silk with, Pyxl 23/11 |
 
 ## Subroom Connections
 
@@ -48,6 +50,37 @@
 | 5 | Swamp Squit 1 | mid rightmost | none (random point spawn) |  | Verified | enemy | ✓ | two squit can spawn anywhere in a pool of six locations |
 | 6 | Swamp Squit 2 | mid | none (random point spawn) |  | Verified | enemy | ✓ |  |
 | 7 | Miremite 1 | top floor | none (random point spawn) |  | Verified | enemy | ✓ |  |
+| 8 | Stilkin Spawner 1 |  |  |  |  | spawner | ✓ |  |
+| 9 | Stilkin Spawner 2 |  |  |  |  | spawner | ✓ |  |
+| 10 | Stilkin Spawner 3 |  |  |  |  | spawner | ✓ |  |
+| 11 | Stilkin Spawner 4 |  |  |  |  | spawner | ✓ |  |
+| 12 | Stilkin Spawner 5 |  |  |  |  | spawner | ✓ |  |
+| 13 | Stilkin Spawner 6 |  |  |  |  | spawner | ✓ |  |
+| 14 | Stilkin Spawner 7 |  |  |  |  | spawner | ✓ |  |
+| 15 | Stilkin Spawner 8 |  |  |  |  | spawner | ✓ |  |
+| 16 | Stilkin Spawner 9 |  |  |  |  | spawner | ✓ |  |
+| 17 | Stilkin Spawner 10 |  |  |  |  | spawner | ✓ |  |
+| 18 | Stilkin Spawner 11 |  |  |  |  | spawner | ✓ |  |
+| 19 | Stilkin Spawner 12 |  |  |  |  | spawner | ✓ |  |
+| 20 | Stilkin Trapper Spawner 1 |  |  |  |  | spawner | ✓ |  |
+| 21 | Stilkin Trapper Spawner 2 |  |  |  |  | spawner | ✓ |  |
+| 22 | Stilkin Trapper Spawner 3 |  |  |  |  | spawner | ✓ |  |
+| 23 | Swamp Squit Spawner 1 |  |  |  |  | spawner | ✓ |  |
+| 24 | Swamp Squit Spawner 2 |  |  |  |  | spawner | ✓ |  |
+| 25 | Swamp Squit Spawner 3 |  |  |  |  | spawner | ✓ |  |
+| 26 | Swamp Squit Spawner 4 |  |  |  |  | spawner | ✓ |  |
+| 27 | Swamp Squit Spawner 5 |  |  |  |  | spawner | ✓ |  |
+| 28 | Swamp Squit Spawner 6 |  |  |  |  | spawner | ✓ |  |
+| 29 | Swamp Squit Spawner 7 |  |  |  |  | spawner | ✓ |  |
+| 30 | Swamp Squit Spawner 8 |  |  |  |  | spawner | ✓ |  |
+| 31 | Swamp Squit Spawner 9 |  |  |  |  | spawner | ✓ |  |
+| 32 | Swamp Squit Spawner 10 |  |  |  |  | spawner | ✓ |  |
+| 33 | Swamp Squit Spawner 11 |  |  |  |  | spawner | ✓ |  |
+| 34 | Swamp Squit Spawner 12 |  |  |  |  | spawner | ✓ |  |
+| 35 | muckmaggot 1 | right door | Combat requirements |  | Verified | enemy |  |  |
+| 36 | muckmaggot 2 | left door | Combat requirements |  | Verified | enemy |  |  |
+| 37 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 38 | Fishing Spot 2 — Swamp Bilewater High | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Notes
 

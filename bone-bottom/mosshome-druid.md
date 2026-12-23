@@ -26,7 +26,7 @@ No subroom connections defined.
 | 2 | berry picking wish granted |  | complete berry picking wish promised AND get 3 mossberries |  | Verified | event |  |  |
 | 3 | druid's eye |  | complete berry picking wish granted |  | Verified | collectible |  | TRACKER POSITION WRONG AS OF v0.4.5 |
 | 4 | druid's eyes |  | complete berry picking wish granted AND get 7 mossberries |  | Verified | collectible |  | TRACKER POSITION WRONG AS OF v0.4.5 |
-| 5 | bench |  | none |  | Verified | bench | ✓ |  |
+| 5 | Druid Bench |  | none |  | Verified | bench | ✓ |  |
 
 ## Room Images
 

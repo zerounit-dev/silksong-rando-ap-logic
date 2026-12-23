@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | S1 | Arena | ✓ |
 | S2 | Top Right | ✓ |
+| S3 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -35,8 +36,9 @@
 | 4 | Verdania Essence 6 | Arena | prereq palestag |  | Verified | collectible | ✓ |  |
 | 5 | Verdania Essence 7 | Arena | prereq palestag |  | Verified | collectible | ✓ |  |
 | 6 | Palestag | Arena | Combat Requirements |  | Verified | boss | ✓ | Spawn conditions: defeatedWhiteCloverstag=false |
-| 7 | Nuphar 1 | Arena | Invalid | TODO | Verified | enemy | ✓ | never killable  Disabled; no activation found. |
-| 8 | Nuphar 2 | Arena | invalid | TODO | Verified | enemy | ✓ | never killable  Disabled; no activation found. |
+| 7 | Nuphar 1 | Arena | Invalid |  | Verified | enemy | ✓ | never killable  Disabled; no activation found. |
+| 8 | Nuphar 2 | Arena | invalid |  | Verified | enemy | ✓ | never killable  Disabled; no activation found. |
+| 9 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

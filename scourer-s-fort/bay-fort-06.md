@@ -23,7 +23,7 @@ No subrooms defined.
 | B8 | bot8 |  | [Bay_Fort_01 (Bay_Fort_01)](bay-fort-01.md) | T8 |  |  |  | ✓ |  |
 | B9 | bot9 |  | [Bay_Fort_01 (Bay_Fort_01)](bay-fort-01.md) | T9 |  |  |  | ✓ |  |
 | B10 | bot10 |  | [Bay_Fort_01 (Bay_Fort_01)](bay-fort-01.md) | T10 |  |  |  | ✓ |  |
-| B11 | bot11 |  | [Bay_Fort_01 (Bay_Fort_01)](bay-fort-01.md) | T11 |  |  |  | ✓ |  |
+| B11 | bot11 |  | [Bay_Fort_01 (Bay_Fort_01)](bay-fort-01.md) | T11 |  |  |  |  |  |
 
 ## Subroom Connections
 

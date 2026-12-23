@@ -28,22 +28,24 @@
 | RP | RightPlatforms | Platforms | Right | dash right OR faydown cloak OR clawline right x 1 OR sharpdart x 1 OR medium pogo off driznit |  | Verified | ✓ |  |
 | PA | PlatformsArena | Platforms | Arena | run OR dash left OR faydown cloak OR clawline left x 1 OR sharpdart x 1 OR medium pogo off driznit |  | Verified | ✓ |  |
 | PA | PlatformsArena | Arena | Platforms | (run OR dash right OR faydown cloak OR clawline right x 1 OR sharpdart x 1) AND defeat Boss: Great Conchflies |  | Verified | ✓ |  |
-| LA | LeftArena | LeftDoor | Arena | Nothing |  | Verified |  |  |
-| LA | LeftArena | Arena | LeftDoor | defeat Boss: Great Conchflies |  | Verified |  |  |
+| LA | LeftArena | LeftDoor | Arena | Nothing |  | Verified | ✓ |  |
+| LA | LeftArena | Arena | LeftDoor | defeat Boss: Great Conchflies |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | reconcile enemies |  |  |  | Needs verification |  |  |  |
-| 2 | Boss: Great Conchflies | Arena | defeat Coral Conch Driller Giant 1 AND Combat Requirements |  | Verified | boss | ✓ |  |
-| 3 | Driznit 1 | Platforms | ledge grab right OR faydown cloak OR medium pogo off driznit OR silk soar |  | Verified | enemy | ✓ | upper ceiling spawn |
-| 4 | Coral Conch Driller Giant 1 | Arena | act 1 OR act 2 |  | Verified | enemy | ✓ |  |
-| 5 | Coral Conch Driller Giant 2 | Arena | act 1 OR act 2 |  | Verified | enemy | ✓ |  |
-| 6 | Driznit 2 | Platforms | act 1 OR act 2 |  | Verified | enemy | ✓ |  |
-| 7 | Void Mass 1 | Arena | act 3 |  | Verified | enemy | ✓ |  |
-| 8 | Driznarga 1 | Arena | invalid |  | Verified | enemy | ✓ | despawns after defeating the void mass |
-| 9 | Driznit 3 | Platforms | act 3 |  | Verified | enemy | ✓ |  |
+| 1 | Boss: Great Conchflies | Arena | Normal World AND Combat Requirements |  | Verified | boss | ✓ |  |
+| 2 | Coral Conch Driller Giant 1 | Arena | prereq Boss: Great Conchflies |  | Verified | miniboss | ✓ | FSM Boolean flags: defeatedCoralDrillers, encounteredCoralDrillers |
+| 3 | Coral Conch Driller Giant 2 | Arena | prereq Boss: Great Conchflies |  | Verified | miniboss | ✓ | FSM Boolean flags: defeatedCoralDrillers, encounteredCoralDrillers |
+| 4 | Driznit 1 | Platforms | ledge grab right OR faydown cloak OR medium pogo off driznit OR silk soar |  | Verified | enemy | ✓ | upper ceiling spawn |
+| 5 | Driznit 2 | Platforms | Normal World |  | Verified | enemy | ✓ |  |
+| 6 | Driznit 3 | Platforms | Thread World |  | Verified | enemy | ✓ |  |
+| 7 | Void Mass 1 | Arena | Thread World |  | Verified | enemy | ✓ |  |
+| 8 | Driznarga 1 | Arena | Can Miss |  | Verified | enemy | ✓ | despawns after defeating the void mass |
+| 9 | Sandcarver 1 | LeftDoor | Combat requirements |  | Verified | enemy |  |  |
+| 10 | Sandcarver 2 | Platforms | Combat requirements |  | Verified | enemy |  |  |
+| 11 | Sandcarver 3 | Right | Combat requirements |  | Verified | enemy |  |  |
 
 ## Room Images
 

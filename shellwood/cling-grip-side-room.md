@@ -21,6 +21,7 @@
 | S11 | Lower Middle Wall | ✓ |
 | S12 | Left Wall | ✓ |
 | S13 | Upper Middle Wall | ✓ |
+| S14 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -65,6 +66,8 @@
 | VWJ | Voltwater jump | Lower Entrance | Upper Middle, Right wall | Faydown cloak AND medium [wanderer,hunter] voltvessels water pogo x 1 |  | Verified | ✓ |  |
 | EFP | Exit flower pogos | Upper Middle, Right wall | Upper Entrance | easy hunter pogo OR easy architect pogo OR easy beast pogo OR dash right OR drifters cloak OR faydown cloak OR clawline right OR sharpdart OR easy plasmium stall x 2 OR flea brew OR easy voltvessels stall x 2 OR medium flintslate stall x 3 OR medium thread storm stall x 1 OR medium pale nails stall x 3 OR medium cross stitch stall x 3 |  | Verified | ✓ |  |
 | EFP | Exit flower pogos | Upper Entrance | Upper Middle, Right wall | easy hunter pogo OR easy architect pogo OR easy beast pogo OR dash left OR drifters cloak OR faydown cloak OR clawline left OR sharpdart OR easy plasmium stall x 2 OR flea brew OR easy voltvessels stall x 2 OR medium flintslate stall x 3 OR medium thread storm stall x 1 OR medium pale nails stall x 3 OR medium cross stitch stall x 3 OR cling grip right |  | Verified | ✓ |  |
+| GF1 | go fish 1 | Lower Entrance | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | Lower Middle, right wall | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -82,6 +85,7 @@
 | 10 | Gahlia 3 | Upper Middle, Left Wall | None |  | Verified | enemy | ✓ |  |
 | 11 | Gahlia 4 | Upper Left, Left wall | None |  | Verified | enemy | ✓ |  |
 | 12 | Gahlia 5 | Lower Entrance | None |  | Verified | enemy | ✓ | free, no need to map all gahlias right now 23/11 |
+| 13 | Fishing Spot 1 — Shellwood High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

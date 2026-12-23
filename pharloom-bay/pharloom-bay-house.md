@@ -2,6 +2,8 @@
 
 **Game ID:** Bay_House
 
+**Contributors:** Pyxl
+
 ## Subrooms
 
 No subrooms defined.
@@ -10,8 +12,8 @@ No subrooms defined.
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R | right1 |  | [Pharloom Bay Dock Town (Bay_01)](pharloom-bay-dock-town.md) | D2 |  |  |  | ✓ |  |
-| RW | rescue wake |  | TODO |  |  |  |  | ✓ |  |
+| R | right1 |  | [Pharloom Bay Dock Town (Bay_01)](pharloom-bay-dock-town.md) | D2 | none |  | Verified | ✓ |  |
+| RW | rescue wake |  | [Pharloom Bay Upper (Bay_02)](pharloom-bay-upper.md) | CS | invalid |  | Verified | ✓ | one way wake up from cutscene |
 
 ## Subroom Connections
 
@@ -21,7 +23,7 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | RestBench |  |  |  |  | bench | ✓ |  |
+| 1 | Pharloom Bay House Bench |  | none |  | Verified | bench | ✓ |  |
 
 ## Room Images
 

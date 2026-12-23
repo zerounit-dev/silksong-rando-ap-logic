@@ -20,7 +20,9 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | RestBench (1) |  |  |  |  |  | ✓ |  |
+| 1 | RestBench (1) |  |  |  |  | bench | ✓ |  |
+| 2 | Hidden Chest |  |  |  |  | collectible | ✓ |  |
+| 3 | bench scroll |  |  |  |  | lore | ✓ |  |
 
 ## Room Images
 

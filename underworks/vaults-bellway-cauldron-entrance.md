@@ -2,7 +2,7 @@
 
 **Game ID:** Library_11
 
-**Contributors:** Rebel, Cry
+**Contributors:** Rebel, Cry, hutyrix
 
 ## Subrooms
 
@@ -28,10 +28,10 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SST | Side Shaft Traversal | Side Shaft Bottom Exit | Side Shaft Top Exit | Cling Grip Both  OR (Cling Grip Either AND (Faydown Cloak OR Spike Pogo)) OR (Spike Pogo AND ((Easy Scuttlebrace AND Faydown Cloak) OR (Medium Scuttlebrace AND (Medium Hunter Pogo OR Medium [Witch, Architect] Pogo OR Easy [Shaman, Reaper, Wanderer, Beast] Pogo)))) |  | Verified | ✓ |  |
+| SST | Side Shaft Traversal | Side Shaft Bottom Exit | Side Shaft Top Exit | Cling Grip Both  OR (Cling Grip Left AND (Faydown Cloak OR Medium beast pogo)) OR (Spike Pogo AND ((Easy Scuttlebrace AND Faydown Cloak) OR (Hard Scuttlebrace AND (Medium Hunter Pogo OR Medium [Witch, Architect, Seafarer] Pogo OR Easy [Shaman, Reaper, Wanderer, Beast] Pogo)))) |  | Verified | ✓ |  |
 | SST | Side Shaft Traversal | Side Shaft Top Exit | Side Shaft Bottom Exit | Nothing. (Fall) |  | Verified | ✓ |  |
-| MST | Main Shaft Traversal | Elevator Shaft | Bottom Exit | Spike Pogo OR (Cling Grip Both AND Dash Right AND Easy Naked POgo) |  | Verified | ✓ |  |
-| MST | Main Shaft Traversal | Bottom Exit | Elevator Shaft | Spike Pogo AND (Cling Grip Left OR (Faydown Cloak AND (Cling Grip Right OR Easy Scuttlebrace OR Easy [Shaman, Architect, Reaper, Beast] Pogo)) OR (Medium Scuttlebrace AND (Dash Right OR Drifter's Cloak))) |  | Verified | ✓ | requires the elevator be moved up, but seeing as its a permanently available toggle i dont think i need to state that - Rebel |
+| MST | Main Shaft Traversal | Elevator Shaft | Bottom Exit | Spike Pogo OR (Cling Grip Right AND Dash Right AND (Cling Grip Left OR Proficient Movement) AND Easy Naked Pogo) |  | Verified | ✓ |  |
+| MST | Main Shaft Traversal | Bottom Exit | Elevator Shaft | Spike Pogo AND (Cling Grip Left OR (Faydown Cloak AND (Cling Grip Right OR Easy Scuttlebrace OR Easy [Shaman, Seafarer, Architect, Reaper, Beast] Pogo)) OR (Medium Scuttlebrace AND (Clawline Right OR Drifter's Cloak OR (Proficient Movement AND Dash Right) OR Medium Beast Pogo)) OR Easy Shaman Scuttle Slide) |  | Verified | ✓ | requires the elevator be moved up, but seeing as its a permanently available toggle i dont think i need to state that - Rebel |
 | SD | Shaft Descent | Elevator Shaft Entrance | Elevator Shaft | Activate Bellway Elevator Lever |  | Verified | ✓ |  |
 | SD | Shaft Descent | Elevator Shaft | Elevator Shaft Entrance | Activate Bellway Elevator Lever OR (Activate Elevator Call Button AND (Cling Grip Left OR Silk Soar OR (Faydown Cloak AND (Cling Grip Right OR Easy Scuttlebrace)))) |  | Verified | ✓ |  |
 

@@ -517,7 +517,7 @@ Generated from the non-archived records in the accompanying frozen SQLite snapsh
 
 - [Slab Bridge (Slab_01)](./the-slab/slab-bridge.md)
 - [Slab Arena (Slab_16)](./the-slab/slab-arena.md)
-- [Slab Broodmother Alcove (slab_16b)](./the-slab/slab-broodmother-alcove.md)
+- [Slab Broodmother Alcove (Slab_16b)](./the-slab/slab-broodmother-alcove.md)
 - [Slab Cell (Slab_03)](./the-slab/slab-cell.md)
 - [Slab Chilly Prison (Slab_15)](./the-slab/slab-chilly-prison.md)
 - [Slab Bellway (Slab_06)](./the-slab/slab-bellway.md)
@@ -640,30 +640,42 @@ Generated from the non-archived records in the accompanying frozen SQLite snapsh
 
 ## Pharloom Bay
 
-- [Pharloom Bay Dock Town (Bay_01)](./pharloom-bay/pharloom-bay-dock-town.md)
-- [Bay_03 (Bay_03)](./pharloom-bay/bay-03.md)
-- [Bay_04 (Bay_04)](./pharloom-bay/bay-04.md)
-- [Bay_06 (Bay_06)](./pharloom-bay/bay-06.md)
-- [Pharloom Bay House (Bay_House)](./pharloom-bay/pharloom-bay-house.md)
-- [Pharloom Bay Shop (Bay_Shop)](./pharloom-bay/pharloom-bay-shop.md)
 - [Pharloom Bay Upper (Bay_02)](./pharloom-bay/pharloom-bay-upper.md)
+- [Pharloom Bay House (Bay_House)](./pharloom-bay/pharloom-bay-house.md)
+- [Pharloom Bay Dock Town (Bay_01)](./pharloom-bay/pharloom-bay-dock-town.md)
+- [Pharloom Bay Side Room (Bay_03)](./pharloom-bay/pharloom-bay-side-room.md)
+- [Return to Bilewater (Bay_04)](./pharloom-bay/return-to-bilewater.md)
+- [Hidden Bilewater Bay Room (Bay_06)](./pharloom-bay/hidden-bilewater-bay-room.md)
+- [Pharloom Bay Shop (Bay_Shop)](./pharloom-bay/pharloom-bay-shop.md)
 
 ## Undersea
 
-- [Twin Islses (Bay_Island_Twins)](./undersea/twin-islses.md)
+- [Twin Isles (Bay_Island_Twins)](./undersea/twin-isles.md)
 - [Clambite Cove (Bay_Island_Clam)](./undersea/clambite-cove.md)
 - [The Salty Shell Island (Bay_Island_Tavern)](./undersea/the-salty-shell-island.md)
 - [The Salty Shell Tavern (Bay_Island_Tavern_Interior)](./undersea/the-salty-shell-tavern.md)
 - [Sharpshoal Reef (Bay_Island_Test)](./undersea/sharpshoal-reef.md)
-- [The Pillars (Bay_Island_Pillars)](./undersea/the-pillars.md)
+- [The Pillars (The Twin Towers) (Bay_Island_Pillars)](./undersea/the-pillars-the-twin-towers.md)
 - [Gamorga Island (Bay_Island)](./undersea/gamorga-island.md)
-- [Gamorga Basement (Bay_Island_Basement)](./undersea/gamorga-basement.md)
 - [Gamorga Laboratory (Bay_Island_Lab)](./undersea/gamorga-laboratory.md)
+- [Gamorga Basement (Bay_Island_Basement)](./undersea/gamorga-basement.md)
+- [Escape from Gamorga (Bay_Island_Basement_03)](./undersea/escape-from-gamorga.md)
 - [Saltbreak Manor Island (Bay_Mansion)](./undersea/saltbreak-manor-island.md)
 - [Saltbreak Manor Main Floor (Bay_Mansion_Interior_top)](./undersea/saltbreak-manor-main-floor.md)
 - [Saltbreak Manor Museum (Bay_Mansion_Interior)](./undersea/saltbreak-manor-museum.md)
 - [Saltbreak Manor Basement (Bay_Mansion_Basement)](./undersea/saltbreak-manor-basement.md)
-- [Undersea Bugs Adrift (Bay_Raft)](./undersea/undersea-bugs-adrift.md)
+- [Reeler's Raft (Bay_Raft)](./undersea/reeler-s-raft.md)
+- [The Dauntilus Armada (Bay_Armada)](./undersea/the-dauntilus-armada.md)
+- [The Dauntilus 1 (Bay_Ship_01)](./undersea/the-dauntilus-1.md)
+- [The Dauntilus 2 (Bay_Ship_02)](./undersea/the-dauntilus-2.md)
+- [The Dauntilus 3 (Bay_Ship_03)](./undersea/the-dauntilus-3.md)
+- [The Dauntilus 4 (Bay_Ship_04)](./undersea/the-dauntilus-4.md)
+- [The Dauntilus 5 (Bay_Ship_05)](./undersea/the-dauntilus-5.md)
+- [The Dauntilus 6 (Bay_Ship_06)](./undersea/the-dauntilus-6.md)
+- [The Dauntilus 7 (Bay_Ship_07)](./undersea/the-dauntilus-7.md)
+- [The Dauntilus 8 (Bay_Ship_08)](./undersea/the-dauntilus-8.md)
+- [The Dauntilus 9 (Bay_Ship_09)](./undersea/the-dauntilus-9.md)
+- [Hatchery Rock (Bay_Treasure_Island)](./undersea/hatchery-rock.md)
 
 ## Scourer's Fort
 
@@ -703,18 +715,19 @@ Generated from the non-archived records in the accompanying frozen SQLite snapsh
 
 - [Bellway Menu](./fast-travel/bellway-menu.md)
 - [Ventrica Menu](./fast-travel/ventrica-menu.md)
-- [Submarine Menu (Bay_Submersible)](./fast-travel/submarine-menu.md)
+- [Seaswimmer Menu (Bay_Submersible)](./fast-travel/seaswimmer-menu.md)
 - [Slab Capture](./fast-travel/slab-capture.md)
 - [Flea Caravan](./fast-travel/flea-caravan.md)
 - [The Mist Fog](./fast-travel/the-mist-fog.md)
 
-## Wish Menus
+## Wish & Shop Menus
 
-- [Bone Bottom Wish Wall](./wish-menus/bone-bottom-wish-wall.md)
-- [Bellhart Wish Wall](./wish-menus/bellhart-wish-wall.md)
-- [Bellhart Deliveries](./wish-menus/bellhart-deliveries.md)
-- [Songclave Wish Wall](./wish-menus/songclave-wish-wall.md)
-- [Pharloom Bay Wish Wall](./wish-menus/pharloom-bay-wish-wall.md)
+- [Bone Bottom Wish Wall](./wish-shop-menus/bone-bottom-wish-wall.md)
+- [Bellhart Wish Wall](./wish-shop-menus/bellhart-wish-wall.md)
+- [Bellhart Deliveries](./wish-shop-menus/bellhart-deliveries.md)
+- [Songclave Wish Wall](./wish-shop-menus/songclave-wish-wall.md)
+- [Pharloom Bay Wish Wall](./wish-shop-menus/pharloom-bay-wish-wall.md)
+- [Shakra Shop](./wish-shop-menus/shakra-shop.md)
 
 ## Image Credits
 

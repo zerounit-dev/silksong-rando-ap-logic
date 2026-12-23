@@ -13,13 +13,15 @@
 | S3 | right platform | ✓ |
 | S4 | upper door plat | ✓ |
 | S5 | flea hall plat | ✓ |
+| S6 | Fishing Spot 1 | ✓ |
+| S7 | Fishing Spot 2 | ✓ |
 
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| UD | up door | upper door plat | [Exhaust Organ Interior (Organ_01)](exhaust-organ-interior.md) | ML | none |  | Verified | ✓ |  |
-| LD | low door | middle platform | [Exhaust Organ Interior (Organ_01)](exhaust-organ-interior.md) | LL | none |  | Verified | ✓ |  |
+| UD | up door | upper door plat | [Exhaust Organ Interior (Organ_01)](exhaust-organ-interior.md) | ML | none |  | Verified | ✓ | makred as unsafe, ER has other problem with this connection: you can enter mist from the wrong side, fall, and enter sinner's road. It isn't itemless; depends on mist rooms if naked |
+| LD | low door | middle platform | [Exhaust Organ Interior (Organ_01)](exhaust-organ-interior.md) | LL | none |  | Verified | ✓ | makred as unsafe, ER has other problem with this connection: you can enter mist from the wrong side, fall, and enter sinner's road. It isn't itemless; depends on mist rooms if naked |
 | L | left | left platform | [Sinner's Road Mist Maze Completed (Dust_Maze_08_completed)](../sinner-s-road/sinner-s-road-mist-maze-completed.md) | UR | none |  | Verified | ✓ |  |
 | R | right | right platform | [Bilewater Organ Entrance (Shadow_04)](bilewater-organ-entrance.md) | L | prereq Bilewater Mist Entrance Wall IN Bilewater Organ Entrance |  | Verified | ✓ | impossible to destroy in this room |
 
@@ -43,6 +45,12 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Exhaust Organ - Flea Is Tired Of Organ Music | flea hall plat | (swim OR cling grip left OR faydown cloak OR medium scuttlebrace OR (easy scuttlebrace AND dash left) OR (silk soar AND (clawline left OR ((drifter's cloak OR sharpdart) AND ledge grab left)))) AND break vines left |  | Verified | collectible | ✓ | Formerly: Flea Rescue |
+| 2 | muckmaggot 1 | flea hall plat | Combat requirements |  | Verified | enemy |  |  |
+| 3 | muckmaggot 2 | middle platform | Combat requirements |  | Verified | enemy |  |  |
+| 4 | muckmaggot 3 | right platform | Combat requirements |  | Verified | enemy |  |  |
+| 5 | muckmaggot 4 | left platform | Combat requirements |  | Verified | enemy |  |  |
+| 6 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 7 | Fishing Spot 2 — Swamp Bilewater Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

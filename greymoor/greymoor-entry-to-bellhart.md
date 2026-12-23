@@ -12,6 +12,7 @@
 | S2 | Bottom Left Section | ✓ |
 | S3 | Top Right Section | ✓ |
 | S4 | Bottom Right Section | ✓ |
+| S5 | Flea Pool | ✓ |
 
 ## Room Transitions
 
@@ -32,6 +33,8 @@
 | TRB | Top Right to Bottom Right | Top Right Section | Bottom Right Section | nothing (Fall) |  | Verified | ✓ |  |
 | BC | Bottom Crossing | Bottom Left Section | Bottom Right Section | Dash right OR Sprint right OR Ledge Grab right OR Silk Soar OR Faydown OR Clawline right x 1 OR Cling Grip right OR easy flea brew stall OR sharpdart x 1 OR drifters cloak OR easy beast needle strike OR easy beast pogo OR easy architect needle strike OR easy [hunter, wanderer] voltwater pogo x 1 |  | Verified | ✓ | swim is possible but like other greymoor spots, clearing tied airstream removes the swim option |
 | BC | Bottom Crossing | Bottom Right Section | Bottom Left Section | progressive swift step 1 left OR clawline left x 1 OR sharpdart x 1 OR silk soar OR swim OR faydown cloak OR (flea brew AND (ledge grab left OR cling grip left OR prereq tied airstream)) OR easy beast needle strike OR drifters cloak OR easy beast pogo OR easy architect needle strike OR easy [hunter, wanderer] voltwater pogo x 1 |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
+| GF1 | go fish 1 | Bottom Left Section | Flea Pool | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | Bottom Right Section | Flea Pool | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -49,6 +52,7 @@
 | 10 | Pilgrim Hornfly 1 | Bottom Left Section | Black Thread World Spawn |  | Verified | enemy | ✓ | FSM Boolean flags: mapperIsFightingAct3 |
 | 11 | Winged Pilgrim 3 | Bottom Left Section | Black Thread World Spawn |  | Verified | enemy | ✓ | FSM Boolean flags: mapperIsFightingAct3 |
 | 12 | Elder Pilgrim 2 | Bottom Left Section | Black Thread World Spawn |  | Verified | enemy | ✓ | FSM Boolean flags: mapperIsFightingAct3 |
+| 13 | Fishing Spot 1 — Greymoor Low | Flea Pool | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

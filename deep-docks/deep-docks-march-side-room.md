@@ -23,7 +23,7 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | wardenfly |  | ( act 1 OR act 2 ) AND defeat THE bell beast boss fight |  | Verified | enemy | ✓ | per the wiki |
+| 1 | Wardenfly |  | defeat THE bell beast boss fight AND have cling grip |  | Verified | enemy | ✓ | per the wiki  Spawn conditions: visitedUpperSlab=false, UnlockedFastTravel=true, hasWalljump=true, boneEastJailerClearedOut=false, slab_cloak_battle_completed=false |
 | 2 | get kidnapped |  | after wardenfly |  | Verified | logic-point | ✓ |  |
 | 3 | Skarr Scout 1 |  | nada |  | Verified | enemy | ✓ |  |
 | 4 | Spear Skarr 1 |  | free |  | Verified | enemy | ✓ |  |

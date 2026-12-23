@@ -11,6 +11,7 @@
 | S1 | left of arena | ✓ |
 | S2 | arena | ✓ |
 | S3 | right of arena | ✓ |
+| S4 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -33,8 +34,8 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Boss: Groal the Great | arena | Combat Requirements |  | Verified | boss | ✓ | Technically none, lol. |
-| 2 | Bilewater - Bilehaven Plaque | right of arena | cling grip right OR silk soar OR scuttlebrace |  | Verified | lore | ✓ |  |
+| 1 | Bilewater - Bilehaven Plaque | right of arena | cling grip right OR silk soar OR scuttlebrace |  | Verified | lore | ✓ |  |
+| 2 | Boss: Groal the Great | arena | Combat Requirements |  | Verified | boss | ✓ | Technically none, lol. |
 | 3 | Stilkin 1 | arena | none |  | Verified | enemy | ✓ |  |
 | 4 | Stilkin 2 | arena | none |  | Verified | enemy | ✓ |  |
 | 5 | Stilkin Trapper 1 | arena | none |  | Verified | enemy | ✓ |  |
@@ -52,6 +53,10 @@
 | 17 | Stilkin Trapper 6 | arena | none |  | Verified | enemy | ✓ |  |
 | 18 | Stilkin 4 | arena | none |  | Verified | enemy | ✓ |  |
 | 19 | Stilkin 5 | arena | none |  | Verified | enemy | ✓ |  |
+| 20 | muckmaggot 1 | arena | Combat requirements |  | Verified | enemy |  |  |
+| 21 | muckmaggot 2 | left of arena | Combat requirements |  | Verified | enemy |  |  |
+| 22 | muckmaggot 3 | right of arena | Combat requirements |  | Verified | enemy |  |  |
+| 23 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

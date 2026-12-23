@@ -37,12 +37,12 @@
 | 5 | Shell Shard Cache: Greyroots Diddy Basement 3 | Top | None |  | Verified | resource | ✓ |  |
 | 6 | Breakable Roof Diddy Basement | Top | Cling Grip Left AND ( Clawline Right OR Ledge Grab Right OR Sharpdart OR Faydown Cloak ) AND ( Cling Grip Right OR Faydown Cloak OR Silk Soar ) |  | Verified | blockade |  |  |
 | 7 | Blast Rock Exit Blockade | Bottom | break blast rock right |  | Verified | blockade | ✓ |  |
-| 8 | Shellwood Goomba Flyer (1) 1 | Top | None |  | Verified | enemy | ✓ |  |
-| 9 | Shellwood Goomba Flyer 1 | Top | None |  | Verified | enemy | ✓ |  |
+| 8 | Shellwood Gnat Flying Armored 1 | Top | None |  | Verified | enemy | ✓ |  |
+| 9 | Shellwood Gnat Flying Armored 2 | Top | None |  | Verified | enemy | ✓ |  |
 | 10 | Aknid 1 | Bottom | Cling Grip Left OR scuttlebrace |  | Verified | enemy | ✓ |  |
 | 11 | Aknid 2 | Bottom | Cling Grip Left OR scuttlebrace |  | Verified | enemy | ✓ |  |
-| 12 | Shellwood Gnat 1 | Top | prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
-| 13 | Shellwood Gnat 2 | Top | prereq shellwood goomba flyer 1 |  | Verified | enemy | ✓ |  |
+| 12 | Shellwood Gnat 1 | Top | defeat Shellwood Gnat Flying Armored 1 |  | Verified | enemy |  |  |
+| 13 | Shellwood Gnat 2 | Top | defeat Shellwood Gnat Flying Armored 2 |  | Verified | enemy |  |  |
 
 ## Room Images
 

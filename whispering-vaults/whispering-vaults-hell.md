@@ -42,7 +42,7 @@
 | CL | Center Left | Left Side Shaft | [Trobbio Entrance (Library_13b)](trobbio-entrance.md) | R | Nothing |  | Verified | ✓ | These 2 subrooms were inverted, fixed them  - Moriko |
 | LL | Low Left | Middle Hallway | [Whispering Vaults Flea Shaft (Library_01)](whispering-vaults-flea-shaft.md) | BR | Nothing |  | Verified | ✓ | These 2 subrooms were inverted, fixed them  - Moriko |
 | LR | Low Right | Upper Low Hallway | [Whispering Vaults East To West (Library_05)](whispering-vaults-east-to-west.md) | BL | Nothing |  | Verified | ✓ |  |
-| TR | Top Right | Top Hallway | [Whispering Vaults Jumps (Library_09)](whispering-vaults-jumps.md) | L | Activate Whispering Vaults: Switch right songlcave IN Whispering Vaults Jumps |  | Verified | ✓ |  |
+| TR | Top Right | Top Hallway | [Whispering Vaults Jumps (Library_09)](whispering-vaults-jumps.md) | L | Activate Whispering Vaults: Switch Right Songlcave IN Whispering Vaults Jumps |  | Verified | ✓ |  |
 | TL | Top Left | Top Hallway | [Whispering Vaults Flea Shaft (Library_01)](whispering-vaults-flea-shaft.md) | TR | Nothing |  | Verified | ✓ |  |
 | BR | Bottom Right | Ground | [Vaultkeeper Cauldron Entrance (Library_10)](vaultkeeper-cauldron-entrance.md) | L | Nothing |  | Verified | ✓ |  |
 | MHR | Mid High Right | Upper Platform | [Whispering Vaults Bench (Library_08)](whispering-vaults-bench.md) | L | Nothing |  | Verified | ✓ |  |
@@ -122,35 +122,34 @@
 | 9 | Optional Fuckass Shortcut Box | Shortcut Box 1 | Attack Left |  | Verified | logic-point | ✓ | documentation only, needed for the other box logic. |
 | 10 | Right Vertical Shaft Shortcut  Box | Lower Horizontal Shaft | Attack Down |  | Verified | logic-point | ✓ | documentation only |
 | 11 | Upper Area Shortcut And Movement Box | Upper Room Shortcut | Attack Up |  | Verified | logic-point | ✓ | documentation only |
-| 12 | reconcile enemies |  |  |  | Needs verification |  |  |  |
-| 13 | Vaultborn 1 | Shortcut Hallway | activate Whispering Vaults: Release the mosquitoes IN whispering vaults vaultborn lever |  | Verified | enemy | ✓ |  |
-| 14 | Vaultborn 2 | Middle Hallway | activate Whispering Vaults: Release the mosquitoes IN whispering vaults vaultborn lever |  | Verified | enemy | ✓ |  |
-| 15 | Vaultborn 3 | Lower Horizontal Shaft | activate Whispering Vaults: Release the mosquitoes IN whispering vaults vaultborn lever |  | Verified | enemy | ✓ |  |
-| 16 | Vaultborn 4 | Left Side Shaft | activate Whispering Vaults: Release the mosquitoes IN whispering vaults vaultborn lever |  | Verified | enemy | ✓ |  |
-| 17 | Vaultborn 5 | Left Side Shaft | activate Whispering Vaults: Release the mosquitoes IN whispering vaults vaultborn lever |  | Verified | enemy | ✓ |  |
-| 18 | Vaultborn 6 | Ground | activate Whispering Vaults: Release the mosquitoes IN whispering vaults vaultborn lever |  | Verified | enemy | ✓ | used for a pogo, pls fix RNG |
-| 19 | Drapefly 1 | Middle Hallway | none |  | Verified | enemy | ✓ |  |
-| 20 | Vaultkeeper 1 | Shortcut Hallway | nada |  | Verified | enemy | ✓ |  |
-| 21 | Lampbearer 1 | Ground | free |  | Verified | enemy | ✓ |  |
-| 22 | Vaultkeeper 2 | Ground | nothing |  | Verified | enemy | ✓ |  |
-| 23 | Drapemite 1 | Shortcut Box 1 | free |  | Verified | enemy | ✓ |  |
-| 24 | Drapemite 2 | Lowest Hallway | zilch |  | Verified | enemy | ✓ |  |
-| 25 | Drapemite 3 | Distant Entrance | nothing |  | Verified | enemy | ✓ |  |
-| 26 | Drapemite 4 | The Platform In-Between | nada |  | Verified | enemy | ✓ |  |
-| 27 | Drapefly 2 | Center-Right Drapefly | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 28 | Lampbearer 2 | Left Side Shaft | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 29 | Lampbearer 3 | The Platform In-Between | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 30 | Scrollreader 1 | Top Hallway | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 31 | Void Mass 1 | Void Mass | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 32 | Void Mass 2 | Lower Horizontal Shaft | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 33 | Lampbearer 4 | Middle Hallway | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 34 | Vaultborn 7 | Ground | activate Whispering Vaults: Release the mosquitoes IN whispering vaults vaultborn lever |  | Verified | enemy | ✓ | used for a pogo, pls fix RNG |
-| 35 | Vaultborn 8 | Upper Platform | activate Whispering Vaults: Release the mosquitoes IN whispering vaults vaultborn lever |  | Verified | enemy | ✓ |  |
-| 36 | Vaultborn 9 | The Platform In-Between | activate Whispering Vaults: Release the mosquitoes IN whispering vaults vaultborn lever |  | Verified | enemy | ✓ |  |
-| 37 | Vaultborn 10 | Middle Hallway | activate Whispering Vaults: Release the mosquitoes IN whispering vaults vaultborn lever |  | Verified | enemy | ✓ |  |
-| 38 | Vaultborn 11 | Final Vertical Shaft | activate Whispering Vaults: Release the mosquitoes IN whispering vaults vaultborn lever |  | Verified | enemy | ✓ |  |
-| 39 | Vaultborn 12 | Lowest Hallway | activate Whispering Vaults: Release the mosquitoes IN whispering vaults vaultborn lever |  | Verified | enemy | ✓ |  |
-| 40 | Vaultborn 13 | Distant Platform | activate Whispering Vaults: Release the mosquitoes IN whispering vaults vaultborn lever |  | Verified | enemy | ✓ |  |
+| 12 | Vaultborn 1 | Shortcut Hallway | activate THE Whispering Vaults: Release the Mosquitoes |  | Verified | enemy | ✓ |  |
+| 13 | Vaultborn 2 | Middle Hallway | activate THE Whispering Vaults: Release the Mosquitoes |  | Verified | enemy | ✓ |  |
+| 14 | Vaultborn 3 | Lower Horizontal Shaft | activate THE Whispering Vaults: Release the Mosquitoes |  | Verified | enemy | ✓ | FSM Boolean flags: scholarAcolytesReleased |
+| 15 | Vaultborn 4 | Left Side Shaft | activate THE Whispering Vaults: Release the Mosquitoes |  | Verified | enemy | ✓ | FSM Boolean flags: scholarAcolytesReleased |
+| 16 | Vaultborn 5 | Left Side Shaft | activate THE Whispering Vaults: Release the Mosquitoes |  | Verified | enemy | ✓ |  |
+| 17 | Vaultborn 6 | Ground | activate THE Whispering Vaults: Release the Mosquitoes |  | Verified | enemy | ✓ | used for a pogo, pls fix RNG |
+| 18 | Drapefly 1 | Middle Hallway | none |  | Verified | enemy | ✓ |  |
+| 19 | Vaultkeeper 1 | Shortcut Hallway | nada |  | Verified | enemy | ✓ | FSM Boolean flags: encounteredLibraryEntryBattle |
+| 20 | Lampbearer 1 | Ground | free |  | Verified | enemy | ✓ |  |
+| 21 | Vaultkeeper 2 | Ground | nothing |  | Verified | enemy | ✓ | FSM Boolean flags: encounteredLibraryEntryBattle |
+| 22 | Drapemite 1 | Shortcut Box 1 | free |  | Verified | enemy | ✓ |  |
+| 23 | Drapemite 2 | Lowest Hallway | zilch |  | Verified | enemy | ✓ |  |
+| 24 | Drapemite 3 | Distant Entrance | nothing |  | Verified | enemy | ✓ |  |
+| 25 | Drapemite 4 | The Platform In-Between | nada |  | Verified | enemy | ✓ |  |
+| 26 | Drapefly 2 | Center-Right Drapefly | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 27 | Lampbearer 2 | Left Side Shaft | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 28 | Lampbearer 3 | The Platform In-Between | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 29 | Scrollreader 1 | Top Hallway | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 30 | Void Mass 1 | Void Mass | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 31 | Void Mass 2 | Lower Horizontal Shaft | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 32 | Lampbearer 4 | Middle Hallway | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 33 | Vaultborn 7 | Ground | activate THE Whispering Vaults: Release the Mosquitoes |  | Verified | enemy | ✓ | used for a pogo, pls fix RNG  FSM Boolean flags: scholarAcolytesReleased |
+| 34 | Vaultborn 8 | Upper Platform | activate THE Whispering Vaults: Release the Mosquitoes |  | Verified | enemy | ✓ |  |
+| 35 | Vaultborn 9 | The Platform In-Between | activate THE Whispering Vaults: Release the Mosquitoes |  | Verified | enemy | ✓ | FSM Boolean flags: scholarAcolytesReleased |
+| 36 | Vaultborn 10 | Middle Hallway | activate THE Whispering Vaults: Release the Mosquitoes |  | Verified | enemy | ✓ |  |
+| 37 | Vaultborn 11 | Final Vertical Shaft | activate THE Whispering Vaults: Release the Mosquitoes |  | Verified | enemy | ✓ |  |
+| 38 | Vaultborn 12 | Lowest Hallway | activate THE Whispering Vaults: Release the Mosquitoes |  | Verified | enemy | ✓ |  |
+| 39 | Vaultborn 13 | Distant Platform | activate THE Whispering Vaults: Release the Mosquitoes |  | Verified | enemy | ✓ | FSM Boolean flags: scholarAcolytesReleased |
 
 ## Notes
 

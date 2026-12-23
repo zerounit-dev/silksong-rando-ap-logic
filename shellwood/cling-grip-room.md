@@ -16,6 +16,7 @@
 | S6 | Middle Left Transition | ✓ |
 | S7 | Upper Right Transition | ✓ |
 | S8 | Core | ✓ |
+| S9 | Phacia | ✓ |
 
 ## Room Transitions
 
@@ -54,6 +55,8 @@
 | UUR | UL UR | Upper Level | Upper Right Transition | Silk Soar OR Cling grip right OR scuttlebrace OR ( CBT rosary cannon use x 3 AND wanderer longclaw down ) |  | Verified | ✓ |  |
 | UUR | UL UR | Upper Right Transition | Upper Level | None |  | Verified | ✓ |  |
 | ULM | UL MT | Middle Left Transition | Upper Level | Clawline Right AND Faydown Cloak AND ( Cling grip left OR Scuttlebrace ) |  | Verified | ✓ |  |
+| PHL | Phacia from Lowerright | Lower Right Transition | Phacia | Garama |  | Verified | ✓ |  |
+| PHG | Phacia from Groundlevel | Ground Level | Phacia | elite ball knowledge AND medium [curveclaw, pimpillo,saltpillo,conchcutter,cogfly] use |  | Verified | ✓ | RNG hell with sting shards. Not included in syntax on purpouse. |
 
 ## Check Locations
 
@@ -64,7 +67,7 @@
 | 3 | Shellwood - Weaver Harp Inscryption | Ground Level | Needolin |  | Verified | lore | ✓ |  |
 | 4 | Phacia 1 | Core | None |  | Verified | enemy | ✓ |  |
 | 5 | Phacia 2 | Central Level | None |  | Verified | enemy | ✓ |  |
-| 6 | Phacia 3 | Lower Right Transition | None |  | Verified | enemy | ✓ |  |
+| 6 | Phacia 3 | Phacia | None |  | Verified | enemy | ✓ |  |
 | 7 | Gahlia 1 | Core | None |  | Verified | enemy | ✓ |  |
 | 8 | Gahlia 2 | Core | None |  | Verified | enemy | ✓ |  |
 | 9 | Gahlia 3 | Core | None |  | Verified | enemy | ✓ |  |

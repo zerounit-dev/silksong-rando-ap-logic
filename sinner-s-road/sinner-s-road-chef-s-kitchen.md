@@ -25,9 +25,9 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LU | lower to upper | mid | upper | faydown cloak OR silk soar x 1  OR (cbt shaman pogo AND cbt pale nails stall x 3 AND ledge grab right) |  | Verified | ✓ | Could be better. don't want to include cling grip right for now -Hutyrix 11/26/26 |
+| LU | lower to upper | mid | upper | faydown cloak OR silk soar x 1 |  | Verified | ✓ | Could be better. don't want to include cling grip right for now -Hutyrix 11/26/26  rip OR (cbt shaman pogo AND cbt pale nails stall x 3 AND ledge grab right) |
 | LU | lower to upper | upper | mid | none |  | Verified | ✓ |  |
-| BL | basement to lower | basement | mid | scuttlebrace OR cling grip either OR silk soar x 2 OR (faydown AND ledge grab left) OR (medium pale nails stall x 1 AND medium shaman pogo AND faydown) |  | Verified | ✓ |  |
+| BL | basement to lower | basement | mid | scuttlebrace OR cling grip either OR silk soar x 2 OR (faydown AND ledge grab left) |  | Verified | ✓ | rip OR (medium pale nails stall x 1 AND medium shaman pogo AND faydown) |
 | BL | basement to lower | mid | basement | invalid (true one-way) |  | Verified | ✓ |  |
 | DM | door to mid | door | mid | prereq Unlock the Kitchen Deadbolt |  | Verified |  |  |
 | DM | door to mid | mid | door | prereq Unlock the Kitchen Deadbolt |  | Verified |  |  |

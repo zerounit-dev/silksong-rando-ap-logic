@@ -2,7 +2,7 @@
 
 **Game ID:** Song_27
 
-**Contributors:** samupo, Gallos
+**Contributors:** samupo, Gallos, Hutyrix
 
 ## Subrooms
 
@@ -23,8 +23,8 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| H | Horizontal | Left Side | Right Side | easy pogo off [cogworker, Choir flyer] OR clawline right OR ledge grab either OR faydown cloak OR spike pogo OR easy scuttlebrace OR dash right OR easy [plasmium,voltvessels,thread storm,rune rage] stall OR flea brew OR easy beast pogo OR sharpdart OR silk soar |  | Verified | ✓ |  |
-| H | Horizontal | Right Side | Left Side | easy pogo off [cogworker, Choir flyer, Choir hornhead, Envoy] OR ledge grab either OR faydown cloak OR spike pogo OR easy scuttlebrace OR easy [beast,shaman] pogo OR easy [voltvessels, plasmium, flea brew] stall OR silk soar |  | Verified | ✓ |  |
+| HC | Horizontal Co(g)nector | Left Side | Right Side | spike pogo OR run right OR dash right OR cling grip either OR ledge grab either OR ((ACT 1 OR ACT 2) AND (elite ball knowledge OR easy pogo off [Cogworker, Choir Flyer, Choir Pouncer] )) |  | Verified | ✓ | Always in logic unless naked or ebk cog pogos  and cling grips, and run right, added choir pouncer, enemies only in act 2, (act 3 reed doesn't spawn after destroying void mass, so logic can be missed) |
+| HC | Horizontal Co(g)nector | Right Side | Left Side | spike pogo OR ledge grab either OR cling grip either OR easy pogo off [Cogworker, Choir flyer, Choir Hornhead, Envoy] OR (elite ball knowledge AND (ACT 1 OR ACT 2)) |  | Verified | ✓ | Always in logic unless naked or ebk cog pogos  added cling grips. Very important for songclave start enjoyers! |
 
 ## Check Locations
 
@@ -52,6 +52,7 @@
 ## Notes
 
 Door on the east can be only opened from the west
+Refined horizontal syntax. Still always in logic unless naked, or unless ebk enabled (cog pogos) -Hutyrix, Dec 14 2026
 
 ## Room Images
 

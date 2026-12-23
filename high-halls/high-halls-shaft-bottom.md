@@ -13,6 +13,7 @@
 | S3 | Middle Left | ✓ |
 | S4 | Bottom Left | ✓ |
 | S5 | Bottom Right | ✓ |
+| S6 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -34,12 +35,14 @@
 | RM | Bottom Right to Mid Left | Bottom Right | Middle Left | ( cling grip right AND faydown cloak AND spike pogo ) OR clawline either OR hard pogo off Minister OR ((cling grip right OR scuttlebrace) AND medium pogo off Minister AND spike pogo) |  | Verified | ✓ |  |
 | LM | Falling from Mid | Middle Left | Bottom Left | none |  | Verified | ✓ | falling |
 | LM | Falling from Mid | Bottom Left | Middle Left | ( cling grip left AND faydown cloak) OR clawline either OR hard pogo off Minister OR ((cling grip left OR scuttlebrace) AND medium pogo off Minister) |  | Verified | ✓ |  |
-| M | Middle Left to Top Right | Middle Left | Top Right | (cling grip either AND (faydown cloak AND spike pogo)) OR (cling grip left AND clawline left AND ((dash right AND (cling grip right OR ledge grab right)) OR clawline right OR sharpdart OR easy scuttlebrace OR easy pogo off Minister OR drifter's cloak)) OR (cling grip right AND clawline right AND (cling grip left OR clawline left OR easy scuttlebrace OR easy pogo off Minister OR silk soar))  OR (silk soar AND (easy scuttlebrace OR cling grip left OR (dash right AND spike pogo AND cling grip right) OR (easy silk soar cancel AND (easy shaman pogo OR medium bind stall)))) |  | Verified | ✓ |  |
+| M | Middle Left to Top Right | Middle Left | Top Right | (cling grip either AND (faydown cloak AND spike pogo)) OR (cling grip left AND clawline left AND ((dash right AND (cling grip right OR ledge grab right)) OR clawline right OR sharpdart OR easy scuttlebrace OR easy pogo off Minister OR drifter's cloak)) OR (cling grip right AND clawline right AND (cling grip left OR clawline left OR easy scuttlebrace OR easy pogo off Minister OR silk soar))  OR (silk soar AND (easy scuttlebrace OR cling grip left OR (dash right AND spike pogo AND cling grip right) OR (easy silk soar cancel AND (easy shaman pogo OR medium bind stall)))) OR (clawline left AND faydown AND medium pogo off minister) |  | Verified | ✓ |  |
 | M | Middle Left to Top Right | Top Right | Middle Left | none |  | Verified | ✓ | falling |
-| T | Top Right to Top | Top Right | Top | (faydown cloak AND (((run OR clawline left) AND ledge grab left) OR cling grip left)) OR silk soar OR (cling grip left AND easy pogo off Minister)  OR (easy shaman pogo AND easy pogo off minister AND faydown) |  | Verified | ✓ |  |
+| T | Top Right to Top | Top Right | Top | (faydown cloak AND (((run OR clawline left) AND ledge grab left) OR cling grip left)) OR silk soar OR (cling grip left AND easy pogo off Minister)  OR (easy pogo off minister AND faydown) |  | Verified | ✓ |  |
 | T | Top Right to Top | Top | Top Right | clawline right OR dash right OR faydown cloak OR scuttlebrace OR easy beast pogo OR easy architect needle strike OR ((easy [air bind, rune rage] stall OR easy wanderer needle strike) AND (ledge grab right OR cling grip right)) OR sharpdart OR easy [voltvessels, plasmium, flintslate,flea brew] stall |  | Verified | ✓ |  |
 | BT | Bottom right to Top right | Bottom Right | Top Right | Proficient movement AND easy pogo off minister AND faydown cloak AND clawline either AND spike pogo |  | Verified | ✓ |  |
 | BT | Bottom right to Top right | Top Right | Bottom Right | spike pogo |  | Verified | ✓ |  |
+| F1 | Fishing 1 | Bottom Left | Fishing Spot 1 | None |  | Verified |  |  |
+| F2 | Fishign 2 | Bottom Right | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -48,6 +51,7 @@
 | 1 | Minister 1 | Bottom Right | nada? |  | Verified | enemy | ✓ |  |
 | 2 | Minister 2 | Top Right | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 3 | Void Mass 1 | Bottom Left | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 4 | Fishing Spot 1 — Citadel Towers Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

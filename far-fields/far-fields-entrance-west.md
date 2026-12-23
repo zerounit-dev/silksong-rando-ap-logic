@@ -15,6 +15,7 @@
 | S5 | check alcove | ✓ |
 | S6 | alcove statue | ✓ |
 | S7 | exit to lower fort | ✓ |
+| S8 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -39,13 +40,14 @@
 | UC | upper crossing | upper left platforms | upper right platforms | run right OR dash right  OR clawline right  OR sharpdart  OR silk soar  OR drifter's cloak  OR faydown cloak  OR cling grip both |  | Verified | ✓ |  |
 | V3 | vertical 3 | lower right exit platform | upper right platforms | cling grip right OR silk soar OR Scuttlebrace |  | Verified | ✓ |  |
 | V3 | vertical 3 | upper right platforms | lower right exit platform | none (falling) |  | Verified | ✓ |  |
-| AC | alcove access | lower walkway | check alcove | ledge grab either OR silk soar OR faydown cloak OR easy shaman pogo OR easy beast needle strike OR (easy [beast, architect, reaper] pogo AND easy damage boost off enemy Flapping Fertid) OR cling grip either |  | Verified | ✓ | i love shaman pogo |
+| AC | alcove access | lower walkway | check alcove | ledge grab either OR silk soar OR faydown cloak OR easy shaman pogo OR easy beast needle strike OR (easy [beast, architect, reaper, seafarer] pogo AND easy damage boost off enemy Flapping Fertid) OR cling grip either |  | Verified | ✓ | i love shaman pogo |
 | AC | alcove access | check alcove | lower walkway | none (falling) |  | Verified | ✓ |  |
 | SAS | statue alcove snipe | lower walkway | check alcove | easy curveclaw use |  | Verified | ✓ |  |
 | AS | alcove shard statue | check alcove | alcove statue | none |  | Verified | ✓ |  |
-| AS | alcove shard statue | alcove statue | check alcove | none |  | Verified | ✓ |  |
 | LFP | lower fort path | upper left platforms | exit to lower fort | ledge grab right OR faydown cloak OR cling grip left OR (cling grip right AND (easy beast pogo OR architect slash right OR flea brew)) OR (elite ball knowledge AND dash either AND (easy beast pogo OR medium [flea brew, plasmium] stall OR medium reaper needle strike OR clawline right OR sharpdart)) OR easy beast needle strike OR easy shaman pogo |  | Verified | ✓ |  |
 | LFP | lower fort path | exit to lower fort | upper left platforms | none (falling) |  | Verified | ✓ |  |
+| F1 | fih spot walkway | lower walkway | Fishing Spot 1 | none |  | Verified | ✓ |  |
+| F2 | fih spot exit | lower right exit platform | Fishing Spot 1 | none |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -55,7 +57,7 @@
 | 2 | Skarr Scout 1 | lower walkway | Thread World |  | Verified | enemy | ✓ |  |
 | 3 | Skarr Stalker 1 | lower walkway | Thread World |  | Verified | enemy | ✓ |  |
 | 4 | Spear Skarr 1 | lower walkway | Thread World |  | Verified | enemy | ✓ |  |
-| 5 | Rhinogrund 1 | lower walkway | Thread World | TODO | Verified | enemy | ✓ | FSM Boolean flags: PilgrimsRestDoorBroken, pilbyAtPilgrimsRest |
+| 5 | Rhinogrund 1 | lower walkway | Can Miss (if killed in church) |  | Verified | enemy | ✓ | FSM Boolean flags: PilgrimsRestDoorBroken, pilbyAtPilgrimsRest |
 | 6 | Void Mass 1 | lower walkway | Thread World |  | Verified | enemy | ✓ |  |
 | 7 | Skarr Stalker 2 | lower walkway | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 8 | Skarr Scout 2 | lower walkway | Normal World |  | Verified | enemy | ✓ |  |
@@ -69,6 +71,7 @@
 | 16 | Brushflit 1 | lower walkway | Normal World |  | Verified | enemy | ✓ |  |
 | 17 | Brushflit 2 | lower walkway | Normal World |  | Verified | enemy | ✓ |  |
 | 18 | Brushflit 3 | lower walkway | Normal World |  | Verified | enemy | ✓ |  |
+| 19 | Fishing Spot 1 — Lava Fields Left | Fishing Spot 1 | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

@@ -68,7 +68,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | rosary cache far fields 9 | Loop Back Surface | none |  | Verified | collectible | ✓ | MARKED AS ??? ON TRACKER |
 | 2 | rosary cache far fields 10 | Loop Back Surface | none |  | Verified | collectible | ✓ | MARKED AS ??? ON TRACKER |
-| 3 | Far Fields - Deep Docks Loopback - Bell Gate Switch | Dock Fields Bell Entrance | flip switch up |  | Verified | switch | ✓ | formerly gate switch |
+| 3 | Far Fields - Deep Docks Loopback - Bell Gate Switch | Dock Fields Bell Entrance | flip switch up OR flip switch down |  | Verified | switch | ✓ | formerly gate switch |
 | 4 | Far Fields - Dock Fields Shrine Bench Lock | Dock Fields Bell Crossing Shrine | get 30 rosaries |  | Verified | lock | ✓ | formerly bench rosary lock |
 | 5 | Far Fields - Dock Fields Shrine Bench :) | Dock Fields Bell Crossing Shrine | unlock Far Fields - Dock Fields Shrine Bench Lock |  | Verified | bench | ✓ | formerly bench :) |
 | 6 | Fertid 1 | Loop Back Surface | none |  | Verified | enemy | ✓ |  |

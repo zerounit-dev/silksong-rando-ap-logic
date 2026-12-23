@@ -9,8 +9,9 @@
 | No. | Subroom | Annotated |
 | --- | --- | --- |
 | S1 | upper area | ✓ |
-| S2 | the floor is lava | ✓ |
-| S3 | lower left exit area | ✓ |
+| S2 | lower left exit area | ✓ |
+| S3 | the floor is lava | ✓ |
+| S4 | the lava is lava | ✓ |
 
 ## Room Transitions
 
@@ -30,12 +31,14 @@
 | CG | cling grip | the floor is lava | upper area | cling grip left OR (Hard Scuttlebrace AND Faydown Cloak AND Clawline right AND (Ledge Grab right OR cling grip right)) OR (proficient movement AND faydown AND medium beast crest heal stall AND easy plasmium stall AND (cling grip right OR ledge grab right)) |  | Verified | ✓ |  |
 | BW | breakable wall | upper area | lower left exit area | Activate Lower Left Entry Wall |  | Verified | ✓ |  |
 | BW | breakable wall | lower left exit area | upper area | Activate Lower Left Entry Wall |  | Verified | ✓ |  |
+| GF | go fish | the floor is lava | the lava is lava | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Lower Left Entry Wall | upper area | Break Wall either |  | Verified | blockade | ✓ |  |
+| 2 | The Lava is Lava — Lava Dock Low | the lava is lava | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

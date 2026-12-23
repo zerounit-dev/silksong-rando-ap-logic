@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | S1 | upper | ✓ |
 | S2 | lower | ✓ |
+| S3 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -37,6 +38,8 @@
 | 6 | Swamp Squit 1 | lower | none |  | Verified | enemy | ✓ |  |
 | 7 | Swamp Squit 2 | lower | none |  | Verified | enemy | ✓ |  |
 | 8 | Miremite 1 | upper | invalid |  | Verified | enemy | ✓ |  |
+| 9 | muckmaggot | lower | Combat requirements |  | Verified | enemy |  |  |
+| 10 | Fishing Spot 1 — Swamp Bilewater Pens Outer | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

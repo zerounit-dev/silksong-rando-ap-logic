@@ -24,7 +24,7 @@ No subrooms defined.
 | B8 | bot8 |  | [Bay_Fort_07 (Bay_Fort_07)](bay-fort-07.md) | T8 |  |  |  | ✓ |  |
 | B9 | bot9 |  | [Bay_Fort_07 (Bay_Fort_07)](bay-fort-07.md) | T9 |  |  |  | ✓ |  |
 | B10 | bot10 |  | [Bay_Fort_07 (Bay_Fort_07)](bay-fort-07.md) | T10 |  |  |  | ✓ |  |
-| B11 | bot11 |  | [Bay_Fort_07 (Bay_Fort_07)](bay-fort-07.md) | T11 |  |  |  | ✓ |  |
+| B11 | bot11 |  | [Bay_Fort_07 (Bay_Fort_07)](bay-fort-07.md) | T11 |  |  |  | ✓ | WHY IS IT IN GAME ON X=1206,6 TEAM CHERRY THAT'S SO FREAKING FAR |
 
 ## Subroom Connections
 

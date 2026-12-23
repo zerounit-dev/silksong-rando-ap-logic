@@ -21,6 +21,7 @@
 | S11 | caranids over lava | ✓ |
 | S12 | brute hole | ✓ |
 | S13 | kilik island | ✓ |
+| S14 | molten pond | ✓ |
 
 - **caranids over lava:** enemy only subroom - only make connections one-way
 
@@ -60,6 +61,8 @@
 | UA | upper ascend | upper maze left | middle maze | none (falling) |  | Verified | ✓ |  |
 | BH | brute hole access | lower maze 1 | brute hole | none (falling) |  | Verified | ✓ |  |
 | BH | brute hole access | brute hole | lower maze 1 | silk soar OR cling grip either OR easy scuttlebrace |  | Verified | ✓ |  |
+| GF1 | go fishing 1 | left lava track | molten pond | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fishing 2 | right lava track | molten pond | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -79,6 +82,7 @@
 | 12 | Caranid 2 | caranids over lava | None |  | Verified | enemy | ✓ |  |
 | 13 | Skull Scuttler 1 | right alcove | None |  | Verified | enemy | ✓ |  |
 | 14 | Skull Scuttler 2 | middle maze | None |  | Verified | enemy | ✓ |  |
+| 15 | Molten Pond — Lava Marrow Left | molten pond | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

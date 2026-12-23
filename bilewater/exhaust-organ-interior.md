@@ -25,8 +25,8 @@
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | UE | Underworks Elevator | elevator | [Underworks Exhaust Organ Transit (Library_12)](../underworks/underworks-exhaust-organ-transit.md) | EV | none |  | Verified | ✓ |  |
-| ML | mid left | upper door | [Exhaust Organ Exterior (Dust_09)](exhaust-organ-exterior.md) | UD | none |  | Verified | ✓ |  |
-| LL | low left | ground floor | [Exhaust Organ Exterior (Dust_09)](exhaust-organ-exterior.md) | LD | none |  | Verified | ✓ |  |
+| ML | mid left | upper door | [Exhaust Organ Exterior (Dust_09)](exhaust-organ-exterior.md) | UD | none |  | Verified | ✓ | makred as unsafe, ER has other problem with this connection: you can enter mist from the wrong side, fall, and enter sinner's road. It isn't itemless; depends on mist rooms if naked  Additionally, in 0.6.0, it falsely requires needolin (mist logic), played ER the other day and it teleported me there  Remove all 4 unsafe markers when mist logic will be completed, and Dust_09 -> Dust_05 needolinless drop will be considered in logic -Hutyrix, Dec 13 2026 |
+| LL | low left | ground floor | [Exhaust Organ Exterior (Dust_09)](exhaust-organ-exterior.md) | LD | none |  | Verified | ✓ | makred as unsafe, ER has other problem with this connection: you can enter mist from the wrong side, fall, and enter sinner's road. It isn't itemless; depends on mist rooms if naked |
 
 ## Subroom Connections
 
@@ -34,7 +34,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TE | top to elevator | top layer | elevator | complete Boss: Phantom |  | Verified | ✓ | Silken |
 | TE | top to elevator | elevator | top layer | complete Boss: Phantom |  | Verified | ✓ | Sister |
-| GBE | ground to broken elevator | ground floor | broken elevator | ((cling grip either OR (faydown AND scuttlebrace)) AND complete Exhaust Organ - Fix The Broken Elevator) OR silk soar OR ((cling grip either OR scuttlebrace) AND faydown AND easy pogo off drapefly) |  | Verified | ✓ | Voided (faydown cloak AND easy enemy pogo off Drapefly AND attack up) syntax. Feels impossible with most crests, not easy. |
+| GBE | ground to broken elevator | ground floor | broken elevator | silk soar OR   ((cling grip either OR (medium scuttlebrace AND (faydown OR easy flea brew stall OR (proficient movement AND ledge grab either))))  AND  ((faydown AND easy pogo off drapefly) OR prereq Exhaust Organ - Fix The Broken Elevator OR  (elite ball knowledge AND medium curveclaw use (Jump TWICE, after curveclaw use and before curveclaw hits elevator, because it would despawn for being too far from hornet. You will know when curveclaw hit.)))) |  | Verified | ✓ | Voided (faydown cloak AND easy enemy pogo off Drapefly AND attack up) syntax. Feels impossible with most crests, not easy. (just joking it's impossible 100% always) Added ebk curveclaw! |
 | GBE | ground to broken elevator | broken elevator | ground floor | complete Exhaust Organ - Fix The Broken Elevator |  | Verified | ✓ |  |
 | GRC | ground to right column | ground floor | right column | silk soar OR cling grip right OR ledge grab right OR faydown OR scuttlebrace OR easy pogo off drapefly OR easy [plasmium,delvers drill] stall OR easy shaman pogo OR easy beast charge OR easy beast heal stall OR medium flea brew stall |  | Verified | ✓ | With anything from this list, cling grip left is enough to reach everything in this room, if you're not naked |
 | GRC | ground to right column | right column | ground floor | none |  | Verified | ✓ |  |

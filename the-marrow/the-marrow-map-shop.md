@@ -24,6 +24,7 @@
 | UL | upper left | bench spot | [Mosshome Lower (Bone_11)](../bone-bottom/mosshome-lower.md) | UR | none |  | Verified | ✓ |  |
 | LL | lower left | shakra intro | [Mosshome Lower (Bone_11)](../bone-bottom/mosshome-lower.md) | LR | none |  | Verified | ✓ |  |
 | C | ceiling | shakra intro | [The Marrow Bellway (Bone_05)](the-marrow-bellway.md) | F | none |  | Verified | ✓ |  |
+| MS | map shop | shakra intro | [Shakra Shop](../wish-shop-menus/shakra-shop.md) | TM | none |  | Verified | ✓ | not a real transition - virtual transition to represent shakra shop access  all shop requirements within, including soul |
 
 ## Subroom Connections
 
@@ -42,7 +43,7 @@
 | G2 | gap 2 | middle upper platform | shakra intro | run left OR dash left OR easy beast pogo OR easy architect pogo OR drifters OR faydown OR clawline left OR sharpdart |  | Verified | ✓ |  |
 | G2 | gap 2 | shakra intro | middle upper platform | clawline right OR sharpdart OR dash right OR ((easy beast pogo OR hard shaman pogo) AND run right) |  | Verified | ✓ | anything that would get you from lower to upper is excluded for simplicity (ledge grab) |
 | HL | hit lever | bench spot | Bench gate switch | None |  | Verified | ✓ |  |
-| SSS | Stupid shaman skip | shakra intro | Bench gate switch | Elite ball knowledge AND ( Shaman attack left OR Easy hunter charge OR Easy wanderer charge OR easy architect charge OR easy witch charge ) |  | Verified | ✓ |  |
+| SSS | Stupid shaman skip | shakra intro | Bench gate switch | Elite ball knowledge AND ( shaman attack left OR easy hunter charge OR easy wanderer charge OR easy architect charge OR easy witch charge OR easy seafarer charge) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -60,7 +61,7 @@
 | 10 | map bench pins | shakra intro | spend 60 rosaries |  | Verified | collectible |  | shakra's shop |
 | 11 | map bellway pins | shakra intro | spend 60 rosaries |  | Verified | collectible |  | shakra's shop \| appears to be bugged in availability logic still. shows available but isn't |
 | 12 | bench gate switch | Bench gate switch | flip switch up |  | Verified | switch | ✓ | added subroom cause someone found the switch is hittable through the gate with shaman |
-| 13 | bench | bench spot | none |  | Verified | bench | ✓ |  |
+| 13 | Marrow Shakra Bench | bench spot | none |  | Verified | bench | ✓ |  |
 | 14 | volatile flintbeetle 2 | right upper path | complete THE volatile flintbeetles wish promised |  | Verified | miniboss | ✓ | this one swaps position based on when the marrow bellshrine is activated (per the wiki) - best to ensure both locations are accessible for the quest   Spawn conditions: Rock Rollers accepted=true, Rock Rollers completed=false, bone03_openedTrapdoorForRockRoller=false |
 | 15 | Pilgrim Pouncer 1 | right upper path | have Progressive Swift Step |  | Verified | enemy | ✓ | ded if shakra here  Spawn conditions: hasDash=true |
 | 16 | Pilgrim Pouncer 2 | shakra intro | have Progressive Swift Step |  | Verified | enemy | ✓ | ded if shakra here  Spawn conditions: hasDash=true |

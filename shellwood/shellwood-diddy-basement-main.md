@@ -12,6 +12,9 @@
 | S2 | Left Puddles | ✓ |
 | S3 | Right Puddles | ✓ |
 | S4 | Right Corridor | ✓ |
+| S5 | Fishing Spot 1 | ✓ |
+| S6 | Fishing Spot 2 | ✓ |
+| S7 | Fishing Spot 3 | ✓ |
 
 ## Room Transitions
 
@@ -30,6 +33,10 @@
 | PU | Puddles | Right Puddles | Left Puddles | Swim OR Clawline left OR Sharpdart OR Drifters Cloak OR Easy pogo off pond skipper |  | Verified | ✓ |  |
 | RW | Right Wall | Right Puddles | Right Corridor | Cling Grip left OR Silk soar OR Faydown Cloak OR Scuttlebrace |  | Verified | ✓ |  |
 | RW | Right Wall | Right Corridor | Right Puddles | None |  | Verified | ✓ |  |
+| F1 | Fishing 1 | Left Puddles | Fishing Spot 3 | None |  | Verified |  |  |
+| F2 | Fishing 2 | Right Puddles | Fishing Spot 3 | None |  | Verified |  |  |
+| F3 | Fishing 3 | Right Corridor | Fishing Spot 2 | None |  | Verified |  |  |
+| F4 | Fishing 4 | Right Corridor | Fishing Spot 1 | swim |  | Verified |  | Might need to add another subroom now cause of this |
 
 ## Check Locations
 
@@ -42,11 +49,13 @@
 | 5 | Pond Skipper 2 | Right Puddles | None |  | Verified | enemy | ✓ |  |
 | 6 | Pond Skipper 3 | Right Corridor | None |  | Verified | enemy | ✓ |  |
 | 7 | Shellwood Gnat Walking Armored 1 | Right Corridor | None |  | Verified | enemy | ✓ |  |
-| 8 | Shellwood Gnat 1 | Left Corridor | defeat Shellwood Gnat Flying Armored 1 |  | Verified | enemy | ✓ | Spawns upon death of Flying Armored Gnat.  False positive marked as invalid by the tool. |
-| 9 | Shellwood Gnat 2 | Right Corridor | defeat Shellwood Gnat Flying Armored 1 |  | Verified | enemy | ✓ | Spawns upon death of Walking Armored Gnat.  False positive marked as invalid by the tool. |
-| 10 | Shellwood Gnat 3 | Left Puddles | Invalid AND defeat Pond Skipper 1 |  | Verified | enemy | ✓ | Designed to spawn upon death of Pond Skipper, but FSM never activates it. |
-| 11 | Shellwood Gnat 4 | Right Puddles | Invalid AND defeat Pond Skipper 2 |  | Verified | enemy | ✓ | Designed to spawn upon death of Pond Skipper, but FSM never activates it. |
-| 12 | Shellwood Gnat 5 | Right Corridor | Invalid AND defeat Pond Skipper 3 |  | Verified | enemy | ✓ | Designed to spawn upon death of Pond Skipper, but FSM never activates it. |
+| 8 | Fishing Spot 1 — Shellwood Under | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 9 | Fishing Spot 2 — Shellwood Under | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 10 | Fishing Spot 3 — Shellwood Under | Fishing Spot 3 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+
+## Notes
+
+All the shellwood gnats in this scene are either tied to the walking/flying armored variants, which share a journal definition, or are attached to a pondskipper that has it disabled in the FSM.
 
 ## Room Images
 

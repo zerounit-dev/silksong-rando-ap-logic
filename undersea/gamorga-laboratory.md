@@ -2,6 +2,8 @@
 
 **Game ID:** Bay_Island_Lab
 
+**Contributors:** Pyxl
+
 ## Subrooms
 
 No subrooms defined.
@@ -10,7 +12,7 @@ No subrooms defined.
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L | left1 |  | [Gamorga Island (Bay_Island)](gamorga-island.md) | D |  |  |  | ✓ |  |
+| L | left1 |  | [Gamorga Island (Bay_Island)](gamorga-island.md) | D | None |  | Verified | ✓ |  |
 
 ## Subroom Connections
 
@@ -20,8 +22,8 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Collectable Item Pickup |  |  |  |  |  | ✓ |  |
-| 2 | Inspect |  |  |  |  |  | ✓ |  |
+| 1 | Researchers key |  | None |  | Verified | collectible | ✓ |  |
+| 2 | Gamorga Map |  | Silk soar OR faydown cloak OR cling grip either OR ledge grab either OR faydown cloak |  | Verified | collectible | ✓ |  |
 
 ## Room Images
 

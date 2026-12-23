@@ -24,7 +24,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LS | LoreSquirm | Lore | Squirms | None (falling) |  | Verified | ✓ |  |
 | LS | LoreSquirm | Squirms | Lore | silk soar |  | Verified | ✓ | cannot cling to wall |
-| SB | SquirmBeast | Squirms | Beast | ((silk soar OR cling grip left OR (easy scuttlebrace AND (faydown OR medium shaman pogo))) AND (clawline left x 1 OR dash left OR spike pogo OR sharpdart x 1 OR faydown))  OR (cling grip right AND (faydown OR (spike pogo AND (easy [shaman,architect] pogo OR medium [beast,reaper] pogo OR hard witch pogo)))) |  | Verified | ✓ |  |
+| SB | SquirmBeast | Squirms | Beast | ((silk soar OR cling grip left OR (easy scuttlebrace AND (faydown OR medium shaman pogo OR hard stepjump OR hard flea brew stall))) AND (spike pogo OR dash left OR (cling grip right AND easy naked pogo)))  OR (cling grip right AND (faydown OR (spike pogo AND (easy [shaman,architect] pogo OR medium [beast,reaper] pogo OR hard witch pogo)))) |  | Verified | ✓ | scuttlebrace stepjump can be nerfed to medium |
 | SB | SquirmBeast | Beast | Squirms | None (falling) |  | Verified | ✓ |  |
 | BL | BeastLore | Beast | Lore | None (falling) |  | Verified | ✓ | one-way fall (cannot silk soar) |
 
@@ -36,16 +36,17 @@
 | 2 | Shell Shard Cache: Blasted Steps #5 | Beast | none |  | Verified | collectible | ✓ |  |
 | 3 | Blasted Steps - Judge Nursery Record | Lore | Nothing |  | Verified | lore | ✓ |  |
 | 4 | Blasted Steps: Beast Shard | Beast | none |  | Verified | collectible | ✓ |  |
-| 5 | Squirrm 1 | Squirms | invalid |  | Verified | enemy | ✓ | cannot be killed |
-| 6 | Squirrm 2 | Squirms | needolin AND (silkspear OR sharpdart OR thread storm OR get 4 needle upgrades) |  | Verified | enemy | ✓ | you need at least 2 silk for needolin, then more for skills if necessary |
-| 7 | Squirrm 3 | Squirms | invalid |  | Verified | enemy | ✓ | cannot be killed |
-| 8 | Squirrm 4 | Squirms | needolin AND (silkspear OR sharpdart OR thread storm OR get 4 needle upgrades) |  | Verified | enemy | ✓ |  |
-| 9 | Squirrm 5 | Squirms | needolin AND (silkspear OR sharpdart OR thread storm OR get 4 needle upgrades) |  | Verified | enemy | ✓ |  |
-| 10 | Squirrm 6 | Squirms | invalid |  | Verified | enemy | ✓ | cannot be killed |
-| 11 | Squirrm 7 | Squirms | needolin AND (silkspear OR sharpdart OR thread storm OR get 4 needle upgrades) |  | Verified | enemy | ✓ |  |
-| 12 | Squirrm 8 | Squirms | invalid |  | Verified | enemy | ✓ | cannot be killed |
-| 13 | Squirrm 9 | Squirms | needolin AND (silkspear OR sharpdart OR thread storm OR get 4 needle upgrades) |  | Verified | enemy | ✓ |  |
-| 14 | Squirrm 10 | Squirms | invalid |  | Verified | enemy | ✓ | cannot be killed |
+| 5 | Move away from the squirrms | Squirms | prereq Blasted Steps: Beast Shard OR (elite ball knowledge AND easy hazard respawn AND (silk soar OR cling grip either OR (easy scuttlebrace AND (faydown OR hard stepjump OR hard flea brew stall)))) |  | Verified | logic-point | ✓ | scuttlebrace stepjump can be nerfed to medium |
+| 6 | Squirrm 1 | Squirms | invalid |  | Verified | enemy | ✓ | cannot be killed |
+| 7 | Squirrm 2 | Squirms | needolin AND (silkspear OR sharpdart OR thread storm OR get 4 needle upgrades) |  | Verified | enemy | ✓ | you need at least 2 silk for needolin, then more for skills if necessary |
+| 8 | Squirrm 3 | Squirms | invalid |  | Verified | enemy | ✓ | cannot be killed |
+| 9 | Squirrm 4 | Squirms | needolin AND (silkspear OR sharpdart OR thread storm OR get 4 needle upgrades) |  | Verified | enemy | ✓ |  |
+| 10 | Squirrm 5 | Squirms | needolin AND (silkspear OR sharpdart OR thread storm OR get 4 needle upgrades) |  | Verified | enemy | ✓ |  |
+| 11 | Squirrm 6 | Squirms | invalid |  | Verified | enemy | ✓ | cannot be killed |
+| 12 | Squirrm 7 | Squirms | (needolin AND (silkspear OR intended [sharpdart] use OR thread storm OR get 4 needle upgrades OR easy [pimpillo,tacks,sting shard,snare setter] use OR (elite ball knowledge AND get 1 needle upgrades AND hit left)))  OR (elite ball knowledge AND prereq Move away from the squirrms AND (easy Snare Setter use OR (easy [tacks, sting shard] use AND get 3 crafting kits) OR hard sting shard use )) |  | Verified | enemy | ✓ | Crafting Kits doesnt support count syntax as of Dec 21, 2026  (easy [tacks, sting shard] use AND Have Progressive Crafting Kit x 3) |
+| 13 | Squirrm 8 | Squirms | invalid |  | Verified | enemy | ✓ | cannot be killed |
+| 14 | Squirrm 9 | Squirms | needolin AND (silkspear OR sharpdart OR thread storm OR get 4 needle upgrades) |  | Verified | enemy | ✓ |  |
+| 15 | Squirrm 10 | Squirms | invalid |  | Verified | enemy | ✓ | cannot be killed |
 
 ## Room Images
 

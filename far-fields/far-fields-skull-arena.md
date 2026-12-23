@@ -15,6 +15,7 @@
 | S5 | mask alcove | ✓ |
 | S6 | dungeon descent | ✓ |
 | S7 | dungeon spike pit | ✓ |
+| S8 | Fishing Spot 1 | ✓ |
 
 ## Explanations
 
@@ -66,6 +67,7 @@
 | 15 | Tarmite 7 | dungeon descent | can miss |  | Verified | enemy | ✓ | FSM Boolean flags: completedLavaChallenge |
 | 16 | Tarmite 8 | dungeon descent | can miss |  | Verified | enemy | ✓ | FSM Boolean flags: completedLavaChallenge |
 | 17 | Tarmite 9 | entrance | complete Gauntlet  AND needle any |  | Verified | enemy | ✓ | Post gauntlet enemy that shows up after returning.  Spawn conditions: lavaSpittersEmerge=true |
+| 18 | Fishing Spot 1 — Lava | Fishing Spot 1 | go lava fishing |  |  | reelbugs | ✓ |  |
 
 ## Notes
 

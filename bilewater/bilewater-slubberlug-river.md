@@ -6,36 +6,46 @@
 
 ## Subrooms
 
-No subrooms defined.
+| No. | Subroom | Annotated |
+| --- | --- | --- |
+| S1 | Fishing Spot 1 | ✓ |
+| S2 | Fishing Spot 2 | ✓ |
+| S3 | Left Entrance | ✓ |
+| S4 | Place I Never Want To Visit Again | ✓ |
 
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L | left |  | [Bilewater Spike Ball Ceiling Trap Room (Shadow_11)](bilewater-spike-ball-ceiling-trap-room.md) | R | none |  | Verified | ✓ |  |
+| L | left | Left Entrance | [Bilewater Spike Ball Ceiling Trap Room (Shadow_11)](bilewater-spike-ball-ceiling-trap-room.md) | R | none |  | Verified | ✓ |  |
 
 ## Subroom Connections
 
-No subroom connections defined.
+| Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| WHY | why | Left Entrance | Place I Never Want To Visit Again | (cling grip right  AND  ( (faydown cloak AND drifter's cloak) OR ((clawline right OR sharpdart OR drifter's cloak) AND (faydown cloak OR medium pogo off Slubberlug)))) OR ( Scuttlebrace AND Clawline right AND medium pogo off slubberlug ) |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Bilewater - Mask Shard |  | (cling grip right  AND  ( (faydown cloak AND drifter's cloak) OR ((clawline right OR sharpdart OR drifter's cloak) AND (faydown cloak OR medium pogo off Slubberlug)))) OR ( Scuttlebrace AND Clawline right AND medium pogo off slubberlug ) |  | Verified | collectible | ✓ |  |
-| 2 | Slubberlug 1 |  | (Get 1 needle upgrades AND    ([hunter, wanderer, beast, architect, shaman] needle all OR   (have Ability: Needle Strike AND ([hunter, reaper, wanderer, beast, architect]       needle left OR [hunter, reaper, wanderer, beast, architect]       needle right)))) OR (Get 2 needle upgrades AND    (needle left OR needle right)) |  | Verified | enemy | ✓ |  |
-| 3 | Slubberlug 2 |  | none |  | Verified | enemy | ✓ |  |
-| 4 | Slubberlug 3 |  | none |  | Verified | enemy | ✓ |  |
-| 5 | Slubberlug 4 |  | none |  | Verified | enemy | ✓ |  |
-| 6 | Slubberlug 5 |  | none |  | Verified | enemy | ✓ |  |
-| 7 | Slubberlug 6 |  | none |  | Verified | enemy | ✓ |  |
-| 8 | Slubberlug 7 |  | none |  | Verified | enemy | ✓ |  |
-| 9 | Slubberlug 8 |  | none |  | Verified | enemy | ✓ |  |
-| 10 | Slubberlug 9 |  | none |  | Verified | enemy | ✓ |  |
-| 11 | Slubberlug 10 |  | none |  | Verified | enemy | ✓ |  |
-| 12 | Swamp Squit 1 |  | Invalid |  | Verified | enemy | ✓ | Disabled; no activation found. |
-| 13 | Swamp Squit 2 |  | Invalid |  | Verified | enemy | ✓ | Disabled; no activation found. |
-| 14 | Swamp Squit 3 |  | Invalid |  | Verified | enemy | ✓ | Disabled; no activation found. |
+| 1 | Bilewater - Mask Shard | Place I Never Want To Visit Again | none |  | Verified | collectible | ✓ |  |
+| 2 | Slubberlug 1 | Left Entrance | (Get 1 needle upgrades AND    ([hunter, wanderer, beast, architect, shaman] needle all OR   (have Ability: Needle Strike AND ([hunter, reaper, wanderer, beast, architect]       needle left OR [hunter, reaper, wanderer, beast, architect]       needle right)))) OR (Get 2 needle upgrades AND    (needle left OR needle right)) OR  (elite ball knowledge AND CBT damage boost off Slubberlug 2 (not fun, RNG waiting game, when he spawned really far on the left he can stuck himself after biting you. It's even possible to do with just attack left, but there isn't good CBT predicate for that)) |  | Verified | enemy | ✓ | shouldnt these reqs be for all slubberlugs?  They should but why would it matter, same with squirrms in Blasted Steps Shell / Beast Shard in Coral_36...... ...nevermind you're right, why rest of slubberlugs had none as a requirement, good catch! Also added CBT & EBK syntax. -Hutyrix, Dec 21 2026 |
+| 3 | Slubberlug 2 | Left Entrance | you have literally no reason to ever do this |  | Verified | enemy | ✓ | All |
+| 4 | Slubberlug 3 | Left Entrance | you have literally no reason to ever do this |  | Verified | enemy | ✓ | i |
+| 5 | Slubberlug 4 | Left Entrance | you have literally no reason to ever do this |  | Verified | enemy | ✓ | want |
+| 6 | Slubberlug 5 | Left Entrance | you have literally no reason to ever do this |  | Verified | enemy | ✓ | for |
+| 7 | Slubberlug 6 | Left Entrance | you have literally no reason to ever do this |  | Verified | enemy | ✓ | christmas |
+| 8 | Slubberlug 7 | Left Entrance | you have literally no reason to ever do this |  | Verified | enemy | ✓ | is |
+| 9 | Slubberlug 8 | Left Entrance | you have literally no reason to ever do this |  | Verified | enemy | ✓ | bile |
+| 10 | Slubberlug 9 | Left Entrance | you have literally no reason to ever do this |  | Verified | enemy | ✓ | in |
+| 11 | Slubberlug 10 | Left Entrance | you have literally no reason to ever do this |  | Verified | enemy | ✓ | water ~Slubberlug family |
+| 12 | Swamp Squit 1 | Left Entrance | Invalid |  | Verified | enemy | ✓ | Disabled; no activation found. |
+| 13 | Swamp Squit 2 | Left Entrance | Invalid |  | Verified | enemy | ✓ | Disabled; no activation found. |
+| 14 | Swamp Squit 3 | Left Entrance | Invalid |  | Verified | enemy | ✓ | Disabled; no activation found. |
+| 15 | Muckmaggot | Left Entrance | Combat Requirements |  | Verified | enemy | ✓ | muck (dani uploaded) |
+| 16 | Fishing Spot 1 — Swamp Bilewater Pens | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 17 | Fishing Spot 2 — Swamp Bilewater Pens | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

@@ -12,6 +12,7 @@
 | S2 | middle section | ✓ |
 | S3 | goodies room | ✓ |
 | S4 | unstable platforms | ✓ |
+| S5 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -44,6 +45,9 @@
 | 6 | Farmer Wisp Immolater Variant (1) 1 | left section | defeat Boss: Father of the Flame IN father of the flame gamer cave |  | Verified | enemy | ✓ | Spawn conditions: defeatedWispPyreEffigy=true |
 | 7 | Wisp Lantern | middle section | nothing |  | Verified | enemy | ✓ |  |
 | 8 | Wisp Summon | left section | prereq Burning Bug 1 |  | Verified | enemy | ✓ |  |
+| 9 | muckmaggot 1 | middle section | Combat requirements |  | Verified | enemy |  |  |
+| 10 | muckmaggot 2 | unstable platforms | Combat requirements |  | Verified | enemy |  |  |
+| 11 | Fishing Spot 1 — Swamp Sinners High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

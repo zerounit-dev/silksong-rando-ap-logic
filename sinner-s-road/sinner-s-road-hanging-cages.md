@@ -19,6 +19,8 @@
 | S9 | kitchen entrance | ✓ |
 | S10 | ingredients for steel spines | ✓ |
 | S11 | behind door | ✓ |
+| S12 | Fishing Spot 1 | ✓ |
+| S13 | Fishing Spot 2 | ✓ |
 
 - **top:** Formerly: plat above upper door
 - **mid:** Formerly: middle left plat 
@@ -83,6 +85,11 @@
 | 12 | Roachfeeder 3 | lower platform | none |  | Verified | enemy | ✓ | Formerly: Roachfeeder 3 |
 | 13 | Dog, the Mite | kitchen entrance | none |  | Verified | enemy | ✓ | Formerly: Mite 1 |
 | 14 | Tiny Man, the Mite | mid | none |  | Verified | enemy | ✓ | Formerly: Mite 2 |
+| 15 | muckmaggot 1 | lower entry | Combat requirements |  | Verified | enemy |  |  |
+| 16 | muckmaggot 2 | lower platform | Combat requirements |  | Verified | enemy |  |  |
+| 17 | muckmaggot 3 | kitchen entrance | Combat requirements |  | Verified | enemy |  |  |
+| 18 | Fishing Spot 1 — Swamp Sinners Mid | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 19 | Fishing Spot 2 — Swamp Sinners Mid | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Notes
 

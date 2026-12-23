@@ -39,7 +39,7 @@
 | 2 | Greymoor - the other Shell Shard Cache of the silver room | hidden area | nothing |  | Verified | resource | ✓ |  |
 | 3 | Greymoor - the other other Shell Shard Cache of the silver room | hidden area | nothing |  | Verified | resource | ✓ |  |
 | 4 | Greymoor - the other other other Shell Shard Cache of the silver room | hidden area | nothing |  | Verified | resource | ✓ |  |
-| 5 | Greymoor - the other other other other Shell Shard Cache of the silver room idk why so many | hidden area | nothing |  | Verified | resource | ✓ |  |
+| 5 | Greymoor - the other other other other Shell Shard Cache of the silver room idk why so many | hidden area | ledge grab either OR cling grip either OR silk soar OR faydown cloak |  | Verified | resource | ✓ |  |
 | 6 | wooden wall | hidden shaft loower | break wall: left OR break wall up |  | Verified | blockade | ✓ |  |
 | 7 | Craw 1 | hidden area | nada AND invalid |  | Verified | enemy | ✓ | Spawn conditions: hitCrowCourtSwitch=false  this mf is a lie from the craw court, he is slacking not in his post (scrapped enemy probably) |
 | 8 | Shardillard 1 | hidden area | silk soar OR ledge grab either OR cling grip either OR faydown cloak |  | Verified | enemy | ✓ |  |

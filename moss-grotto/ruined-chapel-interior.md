@@ -29,7 +29,7 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | RestBench | ritual chamber | none |  | Verified | bench | ✓ |  |
+| 1 | Snail Bench | ritual chamber | none |  | Verified | bench | ✓ |  |
 | 2 | churchkeeper_rosary | ritual chamber | none |  | Verified | collectible | ✓ | discarded robes from ruined chapel caretaker |
 | 3 | awaiting the end complete | ritual chamber | none |  | Verified | event |  |  |
 

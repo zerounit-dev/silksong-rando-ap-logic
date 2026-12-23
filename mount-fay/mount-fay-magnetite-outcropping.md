@@ -12,6 +12,8 @@
 | S2 | Brightvein | ✓ |
 | S3 | Right Exit | ✓ |
 | S4 | Brightvein Right | ✓ |
+| S5 | Fishing Spot 1 | ✓ |
+| S6 | Fishing Spot 2 | ✓ |
 
 ## Explanations
 
@@ -34,11 +36,15 @@
 | IL | Ice Lake | Right Exit | Left Exit | Swim OR ( ( Sprint Left OR Clawline Left OR Faydown Cloak OR ( Drifters Cloak AND Dash Left ) OR Sharpdart ) AND intended Pogo off mnemonid ) |  | Verified | ✓ |  |
 | IL | Ice Lake | Left Exit | Right Exit | Swim OR ( ( Sprint Right OR Clawline Right OR Faydown Cloak OR ( Drifters Cloak AND Dash Right ) OR Sharpdart )  AND intended Pogo off mnemonid ) |  | Verified | ✓ |  |
 | BRL | Brightvein Left | Brightvein | Left Exit | easy [thread storm,voltvessels] use AND ((( Drifters Cloak OR Dash Left OR Clawline Left OR Faydown Cloak OR Sharpdart ) AND intended Pogo off mnemonid ) OR Swim) |  | Verified | ✓ | YOU NEED SOMETHING TO BREAK ROCK FROM THE OTHER SIDE.  only known way at this moment is voltvessels OR thread storm |
-| BRL | Brightvein Left | Left Exit | Brightvein | &#40; Silk Soar AND &#40; Swim OR &#40; &#40; Clawline Right OR Faydown Cloak OR &#40; Dash Right AND Drifters Cloak &#41; &#41; AND intended Pogo off mnemonid &#41; &#41; &#41;  OR &#40;CBT wanderer voltwater pogo x 3 AND faydown&#41; (see [Voltwater Pogo &#45; Access to Brightvein](https://youtu.be/yq8Qk_qPaRY)) |  | Verified | ✓ | old voltwater pogo syntax:  OR (medium wanderer voltwater pogo x 5 AND dash left AND faydown) OR (hard wanderer voltwater pogo x 3 AND faydown) OR (CBT hunter voltwater pogo x 3 AND faydown (DO NOT TRY THIS AT HOME))  All listed here is possible, but decided to not include in logic |
+| BRL | Brightvein Left | Left Exit | Brightvein | &#40; Silk Soar AND &#40; Swim OR &#40; &#40; Clawline Right OR Faydown Cloak OR &#40; Dash Right AND Drifters Cloak &#41; &#41; AND intended Pogo off mnemonid &#41; &#41; &#41;  OR &#40;CBT wanderer voltwater pogo x 3 AND faydown&#41; (see [Voltwater Pogo &#45; Access to Brightvein](https://youtu.be/yq8Qk_qPaRY))  OR &#40;hard hunter voltwater pogo x 2 AND faydown AND dash left&#41; |  | Verified | ✓ | old voltwater pogo syntax:  OR (medium wanderer voltwater pogo x 5 AND dash left AND faydown) OR (hard wanderer voltwater pogo x 3 AND faydown) OR (CBT hunter voltwater pogo x 3 AND faydown (DO NOT TRY THIS AT HOME))  All listed here is possible, but decided to not include in logic |
 | BRR | Brightvein Right | Right Exit | Brightvein | &#40; Silk Soar AND &#40; Swim OR &#40; &#40; Clawline Left OR Faydown Cloak OR &#40; Dash Left AND Drifters Cloak &#41; &#41; AND intended Pogo off mnemonid &#41; &#41; &#41;  OR &#40;CBT wanderer voltwater pogo x 3 AND faydown&#41; (see [Voltwater Pogo &#45; Access to Brightvein](https://youtu.be/yq8Qk_qPaRY)) |  | Verified | ✓ | ^^^ Same applies here. |
 | BRR | Brightvein Right | Brightvein | Right Exit | easy [thread storm,voltvessels] use AND (( (Drifters Cloak OR Dash Right OR Clawline Right OR Faydown Cloak OR Sharpdart)  AND intended Pogo off mnemonid ) OR Swim ) |  | Verified | ✓ | YOU NEED SOMETHING TO BREAK ROCK FROM THE OTHER SIDE.  only known ways at this moment are voltvessels OR thread storm |
 | BRC | Brightvein Connector | Brightvein | Brightvein Right | Faydown Cloak OR Clawline Right OR Dash Right |  | Verified | ✓ |  |
 | BRC | Brightvein Connector | Brightvein Right | Brightvein | attack left AND ( (swim AND easy damage boost x 2) OR faydown OR drifters OR run left OR sharpdart OR clawline left x 1 OR flea brew jump OR easy voltvessels stall x 2) |  | Verified | ✓ |  |
+| F1 | Fishing 1 | Brightvein | Fishing Spot 1 | None |  | Verified |  |  |
+| F2 | Fishing 2 | Brightvein Right | Fishing Spot 1 | None |  | Verified |  |  |
+| F3 | Fishing 3 | Left Exit | Fishing Spot 2 | None |  | Verified |  |  |
+| F4 | Fishing 4 | Right Exit | Fishing Spot 2 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -47,6 +53,8 @@
 | 1 | Magnetite Outcrop | Brightvein | None |  | Verified | lore | ✓ | Lore thingy not included rn  It is included rn. Another subroom had to be created for entrance rando compatibility. |
 | 2 | Mnemonid 1 | Left Exit | None |  | Verified | enemy | ✓ |  |
 | 3 | Mnemonid 2 | Right Exit | faydown OR (swim AND easy damage boost x 1) OR drifters OR run left OR clawline left x 1 OR sharpdart OR easy [beast,architect] pogo OR easy [silkspear,pale nails,straight pin,threefold pin, sting shard,longpin,curveclaw,throwing ring,pimpillo,conchcutter,silkshot original,deep docks silkshot, underworks silkshot,voltvessels,rosary cannon] use |  | Verified | enemy | ✓ | old logic: none added by Hutyrix 11/29/26 |
+| 4 | Fishing Spot 1 — Peak High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 5 | Fishing Spot 2 — Peak Mid | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

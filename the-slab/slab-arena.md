@@ -22,7 +22,7 @@
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D | door1 | Arena | [Slab Broodmother Alcove (slab_16b)](slab-broodmother-alcove.md) | E | complete THE The Wailing Mother Wish Promised |  | Verified | ✓ |  |
+| D | door1 | Arena | [Slab Broodmother Alcove (Slab_16b)](slab-broodmother-alcove.md) | E | complete THE The Wailing Mother Wish Promised |  | Verified | ✓ |  |
 | B | bot1 | Bottom | [Slab Chilly Prison (Slab_15)](slab-chilly-prison.md) | T | none |  | Verified | ✓ |  |
 | L | left1 | Tunnel | [Mount Fay Entrance (Peak_01)](../mount-fay/mount-fay-entrance.md) | USR | none |  | Verified | ✓ |  |
 | T | top1 | Top Entrance | [Slab Chilly Top (Slab_22)](slab-chilly-top.md) | BL | cling grip any OR scuttlebrace OR silk soar OR faydown cloak |  | Verified | ✓ |  |
@@ -51,8 +51,8 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Key of Heretic | Arena | defeat gauntlet fight |  | Verified | collectible | ✓ |  |
-| 2 | Bench Upper | Bench | none |  | Verified | bench | ✓ |  |
-| 3 | Bench Lower | Mid | none |  | Verified | bench | ✓ |  |
+| 2 | Slab Arena Bench Upper | Bench | none |  | Verified | bench | ✓ |  |
+| 3 | Slab Arena Bench Lower | Mid | none |  | Verified | bench | ✓ |  |
 | 4 | Gauntlet Fight | Arena | Combat Requirements |  | Verified | gauntlet |  |  |
 | 5 | Wardenfly 1 | Arena | none |  | Verified | enemy | ✓ | FSM Boolean flags: defeatedBroodMother, slab_cloak_battle_completed |
 | 6 | Wardenfly 2 | Arena | none |  | Verified | enemy | ✓ | FSM Boolean flags: defeatedBroodMother, slab_cloak_battle_completed |

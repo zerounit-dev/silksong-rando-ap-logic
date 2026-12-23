@@ -2,7 +2,7 @@
 
 **Game ID:** Peak_10
 
-**Contributors:** pyxl
+**Contributors:** pyxl and forgotten fayforn worshippers
 
 ## Subrooms
 

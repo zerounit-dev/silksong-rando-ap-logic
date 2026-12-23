@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | S1 | main area | ✓ |
 | S2 | down the drain | ✓ |
+| S3 | whirlpool | ✓ |
 
 ## Room Transitions
 
@@ -23,6 +24,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | V1 | vertical 1 | main area | down the drain | proficient movement OR clawline right OR faydown OR drifter's OR dash right OR easy [hunter, beast, architect, shaman] pogo OR swim OR easy wanderer needle strike |  | Verified | ✓ | falling |
 | V1 | vertical 1 | down the drain | main area | none |  | Verified | ✓ | F4 |
+| GF | go fish | down the drain | whirlpool | none (fishing) |  | Verified | ✓ | might be able to fish from above; haven't checked - hero, 12/22 |
 
 ## Check Locations
 
@@ -30,7 +32,9 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Cogfly | main area | spend 1 craftmetals |  | Verified | collectible | ✓ |  |
 | 2 | Cogfly Room - cogfly bones | down the drain | none |  | Verified | collectible | ✓ |  |
-| 3 | Giant Drapemite 1 | down the drain | none |  | Verified | enemy | ✓ |  |
+| 3 | Whirlpool — Citadel Towers High | whirlpool | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 4 | Shard Bundle Down the Whirlpool | whirlpool | go fishing OR go plasmium fishing |  | Verified | collectible | ✓ |  |
+| 5 | Giant Drapemite 1 | down the drain | none |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

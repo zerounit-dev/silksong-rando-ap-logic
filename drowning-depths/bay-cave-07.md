@@ -4,13 +4,17 @@
 
 ## Subrooms
 
-No subrooms defined.
+| No. | Subroom | Annotated |
+| --- | --- | --- |
+| S1 | Fishing Spot 1 | ✓ |
+| S2 | Fishing Spot 2 | ✓ |
+| S3 | TBD |  |
 
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L | left1 |  | [Bay_Cave_12 (Bay_Cave_12)](bay-cave-12.md) | R |  |  |  | ✓ |  |
+| L | left1 | TBD | [Bay_Cave_12 (Bay_Cave_12)](bay-cave-12.md) | R |  |  |  | ✓ |  |
 
 ## Subroom Connections
 
@@ -20,7 +24,9 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Greensquib 1 |  |  |  |  | enemy | ✓ |  |
+| 1 | Greensquib 1 | TBD |  |  |  | enemy | ✓ |  |
+| 2 | Fishing Spot 1 — Bay Kelp Lower | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 3 | Fishing Spot 2 — Bay Kelp Lower | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

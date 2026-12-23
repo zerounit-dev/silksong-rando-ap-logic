@@ -19,6 +19,7 @@
 | S9 | Spool Rock 1 | ✓ |
 | S10 | Spool Rock 2 | ✓ |
 | S11 | Spool Rock 3 | ✓ |
+| S12 | Come On In, The Lava Is Fine | ✓ |
 
 ## Room Transitions
 
@@ -58,6 +59,8 @@
 | CSC | Continue Spool Collection | Spool Rock 1 | Spool Rock 2 | (Cling Grip right AND ((easy [beast,shaman, reaper, architect] pogo  OR easy scuttlebrace OR faydown) AND spike pogo)) OR (cling grip left AND spike pogo) |  | Verified | ✓ | functionally one way |
 | FBR | Final Blast Rock | Spool Rock 2 | Spool Rock 3 | (Cling grip right AND (clawline right OR sharpdart x 2 OR (drifters AND (easy beast pogo OR easy [voltvessels,plasmium, flea brew] stall x 2)) OR (faydown AND (easy Flea Brew Stall OR Medium [plasmium,Voltvessels] Stall OR drifters)) OR (cling grip left AND (easy beast pogo OR Easy Flea Brew Stall OR Medium [plasmium,Voltvessels] Stall OR faydown OR drifter's)) OR easy shaman scuttle slide)) OR (cling grip left AND faydown AND (easy [reaper,shaman] pogo OR (Proficient movement AND hard [wanderer,hunter] pogo AND medium [air bind,flea brew] stall) OR (Proficient Movement AND hard beast pogo AND medium beast crest heal stall))) |  | Verified | ✓ | functionally one way |
 | SFT | spool fragment time | Spool Rock 3 | spool fragment | (Cling grip right AND (spike pogo OR faydown OR clawline right OR cling grip left)) OR (cling grip left AND spike pogo AND (faydown OR easy [wanderer,reaper,beast,architect,shaman] pogo OR (proficient movement AND clawline left x 2 AND flea brew AND easy flea brew stall) OR (easy [hunter,witch] pogo AND easy scuttlebrace))) |  | Verified | ✓ | functionally one way |
+| GF1 | go fish 1 | lower chains | Come On In, The Lava Is Fine | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | lower lava platform | Come On In, The Lava Is Fine | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -85,6 +88,7 @@
 | 20 | Lavalug 1 | lower chains | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 21 | Lavalug 2 | middle chains | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 22 | Smelt Shoveller 3 | lower lava platform | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 23 | Come On In, The Lava Is Fine — Lava Dock Mid | Come On In, The Lava Is Fine | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

@@ -31,8 +31,8 @@
 | AR | Exit Arena Right | Arena Right | Arena | Activate Bellshrine Lever |  | Verified | ✓ |  |
 | AL | Exit Arena Left | Arena Left | Arena | Activate Bellshrine Lever |  | Verified | ✓ |  |
 | AL | Exit Arena Left | Arena | Arena Left | Activate Bellshrine Lever |  | Verified | ✓ |  |
-| TD | Trapdoor | Trapdoor Switch Ledge | Upper | activate Trapdoor Lever AND (  Ledge Grab either OR Cling Grip either OR Silk Soar  OR Scuttlebrace OR faydown OR easy shaman pogo OR easy plasmium stall OR easy beast charge OR easy beast bind stall ) |  | Verified | ✓ |  |
-| TD | Trapdoor | Upper | Trapdoor Switch Ledge | activate Trapdoor Lever |  | Verified | ✓ |  |
+| TD | Trapdoor | Trapdoor Switch Ledge | Upper | activate Widow Trapdoor Lever AND (  Ledge Grab either OR Cling Grip either OR Silk Soar  OR Scuttlebrace OR faydown OR easy shaman pogo OR easy plasmium stall OR easy beast charge OR easy beast bind stall ) |  | Verified | ✓ |  |
+| TD | Trapdoor | Upper | Trapdoor Switch Ledge | activate Widow Trapdoor Lever |  | Verified | ✓ |  |
 | ALC | Arena Left Climb | Arena Left | Trapdoor Switch Ledge | Cling Grip either OR Silk Soar OR Scuttlebrace OR (faydown AND ledge grab right AND medium beast reserve bind stall) |  | Verified | ✓ |  |
 | ALC | Arena Left Climb | Trapdoor Switch Ledge | Arena Left | None (Falling) |  | Verified | ✓ |  |
 
@@ -43,8 +43,8 @@
 | 1 | Bell: Bellhart | Arena | Activate Bellshrine Lever |  | Verified | collectible | ✓ |  |
 | 2 | Needolin | Arena | Defeat Boss Widow |  | Verified | collectible | ✓ |  |
 | 3 | Bellshrine Lever | Arena | Defeat Boss Widow |  | Verified | switch | ✓ |  |
-| 4 | Bench | Arena | Activate Bellshrine Lever |  | Verified | bench | ✓ |  |
-| 5 | Trapdoor Lever | Trapdoor Switch Ledge | Flip Switch Down |  | Verified | switch | ✓ |  |
+| 4 | Widow Bench | Arena | Activate Bellshrine Lever |  | Verified | bench | ✓ |  |
+| 5 | Widow Trapdoor Lever | Trapdoor Switch Ledge | Flip Switch Down |  | Verified | switch | ✓ |  |
 | 6 | Boss Widow | Arena | Normal World Spawn AND Combat Requirements |  | Verified | boss | ✓ |  |
 
 ## Room Images

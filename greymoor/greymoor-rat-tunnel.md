@@ -18,6 +18,7 @@
 | S8 | bottom section left | ✓ |
 | S9 | bottom section right | ✓ |
 | S10 | small pit | ✓ |
+| S11 | Fishing Spot 1 | ✓ |
 
 - **bottom section right:** fat fuck rat inside
 - **small pit:** this was just added in case one of the rosary checks is down there, when i have the time to check in an AP run ill properlly adress it
@@ -33,7 +34,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PG1 | platform gap 1 | Top Left Shaft (Center) | Top Left Shaft (Upper) | ledge grab either OR silk soar OR faydown cloak OR cling grip either OR easy scuttlebrace OR (easy pogo off fluttermite AND (clawline left x 1 OR progressive swift step 1 left OR sharpdart x 1 OR drifters cloak OR easy [beast, shaman, hunter, architect, reaper] pogo OR proficient movement)) OR (ponder the orb AND hard [shaman, reaper, beast] pogo) OR easy damage boost off fluttermite OR medium [voltvessels, flea brew] stall OR hard air bind stall |  | Verified | ✓ |  |
+| PG1 | platform gap 1 | Top Left Shaft (Center) | Top Left Shaft (Upper) | ledge grab either OR silk soar OR faydown cloak OR cling grip either OR easy scuttlebrace OR (easy pogo off fluttermite AND (clawline left x 1 OR progressive swift step 1 left OR sharpdart x 1 OR drifters cloak OR easy [beast, shaman, hunter, architect, reaper] pogo OR proficient movement)) OR (ponder the orb AND hard [shaman, reaper, beast] pogo) OR easy damage boost off fluttermite OR medium [voltvessels, flea brew] stall OR hard air bind stall OR easy seafarer pogo |  | Verified | ✓ |  |
 | PG1 | platform gap 1 | Top Left Shaft (Upper) | Top Left Shaft (Center) | nothing (just fall) |  | Verified | ✓ |  |
 | PG2 | platform gap 2 | Top Left Shaft (Center) | Top Left Shaft (bottom) | nothing (just fall) |  | Verified | ✓ |  |
 | PG2 | platform gap 2 | Top Left Shaft (bottom) | Top Left Shaft (Center) | ledge grab left OR ledge grab right OR silk soar OR faydown cloak OR cling grip left OR cling grip right OR easy scuttlebrace OR (medium pogo off fluttermite  AND normal world spawn) OR (ponder the orb AND (easy shaman pogo OR medium [reaper, beast] pogo)) |  | Verified | ✓ |  |
@@ -53,6 +54,8 @@
 | BW | breakable wall | bellway secret entrance | Top Right Section (Center) | break wall left OR break wall up |  | Verified | ✓ |  |
 | P | placeholder | Top Right Section (Bottom) | small pit | nothing |  | Verified | ✓ |  |
 | P | placeholder | small pit | Top Right Section (Bottom) | silk soar OR ledge grab left OR ledge grab right OR cling grip right OR cling grip left OR faydown cloak |  | Verified | ✓ |  |
+| GF1 | go fish 1 | bottom section left | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | bottom section right | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -67,16 +70,18 @@
 | 7 | Greymoor - the other Rosary Cache behind the big rat above the pit with the other big rat | Top Right Section (Bottom) | clear Breakable wooden Wall |  | Verified | resource | ✓ |  |
 | 8 | Greymoor - Another rosary cache behind the big rat above the pit | Top Right Section (Bottom) | clear Breakable wooden Wall |  | Verified | resource | ✓ |  |
 | 9 | tied blockade | Top Left Shaft (Center) | break switch left OR break switch up OR break switch right |  | Verified | blockade | ✓ |  |
-| 10 | Mitemother 1 | bottom section right | nothing |  | Verified | enemy | ✓ |  |
-| 11 | Mitemother 2 | Top Right Section (Bottom) | nothing |  | Verified | enemy | ✓ |  |
-| 12 | Mitemother 3 | Top Right Section (Center) | nothing |  | Verified | enemy | ✓ |  |
-| 13 | Fluttermite 1 | Top Left Shaft (Center) | nothing |  | Verified | enemy | ✓ |  |
-| 14 | Fluttermite 2 | Top Left Shaft (Center) | nothing |  | Verified | enemy | ✓ |  |
-| 15 | Mite 1 | Top Right Section (Bottom) | nothing |  | Verified | enemy | ✓ |  |
-| 16 | Mite 2 | Top Left Shaft (bottom) | Normal World Spawn |  | Verified | enemy | ✓ | he is capable of killing himself |
-| 17 | Mite 3 | Top Right Section (Center) | nada |  | Verified | enemy | ✓ |  |
-| 18 | Fluttermite 3 | Top Right Section (Center) | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 19 | Void Mass 1 | Top Right Section (Center) | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 10 | Fishing Spot 1 — Greymoor Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 11 | Waterlogged Shard Bundle | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | collectible | ✓ | fishing one-off item |
+| 12 | Mitemother 1 | bottom section right | nothing |  | Verified | enemy | ✓ |  |
+| 13 | Mitemother 2 | Top Right Section (Bottom) | nothing |  | Verified | enemy | ✓ |  |
+| 14 | Mitemother 3 | Top Right Section (Center) | nothing |  | Verified | enemy | ✓ |  |
+| 15 | Fluttermite 1 | Top Left Shaft (Center) | nothing |  | Verified | enemy | ✓ |  |
+| 16 | Fluttermite 2 | Top Left Shaft (Center) | nothing |  | Verified | enemy | ✓ |  |
+| 17 | Mite 1 | Top Right Section (Bottom) | nothing |  | Verified | enemy | ✓ |  |
+| 18 | Mite 2 | Top Left Shaft (bottom) | Normal World Spawn |  | Verified | enemy | ✓ | he is capable of killing himself |
+| 19 | Mite 3 | Top Right Section (Center) | nada |  | Verified | enemy | ✓ |  |
+| 20 | Fluttermite 3 | Top Right Section (Center) | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 21 | Void Mass 1 | Top Right Section (Center) | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

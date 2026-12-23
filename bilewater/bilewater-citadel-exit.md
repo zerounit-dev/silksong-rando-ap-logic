@@ -14,6 +14,7 @@ What a fool.
 | --- | --- | --- |
 | S1 | pond | ✓ |
 | S2 | platform | ✓ |
+| S3 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -35,9 +36,13 @@ What a fool.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Mothleaf Lagnia 1 | pond | none |  | Verified | enemy | ✓ |  |
-| 2 | Mothleaf Lagnia 2 | pond | none |  | Verified | enemy | ✓ |  |
-| 3 | Mothleaf Lagnia 3 | pond | none |  | Verified | enemy | ✓ |  |
+| 1 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 2 | Shard Bundle | Fishing Spot 1 | go fishing OR go plasmium fishing | TODO | Needs verification | collectible |  |  |
+| 3 | Mothleaf Lagnia 1 | pond | none |  | Verified | enemy | ✓ |  |
+| 4 | Mothleaf Lagnia 2 | pond | none |  | Verified | enemy | ✓ |  |
+| 5 | Mothleaf Lagnia 3 | pond | none |  | Verified | enemy | ✓ |  |
+| 6 | myckmaggot 1 | pond | Combat requirements |  | Verified | enemy |  |  |
+| 7 | muckmaggot 2 | platform | Combat requirements |  | Verified | enemy |  |  |
 
 ## Room Images
 

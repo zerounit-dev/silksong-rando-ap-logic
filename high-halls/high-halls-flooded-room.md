@@ -12,6 +12,7 @@
 | S2 | right exit area | ✓ |
 | S3 | relic spot right | ✓ |
 | S4 | relic spot left | ✓ |
+| S5 | drapefly waters | ✓ |
 
 ## Explanations
 
@@ -38,6 +39,8 @@
 | RR | Relic spot left n right | relic spot right | relic spot left | cling grip either OR silk soar OR easy scuttlebrace |  | Verified | ✓ |  |
 | WB | relic spot to right exit | relic spot left | right exit area | (clawline right AND faydown cloak AND drifter's cloak AND cling grip either) |  | Verified | ✓ |  |
 | WB | relic spot to right exit | right exit area | relic spot left | &#40;swim AND easy pogo off drapefly AND faydown cloak&#41; OR &#40;&#40;CBT Hunter Voltvessels Water Pogo x 3 AND Cling Grip Right&#41; OR &#40;Hard Wanderer Voltvessels Water Pogo x 5 AND Cling Grip Right&#41;&#41; (see [Voltwater Psalm Pogo](https://www.youtube.com/watch?v=8rtAA1glPMw)) |  | Verified | ✓ |  |
+| GF1 | go fish 1 | left exit area | drapefly waters | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | right exit area | drapefly waters | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -48,6 +51,7 @@
 | 3 | Drapefly 1 | right exit area | normal world spawn |  | Verified | enemy | ✓ |  |
 | 4 | Drapefly 2 | left exit area | normal world spawn |  | Verified | enemy | ✓ |  |
 | 5 | Giant Drapemite 1 | relic spot left | normal world spawn |  | Verified | enemy | ✓ |  |
+| 6 | Drapefly Waters — Citadel Towers Low | drapefly waters | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

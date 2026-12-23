@@ -21,7 +21,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MO | Middle Opening | Lower Half | Upper Half | Silk Soar OR (Faydown AND (Cling Grip any OR  Scuttlebrace)) OR (cling grip left AND hard shaman pogo AND hard pale nails stall x 2) |  | Verified | ✓ |  |
+| MO | Middle Opening | Lower Half | Upper Half | Silk Soar OR (Faydown AND (Cling Grip any OR  Scuttlebrace)) OR (rosary cannon pogo AND cling grip left) |  | Verified | ✓ | rip OR (cling grip left AND hard shaman pogo AND hard pale nails stall x 2) |
 | MO | Middle Opening | Upper Half | Lower Half | Nothing (Falling) |  | Verified | ✓ |  |
 
 ## Check Locations

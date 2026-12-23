@@ -2,6 +2,8 @@
 
 **Game ID:** Slab_Cell_Creature
 
+**Contributors:** Grand Mother Silk
+
 ## Subrooms
 
 No subrooms defined.

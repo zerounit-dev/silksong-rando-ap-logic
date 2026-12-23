@@ -14,6 +14,7 @@
 | S4 | floor | ✓ |
 | S5 | nest | ✓ |
 | S6 | small plat | ✓ |
+| S7 | Fishing Spot 1 | ✓ |
 
 ## Explanations
 
@@ -25,7 +26,7 @@
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R | right | nest | [Bilewater Weavenest Murglin (Shadow_Weavehome)](bilewater-weavenest-murglin.md) | L | needolin AND (silkhearts x 1 OR get 12 spool fragments) |  | Verified | ✓ | flintslate skip is NOT taken into consideration here |
+| R | right | nest | [Bilewater Weavenest Murglin (Shadow_Weavehome)](bilewater-weavenest-murglin.md) | L | needolin AND (silkhearts x 1 OR get 12 spool fragments OR easy wreath of purity use) |  | Verified | ✓ | flintslate skip is NOT taken into consideration here. I guess repeated clawline usage is an excuse... |
 | ML | middle left | behind wall | [Bilewater Flea Rescue (Shadow_28)](bilewater-flea-rescue.md) | R | break wall left |  | Verified | ✓ | breakable wall depending on entrance direction |
 | UL | upper left | upper | [Bilewater Lower East Hall (Shadow_03)](bilewater-lower-east-hall.md) | R | none |  | Verified | ✓ |  |
 | LL | lower left | floor | [Bilewater Sinner's Entrance (Shadow_05)](bilewater-sinner-s-entrance.md) | R | none |  | Verified | ✓ |  |
@@ -56,6 +57,9 @@
 | 3 | Swamp Squit 3 | floor | none |  | Verified | enemy | ✓ |  |
 | 4 | Miremite 1 | middle | none |  | Verified | enemy | ✓ |  |
 | 5 | Miremite 2 | middle | none |  | Verified | enemy | ✓ |  |
+| 6 | muckmaggot 1 | floor | Combat requirements |  | Verified | enemy |  |  |
+| 7 | muckmaggot 2 | nest | Combat requirements |  | Verified | enemy |  |  |
+| 8 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

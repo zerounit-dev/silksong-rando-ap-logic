@@ -19,6 +19,7 @@
 | S9 | halfway plat | ✓ |
 | S10 | second plat up | ✓ |
 | S11 | halfway right | ✓ |
+| S12 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -50,7 +51,7 @@
 | HUL | halfway to upper left | up left | halfway plat | none |  | Verified | ✓ | falling |
 | LSC | low to second plat | low left | second plat up | (silk soar AND (faydown OR drifters OR clawline right OR sharpdart OR easy beast pogo)) OR (easy silk soar cancel AND (dash right OR easy flea brew stall x 2 OR easy plasmium stall x 3)) |  | Verified | ✓ | logic only for silk soar (can't soar on first plat up) |
 | FSC | first small climb | low left | first plat up | Silk soar OR  (faydown cloak AND (cling grip right OR scuttlebrace OR (cling grip left AND hard beast bind stall))) OR  (medium [hunter, wanderer] voltwater pogo AND faydown AND cling grip left) OR  (medium [hunter, wanderer] voltwater pogo  AND (hard scuttlebrace OR cling grip right)) |  | Verified | ✓ | Honorable contributor mention: Vendryth saved 0.6.0 bilewater syntax less than a day before release  ty pilky  np  Forgor about soar, although SSC exists, it doesn't hurt to label it here2 |
-| SSC | second small climb | first plat up | second plat up | (faydown AND (cling grip left OR dash right OR clawline right OR sharpdart OR drifters OR  easy beast pogo))   OR (cling grip left AND (clawline right x 1 OR sharpdart x 1 OR dash right OR easy beast pogo OR medium [flea brew,plasmium,voltvessels] stall x 2 OR hard [parry,pale nails] stall x 3))  OR (proficient movement AND cling grip right AND clawline right x 1 AND Soul Miremite) OR hard shaman scuttle slide  OR (elite ball knowledge  AND faydown AND (easy delvers drill stall OR (needolin AND (bind OR CBT damage boost (use needolin on ledge, bonk your head on the ceiling, jump right and pray you won't get hit, only TAS can make it first try without taking damage, better setup has to be discovered))))) |  | Verified | ✓ | I won't incude frame perfect thorn jumps in syntax as long as i can't do them consistently 11/23/26 -Hutyrix  I will include this jump only if someone has capability to bind, to make it a little easier, other than that, EBK is ruthless... ..unless you find drill. 12/03/26 -Hutyrix |
+| SSC | second small climb | first plat up | second plat up | (faydown AND (cling grip left OR dash right OR clawline right OR sharpdart OR drifters OR  easy beast pogo))   OR (cling grip left AND (clawline right x 1 OR sharpdart x 1 OR dash right OR easy beast pogo OR medium [flea brew,plasmium,voltvessels] stall x 2 OR hard [parry,pale nails] stall x 3))  OR (cling grip right AND clawline right x 1 AND medium pogo off miremite (use clawline on enemy when it is as far to the left as possible)) OR hard shaman scuttle slide  OR (elite ball knowledge  AND faydown AND (easy delvers drill stall OR (needolin AND (bind OR CBT damage boost (use needolin on ledge, bonk your head on the ceiling, jump right and pray you won't get hit, only TAS can make it first try without taking damage, better setup has to be discovered))))) |  | Verified | ✓ | I won't incude frame perfect thorn jumps in syntax as long as i can't do them consistently 11/23/26 -Hutyrix  I will include this jump only if someone has capability to bind, to make it a little easier, other than that, EBK is ruthless... ..unless you find drill. 12/03/26 -Hutyrix |
 | LSC | low to second plat | second plat up | low left | faydown OR drifters OR run left OR clawline left OR easy [air bind, thread storm, parry, rune rage, pale nails, plasmium, voltvessels, flintslate, flea brew] stall OR flea brew OR easy [hunter, reaper, beast, witch, architect, shaman] pogo OR easy wanderer charge OR sharpdart OR easy naked pogo OR (elite ball knowledge AND medium delvers drill stall (drill leftmost thorns))  OR swim |  | Verified | ✓ | Almost free.  SSC & FSC are one-ways because how useless harder syntax would be |
 | SSL | silk soar left | second plat up | halfway up | silk soar |  | Verified | ✓ |  |
 | SSL | silk soar left | halfway up | second plat up | none |  | Verified | ✓ |  |
@@ -77,6 +78,9 @@
 | 6 | Miremite 1 | halfway plat | none |  | Verified | enemy | ✓ |  |
 | 7 | Miremite 2 | mid right | none |  | Verified | enemy | ✓ |  |
 | 8 | Miremite 3 | second plat up | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 9 | muckmaggot 1 | low left | Combat requirements |  | Verified | enemy |  |  |
+| 10 | muckmaggot 2 | low right | Combat requirements |  | Verified | enemy |  |  |
+| 11 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

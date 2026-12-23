@@ -31,7 +31,7 @@ No subroom connections defined.
 | 5 | alchemist's assistant wish granted | Zyolotl Lab | complete alchemist's assistant wish promised AND complete THE plasmium bud upper west AND complete THE plasmium bud lower west AND complete THE plasmium bud lower east |  | Verified | event | ✓ |  |
 | 6 | advanced alchemy wish promised | Zyolotl Lab | act 3  AND complete alchemist's assistant wish granted |  | Verified | event |  |  |
 | 7 | advanced alchemy wish granted | Zyolotl Lab | act 3  AND complete advanced alchemy wish promised AND get 10 plasmified blood |  | Verified | event |  |  |
-| 8 | laboratory bench | Zyolotl Lab | none |  | Verified | bench | ✓ |  |
+| 8 | Labolatory Bench | Zyolotl Lab | none |  | Verified | bench | ✓ |  |
 | 9 | Wormways Laboratory Spawn | Zyolotl Lab | none |  | Verified | start |  |  |
 
 ## Notes

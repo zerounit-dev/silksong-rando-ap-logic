@@ -12,6 +12,7 @@
 | S2 | Upper | ✓ |
 | S3 | Flea | ✓ |
 | S4 | Middle | ✓ |
+| S5 | Lava Rapids | ✓ |
 
 ## Room Transitions
 
@@ -29,8 +30,9 @@
 | MTU | Middle <> Upper | Middle | Upper | silk soar OR faydown OR medium shaman pogo OR ledge grab left OR cling grip left OR easy plasmium stall |  | Verified | ✓ |  |
 | MTU | Middle <> Upper | Upper | Middle | none |  | Verified | ✓ | falling |
 | UTF | Upper <> Flea | Upper | Flea | Nothing. |  | Verified | ✓ |  |
-| FTF | Floor <> Flea | Floor | Flea | (Activate Flea Breakable Floor AND ((Faydown Cloak AND (Ledge Grab left OR Cling Grip left OR easy Scuttlebrace OR easy shaman pogo)))) OR (faydown cloak AND (cling grip right OR easy scuttlebrace OR (easy shaman pogo AND ledge grab right))) OR silk soar OR (hard drill crystal pogo AND hard damage boost 2) OR (easy drill crystal pogo AND easy damage boost 2 AND (ledge grab right OR cling grip right)) |  | Verified | ✓ |  |
+| FTF | Floor <> Flea | Floor | Flea | (Activate Flea Breakable Floor AND ((Faydown Cloak AND (Ledge Grab left OR Cling Grip left OR easy Scuttlebrace OR easy shaman pogo)))) OR (faydown cloak AND (cling grip right OR easy scuttlebrace OR (easy shaman pogo AND ledge grab right))) OR silk soar |  | Verified | ✓ |  |
 | FTF | Floor <> Flea | Flea | Floor | Activate Flea Breakable Floor |  | Verified | ✓ |  |
+| GF | Go Fish | Floor | Lava Rapids | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -40,6 +42,7 @@
 | 2 | flea breakable floor | Flea | Break Wall Down |  | Verified | blockade | ✓ | stand on it |
 | 3 | Skull Brute 1 | Floor | none |  | Verified | enemy | ✓ |  |
 | 4 | Caranid 1 | Upper | none |  | Verified | enemy | ✓ |  |
+| 5 | Lava Rapids — Lava Marrow Right | Lava Rapids | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

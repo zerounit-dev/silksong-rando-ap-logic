@@ -23,6 +23,7 @@
 | S13 | wind shaft rock steps | ✓ |
 | S14 | middle crossing lower platform | ✓ |
 | S15 | scaffold rosaries | ✓ |
+| S16 | Fishing Spot 1 | ✓ |
 
 ## Explanations
 
@@ -93,6 +94,7 @@
 | SR | stowaway rosaries | scaffold rosaries | rosary cache spot | none |  | Verified | ✓ |  |
 | SR | stowaway rosaries | rosary cache spot | scaffold rosaries | none |  | Verified | ✓ |  |
 | RSN | rosary scaffold snipe | wind shaft rock steps | scaffold rosaries | easy [curveclaw, straight pin, threefold pin, throwing ring, longpin, conchcutter, pimpillo] use OR easy [pale nails, thread storm, silkspear] use |  | Verified | ✓ |  |
+| SF1 | the shaft fih spot | the bottom | Fishing Spot 1 | none |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -107,6 +109,7 @@
 | 7 | Vicious Caranid 3 | wind shaft rock steps | Normal World Spawn AND needle any |  | Verified | enemy | ✓ |  |
 | 8 | Vicious Caranid 4 | L2 area | Black Thread World Spawn AND needle any |  | Verified | enemy | ✓ |  |
 | 9 | Vicious Caranid 5 | upper crossing | Black Thread World Spawn AND needle any |  | Verified | enemy | ✓ |  |
+| 10 | Fishing Spot 1 — Lava Fields Left | Fishing Spot 1 | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

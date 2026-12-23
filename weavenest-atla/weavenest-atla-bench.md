@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | S1 | bench area | ✓ |
 | S2 | left exit area | ✓ |
+| S3 | Fishing Spot 1 | ✓ |
 
 ## Explanations
 
@@ -30,12 +31,15 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SW | swim | bench area | left exit area | swim OR  &#40; proficient movement AND &#40;&#40; dash left AND faydown AND hard beast crest heal stall &#41; OR &#40;&#40; clawline left OR sharpdart &#41;AND &#40; faydown OR cling grip left &#41;&#41;&#41;&#41; (see [Horizontal Movement Check](https://www.youtube.com/watch?v=H40vtPVh6oc)) |  | Verified | ✓ | pilky said this took them 15 minutes to record after doing it second try. hard it goes - hero, 11/3 |
 | SW | swim | left exit area | bench area | swim OR  ( proficient movement AND (( clawline right OR sharpdart ) AND faydown )) |  | Verified | ✓ |  |
+| GF1 | go fish 1 | bench area | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | left exit area | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | bench | bench area | none |  | Verified | bench | ✓ |  |
+| 1 | Atla Bench | bench area | none |  | Verified | bench | ✓ |  |
+| 2 | Fishing Spot 1 — Moss Weave Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

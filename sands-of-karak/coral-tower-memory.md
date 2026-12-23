@@ -157,16 +157,16 @@
 | 125 | Yuma 32 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
 | 126 | Yuma 33 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
 | 127 | Yuma 34 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
-| 128 | Coral Goombas 1 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
-| 129 | Coral Goombas 2 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
+| 128 | Crustcrawler 1 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
+| 129 | Crustcrawler 2 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
 | 130 | Yuma 35 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
 | 131 | Yuma 36 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
 | 132 | Yuma 37 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
 | 133 | Yuma 38 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
 | 134 | Yuma 39 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
 | 135 | Yuma 40 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
-| 136 | Coral Goombas 3 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
-| 137 | Coral Goombas 4 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
+| 136 | Crustcrawler 3 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
+| 137 | Crustcrawler 4 | Gauntlets | Invalid |  | Verified | enemy | ✓ | Disabled ancestor; no activation found. |
 
 ## Notes
 

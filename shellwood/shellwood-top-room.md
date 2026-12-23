@@ -15,6 +15,8 @@
 | S5 | Pollip Room | ✓ |
 | S6 | Central Upper | ✓ |
 | S7 | Wood Wasp Area | ✓ |
+| S8 | Fishing Spot 1 | ✓ |
+| S9 | Fishing Spot 2 | ✓ |
 
 ## Room Transitions
 
@@ -39,10 +41,14 @@
 | PH | Pollip Hole | Pollip Room | Central Left | None |  | Verified | ✓ |  |
 | CL | Central Lake | Central Left | Central Upper | ( Swim AND ( Cling Grip Right OR Cling Grip Left OR Easy Scuttlebrace ) ) OR ( Clawline Right AND ( Faydown Cloak OR Cling Grip Right OR Easy Scuttlebrace ) ) OR ( Sprint Right AND Cling Grip Right AND ( Dash Right OR Faydown Cloak OR Drifters Cloak OR Easy Beast Pogo ) ) OR medium [hunter,wanderer] voltwater pogo x 2 OR cbt wanderer voltwater pogo x 1 |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
 | CL | Central Lake | Central Upper | Central Left | Clawline Left OR Drifters Cloak OR Swim OR ( Sprint Left AND ( Easy Hunter pogo OR Easy Beast Pogo OR Dash Left OR Faydown Cloak OR Easy Scuttlebrace ) ) |  | Verified | ✓ |  |
-| DU | LE stupid forgot you can go under | Central Left | Right Side | Swim AND ( Cling grip right OR Easy Scuttlebrace OR ( Easy pogo off pond skipper AND Faydown Cloak AND ( Ledge grab right OR Easy reaper pogo OR Easy shaman pogo OR Easy air bind stall OR easy plasmium stall ) ) ) |  | Verified | ✓ |  |
-| DU | LE stupid forgot you can go under | Right Side | Central Left | Swim |  | Verified | ✓ |  |
+| DU | LE stupid forgot you can go under | Central Left | Right Side | Swim AND ( Cling grip right OR Easy Scuttlebrace OR ( Easy pogo off pond skipper AND Faydown Cloak AND ( Ledge grab right OR Easy reaper pogo OR Easy shaman pogo OR Easy air bind stall OR easy plasmium stall ) ) OR ( Medium pogo off splinterbark AND Faydown ) ) |  | Verified | ✓ |  |
+| DU | LE stupid forgot you can go under | Right Side | Central Left | Swim AND (silk soar OR faydown OR cling grip left OR scuttlebrace OR (rosary cannon pogo AND (ledge grab left OR cling grip right))) |  | Verified | ✓ |  |
 | WW | Wood Wasp Access | Upper Area | Wood Wasp Area | Break Wall Left AND (  Swim  OR Clawline Left x 2 OR ( Clawline Left x 1 AND Dash Left ) OR Hard Shaman Scuttle Slide OR ( Medium Pogo Off Wood Wasp AND ( Dash Left OR Drifters ) AND Cling Grip Right ) ) |  | Verified | ✓ |  |
 | WW | Wood Wasp Access | Wood Wasp Area | Upper Area | Break Wall Right AND (  Hard Shaman Scuttle Slide  OR ( Swim AND ( Cling Grip Right OR ( Faydown AND Easy Scuttlebrace ) ) ) OR ( Clawline Right AND Cling Grip Right ) OR ( Medium Pogo Off Wood Wasp AND Cling Grip Right ) ) |  | Verified | ✓ | slight rework here - probably has more movement options which will only become relevant with blockade rando - hero, 12/6 |
+| GF1 | go fish 1 | Central Left | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | Right Side | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
+| GF3 | go fish 3 | Upper Area | Fishing Spot 1 | none (fishing) |  | Verified | ✓ | not sure if you can fish from the upper ledge here or not, probably doesn't matter because the same fish are available down below, you can fish here |
+| GF4 | go fish 4 | Wood Wasp Area | Fishing Spot 1 | clear Wood Wasp Hive |  | Verified | ✓ | included for completeness |
 
 ## Check Locations
 
@@ -51,21 +57,23 @@
 | 1 | Pollip Heart #4 | Pollip Room | None |  | Verified | collectible | ✓ |  |
 | 2 | Rosary cache: Shellwood Top Room | Right Side | Faydown Cloak OR Silk Soar OR Easy Scuttlebrace OR ( Cling Grip Left AND CLing Grip RIght ) |  | Verified | resource | ✓ |  |
 | 3 | Resting Site: Shellwood | Right Side | prereq THE A Vassal Lost Wish Promised |  | Verified | event | ✓ |  |
-| 4 | Wood Wasp Hive | Wood Wasp Area | break wall left |  | Verified | blockade | ✓ | spawns wood wasps endlessly |
-| 5 | Wood Wasp 1 | Wood Wasp Area | None |  | Verified | enemy | ✓ |  |
-| 6 | Wood Wasp 2 | Wood Wasp Area | None |  | Verified | enemy | ✓ |  |
-| 7 | Wood Wasp 3 | Wood Wasp Area | None |  | Verified | enemy | ✓ |  |
-| 8 | Pond Skipper 1 | Central Left | None |  | Verified | enemy | ✓ |  |
-| 9 | Pond Skipper 2 | Central Left | None |  | Verified | enemy | ✓ |  |
-| 10 | Splinterbark 1 | Upper Area | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 11 | Splinterbark 2 | Upper Area | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 12 | Void Mass 1 | Upper Area | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 13 | Splinterbark 3 | Upper Area | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 14 | Splinterbark 4 | Upper Area | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 15 | Shellwood Gnat 1 | Upper Area | Invalid |  | Verified | enemy |  | Disabled; no activation found.  Attached to the Pond Skipper, but the FSM never activates it. |
-| 16 | Shellwood Gnat 2 | Upper Area | Invalid |  | Verified | enemy |  | Disabled; no activation found.  Attached to the Pond Skipper, but the FSM never activates it. |
-| 17 | Wood Wasp 4 | Upper Area | None |  | Verified | enemy |  |  |
-| 18 | Wood Wasp 5 | Upper Area | None |  | Verified | enemy |  |  |
+| 4 | Wood Wasp Hive | Wood Wasp Area | break wall left |  | Verified | spawner | ✓ | spawns wood wasps endlessly |
+| 5 | Wood Wasp 1 | Wood Wasp Area | Invalid (spawned by wood wasp hive) |  | Verified | enemy |  |  |
+| 6 | Wood Wasp 2 | Wood Wasp Area | Invalid (spawned by wood wasp hive) |  | Verified | enemy |  |  |
+| 7 | Wood Wasp 3 | Wood Wasp Area | Invalid (spawned by wood wasp hive) |  | Verified | enemy |  |  |
+| 8 | Wood Wasp 4 | Wood Wasp Area | None |  | Verified | enemy | ✓ |  |
+| 9 | Wood Wasp 5 | Wood Wasp Area | None |  | Verified | enemy | ✓ |  |
+| 10 | Pond Skipper 1 | Central Left | None |  | Verified | enemy | ✓ |  |
+| 11 | Pond Skipper 2 | Central Left | None |  | Verified | enemy | ✓ |  |
+| 12 | Splinterbark 1 | Upper Area | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 13 | Splinterbark 2 | Upper Area | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 14 | Void Mass 1 | Upper Area | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 15 | Splinterbark 3 | Upper Area | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 16 | Splinterbark 4 | Upper Area | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 17 | Shellwood Gnat 1 | Upper Area | Invalid |  | Verified | enemy |  | Disabled; no activation found.  Attached to the Pond Skipper, but the FSM never activates it. |
+| 18 | Shellwood Gnat 2 | Upper Area | Invalid |  | Verified | enemy |  | Disabled; no activation found.  Attached to the Pond Skipper, but the FSM never activates it. |
+| 19 | Fishing Spot 1 — Shellwood High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 20 | Fishing Spot 2 — Shellwood High | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

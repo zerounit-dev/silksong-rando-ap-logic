@@ -14,6 +14,7 @@
 | S4 | Shard Left | ✓ |
 | S5 | Shard Right | ✓ |
 | S6 | Lowest Mnemonord | ✓ |
+| S7 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -35,6 +36,7 @@
 | MT | MidtoTop | Mid | Top | (faydown AND intended pogo off Mnemonord AND clawline both AND (cling grip right OR medium scuttlebrace))  OR (faydown AND medium shaman pogo AND intended pogo off Mnemonord) OR (faydown AND medium beast pogo AND intended pogo off Mnemonord AND (ledge grab right OR cling grip right OR medium scuttlebrace OR ((clawline right OR sharpdart) AND cling grip left))) OR (faydown AND medium reaper pogo AND intended pogo off Mnemonord AND medium damage boost off Mnemonord x 1 AND (ledge grab right OR cling grip right OR medium scuttlebrace OR (cling grip left AND (clawline right OR sharpdart OR proficient movement)))) OR (faydown AND hard damage boost off Mnemonord x 2 AND hard architect pogo AND intended pogo off Mnemonord AND (ledge grab right OR cling grip right OR medium scuttlebrace OR ((clawline right OR sharpdart) AND cling grip left)))  OR (faydown AND hard damage boost off Mnemonord x 3 AND intended pogo off Mnemonord AND (cling grip left OR dash left OR sharpdart) AND (cling grip right OR hard scuttlebrace))  OR (hard silk soar cancel x 2 AND hard damage boost x 4 AND faydown AND (cling grip right OR medium shaman pogo OR (ledge grab right AND (hard [hunter,reaper,wanderer,witch] pogo OR hard beast heal stall))))  OR (elite ball knowledge AND CBT silk soar cancel x 2 AND CBT damage boost x 1 AND faydown AND (medium [reaper,architect,shaman] pogo OR hard [hunter,wanderer,beast,witch] pogo (EBK because you have to know mnemonords have 50HP, leave {mnemonord 6 in debug mode OR mnemonord 4 listed here} at 5HP or less {making him onetapped by silk soar}, and only then you should use soar below again to pierce him without stopping soar. Also involves backpogos, weird wanderer brightice pogos, and other stupid tricks. Good luck.))) |  | Verified | ✓ | clawline both is only no-skip syntax, mainly because it's hard to do it hitless/without damage tanks  no silk eco needed, renewable from mnemonords  damage boosts are not exact, but approximate  below this messaege is small part of logic WITHOUT mnemonords, relevant only with souls rando, but CBT & EBK when you get soul of those icy boys (aka almost can miss)  OR (medium silk soar cancel x 2 AND faydown AND (medium [reaper,architect,shaman] pogo OR hard [hunter,wanderer,beast,witch] pogo)) |
 | LM | LefttoMid | Mid | Left | none (falling) |  | Verified | ✓ |  |
 | MT | MidtoTop | Top | Mid | proficient movement OR drifters (long fall) |  | Verified | ✓ |  |
+| FSH | Fishing | Left | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -56,6 +58,7 @@
 | 14 | Mnemonord 9 | Mid | Clawline Both AND Cling Grip Both AND Faydown Cloak AND intended pogo off Mnemonord |  | Verified | enemy |  |  |
 | 15 | Mnemonord 10 | Mid | Clawline Both AND Cling Grip Both AND Faydown Cloak AND intended pogo off Mnemonord |  | Verified | enemy | ✓ |  |
 | 16 | Mnemonord 11 | Mid | Clawline Both AND Cling Grip Both AND Faydown Cloak AND intended pogo off Mnemonord |  | Verified | enemy |  |  |
+| 17 | Fishing Spot 1 — Peak Core | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

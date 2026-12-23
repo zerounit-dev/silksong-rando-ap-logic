@@ -22,7 +22,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| UP | upper pogo | main area | flea rescue area | ( ( ledge grab left OR cling grip left ) AND ( ledge grab right OR cling grip right ) ) OR faydown cloak  OR silk soar OR easy [ hunter, shaman, reaper, wanderer ] pogo  OR medium enemy pogo off skarrwing |  | Verified | ✓ |  |
+| UP | upper pogo | main area | flea rescue area | ( ( ledge grab left OR cling grip left ) AND ( ledge grab right OR cling grip right ) ) OR faydown cloak  OR silk soar OR easy [ hunter, shaman, reaper, wanderer ] pogo  OR medium enemy pogo off skarrwing OR hard naked pogo |  | Verified | ✓ |  |
 | UP | upper pogo | flea rescue area | main area | none (falling) |  | Verified | ✓ |  |
 
 ## Check Locations

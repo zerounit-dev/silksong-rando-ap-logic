@@ -17,6 +17,8 @@
 | S7 | Shard Bundle | ✓ |
 | S8 | Top rosaries | ✓ |
 | S9 | Shard cache | ✓ |
+| S10 | fishing spot 1 | ✓ |
+| S11 | fishing spot 2 | ✓ |
 
 ## Room Transitions
 
@@ -50,7 +52,9 @@
 | ST | shard <> top left | top left | Shard cache | none |  | Verified | ✓ |  |
 | LR | rosaries <> top left | top left | Top rosaries | none |  | Verified | ✓ |  |
 | LR | rosaries <> top left | Top rosaries | top left | cling grip either OR easy scuttlebrace OR ledge grab right OR silksoar |  | Verified | ✓ |  |
-| sm | intended behaivor | Shard Bundle | middle crossing Left | faydown AND cling grip both AND elite ball knowledge AND cbt damage boost AND dash left AND cbt hazard respawn |  | Verified |  |  |
+| SM | intended behaivor | Shard Bundle | middle crossing Left | dash left AND elite ball knowledge AND cling grip left AND hard hazard respawn |  | Verified |  |  |
+| GF1 | go fish 1 | Shard Bundle | fishing spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | lower right exit | fishing spot 2 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -62,21 +66,23 @@
 | 4 | Deep Docks - That bomb thrower's rosary stash | Top rosaries | none |  | Verified | resource | ✓ |  |
 | 5 | Deep Docks - That bomb thrower's bombs budget | Top rosaries | none |  | Verified | resource | ✓ |  |
 | 6 | spike hall breakable floor | middle crossing Left | Break Wall Up |  | Verified | blockade | ✓ |  |
-| 7 | Lavalug 1 | top left | none |  | Verified | enemy | ✓ |  |
-| 8 | Lavalug 2 | top left | none |  | Verified | enemy | ✓ |  |
-| 9 | Lavalug 3 | Shard Bundle | none |  | Verified | enemy | ✓ |  |
-| 10 | Flintstone Flyer 1 | top left | none |  | Verified | enemy | ✓ |  |
-| 11 | Smokerock Sifter 1 | top right | none |  | Verified | enemy | ✓ |  |
-| 12 | Flintflame Flyer 1 | Top rosaries | none |  | Verified | enemy | ✓ |  |
-| 13 | Caranid 1 | Shard Bundle | none |  | Verified | enemy | ✓ |  |
-| 14 | Vicious Caranid 1 | Shard Bundle | defeat forebrothers boss fight IN deep docks forebrothers |  | Verified | enemy | ✓ | Spawn conditions: defeatedDockForemen=true |
-| 15 | Caranid 2 | Shard Bundle | none |  | Verified | enemy | ✓ |  |
-| 16 | Caranid 3 | Shard Bundle | none |  | Verified | enemy | ✓ |  |
-| 17 | Vicious Caranid 2 | lower right exit | defeat forebrothers boss fight IN deep docks forebrothers |  | Verified | enemy | ✓ | Spawn conditions: defeatedDockForemen=true |
-| 18 | Smokerock Sifter 2 | Top rosaries | defeat THE boss: widow |  | Verified | enemy | ✓ | Spawn conditions: spinnerDefeated=true |
-| 19 | Smelt Shoveller 1 | top left | none |  | Verified | enemy | ✓ |  |
-| 20 | Lavalug 4 | top left | none |  | Verified | enemy | ✓ |  |
-| 21 | Lavalug 5 | top right | none |  | Verified | enemy | ✓ |  |
+| 7 | Fishing Spot 1 — Lava Dock Mid | fishing spot 1 | go lava fishing |  | Verified | reelbugs | ✓ |  |
+| 8 | Fishing Spot 2 - Lava Dock Mid | fishing spot 2 | go lava fishing |  | Verified | reelbugs | ✓ |  |
+| 9 | Lavalug 1 | top left | none |  | Verified | enemy | ✓ |  |
+| 10 | Lavalug 2 | top left | none |  | Verified | enemy | ✓ |  |
+| 11 | Lavalug 3 | Shard Bundle | none |  | Verified | enemy | ✓ |  |
+| 12 | Flintstone Flyer 1 | top left | none |  | Verified | enemy | ✓ |  |
+| 13 | Smokerock Sifter 1 | top right | none |  | Verified | enemy | ✓ |  |
+| 14 | Flintflame Flyer 1 | Top rosaries | none |  | Verified | enemy | ✓ |  |
+| 15 | Caranid 1 | Shard Bundle | none |  | Verified | enemy | ✓ |  |
+| 16 | Vicious Caranid 1 | Shard Bundle | defeat forebrothers boss fight IN deep docks forebrothers |  | Verified | enemy | ✓ | Spawn conditions: defeatedDockForemen=true |
+| 17 | Caranid 2 | Shard Bundle | none |  | Verified | enemy | ✓ |  |
+| 18 | Caranid 3 | Shard Bundle | none |  | Verified | enemy | ✓ |  |
+| 19 | Vicious Caranid 2 | lower right exit | defeat forebrothers boss fight IN deep docks forebrothers |  | Verified | enemy | ✓ | Spawn conditions: defeatedDockForemen=true |
+| 20 | Smokerock Sifter 2 | Top rosaries | defeat THE boss: widow |  | Verified | enemy | ✓ | Spawn conditions: spinnerDefeated=true |
+| 21 | Smelt Shoveller 1 | top left | none |  | Verified | enemy | ✓ |  |
+| 22 | Lavalug 4 | top left | none |  | Verified | enemy | ✓ |  |
+| 23 | Lavalug 5 | top right | none |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

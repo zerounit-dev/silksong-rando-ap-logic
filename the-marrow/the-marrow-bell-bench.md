@@ -31,8 +31,8 @@ No subroom connections defined.
 | 2 | the marrow rosary cache 6 | falling rocks | none |  | Verified | collectible | ✓ |  |
 | 3 | the marrow rosary cache 3 | bell bench | none |  | Verified | collectible | ✓ |  |
 | 4 | the marrow rosary cache 4 | bell bench | none |  | Verified | collectible | ✓ |  |
-| 5 | bench rosary lock | bell bench | spend 30 rosaries |  | Verified | lock | ✓ |  |
-| 6 | bench | bell bench | unlock bench rosary lock |  | Verified | bench | ✓ |  |
+| 5 | Marrow after Sherma Bench Lock | bell bench | spend 30 rosaries |  | Verified | lock | ✓ |  |
+| 6 | Marrow after Sherma Bench | bell bench | unlock Marrow after Sherma Bench Lock |  | Verified | bench | ✓ |  |
 | 7 | lore plaque | bell bench | none |  | Verified | lore | ✓ |  |
 
 ## Notes

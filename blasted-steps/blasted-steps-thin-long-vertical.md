@@ -45,6 +45,7 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Flea: Blasted Steps | Top Third (Upper Half) | Nothing |  | Verified | collectible | ✓ |  |
+| 2 | Sandcarver | Bottom Third (Lower Half) | Combat requirements |  | Verified | enemy |  |  |
 
 ## Room Images
 

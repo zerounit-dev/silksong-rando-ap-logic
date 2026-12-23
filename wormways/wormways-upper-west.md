@@ -2,7 +2,7 @@
 
 **Game ID:** Crawl_03
 
-**Contributors:** herounit, cry
+**Contributors:** herounit, cry, heric
 
 ## Subrooms
 
@@ -15,9 +15,11 @@
 | S5 | right exit area | ✓ |
 | S6 | worm drop | ✓ |
 | S7 | Main Tunnel Spike Climb | ✓ |
+| S8 | main tunnel upperer | ✓ |
 
 - **Main Tunnel Upper:** formerly main area upper
 - **Main Tunnel Lower West:** formerly main tunnel lower
+- **main tunnel upperer:** was needed for a lot of grom pogos
 
 ## Room Transitions
 
@@ -32,20 +34,22 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CG | upper climb | Main Tunnel Upper | plasmium alcove | cling grip either  OR easy scuttlebrace OR (faydown cloak AND (ledge grab left OR easy [beast, shaman] pogo OR medium [flea brew, rune rage, thread storm] stall OR medium cross stitch stall x 2 OR medium heal stall)) |  | Verified | ✓ |  |
+| CG | upper climb | Main Tunnel Upper | plasmium alcove | cling grip either  OR easy scuttlebrace OR (faydown cloak AND (ledge grab left OR easy [beast, shaman,seafarer] pogo OR medium [flea brew, rune rage, thread storm] stall OR medium cross stitch stall x 2 OR medium heal stall)) |  | Verified | ✓ |  |
 | CG | upper climb | plasmium alcove | Main Tunnel Upper | cling grip either OR silk soar  OR cling grip either  OR easy scuttlebrace |  | Verified | ✓ |  |
-| BJ | big jump | Main Tunnel Lower West | weavenest landing | silk soar  OR faydown cloak OR (run AND clawline left AND (easy voltvessels stall OR easy [shaman, beast] pogo))  OR (run AND sharpdart AND (easy [shaman, beast] pogo OR easy voltvessels stall OR ledge grab left)) OR (clawline left AND ledge grab right AND medium [flea brew, rune rage, thread storm] stall) |  | Verified | ✓ |  |
+| BJ | big jump | Main Tunnel Lower West | weavenest landing | silk soar  OR faydown cloak OR (run AND clawline left AND (easy voltvessels stall OR easy [shaman, beast,seafarer] pogo))  OR (run AND sharpdart AND (easy [shaman, beast] pogo OR easy voltvessels stall OR ledge grab left)) OR (clawline left AND ledge grab right AND medium [flea brew, rune rage, thread storm] stall) |  | Verified | ✓ |  |
 | BJ | big jump | weavenest landing | Main Tunnel Lower West | none (falling) |  | Verified | ✓ |  |
 | CL | lower climb | Main Tunnel Spike Climb | plasmium alcove | silk soar OR (cling grip left AND ((run AND (medium [flea brew, rune rage, thread storm] stall OR clawline left)) OR faydown cloak)) OR ((run OR clawline left OR sharpdart) AND faydown cloak AND cling grip right) |  | Verified | ✓ |  |
 | CL | lower climb | plasmium alcove | Main Tunnel Spike Climb | none (falling) |  | Verified | ✓ |  |
 | MSL | main shaft lower | Main Tunnel Spike Climb | worm drop | spike pogo OR (easy naked pogo AND (cling grip right OR easy pogo off Grom))  OR ledge grab right  OR (proficient movement AND cling grip left)  OR run  OR dash right |  | Verified | ✓ |  |
 | MSL | main shaft lower | worm drop | Main Tunnel Spike Climb | easy naked pogo OR spike pogo OR dash left OR cling grip right |  | Verified | ✓ |  |
-| MSU | main shaft upper | worm drop | Main Tunnel Upper | ledge grab both OR (proficient movement AND (cling grip either OR easy scuttlebrace)) OR cling grip both OR faydown cloak OR (easy pogo off Grom AND (easy [shaman, hunter, wanderer, beast] pogo OR medium [witch, architect] pogo OR hard reaper pogo)) |  | Verified | ✓ |  |
+| MSU | main shaft upper | worm drop | Main Tunnel Upper | ledge grab both OR (proficient movement AND (cling grip either OR easy scuttlebrace)) OR cling grip both OR faydown cloak OR (easy pogo off Grom AND (easy [shaman, hunter, wanderer, beast] pogo OR medium [witch, architect] pogo OR hard [reaper,seafarer] pogo OR (easy seafarer pogo AND easy damage boost x 1))) |  | Verified | ✓ |  |
 | MSU | main shaft upper | Main Tunnel Upper | worm drop | none (falling) |  | Verified | ✓ |  |
-| RA | right ascend | Main Tunnel Upper | right exit area | ledge grab left  OR (ledge grab right AND easy reaper pogo AND medium [flea brew, thread storm] stall ) OR faydown cloak  OR cling grip either  OR silk soar  OR easy shaman pogo  OR easy scuttlebrace |  | Verified | ✓ |  |
-| RA | right ascend | right exit area | Main Tunnel Upper | none (falling) |  | Verified | ✓ |  |
+| end | end | main tunnel upperer | right exit area | ledge grab left  OR (ledge grab right AND easy reaper pogo AND medium [flea brew, thread storm] stall ) OR faydown cloak  OR cling grip either  OR silk soar  OR easy shaman pogo  OR easy scuttlebrace |  | Verified |  |  |
+| end | end | right exit area | main tunnel upperer | none (falling) |  | Verified |  |  |
 | MB | main bridge | Main Tunnel Lower West | Main Tunnel Spike Climb | spike pogo OR easy naked pogo  OR ledge grab right  OR cling grip right OR run  OR dash right |  | Verified | ✓ |  |
 | MB | main bridge | Main Tunnel Spike Climb | Main Tunnel Lower West | spike pogo OR easy naked pogo  OR ledge grab left  OR cling grip right OR run  OR dash left |  | Verified | ✓ |  |
+| sp | split | Main Tunnel Upper | main tunnel upperer | cling grip either OR easy scuttlebrace OR faydown OR ledge grab right OR silk soar x 1 OR (medium [seafarer,shaman,witch,wanderer,hunter] pogo AND easy pogo off grom)  OR (medium beast pogo AND easy pogo off grom AND easy damage boost x 2) |  | Verified |  |  |
+| sp | split | main tunnel upperer | Main Tunnel Upper | none (falling) |  | Verified |  |  |
 
 ## Check Locations
 

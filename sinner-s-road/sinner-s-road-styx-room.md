@@ -11,6 +11,7 @@
 | S1 | left | ✓ |
 | S2 | right | ✓ |
 | S3 | cage | ✓ |
+| S4 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -44,6 +45,8 @@
 | 10 | Roachfeeder 1 | right | invalid |  | Verified | enemy | ✓ | WHO IS THIS LOST CHILD?  part of the "WAVE UNUSED" scene hierarchy LOL - hero, 10/29 |
 | 11 | Muckroach 4 | right | invalid |  | Verified | enemy | ✓ | Caged and invincible. |
 | 12 | Muckroach 5 | right | invalid |  | Verified | enemy | ✓ | Caged and invincible. |
+| 13 | muckmaggot 1 | left | Combat requirements |  | Verified | enemy |  |  |
+| 14 | Fishing Spot 1 — Swamp Sinners Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

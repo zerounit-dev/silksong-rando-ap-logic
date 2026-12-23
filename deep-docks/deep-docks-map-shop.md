@@ -15,6 +15,7 @@
 | S5 | Lower Right Door | ✓ |
 | S6 | Center Left | ✓ |
 | S7 | Upper Switch | ✓ |
+| S8 | Maybe If I Catch A Big Reelbug It Will Impress Shakra | ✓ |
 
 ## Room Transitions
 
@@ -25,6 +26,7 @@
 | UR | right1 | upper area | [Deep Docks Spire Lower (Bone_East_03)](deep-docks-spire-lower.md) | L | none |  | Verified | ✓ |  |
 | MR | right2 | Lower Right Door | [Deep Docks Map Shop Side Room (Dock_05)](deep-docks-map-shop-side-room.md) | L | none |  | Verified | ✓ |  |
 | LR | right3 | Floor | [Deep Docks Lace Intro (Bone_East_12)](deep-docks-lace-intro.md) | L | none |  | Verified | ✓ |  |
+| MS | map shop | Floor | [Shakra Shop](../wish-shop-menus/shakra-shop.md) | DD | none |  | Verified | ✓ | not a real transition - virtual transition to represent shakra shop access  all shop requirements within, including soul |
 
 ## Subroom Connections
 
@@ -46,18 +48,18 @@
 | RR | right to right | Lower Right Switch | Lower Right Door | (Activate switch to lower lower platform AND (Cling Grip left OR Ledge Grab left OR easy scuttlebrace)) |  | Verified | ✓ |  |
 | CM | center to right | Center Left | Lower Right Door | none |  | Verified | ✓ |  |
 | ML | middle right to floor | Lower Right Door | Floor | none |  | Verified | ✓ |  |
+| GF | go fish for gf | Floor | Maybe If I Catch A Big Reelbug It Will Impress Shakra | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | map purchase deep docks | Floor | spend 50 rosaries |  | Verified | collectible | ✓ | shakra shop |
-| 2 | pin purchase vendor pins | Floor | spend 60 rosaries |  | Verified | collectible | ✓ | shakra shop |
-| 3 | switch to upper lower platform | Upper Switch | Flip Switch Left |  | Verified | switch | ✓ |  |
-| 4 | switch to lower lower platform | Lower Right Switch | Flip Switch Right |  | Verified | switch | ✓ |  |
-| 5 | Smelt Shoveller 1 | Floor | Invalid |  | Verified | enemy | ✓ | Spawn conditions: MapperLeftDocks=true  Sharka is kept at her shops by the randomizer, so this enemy never appears. |
-| 6 | Flintstone Flyer 1 | Center Left | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 7 | Flintstone Flyer 2 | Center Left | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 1 | switch to upper lower platform | Upper Switch | Flip Switch Left |  | Verified | switch | ✓ |  |
+| 2 | switch to lower lower platform | Lower Right Switch | Flip Switch Right |  | Verified | switch | ✓ |  |
+| 3 | Smelt Shoveller 1 | Floor | Invalid |  | Verified | enemy | ✓ | Spawn conditions: MapperLeftDocks=true  Sharka is kept at her shops by the randomizer, so this enemy never appears. |
+| 4 | Flintstone Flyer 1 | Center Left | Normal World Spawn |  | Verified | enemy | ✓ |  |
+| 5 | Flintstone Flyer 2 | Center Left | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 6 | Maybe If I Catch A Big Reelbug It Will Impress Shakra — Lava Dock High | Maybe If I Catch A Big Reelbug It Will Impress Shakra | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

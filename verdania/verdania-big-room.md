@@ -15,6 +15,10 @@
 | S5 | Escalion Encounter | ✓ |
 | S6 | Top Right Exit | ✓ |
 | S7 | Nuphar Lake | ✓ |
+| S8 | Fishing Spot 1 | ✓ |
+| S9 | Fishing Spot 2 | ✓ |
+| S10 | Fishing Spot 3 | ✓ |
+| S11 | Fishing Spot 4 | ✓ |
 
 ## Room Transitions
 
@@ -34,7 +38,7 @@
 | STL | Start Top Left | Top Left | Start | prereq Verdania Big Room Shortcut |  | Verified | ✓ | Entire |
 | TLV | Top Left Verdanir Arena | Top Left | Verdanir Arena | Silk Soar OR Cling Grip Right OR Scuttlebrace OR ( Faydown Cloak AND Cling Grip Right ) |  | Verified | ✓ | Room |
 | TLV | Top Left Verdanir Arena | Verdanir Arena | Top Left | None |  | Verified | ✓ | And |
-| MVA | Main Verdanir Arena | Main | Verdanir Arena | Faydown Cloak |  | Verified | ✓ | All |
+| MVA | Main Verdanir Arena | Main | Verdanir Arena | Faydown Cloak OR Hard Shaman Pogo |  | Verified | ✓ | All |
 | MVA | Main Verdanir Arena | Verdanir Arena | Main | None |  | Verified | ✓ | Its |
 | MEE | Naub Escalion Encounter | Main | Escalion Encounter | Faydown Cloak |  | Verified | ✓ | Enemys |
 | MEE | Naub Escalion Encounter | Escalion Encounter | Main | None |  | Verified | ✓ |  |
@@ -65,6 +69,10 @@
 | 14 | Leaf Roller 3 | Escalion Encounter | None |  | Verified | enemy | ✓ |  |
 | 15 | Verdanir 1 | Verdanir Arena | None |  | Verified | enemy | ✓ |  |
 | 16 | Verdanir 2 | Verdanir Arena | None |  | Verified | enemy | ✓ |  |
+| 17 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 18 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 19 | Fishing Spot 3 — Verdania | Fishing Spot 3 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 20 | Fishing Spot 4 — Verdania | Fishing Spot 4 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 

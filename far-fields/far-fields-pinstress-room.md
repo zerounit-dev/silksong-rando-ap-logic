@@ -21,6 +21,7 @@
 | S11 | lonely fertid hangoff | ✓ |
 | S12 | lower hangoff platform | ✓ |
 | S13 | pinstress lower walkway | ✓ |
+| S14 | Fishing Spot 1 | ✓ |
 
 ## Room Transitions
 
@@ -72,6 +73,8 @@
 | HRC | hut ring clawline | pinstress lower walkway | lower hangoff platform | clawline left x 3 OR (clawline left AND silkhearts x 2) |  | Verified | ✓ |  |
 | HRC | hut ring clawline | lower hangoff platform | pinstress lower walkway | (easy shaman pogo OR ledge grab right OR cling grip right) AND (clawline right x 3 OR (clawline right AND silkhearts x 2)) |  | Verified | ✓ |  |
 | FPJ | fertid pinstress jump | pinstress hut platform | lonely fertid hangoff | drifter's cloak  OR (faydown cloak AND (sharpdart x 2 OR clawline left x 2) AND cling grip left) |  | Verified | ✓ |  |
+| SBF | sega basin fishin | lava basin | Fishing Spot 1 | none |  | Verified | ✓ |  |
+| DCF | dreamcast seaman fish | lower right exit area | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -82,6 +85,7 @@
 | 3 | Vicious Caranid 1 | lava basin | none |  | Verified | enemy | ✓ | shell shards |
 | 4 | Caranid 1 | lava basin | none |  | Verified | enemy | ✓ | shell shards |
 | 5 | Caranid 2 | lava basin | none |  | Verified | enemy | ✓ | shell shards |
+| 6 | Fishing Spot 1 — Lava Fields_Mid | Fishing Spot 1 | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

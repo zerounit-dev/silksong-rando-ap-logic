@@ -12,6 +12,7 @@
 | S2 | high up platform | ✓ |
 | S3 | the fire tower | ✓ |
 | S4 | cave diver fav spot | ✓ |
+| S5 | wispy waters | ✓ |
 
 ## Room Transitions
 
@@ -31,12 +32,13 @@
 | VG | vertical gap | high up platform | main path | nothing |  | Verified | ✓ |  |
 | W | witchery | the fire tower | cave diver fav spot | break wall up |  | Verified | ✓ |  |
 | W | witchery | cave diver fav spot | the fire tower | elite ball knowledge AND hard [hunter, wanderer, reaper, beast, architect, witch] crest bind stall AND break wall right |  | Verified | ✓ |  |
+| GF | go fish | main path | wispy waters | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Rosary Necklace: Wisp Thicket | the fire tower | nothing |  | Verified | collectible | ✓ |  |
+| 1 | Rosary Necklace: Wisp Thicket | the fire tower | nothing | TODO | Needs verification | collectible | ✓ | looks like it is in the wrong subroom - hero, 12/22 |
 | 2 | Burning Bug 1 | main path | nothing |  | Verified | enemy | ✓ | Spawn conditions: defeatedWispPyreEffigy=false |
 | 3 | Burning Bug 2 | main path | nothing |  | Verified | enemy | ✓ | Spawn conditions: defeatedWispPyreEffigy=false |
 | 4 | Burning Bug 3 | main path | nothing |  | Verified | enemy | ✓ | Spawn conditions: defeatedWispPyreEffigy=false |
@@ -45,6 +47,7 @@
 | 7 | Farmer Wisp Immolater Variant (3) 1 | main path | defeat Boss: Father of the Flame IN father of the flame gamer cave |  | Verified | enemy | ✓ | Spawn conditions: defeatedWispPyreEffigy=true |
 | 8 | Wisp 1 | main path | nothing |  | Verified | enemy | ✓ | these are the wisp that spawn from the lanterns |
 | 9 | Wisp 2 | main path | prereq Burning bug 1 |  | Verified | enemy | ✓ |  |
+| 10 | Wispy Waters — Greymoor Wisp | wispy waters | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

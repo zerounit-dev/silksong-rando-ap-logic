@@ -14,6 +14,8 @@
 | S4 | Lilypads | ✓ |
 | S5 | Ledge Transition | ✓ |
 | S6 | Centre Bulb | ✓ |
+| S7 | Fishing Spot 1 | ✓ |
+| S8 | Fishing Spot 2 | ✓ |
 
 ## Room Transitions
 
@@ -43,25 +45,27 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Verdanir 1 | The door | ( get 5 Verdania Shards AND Prereq Palestag IN Palestag ) OR ( Get 12 verdania shards ) | TODO | Verified | enemy | ✓ |  |
-| 2 | Verdanir 2 | Left Arena | None | TODO | Verified | enemy | ✓ | Doesnt Respawn |
-| 3 | Verdanir 3 | Left Arena | None | TODO | Verified | enemy | ✓ | Doesnt Respawn |
-| 4 | Kindanir 1 | Left Arena | None | TODO | Verified | enemy | ✓ | Doesnt Respawn |
-| 5 | Kindanir 2 | Left Arena | None | TODO | Verified | enemy | ✓ | Doesnt Respawn |
-| 6 | Escalion 1 | Left Arena | None | TODO | Verified | enemy | ✓ | Doesnt Respawn |
-| 7 | Escalion 2 | Left Arena | None | TODO | Verified | enemy | ✓ | Doesnt Respawn |
-| 8 | Verdanir 4 | Left Arena | None | TODO | Verified | enemy | ✓ | Doesnt Respawn |
-| 9 | Verdanir 5 | Left Arena | None | TODO | Verified | enemy | ✓ | Doesnt Respawn |
-| 10 | Nuphar 1 | Lilypads | None | TODO | Verified | enemy | ✓ | Nuphar jank included |
-| 11 | Nuphar 2 | Lilypads | None | TODO | Verified | enemy | ✓ |  |
-| 12 | Nuphar 3 | Lilypads | None | TODO | Verified | enemy | ✓ |  |
-| 13 | Nuphar 4 | Centre Bulb | None | TODO | Verified | enemy | ✓ |  |
-| 14 | Nuphar 5 | Centre Bulb | None | TODO | Verified | enemy | ✓ |  |
-| 15 | Nuphar 6 | Left Arena | None | TODO | Verified | enemy | ✓ |  |
-| 16 | Pendra 1 | Left Arena | None | TODO | Verified | enemy | ✓ |  |
-| 17 | Pendra 2 | Centre Bulb | None | TODO | Verified | enemy | ✓ |  |
-| 18 | Escalion 3 | Lilypads | None | TODO | Verified | enemy | ✓ |  |
-| 19 | Verdanir Arena | Left Arena | Combat Requirements |  | Verified | gauntlet | ✓ |  |
+| 1 | Verdanir Arena | Left Arena | Combat Requirements |  | Verified | gauntlet | ✓ |  |
+| 2 | Verdanir 1 | The door | ( get 5 Verdania Shards AND Prereq Palestag IN Palestag ) OR ( Get 12 verdania shards ) |  | Verified | enemy | ✓ |  |
+| 3 | Verdanir 2 | Left Arena | None |  | Verified | enemy | ✓ | Doesnt Respawn |
+| 4 | Verdanir 3 | Left Arena | None |  | Verified | enemy | ✓ | Doesnt Respawn |
+| 5 | Kindanir 1 | Left Arena | None |  | Verified | enemy | ✓ | Doesnt Respawn |
+| 6 | Kindanir 2 | Left Arena | None |  | Verified | enemy | ✓ | Doesnt Respawn |
+| 7 | Escalion 1 | Left Arena | None |  | Verified | enemy | ✓ | Doesnt Respawn |
+| 8 | Escalion 2 | Left Arena | None |  | Verified | enemy | ✓ | Doesnt Respawn |
+| 9 | Verdanir 4 | Left Arena | None |  | Verified | enemy | ✓ | Doesnt Respawn |
+| 10 | Verdanir 5 | Left Arena | None |  | Verified | enemy | ✓ | Doesnt Respawn |
+| 11 | Nuphar 1 | Lilypads | None |  | Verified | enemy | ✓ | Nuphar jank included |
+| 12 | Nuphar 2 | Lilypads | None |  | Verified | enemy | ✓ |  |
+| 13 | Nuphar 3 | Lilypads | None |  | Verified | enemy | ✓ |  |
+| 14 | Nuphar 4 | Centre Bulb | None |  | Verified | enemy | ✓ |  |
+| 15 | Nuphar 5 | Centre Bulb | None |  | Verified | enemy | ✓ |  |
+| 16 | Nuphar 6 | Left Arena | None |  | Verified | enemy | ✓ |  |
+| 17 | Pendra 1 | Left Arena | None |  | Verified | enemy | ✓ |  |
+| 18 | Pendra 2 | Centre Bulb | None |  | Verified | enemy | ✓ |  |
+| 19 | Escalion 3 | Lilypads | None |  | Verified | enemy | ✓ |  |
+| 20 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 21 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
 ## Room Images
 
