@@ -40,6 +40,13 @@
 | UUU | under upper to upper | under upper | upper | (cling grip right OR silk soar) AND (ledge grab left OR run left OR clawline left x 1 OR sharpdart x 1 OR easy voltvessels stall x 1) |  | Verified | ✓ |  |
 | RUU | right to under upper | right hall | under upper | ((cling grip left OR ledge grab left) AND (swim OR clawline left OR sharpdart OR drifter’s cloak OR run)) OR faydown cloak |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11  Cool. Add it when it's a real predicate. >:( - Herchey  "OR easy voltvessel water pogo x 1" |
 | RUU | right to under upper | under upper | right hall | swim OR run OR sharpdart OR clawline right x 1 OR scuttlebrace OR drifter's cloak OR faydown cloak OR easy hunter pogo OR easy beast pogo OR easy architect pogo OR medium voltvessels stall x 1 |  | Verified | ✓ |  |
+| GF1 | go fish 1 | left platform | Fishing Spot 4 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | left lower | Fishing Spot 4 | none (fishing) |  | Verified | ✓ |  |
+| GF3 | go fish 3 | left lower | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF4 | go fish 4 | under upper | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF5 | go fish 5 | under upper | Fishing Spot 3 | none (fishing) |  | Verified | ✓ |  |
+| GF6 | go fish 6 | right hall | Fishing Spot 3 | none (fishing) |  | Verified | ✓ |  |
+| GF7 | go fish 7 | upper | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -51,10 +58,10 @@
 | 4 | muckmaggot 1 | upper | Combat requirements |  | Verified | enemy |  |  |
 | 5 | muckmaggot 2 | left platform | Combat requirements |  | Verified | enemy |  |  |
 | 6 | muckmaggot 3 | right hall | Combat requirements |  | Verified | enemy |  |  |
-| 7 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 8 | Fishing Spot 2 — Swamp Bilewater Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 9 | Fishing Spot 3 — Swamp Bilewater Low | Fishing Spot 3 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 10 | Fishing Spot 4 — Swamp Bilewater Low | Fishing Spot 4 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 7 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 8 | Fishing Spot 2 — Swamp Bilewater Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 9 | Fishing Spot 3 — Swamp Bilewater Low | Fishing Spot 3 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 10 | Fishing Spot 4 — Swamp Bilewater Low | Fishing Spot 4 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

@@ -18,6 +18,12 @@
 - **Centre Platform:** Can kill sandcarver here
 - **Right Exit:** Can kill sandcarver here
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [Hazzardous UP skip](https://youtu.be/HSgFz5yf1Cc) | Hazzardous UP skip |  |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -32,7 +38,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LN | Lower Nut Platforming | Lower Entrance | Centre Platform | Dash Right OR Clawline Right OR Drifters Cloak OR Faydown Cloak OR easy Beast Crest pogo OR Sharpdart OR ( easy Reaper Crest pogo AND Ledge Grab Right ) |  | Verified | ✓ |  |
 | LN | Lower Nut Platforming | Centre Platform | Lower Entrance | Clawline Left OR ( Dash Left AND Sprint Left AND Faydown Cloak AND Drifters Cloak ) |  | Verified | ✓ |  |
-| UP | Upper Left Nut Platforming | Centre Platform | Upper Left Platform | ( ( Cling grip Both OR Silk Soar ) AND ( Dash Left OR Clawline Left OR Sharpdart OR Faydown Cloak OR Drifters Cloak ) ) OR ( Silk Soar AND easy Beast Crest pogo ) |  | Verified | ✓ |  |
+| UP | Upper Left Nut Platforming | Centre Platform | Upper Left Platform | ( ( Cling grip Both OR Silk Soar ) AND ( Dash Left OR Clawline Left OR Sharpdart OR Faydown Cloak OR Drifters Cloak ) ) OR ( Silk Soar AND easy Beast Crest pogo ) OR ( hard scuttlebrace AND elite ball knowledge AND ( medium shaman scuttle slide OR clawline right OR sharpdart ) AND ( easy thread storm use )  ) |  | Verified | ✓ | see sands of karak hazzardous UP skip |
 | UP | Upper Left Nut Platforming | Upper Left Platform | Centre Platform | Dash Right OR Clawline Right OR easy Beast Crest pogo OR Drifters Cloak OR Faydown Cloak OR Sharpdart |  | Verified | ✓ |  |
 | HD | Hidden Shaft | Upper Left Platform | Hidden Exit | Silk Soar |  | Verified | ✓ |  |
 | HD | Hidden Shaft | Hidden Exit | Upper Left Platform | None |  | Verified | ✓ |  |

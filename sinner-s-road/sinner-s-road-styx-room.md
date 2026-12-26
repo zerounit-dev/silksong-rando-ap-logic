@@ -28,6 +28,7 @@
 | LR | left to right | right | left | (Spike pogo OR Faydown cloak OR (silk soar AND drifter’s cloak) OR (cling grip right AND (sharpdart OR clawline left OR dash left))) AND complete Styx Room Upper Breakable Wall |  | Verified | ✓ |  |
 | CR | cage to right | cage | right | complete Styx Room Lower Breakable Wall |  | Verified | ✓ |  |
 | CR | cage to right | right | cage | complete Styx Room Lower Breakable Wall |  | Verified | ✓ |  |
+| F | Fishign | left | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -46,7 +47,7 @@
 | 11 | Muckroach 4 | right | invalid |  | Verified | enemy | ✓ | Caged and invincible. |
 | 12 | Muckroach 5 | right | invalid |  | Verified | enemy | ✓ | Caged and invincible. |
 | 13 | muckmaggot 1 | left | Combat requirements |  | Verified | enemy |  |  |
-| 14 | Fishing Spot 1 — Swamp Sinners Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 14 | Fishing Spot 1 — Swamp Sinners Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

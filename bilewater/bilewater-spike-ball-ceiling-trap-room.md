@@ -25,6 +25,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | UD | up and down | upper | lower | none |  | Verified | ✓ |  |
 | UD | up and down | lower | upper | silk soar OR cling grip left OR (faydown cloak AND (cling grip right OR (scuttlebrace AND (dash right OR clawline right OR sharpdart OR easy [hunter, beast, witch, architect, shaman, reaper] pogo)))) |  | Verified | ✓ |  |
+| GF | go fish | lower | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -38,8 +39,8 @@
 | 6 | Swamp Squit 1 | lower | none |  | Verified | enemy | ✓ |  |
 | 7 | Swamp Squit 2 | lower | none |  | Verified | enemy | ✓ |  |
 | 8 | Miremite 1 | upper | invalid |  | Verified | enemy | ✓ |  |
-| 9 | muckmaggot | lower | Combat requirements |  | Verified | enemy |  |  |
-| 10 | Fishing Spot 1 — Swamp Bilewater Pens Outer | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 9 | Muckmaggot | lower | Combat requirements |  | Verified | enemy |  |  |
+| 10 | Fishing Spot 1 — Swamp Bilewater Pens Outer | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

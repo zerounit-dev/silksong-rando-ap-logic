@@ -38,7 +38,7 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Rosary Necklace: Wisp Thicket | the fire tower | nothing | TODO | Needs verification | collectible | ✓ | looks like it is in the wrong subroom - hero, 12/22 |
+| 1 | Rosary Necklace: Wisp Thicket | cave diver fav spot | nothing |  | Verified | collectible | ✓ | looks like it is in the wrong subroom - hero, 12/22 |
 | 2 | Burning Bug 1 | main path | nothing |  | Verified | enemy | ✓ | Spawn conditions: defeatedWispPyreEffigy=false |
 | 3 | Burning Bug 2 | main path | nothing |  | Verified | enemy | ✓ | Spawn conditions: defeatedWispPyreEffigy=false |
 | 4 | Burning Bug 3 | main path | nothing |  | Verified | enemy | ✓ | Spawn conditions: defeatedWispPyreEffigy=false |

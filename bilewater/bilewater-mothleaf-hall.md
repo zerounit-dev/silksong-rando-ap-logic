@@ -32,6 +32,10 @@
 | RC | right to center | center ground | right | Run OR clawline right OR sharpdart OR easy beast pogo OR faydown OR drifters OR medium [hunter, wanderer] voltwater pogo |  | Verified | ✓ |  |
 | RW | right to wall | right | behind wall | prereq Bilewater East - Breakable Wall |  | Verified | ✓ |  |
 | RW | right to wall | behind wall | right | prereq Bilewater East - Breakable Wall |  | Verified | ✓ |  |
+| GF1 | go fish 1 | left | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | center ground | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF3 | go fish 3 | center ground | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
+| GF4 | go fish 4 | right | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -39,9 +43,9 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Bilewater - Locket At The End of A LONG Hallway of Moths | right | none |  | Verified | collectible | ✓ | Formerly: Bilewater East - Memory Locket |
 | 2 | Bilewater East - Breakable Wall | behind wall | prereq Bilewater East Bench Left Exit Wall IN Bilewater East Bench |  | Verified | blockade | ✓ |  |
-| 3 | Fishing Spot 1 — Swamp Bilewater Pens Outer | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 4 | Fishing Spot 2 — Swamp Bilewater Pens Outer | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 5 | Frayed Rosary String | Fishing Spot 2 | go fishing OR go plasmium fishing | TODO | Needs verification | collectible |  |  |
+| 3 | Fishing Spot 1 — Swamp Bilewater Pens Outer | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 4 | Fishing Spot 2 — Swamp Bilewater Pens Outer | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 5 | The Moths Dropped A Frayed Rosary String In The Bile | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | collectible | ✓ |  |
 | 6 | Mothleaf Lagnia 1 | center ground | none |  | Verified | enemy | ✓ |  |
 | 7 | Mothleaf Lagnia 2 | center ground | none |  | Verified | enemy | ✓ |  |
 | 8 | Mothleaf Lagnia 3 | center ground | none |  | Verified | enemy | ✓ |  |

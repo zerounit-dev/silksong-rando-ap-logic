@@ -24,7 +24,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | V1 | vertical 1 | main area | down the drain | proficient movement OR clawline right OR faydown OR drifter's OR dash right OR easy [hunter, beast, architect, shaman] pogo OR swim OR easy wanderer needle strike |  | Verified | ✓ | falling |
 | V1 | vertical 1 | down the drain | main area | none |  | Verified | ✓ | F4 |
-| GF | go fish | down the drain | whirlpool | none (fishing) |  | Verified | ✓ | might be able to fish from above; haven't checked - hero, 12/22 |
+| GF | go fish | down the drain | whirlpool | none (fishing) |  | Verified | ✓ | might be able to fish from above; haven't checked - hero, 12/22  you can but it doesn't actually matter since you can just jump down - Pilky, 12/26 |
 
 ## Check Locations
 

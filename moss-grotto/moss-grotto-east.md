@@ -41,18 +41,18 @@
 | 2 | shell shard cache moss grotto 3 | alcove check spot | none |  | Verified | collectible | ✓ |  |
 | 3 | shell shard cache moss grotto 4 | alcove check spot | none |  | Verified | collectible | ✓ |  |
 | 4 | moss grotto east mossberry | upper platforms | easy enemy pogo off mossmir OR run  OR dash right OR drifter's cloak  OR faydown cloak  OR silk soar  OR clawline right OR sharpdart  OR easy beast pogo  OR shaman attack up  OR shaman attack right OR easy [wanderer, architect, witch,seafarer] needle strike |  | Verified | collectible | ✓ |  |
-| 5 | Mossgrub 1 | ground floor | None |  | Verified | enemy | ✓ |  |
-| 6 | Mossgrub 2 | upper platforms | None |  | Verified | enemy | ✓ |  |
-| 7 | Mossmir 1 | upper platforms | Normal World |  | Verified | enemy | ✓ |  |
-| 8 | Mossgrub 3 | ground floor | Normal World |  | Verified | enemy | ✓ |  |
-| 9 | Mawling 1 | ground floor | Normal World |  | Verified | enemy | ✓ |  |
-| 10 | Mawling 2 | upper platforms | Normal World |  | Verified | enemy | ✓ |  |
-| 11 | Mawling 3 | ground floor | Normal World |  | Verified | enemy | ✓ |  |
-| 12 | Mawling 4 | ground floor | Normal World |  | Verified | enemy | ✓ |  |
-| 13 | Mossmir 2 | ground floor | Normal World |  | Verified | enemy | ✓ |  |
-| 14 | Mawling 5 | ground floor | Thread World |  | Verified | enemy | ✓ |  |
-| 15 | Marrowmaw 1 | ground floor | Thread World |  | Verified | enemy | ✓ |  |
-| 16 | Mossmir 3 | upper platforms | Thread World |  | Verified | enemy | ✓ |  |
+| 5 | Mossgrub 1 | ground floor | Soul of Mossgrub |  | Verified | enemy | ✓ |  |
+| 6 | Mossgrub 2 | upper platforms | Soul of Mossgrub |  | Verified | enemy | ✓ |  |
+| 7 | Mossmir 1 | upper platforms | Normal World AND Soul of Mossmir |  | Verified | enemy | ✓ |  |
+| 8 | Mossgrub 3 | ground floor | Normal World AND Soul of Mossgrub |  | Verified | enemy | ✓ |  |
+| 9 | Mawling 1 | ground floor | Normal World AND Soul of Mawling |  | Verified | enemy | ✓ |  |
+| 10 | Mawling 2 | upper platforms | Normal World AND Soul of Mawling |  | Verified | enemy | ✓ |  |
+| 11 | Mawling 3 | ground floor | Normal World AND Soul of Mawling |  | Verified | enemy | ✓ |  |
+| 12 | Mawling 4 | ground floor | Normal World AND Soul of Mawling |  | Verified | enemy | ✓ |  |
+| 13 | Mossmir 2 | ground floor | Normal World AND Soul of Mossmir |  | Verified | enemy | ✓ |  |
+| 14 | Mawling 5 | ground floor | Thread World AND Soul of Mawling |  | Verified | enemy | ✓ |  |
+| 15 | Marrowmaw 1 | ground floor | Thread World AND Soul of Marrowmaw |  | Verified | enemy | ✓ |  |
+| 16 | Mossmir 3 | upper platforms | Thread World AND Soul of Mossmir |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

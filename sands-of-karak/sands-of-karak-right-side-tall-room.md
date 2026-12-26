@@ -12,6 +12,12 @@
 | S2 | Bottom | ✓ |
 | S3 | Top | ✓ |
 
+## Explanations
+
+| Name | Reference | Notes |
+| --- | --- | --- |
+| [hazzardous TS3 Skip](https://youtu.be/nuCpTPsGKno) | hazzardous TS3 Skip | waiting on permission to steal the clip |
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
@@ -29,7 +35,7 @@
 | TS2 | Tall Shaft2 | Top | Bottom | None |  | Verified | ✓ |  |
 | TS2 | Tall Shaft2 | Bottom | Top | Cling Grip both AND ( Clawline Right OR Faydown Cloak OR ( Ledge Grab Either AND ( ( Drifters Cloak OR Dash Right ) OR ( easy Beast Crest pogo AND easy Needle Strike stall ) ) ) ) |  | Verified | ✓ |  |
 | TS3 | Tall Shaft3 | Top | Centre | None |  | Verified | ✓ |  |
-| TS3 | Tall Shaft3 | Centre | Top | (Silk Soar AND  ((faydown AND cling grip left AND (medium silk soar cancel OR dash right OR clawline right OR sharpdart)) OR (cling grip right AND (faydown OR clawline right OR sharpdart OR medium beast charge OR (dash right AND medium silk soar cancel))) OR (easy scuttlebrace AND (faydown OR clawline right OR drifters OR sharpdart)))) |  | Verified | ✓ |  |
+| TS3 | Tall Shaft3 | Centre | Top | (Silk Soar AND  ((faydown AND cling grip left AND (medium silk soar cancel OR dash right OR clawline right OR sharpdart)) OR (cling grip right AND (faydown OR clawline right OR sharpdart OR medium beast charge OR (dash right AND medium silk soar cancel))) OR (easy scuttlebrace AND (faydown OR clawline right OR drifters OR sharpdart)))) OR  ( elite ball knowledge AND Easy hazard respawn AND spike pogo AND Easy shaman pogo AND medium scuttlebrace AND proficient movement ) |  | Verified | ✓ | See hazzardous TS3 Skip |
 
 ## Check Locations
 

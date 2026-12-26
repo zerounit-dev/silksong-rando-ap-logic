@@ -66,6 +66,9 @@
 | A2S | Airspace 2 Shrine Clawline | Clawline Shrine Rafter | Cogfly Airspace 2 | (Clawline Right AND Intended Pogo Off Cogwork Underfly) OR (Run AND (Faydown Cloak AND (Drifter's Cloak OR Dash Right OR Flea Brew)) AND Easy Pogo Off Cogwork Underfly) |  | Verified | ✓ |  |
 | A2A | Airspace 2 Arena Clawline | Cogfly Airspace 2 | Arena | (Clawline Right x 2 AND Intended Pogo Off Cogwork Underfly) OR (Run AND (Faydown Cloak AND (Drifter's Cloak OR Dash Right OR Flea Brew)) AND Easy Pogo Off Cogwork Underfly) |  | Verified | ✓ |  |
 | A2A | Airspace 2 Arena Clawline | Arena | Cogfly Airspace 2 | (Clawline Left AND Intended Pogo Off Cogwork Underfly)  OR (Run AND (Faydown Cloak OR Drifter's Cloak OR Dash Left OR Flea Brew) AND Easy Pogo Off Cogwork Underfly) |  | Verified | ✓ |  |
+| F1 | Fishing 1 | Clawline Statue | Fishing Spot 1 | None |  | Verified |  |  |
+| F2 | Fishing 2 | Metalwork Barge | Fishing Spot 1 | None |  | Verified |  |  |
+| F3 | Fishing 3 | Main Side Door | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -75,8 +78,8 @@
 | 2 | Underworks: Shard Bundle #2 | Shard Bundle Check | Nothing. |  | Verified | collectible | ✓ |  |
 | 3 | Clawline Ring | Arena | Clawline Either |  | Verified | switch | ✓ |  |
 | 4 | Silk Spools | Clawline Entrance Rafter | none (attack) |  | Verified | resource | ✓ |  |
-| 5 | Fishing Spot 1 — Lava Cauldron Core | Fishing Spot 1 | go lava fishing |  |  | reelbugs | ✓ |  |
-| 6 | Pristine Core | Metalwork Barge | go lava fishing | TODO | Needs verification | collectible |  |  |
+| 5 | Fishing Spot 1 — Lava Cauldron Core | Fishing Spot 1 | go lava fishing |  | Verified | reelbugs | ✓ |  |
+| 6 | Pristine Core | Metalwork Barge | go lava fishing |  | Verified | collectible |  |  |
 | 7 | Underworks Clawline Gauntlet | Arena | Activate Clawline Ring AND Combat Requirements |  | Verified | gauntlet | ✓ |  |
 | 8 | Cogwork Underfly 1 | Cogfly Airspace 2 | Prereq Clawline Pickup |  | Verified | enemy | ✓ | Spawn conditions: hasHarpoonDash=true |
 | 9 | Cogwork Underfly 2 | Cogfly Airspace 1 | Prereq Clawline Pickup |  | Verified | enemy | ✓ | Spawn conditions: hasHarpoonDash=true |

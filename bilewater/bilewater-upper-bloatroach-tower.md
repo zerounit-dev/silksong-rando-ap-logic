@@ -57,6 +57,8 @@
 | FBM | fake bench to middle | fake | middle left | complete Bilewater Fake Bench Exit Wall |  | Verified | ✓ |  |
 | FBM | fake bench to middle | middle left | fake | complete Bilewater Fake Bench Exit Wall |  | Verified | ✓ |  |
 | CBT | complete banana THORN | lower left | middle left | elite ball knowledge AND CBT silk soar cancel x 2 AND faydown AND (drifters OR cling grip right) |  | Verified | ✓ | THORN HITBOX ABUSE X ~60,9 Y ~32,7 (or unhide transition)  Temporarily added "cancel" to silk soar, because this is the only part that can support CBT lol  Btw, if this hitbox won't be changed during sea of sorrow, i think community eventually will learn it, because I already can quite consistently execute this skip (+-one in ten)  Good luck! -Hutyrix 11/26/26   (PS syntax can be nerfed to just EBK and silk soar x 2 AND (fay..)) |
+| GF1 | go fishing 1 | lower left | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fishing 2 | lower right | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -70,7 +72,7 @@
 | 6 | Bloatroach 4 | middle right | attack down |  | Verified | enemy | ✓ |  |
 | 7 | muckmaggot 1 | lower right | Combat requirements |  | Verified | enemy |  |  |
 | 8 | muckmaggot 2 | lower left | Combat requirements |  | Verified | enemy |  |  |
-| 9 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 9 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

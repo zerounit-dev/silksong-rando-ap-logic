@@ -60,6 +60,10 @@
 | BWR | break wall from right | left area upper | two way breakable wall | break wall left |  | Verified | ✓ |  |
 | BWT | break wall traversal | behind left wall | left area upper | prereq Secret Wall to the Mists |  | Verified | ✓ |  |
 | BWT | break wall traversal | left area upper | behind left wall | prereq Secret Wall to the Mists  AND (Silk soar OR faydown cloak OR cling grip left OR scuttlebrace OR medium [hunter,wanderer] voltwater pogo x 1) |  | Verified | ✓ | Should NOT be problematic until breakable wall rando  temporarily removed "complete Secret Wall Logic AND" before whole syntax, it feels like it could disallow any mist logic:  https://discord.com/channels/522404910445232130/1539856853159387137/1575010264678662174 |
+| F1 | Fishing 1 | right door | Fishing Spot 1 | None |  | Verified |  |  |
+| F2 | Fishing 2 | right plat | Fishing Spot 1 | None |  | Verified |  |  |
+| F3 | Fishing 3 | left area | Fishing Spot 2 | None |  | Verified |  |  |
+| F4 | Fishing 4 | middle area | Fishing Spot 2 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -82,8 +86,8 @@
 | 15 | muckmaggot 2 | middle area | Combat requirements |  | Verified | enemy |  |  |
 | 16 | muckmaggot 3 | right plat | Combat requirements |  | Verified | enemy |  |  |
 | 17 | muckmaggot 4 | right door | Combat requirements |  | Verified | enemy |  |  |
-| 18 | Fishing Spot 1 — Swamp Sinners High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 19 | Fishing Spot 2 — Swamp Sinners High | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 18 | Fishing Spot 1 — Swamp Sinners High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 19 | Fishing Spot 2 — Swamp Sinners High | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

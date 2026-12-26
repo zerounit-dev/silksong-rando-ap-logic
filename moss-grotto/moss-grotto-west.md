@@ -53,23 +53,23 @@
 | 3 | shell shard cache moss grotto 7 | the backroom cache | none |  | Verified | collectible | ✓ |  |
 | 4 | moss grotto west mossberry | mossberry platform | none |  | Verified | collectible | ✓ |  |
 | 5 | one-way breakable wall | the backroom exit | break wall right |  | Verified | blockade | ✓ |  |
-| 6 | Mossgrub 1 | the backroom floor | None |  | Verified | enemy | ✓ |  |
-| 7 | Mossgrub 2 | upper level | None |  | Verified | enemy | ✓ |  |
-| 8 | Mossgrub 3 | above the pond | None |  | Verified | enemy | ✓ |  |
-| 9 | Mossgrub 4 | lower right exit area | None |  | Verified | enemy | ✓ |  |
-| 10 | Mossgrub 5 | the backroom cache | None |  | Verified | enemy | ✓ |  |
-| 11 | Mossgrub 6 | lower right exit area | None |  | Verified | enemy | ✓ |  |
-| 12 | Mossgrub 7 | upper level | Normal World |  | Verified | enemy | ✓ |  |
-| 13 | Mossgrub 8 | upper level | Normal World |  | Verified | enemy | ✓ |  |
+| 6 | Mossgrub 1 | the backroom floor | Soul of Mossgrub |  | Verified | enemy | ✓ |  |
+| 7 | Mossgrub 2 | upper level | Soul of Mossgrub |  | Verified | enemy | ✓ |  |
+| 8 | Mossgrub 3 | above the pond | Soul of Mossgrub |  | Verified | enemy | ✓ |  |
+| 9 | Mossgrub 4 | lower right exit area | Soul of Mossgrub |  | Verified | enemy | ✓ |  |
+| 10 | Mossgrub 5 | the backroom cache | Soul of Mossgrub |  | Verified | enemy | ✓ |  |
+| 11 | Mossgrub 6 | lower right exit area | Soul of Mossgrub |  | Verified | enemy | ✓ |  |
+| 12 | Mossgrub 7 | upper level | Normal World AND Soul of Mossgrub |  | Verified | enemy | ✓ |  |
+| 13 | Mossgrub 8 | upper level | Normal World AND Soul of Mossgrub |  | Verified | enemy | ✓ |  |
 | 14 | MossBone Cocoon 1 | lower right exit area | None |  | Verified | enemy | ✓ |  |
 | 15 | MossBone Cocoon 2 | lower right exit area | None |  | Verified | enemy | ✓ |  |
 | 16 | MossBone Cocoon 3 | lower right exit area | None |  | Verified | enemy | ✓ |  |
-| 17 | Mossmir 1 | upper level | None |  | Verified | enemy | ✓ |  |
-| 18 | Mossmir 2 | mossberry platform | Normal World |  | Verified | enemy | ✓ |  |
-| 19 | Mossmir 3 | upper level | Normal World |  | Verified | enemy | ✓ |  |
+| 17 | Mossmir 1 | upper level | Soul of Mossmir |  | Verified | enemy | ✓ |  |
+| 18 | Mossmir 2 | mossberry platform | Normal World AND Soul of Mossmir |  | Verified | enemy | ✓ |  |
+| 19 | Mossmir 3 | upper level | Normal World AND Soul of Mossmir |  | Verified | enemy | ✓ |  |
 | 20 | MossBone Cocoon 4 | upper level | Normal World |  | Verified | enemy | ✓ |  |
-| 21 | Mossmir 4 | upper level | Thread World |  | Verified | enemy | ✓ |  |
-| 22 | Moss Mother 1 | upper level | Thread World |  | Verified | enemy | ✓ |  |
+| 21 | Mossmir 4 | upper level | Thread World AND Soul of Mossmir |  | Verified | enemy | ✓ |  |
+| 22 | Moss Mother 1 | upper level | Thread World AND Soul of Moss Mother |  | Verified | enemy | ✓ |  |
 | 23 | Mossy Shore — Moss | mossy shore | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes

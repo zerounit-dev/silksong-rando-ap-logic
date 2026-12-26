@@ -67,7 +67,7 @@
 | 15 | Tarmite 7 | dungeon descent | can miss |  | Verified | enemy | ✓ | FSM Boolean flags: completedLavaChallenge |
 | 16 | Tarmite 8 | dungeon descent | can miss |  | Verified | enemy | ✓ | FSM Boolean flags: completedLavaChallenge |
 | 17 | Tarmite 9 | entrance | complete Gauntlet  AND needle any |  | Verified | enemy | ✓ | Post gauntlet enemy that shows up after returning.  Spawn conditions: lavaSpittersEmerge=true |
-| 18 | Fishing Spot 1 — Lava | Fishing Spot 1 | go lava fishing |  |  | reelbugs | ✓ |  |
+| 18 | Fishing Spot 1 — Lava | Fishing Spot 1 | go lava fishing |  |  | reelbugs | ✓ | saw someone mention that this was changed to be Lava Fields_Mid - should double check  also it should be at the top because you can only actually fish once completing the arena |
 
 ## Notes
 

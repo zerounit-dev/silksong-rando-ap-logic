@@ -24,6 +24,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | J | Jump | Australian Bug Goes to Store | 7 Years Worth the Wait | Ledge Grab Right  OR Clawline Right  OR Sharp Dart  OR Cling Grip Either OR Scuttlebrace  OR Sprint  OR Dash Right  OR Faydown Cloak  OR Drifter's Cloak  OR Easy [Hunter, Shaman, Architect, Beast, Reaper] Pogo OR Easy [Beast, Wanderer, Architect] Needle Strike OR Easy Naked Pogo OR Architect Slash Right OR Flea Brew OR Easy [Voltvessels, Plasmium, Flintslate] Stall OR Easy [Cross Stitch, Pale Nails, Thread Storm, Rune Rage] Stall OR Medium Silkspear Stall |  | Verified | ✓ | why couldnt you have been TWO pixels shorter? |
 | J | Jump | 7 Years Worth the Wait | Australian Bug Goes to Store | Nothing. |  | Verified | ✓ |  |
+| F1 | Fishing 1 | 7 Years Worth the Wait | Fishing Spot 1 | None |  | Verified |  |  |
+| F2 | Fishing 2 | Australian Bug Goes to Store | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -34,7 +36,7 @@
 | 3 | Underloft 1 | Australian Bug Goes to Store | none |  | Verified | enemy | ✓ |  |
 | 4 | Cogwork Hauler 1 | Australian Bug Goes to Store | none |  | Verified | enemy | ✓ |  |
 | 5 | Undercrank 1 | Australian Bug Goes to Store | none |  | Verified | enemy | ✓ |  |
-| 6 | Fishing Spot 1 — Lava Cauldron | Fishing Spot 1 | go lava fishing |  |  | reelbugs | ✓ |  |
+| 6 | Fishing Spot 1 — Lava Cauldron | Fishing Spot 1 | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

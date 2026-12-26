@@ -29,12 +29,12 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RS | right silk blockade | center platforms | ground right | break silk blockade |  | Verified | ✓ |  |
-| RS | right silk blockade | ground right | center platforms | break silk blockade |  | Verified | ✓ |  |
+| RS | right silk blockade | center platforms | ground right | break silk blockade OR ACT 3 OR (Have: Crest Shaman AND (thread storm OR easy pale nails use OR easy parry off [aknid,Pilgrim Groveller] OR medium parry off pilgrim pouncer)) |  | Verified | ✓ | Added homemade break silk blockade logic -Hutyrix, Dec 23 2026 |
+| RS | right silk blockade | ground right | center platforms | break silk blockade OR ACT 3 OR (Have: Crest Shaman AND (thread storm OR easy pale nails use)) |  | Verified | ✓ |  |
 | GL | left ground crossing | ground left | center platforms | ledge grab right OR cling grip right OR spike pogo OR run right OR dash right OR medium naked pogo OR easy hazard respawn |  | Verified | ✓ | platform above spikes make this way more complicated than it should  no it does not. Spike pogo makes it always in logic unless cloakless, which makes half of this syntax irrelevant, such as: OR faydown OR drifters OR clawline right OR sharpdart OR easy beast pogo OR easy architect charge OR medium seafarer charge. Added medium naked pogo and easy hazard respawn making it always in logic. -Hutyrix, Dec 19 2026 |
 | GL | left ground crossing | center platforms | ground left | ledge grab left OR cling grip left OR spike pogo OR run left OR dash left OR CBT Naked pogo OR easy pogo off aknid |  | Verified | ✓ | Always possible, although quite hard |
-| LS | left silk blockade | spire platforms | silkspear passage | break silk blockade |  | Verified | ✓ |  |
-| LS | left silk blockade | silkspear passage | spire platforms | break silk blockade |  | Verified | ✓ |  |
+| LS | left silk blockade | spire platforms | silkspear passage | break silk blockade OR ACT 3 OR (Have: Crest Shaman AND (thread storm OR easy pale nails use)) |  | Verified | ✓ | invisible anti-aknid boxes |
+| LS | left silk blockade | silkspear passage | spire platforms | break silk blockade OR ACT 3 OR (Have: Crest Shaman AND (thread storm OR easy pale nails use OR easy parry off aknid)) |  | Verified | ✓ |  |
 | RB | rope barrier | silkspear passage | ground left | clear rope platform blockade |  | Verified | ✓ |  |
 | RB | rope barrier | ground left | silkspear passage | clear rope platform blockade AND ( ledge grab either OR cling grip either OR faydown OR silk soar OR easy shaman pogo ) |  | Verified | ✓ |  |
 | V1 | vertical 1 | center platforms | spire platforms | ledge grab either OR cling grip either OR faydown OR silk soar OR easy scuttlebrace OR easy [shaman,seafarer] pogo OR medium [reaper,beast,architect] pogo (temporary spikes pogo) OR hard [hunter,wanderer] pogo (temporary spikes pogo) OR CBT naked pogo (why team cherry) OR easy pogo off [pilgrim groveller, pilgrim pouncer,aknid] |  | Verified | ✓ | Always possible unless witch cuz downwarping  Someone forgor about aknid |
@@ -74,6 +74,7 @@
 
 known silk blockade breakers = silk spear, sharpdart, rune rage, weaver silkshot, pimpillo, and needle strikes from hunter, reaper, beast, and shaman
 also all other silk skills with Shaman (cross stitch needs to lure an enemy)
+also act 3!
 
 ## Room Images
 

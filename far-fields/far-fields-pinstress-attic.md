@@ -38,6 +38,8 @@
 | SR | spire rise | upper right area | thorn pit spire landing | none (falling) |  | Verified | ✓ |  |
 | BFD | before drift thicket | bottom left area | thorn pit rose pogo | (drifter's cloak AND (clear Far Fields - Pinstress Attic Wind Tunnel Boulder IN far fields pinstress room OR ((easy pogo off Caranid OR easy pogo off Vicious Caranid) AND (easy [hunter, wanderer, shaman, reaper, architect] pogo OR medium [witch, beast] pogo )))) OR (faydown cloak AND (easy pogo off Caranid OR medium pogo off Vicious Caranid)) |  | Verified | ✓ |  |
 | BFD | before drift thicket | thorn pit rose pogo | bottom left area | dash left OR clawline left  OR sharpdart OR easy beast pogo |  | Verified | ✓ |  |
+| BUG | Who forgot to add this | bellway thicket entrance | bottom left area | None |  | Verified | ✓ |  |
+| BUG | Who forgot to add this | bottom left area | bellway thicket entrance |  |  |  | ✓ |  |
 
 ## Check Locations
 

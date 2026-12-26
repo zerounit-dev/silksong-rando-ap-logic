@@ -25,8 +25,8 @@ No subroom connections defined.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Wardenfly |  | defeat THE bell beast boss fight AND have cling grip |  | Verified | enemy | ✓ | per the wiki  Spawn conditions: visitedUpperSlab=false, UnlockedFastTravel=true, hasWalljump=true, boneEastJailerClearedOut=false, slab_cloak_battle_completed=false |
 | 2 | get kidnapped |  | after wardenfly |  | Verified | logic-point | ✓ |  |
-| 3 | Skarr Scout 1 |  | nada |  | Verified | enemy | ✓ |  |
-| 4 | Spear Skarr 1 |  | free |  | Verified | enemy | ✓ |  |
+| 3 | Skarr Scout 1 |  | can miss (after wardenfly requirements are met, even without his soul) |  | Verified | enemy | ✓ |  |
+| 4 | Spear Skarr 1 |  | can miss (after wardenfly requirements are met, even without his soul) |  | Verified | enemy | ✓ |  |
 
 ## Notes
 

@@ -57,6 +57,15 @@
 | BC | bottom connector | bottom locket | bottom floor | complete breakable wall to locket |  | Verified | ✓ | useless logic |
 | VLT | Voltvessel Legal Tactic | hatch | rosary rocks | (elite ball knowledge AND easy voltvessels use (they can be destroyed through the floor)) |  | Verified | ✓ |  |
 | RF | Rosaries Free | bottom floor | rosary rocks | none |  | Verified | ✓ |  |
+| GF1 | go fishing 1 | bottom locket | Fishing Spot 6 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fishing 2 | bottom locket | Fishing Spot 3 | none (fishing) |  | Verified | ✓ |  |
+| GF3 | go fishing 3 | bottom floor | Fishing Spot 3 | none (fishing) |  | Verified | ✓ |  |
+| GF4 | go fishing 4 | hatch | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
+| GF5 | go fishing 5 | right room | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
+| GF6 | go fishing 6 | top floor | Fishing Spot 5 | none (fishing) |  | Verified | ✓ |  |
+| GF7 | go fishing 7 | middle floor | Fishing Spot 4 | none (fishing) |  | Verified | ✓ |  |
+| GF8 | go fishing 8 | bud wall plat | Fishing Spot 4 | none (fishing) |  | Verified | ✓ |  |
+| GF9 | go fishing 9 | bud hall | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -79,14 +88,14 @@
 | 15 | Miremite 1 | bud hall | none |  | Verified | enemy | ✓ |  |
 | 16 | Miremite 2 | bud hall | complete bud hall wall 2 |  | Verified | enemy | ✓ |  |
 | 17 | Miremite 3 | middle floor | none |  | Verified | enemy | ✓ |  |
-| 18 | muckmaggot 1 | ceiling exit | Combat requirements |  | Verified | enemy |  |  |
-| 19 | muckmaggot 2 | bottom floor | Combat requirements |  | Verified | enemy |  |  |
-| 20 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 21 | Fishing Spot 2 — Swamp Bilewater Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 22 | Fishing Spot 3 — Swamp Bilewater Low | Fishing Spot 3 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 23 | Fishing Spot 4 — Swamp Bilewater Low | Fishing Spot 4 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 24 | Fishing Spot 5 — Swamp Bilewater Low | Fishing Spot 5 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 25 | Fishing Spot 6 — Swamp Bilewater Low | Fishing Spot 6 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 18 | Muckmaggot 1 | ceiling exit | Combat requirements |  | Verified | enemy |  |  |
+| 19 | Muckmaggot 2 | bottom floor | Combat requirements |  | Verified | enemy |  |  |
+| 20 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 21 | Fishing Spot 2 — Swamp Bilewater Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 22 | Fishing Spot 3 — Swamp Bilewater Low | Fishing Spot 3 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 23 | Fishing Spot 4 — Swamp Bilewater Low | Fishing Spot 4 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 24 | Fishing Spot 5 — Swamp Bilewater Low | Fishing Spot 5 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 25 | Fishing Spot 6 — Swamp Bilewater Low | Fishing Spot 6 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

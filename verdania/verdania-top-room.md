@@ -31,6 +31,8 @@
 | WE | Wet | Lilypads rng | Dry land | easy pogo off nuphar OR Swim OR Clawline Left OR ( Faydown cloak AND Drifters cloak AND ( Dash Left OR Sprint Left OR Easy beast pogo ) ) |  | Verified | ✓ |  |
 | TU | Tunnel | Lilypads rng | Right exit tunnel | Faydown Cloak OR ( ( Cling Grip Right OR Scuttlebrace ) AND ( Dash Right OR Clawline Right OR Drifters Cloak OR Sharpdart OR Easy Beast Pogo ) ) |  | Verified | ✓ |  |
 | TU | Tunnel | Right exit tunnel | Lilypads rng | Faydown cloak AND ( Sprint Left OR ( clawline left AND Cling Grip Left ) ) |  | Verified | ✓ |  |
+| GF1 | go fish 1 | Dry land | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | Lilypads rng | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -46,7 +48,7 @@
 | 8 | Nuphar 1 | Lilypads rng | None |  | Verified | enemy | ✓ |  |
 | 9 | Nuphar 2 | Lilypads rng | None |  | Verified | enemy | ✓ |  |
 | 10 | Nuphar 3 | Lilypads rng | None |  | Verified | enemy | ✓ |  |
-| 11 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 11 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

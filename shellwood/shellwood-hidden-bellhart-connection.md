@@ -23,8 +23,8 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RC | Room Crossing | Left Exit Area | Right Exit Area | Faydown Cloak OR Drifters Cloak OR Dash Right OR Clawline Right OR Sharpdart OR easy Beast Crest pogo OR ( proficient movement AND sprint left ) |  | Verified | ✓ |  |
-| RC | Room Crossing | Right Exit Area | Left Exit Area | Faydown Cloak OR ( Drifters Cloak AND Ledge Grab Left ) OR ( Dash left AND Ledge Grab left )  OR Clawline left OR Sharpdart OR easy Beast Crest pogo |  | Verified | ✓ |  |
+| RC | Room Crossing | Left Exit Area | Right Exit Area | Faydown Cloak OR Drifters Cloak OR Dash Right OR Clawline Right OR ( Sharpdart x 2 AND ledge grab right ) OR easy Beast Crest pogo OR Run Right OR medium naked pogo |  | Verified | ✓ | old logic: ( proficient movement AND sprint left). I think that one was wrong. |
+| RC | Room Crossing | Right Exit Area | Left Exit Area | Faydown Cloak OR Drifters Cloak OR Dash left OR Clawline left OR Run Left OR (Sharpdart AND ledge grab left) OR easy Beast Crest pogo |  | Verified | ✓ |  |
 | PA | Pollip Access | Left Exit Area | Pollip Spot | Break Wall Left |  | Verified | ✓ |  |
 | PA | Pollip Access | Pollip Spot | Left Exit Area | Break Wall Right |  | Verified | ✓ |  |
 

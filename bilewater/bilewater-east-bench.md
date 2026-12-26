@@ -31,6 +31,7 @@
 | BE | bench entrance to bench room | bench room | bench entrance | break wall left |  | Verified | ✓ | breakable wall |
 | TR | top right to right | top right | right room | swim OR dash left OR clawline left OR sharpdart OR drifter's OR faydown OR easy beast pogo |  | Verified | ✓ |  |
 | TR | top right to right | right room | top right | cling grip both AND (clawline right OR sharpdart OR run OR (drifter's cloak AND (proficient movement OR faydown cloak))) AND (faydown cloak OR (hard scuttlebrace AND elite ball knowledge)) |  | Verified | ✓ | Weird, inconsistent glitch that lets Hornet fly to the top of the room by scuttling against the left wall. |
+| NP | not possible | right room | Fishing Spot 1 | invalid |  | Verified | ✓ | I do not believe it is possible to fish this pond. - hero, 12/25 |
 
 ## Check Locations
 
@@ -41,7 +42,7 @@
 | 3 | Bilewater East Bench Left Exit Wall | bench entrance | break wall left |  | Verified | blockade |  |  |
 | 4 | muckmaggot 1 | top right | Combat requirements |  | Verified | enemy |  |  |
 | 5 | muckmaggot 2 | right room | Combat requirements |  | Verified | enemy |  |  |
-| 6 | Fishing Spot 1 — Swamp Bilewater Pens Outer | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 6 | Fishing Spot 1 — Swamp Bilewater Pens Outer | Fishing Spot 1 | ( go fishing OR go plasmium fishing ) AND invalid |  | Verified | reelbugs | ✓ | pretty sure this isn't actually fishable from anywhere - hero, 12/25 |
 
 ## Room Images
 

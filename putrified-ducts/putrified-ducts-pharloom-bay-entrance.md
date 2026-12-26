@@ -2,7 +2,7 @@
 
 **Game ID:** Bay_05
 
-**Contributors:** Pyxl, hutyrix a bit
+**Contributors:** Pyxl, hutyrix a bit, Hazzardous
 
 ## Subrooms
 
@@ -44,7 +44,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| UE | Upper exit | Top left | Pharlid Platform top | Swim OR  (drifters AND clawline right 2 AND cling grip right AND easy damage boost 2) | TODO | Verified | ✓ | VERY IMPORTANT TRANSITION. Listing that one as swim only is a crime to all dlc logic. I would map more if ability toggle mod worked for me. Pharlid is very important here tho, so i wonder how logic will evolve here. Syntax that do not use pharlid as necessary requirement probably should have easy damage boost 2 in it's syntax. -Hutyrix, Dec 17 2026 |
+| UE | Upper exit | Top left | Pharlid Platform top | Swim OR  (drifters AND clawline right 2 AND cling grip right AND easy damage boost 2) OR  ( clawline right x 3 AND Medium plasmium stall x 2 AND cling grip right AND proficient movement ) OR  ( clawline right x 2 AND medium plasmium stall x 1 AND medium damage boost off pharlid AND ( ledge grab right OR cling grip right OR faydown cloak ) ) OR ( clawline right x 3 AND ( hard plasmium stall x 3 OR hard flintslate stall x 3 ) AND medium scuttlebrace ) OR  ( Clawline right x 3 AND easy flintslate stall x 2 AND faydown cloak ) OR ( Sharpdart AND hard [ seafarer ] voltvessels water pogo x 3 ) |  | Verified | ✓ | VERY IMPORTANT TRANSITION. Listing that one as swim only is a crime to all dlc logic. I would map more if ability toggle mod worked for me. Pharlid is very important here tho, so i wonder how logic will evolve here. Syntax that do not use pharlid as necessary requirement probably should have easy damage boost 2 in it's syntax. -Hutyrix, Dec 17 2026  Hazzardous has supplied us with dlc entry logic  -Pyxl |
 | UE | Upper exit | Pharlid Platform top | Top left | Hard [wanderer,hunter,seafarer] voltvessels water pogo x 3 OR Rosary cannon pogo |  | Verified | ✓ |  |
 | LLL | Lower Lake Left | Pharlid Platform top | Lower pale lake left | Swim OR Dash left OR faydown cloak OR drifters cloak OR clawline left OR sharpdart x 1 OR scuttlebrace OR easy hunter pogo OR easy wanderer charge OR easy reaper pogo OR easy beast pogo OR easy witch pogo OR easy architect pogo OR medium seafarer pogo OR easy voltvessels stall OR easy flintslate stall OR easy plasmium stall OR easy flea brew stall OR easy rune rage stall OR easy air bind stall OR easy thread storm stall OR easy cross stitch stall OR easy pale nails stall |  | Verified | ✓ |  |
 | LLL | Lower Lake Left | Lower pale lake left | Pharlid Platform top | invalid |  | Verified | ✓ | potential volt water pogo but might be too high  It is too high, and walls are NOT clingable  As long as i don't get a clip, it will be invalid |
@@ -77,16 +77,16 @@
 | TE | The exit | Other breakable floor room | Lower exit | prereq other breakable floor |  | Verified | ✓ |  |
 | TE | The exit | Lower exit | Other breakable floor room | prereq other breakable floor AND ( cling grip either OR scuttlebrace OR silk soar OR faydown cloak ) |  | Verified | ✓ |  |
 | TCS | team cherry secret | Lower left roof pharlid | Secret TC made for rando | None |  | Verified | ✓ |  |
-| F1 | Fishing 1 | Lower left roof pharlid | Fishing Spot 5 | None |  | Verified |  |  |
-| F2 | Fishing 2 | Lower left roof pharlid | Fishing Spot 6 | None |  | Verified |  |  |
-| F3 | Fishing 3 | Below the lake left | Fishing Spot 6 | None |  | Verified |  |  |
-| F4 | Fishing 4 | Below the lake left | Fishing Spot 2 | None |  | Verified |  |  |
-| F5 | Fishing 5 | Below the lake | Fishing Spot 2 | None |  | Verified |  |  |
-| F6 | Fishing 6 | Below the lake | Fishing Spot 4 | None |  | Verified |  |  |
-| F7 | Fishing 7 | Lower pale lake left | Fishing Spot 1 | None |  | Verified |  |  |
-| F8 | Fishing 8 | Lower pale lake right | Fishing Spot 1 | None |  | Verified |  |  |
-| F9 | Fishing 9 | Top left | Fishing Spot 3 | None |  | Verified |  |  |
-| F10 | Fishing 10 | Pharlid Platform top | Fishing Spot 3 | None |  | Verified |  |  |
+| F1 | Fishing 1 | Lower left roof pharlid | Fishing Spot 5 | None |  | Verified | ✓ |  |
+| F2 | Fishing 2 | Lower left roof pharlid | Fishing Spot 6 | None |  | Verified | ✓ |  |
+| F3 | Fishing 3 | Below the lake left | Fishing Spot 6 | None |  | Verified | ✓ |  |
+| F4 | Fishing 4 | Below the lake left | Fishing Spot 2 | None |  | Verified | ✓ |  |
+| F5 | Fishing 5 | Below the lake | Fishing Spot 2 | None |  | Verified | ✓ |  |
+| F6 | Fishing 6 | Below the lake | Fishing Spot 4 | None |  | Verified | ✓ |  |
+| F7 | Fishing 7 | Lower pale lake left | Fishing Spot 1 | None |  | Verified | ✓ |  |
+| F8 | Fishing 8 | Lower pale lake right | Fishing Spot 1 | None |  | Verified | ✓ |  |
+| F9 | Fishing 9 | Top left | Fishing Spot 3 | None | TODO | Needs verification | ✓ | has this been double-checked in game? looks too high for the lure - hero, 12/25 believe it or not  you can, though i will double check |
+| F10 | Fishing 10 | Pharlid Platform top | Fishing Spot 3 | None |  | Verified | ✓ |  |
 
 ## Check Locations
 

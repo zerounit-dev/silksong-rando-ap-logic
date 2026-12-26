@@ -24,6 +24,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | UL | lower to upper | lower | upper | Scuttlebrace OR  cling grip left OR  (faydown AND cling grip right)  OR (cling grip right AND ((ledge grab right AND proficient movement) OR easy [hunter,wanderer] voltwater pogo OR medium shaman pogo OR hard [air bind,thread storm,parry,rune rage,pale nails,flea brew,plasmium,flintslate] stall)) OR  (faydown AND hard [hunter,wanderer] voltwater pogo AND (CBT wanderer voltwater pogo OR ledge grab left)) |  | Verified | ✓ | Hutyrix found some skips |
 | UL | lower to upper | upper | lower | none |  | Verified | ✓ |  |
+| GF | go fish | lower | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -33,7 +34,7 @@
 | 2 | Snitchfly 1 | upper | none |  | Verified | enemy | ✓ | Not going to mark this as anything special special given that the thieves return - hero, 12/6  Spawn conditions: SavedFlea_Shadow_28=false |
 | 3 | Snitchfly 2 | upper | none |  | Verified | enemy | ✓ | Spawn conditions: SavedFlea_Shadow_28=false |
 | 4 | Snitchfly 3 | upper | none |  | Verified | enemy | ✓ | Spawn conditions: thievesReturnedToShadow28=true |
-| 5 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 5 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

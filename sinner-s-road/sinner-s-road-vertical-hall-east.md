@@ -50,6 +50,7 @@
 | MLM | mid to low mid cage | mid cage | low mid cage | none |  | Verified | ✓ | go down forcefully |
 | LM | low to low mid | low door | low mid cage | silk soar OR cling grip both OR (faydown cloak AND cling grip left) |  | Verified | ✓ |  |
 | LM | low to low mid | low mid cage | low door | none |  | Verified | ✓ | fALLING |
+| F | Fishing | low door | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -67,7 +68,7 @@
 | 10 | Pretzel, the Mite | above bw door | none |  | Verified | enemy | ✓ | Formerly: Mite 2 |
 | 11 | Pockets, the Mite | low door | none |  | Verified | enemy | ✓ | Formerly: Mite 3 |
 | 12 | muckmaggot | low door | Combat requirements |  | Verified | enemy |  |  |
-| 13 | Fishing Spot 1 — Swamp Sinners High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 13 | Fishing Spot 1 — Swamp Sinners High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

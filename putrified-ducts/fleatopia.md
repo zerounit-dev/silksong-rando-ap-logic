@@ -90,9 +90,9 @@
 | 25 | Fleatopia Bench | Fleatopia | none |  | Verified | bench | ✓ | Apparently this bench exists even after caravan arrives?  I feel like something can break with this in bench rando...  Nah, everything should be fine |
 | 26 | Craftmetal wall | Craftmetal | None |  | Verified | blockade | ✓ | Apparently you can enter from other side and break this without being pushed back damn |
 | 27 | Muckmaggot 1 | Entrance | Combat requirements |  | Verified | enemy |  |  |
-| 28 | muckmaggot 2 | Fleatopia | Combat requirements |  | Verified | enemy |  |  |
-| 29 | Fishing Spot 1 — Swamp Aqueduct High | Fishing Spot 1 | go fishing OR go plasmium fishing | TODO |  | reelbugs | ✓ | Need the other fishing spot here |
-| 30 | Fishing Spot 2 — White Lake | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 28 | Muckmaggot 2 | Fleatopia | Combat requirements |  | Verified | enemy |  |  |
+| 29 | Fishing Spot 1 — Swamp Aqueduct High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ | Need the other fishing spot here |
+| 30 | Fishing Spot 2 — White Lake | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

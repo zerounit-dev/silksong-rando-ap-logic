@@ -35,6 +35,7 @@
 | LC | Lower Climb | Upper Left Transtions | Lower Left Entrance | None |  | Verified | ✓ |  |
 | UC | Upper Climb | Upper Left Transtions | Statue | Faydown Cloak OR ( Cling Grip left AND ( Hard Shaman Pogo OR Dash right OR Clawline right OR Sharpdart ) ) |  | Verified | ✓ |  |
 | UC | Upper Climb | Statue | Upper Left Transtions | None |  | Verified | ✓ |  |
+| GF | go fish | Lower Enemy Pool | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -46,7 +47,7 @@
 | 4 | Leaf Roller 1 | Lower Right Transition | None |  | Verified | enemy | ✓ |  |
 | 5 | Pendra 1 | Lower Enemy Pool | None |  | Verified | enemy | ✓ |  |
 | 6 | Nuphar 1 | Lower Enemy Pool | Invalid |  | Verified | enemy | ✓ | Disabled; no activation found. |
-| 7 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 7 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

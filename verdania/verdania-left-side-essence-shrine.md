@@ -27,6 +27,7 @@
 | DW | Dry to Wet | Wet | Dry Ground | Clawline Right OR Drifters Cloak OR Faydown CLoak OR ( easy pogo off nuphar AND ( dash right OR Sprint Right ) ) OR Swim |  | Verified | ✓ |  |
 | WS | Wet to Shrine | Wet | Shrine | Sprint left OR Dash Left OR Clawline Left OR Sharpdart OR Faydown Cloak OR Drifters cloak OR Easy Beast pogo |  | Verified | ✓ |  |
 | WS | Wet to Shrine | Shrine | Wet | Sprint Right OR Dash Right OR Clawline Right OR Sharpdart OR Faydown Cloak OR Drifters cloak OR Easy Beast pogo |  | Verified | ✓ |  |
+| GF1 | go fish 1 | Dry Ground | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -37,7 +38,7 @@
 | 3 | Verdanir 1 | Wet | None |  | Verified | enemy | ✓ |  |
 | 4 | Verdanir 2 | Dry Ground | None |  | Verified | enemy | ✓ |  |
 | 5 | Nuphar 1 | Dry Ground | None |  | Verified | enemy | ✓ | Dont think this one can be hostile |
-| 6 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 6 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

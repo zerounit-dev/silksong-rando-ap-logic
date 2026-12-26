@@ -19,6 +19,7 @@
 | Name | Reference | Notes |
 | --- | --- | --- |
 | [Playing Basketball To Get A Flea](https://www.youtube.com/watch?v=etfjmKxht7Q) | Playing Basketball To Get A Flea |  |
+| [hazzardous Karak RN skip&#44; recreated without dash](https://youtu.be/xQwhX1qhnsA) | hazzardous Karak RN skip&#44; recreated without dash |  |
 
 ## Room Transitions
 
@@ -36,7 +37,7 @@
 | LN | Lower Left Nut Platforms | Left Exit | Lower Centre Platform | easy Beast Crest pogo OR Dash Right OR Clawline Right OR Faydown Cloak OR Drifters Cloak OR Sharpdart OR ( Ledge grab Right AND ( easy Reaper crest pogo OR easy Shaman Crest pogo OR easy Hunter Crest pogo OR easy Wanderer Crest pogo ) ) |  | Verified | ✓ |  |
 | LN | Lower Left Nut Platforms | Lower Centre Platform | Left Exit | ( Drifters Cloak AND ( Clawline Left OR easy Beast crest pogo OR Dash Left OR Faydown Cloak ) ) OR ( Clawline Left AND ( easy Shaman crest pogo OR Faydown Cloak OR Silk Soar OR easy Beast Crest pogo ) ) OR ( Faydown Cloak AND ( easy Beast Crest pogo OR Sharpdart ) ) |  | Verified | ✓ |  |
 | UN | Upper Left Nut Platforms | Upper Centre Platform | Flea Ledge | ( Cling grip Both AND Clawline Left ) OR ( Clawline Left AND ( ( Drifters Cloak AND ( hard hunter Crest pogo OR hard Reaper Crest pogo OR hard Wanderer Crest pogo OR hard Shaman Crest pogo ) ) OR Faydown Cloak ) ) |  | Verified | ✓ | While technically not one way its just cancer to get back and had 0 practical use to dropping down and redoing the lower route |
-| RN | Right Nut Platforms | Upper Centre Platform | Right Exit | ( Cling grip Right AND  ( ( Clawline Right OR Drifters Cloak ) OR easy Beast Crest pogo ) ) |  | Verified | ✓ |  |
+| RN | Right Nut Platforms | Upper Centre Platform | Right Exit | ( Cling grip Right AND  ( ( Clawline Right OR Drifters Cloak ) OR easy Beast Crest pogo ) ) OR ( elite ball knowledge AND proficient movement AND medium shaman pogo AND medium pogo off pokenabbin ) |  | Verified | ✓ | See hazzardous Karak RN skip, recreated without dash |
 | RN | Right Nut Platforms | Right Exit | Upper Centre Platform | None |  | Verified | ✓ |  |
 | CN | Centre Platforms | Lower Centre Platform | Upper Centre Platform | Faydown Cloak OR Sprint Right OR ( Dash Right AND ( Ledge grab Right OR Cling grip Right ) ) OR Drifters Cloak OR Sharpdart OR Silk soar OR easy Beast Crest pogo OR ( easy Architect Crest pogo AND easy Needle Strike stall ) |  | Verified | ✓ |  |
 | CN | Centre Platforms | Upper Centre Platform | Lower Centre Platform | None |  | Verified | ✓ |  |

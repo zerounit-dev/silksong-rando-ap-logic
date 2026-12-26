@@ -48,6 +48,11 @@
 | NLR | Nuphar Lake Right | Top Right Exit | Nuphar Lake | None |  | Verified | ✓ |  |
 | VAE | Verdanir Arena Escalion | Verdanir Arena | Escalion Encounter | Clawline RIght OR Faydown Cloak OR Sprint Right OR Sharpdart OR Drifters Cloak  OR ( medium Beast Crest Pogo AND Ledge grab right ) |  | Verified | ✓ |  |
 | VAE | Verdanir Arena Escalion | Escalion Encounter | Verdanir Arena | Clawline left OR Faydown Cloak OR Sprint left OR Sharpdart OR Drifters Cloak  OR ( medium Beast Crest Pogo AND Ledge grab left ) |  | Verified | ✓ |  |
+| GF1 | go fish 1 | Start | Fishing Spot 3 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | Main | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
+| GF3 | go fish 3 | Main | Fishing Spot 4 | none (fishing) |  | Verified | ✓ |  |
+| GF4 | go fish 4 | Escalion Encounter | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF5 | go fish 5 | Nuphar Lake | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -69,10 +74,10 @@
 | 14 | Leaf Roller 3 | Escalion Encounter | None |  | Verified | enemy | ✓ |  |
 | 15 | Verdanir 1 | Verdanir Arena | None |  | Verified | enemy | ✓ |  |
 | 16 | Verdanir 2 | Verdanir Arena | None |  | Verified | enemy | ✓ |  |
-| 17 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 18 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 19 | Fishing Spot 3 — Verdania | Fishing Spot 3 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 20 | Fishing Spot 4 — Verdania | Fishing Spot 4 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 17 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 18 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 19 | Fishing Spot 3 — Verdania | Fishing Spot 3 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 20 | Fishing Spot 4 — Verdania | Fishing Spot 4 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

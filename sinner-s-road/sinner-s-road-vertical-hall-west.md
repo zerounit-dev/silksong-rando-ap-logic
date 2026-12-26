@@ -59,6 +59,7 @@
 | MG | middle -> cell | middle right | green cell | clawline both OR ((cling grip both OR drifters) AND dash both) OR (proficient movement AND hard shaman scuttle slide) OR (hard beast pogo AND faydown) |  | Verified | ✓ |  |
 | URR | upper right to rosaries | upper right | rosary cage | none (falling) |  | Verified | ✓ |  |
 | URR | upper right to rosaries | rosary cage | upper right | faydown OR cling grip either OR scuttlebrace   OR (ledge grab right AND (hard shaman pogo OR (ledge grab left AND easy shaman pogo))) |  | Verified | ✓ |  |
+| F | Fishing is a sin | basement | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -76,7 +77,7 @@
 | 10 | Aiden, the Roachfeeder | rosary cage | Black Thread World Spawn |  | Verified | enemy | ✓ | Formerly: Roachfeeder 3 |
 | 11 | Creed, the Roachfeeder | upper right | Black Thread World Spawn |  | Verified | enemy | ✓ | Formerly: Roachfeeder 4 |
 | 12 | muckmaggot | basement | Combat requirements |  | Verified | enemy |  |  |
-| 13 | Fishing Spot 1 — Swamp Sinners Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 13 | Fishing Spot 1 — Swamp Sinners Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

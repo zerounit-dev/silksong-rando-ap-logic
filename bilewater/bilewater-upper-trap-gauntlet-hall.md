@@ -38,6 +38,9 @@
 | MRM | mid right to mid | mid | mid rightmost | swim OR run OR drifter's cloak OR faydown cloak OR clawline right x 2 |  | Verified | ✓ |  |
 | LM | left to mid | mid | left door | swim OR run OR clawline left x 3 OR faydown cloak OR swim OR drifter's cloak |  | Verified | ✓ |  |
 | LM | left to mid | left door | mid | swim OR run OR clawline right x 3 OR sharpdart x 3 OR faydown cloak OR swim OR drifter's cloak |  | Verified | ✓ |  |
+| GF1 | go fish 1 | left door | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | mid rightmost | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF3 | go fish 3 | right door | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -79,8 +82,8 @@
 | 34 | Swamp Squit Spawner 12 |  |  |  |  | spawner | ✓ |  |
 | 35 | muckmaggot 1 | right door | Combat requirements |  | Verified | enemy |  |  |
 | 36 | muckmaggot 2 | left door | Combat requirements |  | Verified | enemy |  |  |
-| 37 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 38 | Fishing Spot 2 — Swamp Bilewater High | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 37 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 38 | Fishing Spot 2 — Swamp Bilewater High | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

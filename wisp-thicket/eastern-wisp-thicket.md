@@ -32,6 +32,7 @@
 | BGU | big gap upper | goodies room | middle section | faydown cloak OR ((swim OR drifters cloak OR clawline left x 1 OR easy [hunter, reaper, beast, architect, witch, shaman] pogo OR easy wanderer needle strike OR sharpdart OR progressive swift step 1 OR sharpdart x 1) AND (silk soar OR ledge grab left OR cling grip left)) |  | Verified | ✓ |  |
 | VC | vertical climb | unstable platforms | goodies room | (cling grip right AND ((faydown cloak AND (spike pogo OR clawline left x 1 OR sharpdart x 1)) OR (clawline right x 1 AND (clawline left x 1 OR (drifters cloak AND cling grip left)) AND spike pogo))) OR (faydown cloak AND spike pogo AND medium beast pogo) |  | Verified | ✓ |  |
 | VC | vertical climb | goodies room | unstable platforms | drifters cloak OR progressive swift step 2 right OR clawline right x 1 OR sharpdart x 1 OR spike pogo OR (progressive swift step 1 AND faydown cloak) |  | Verified | ✓ |  |
+| F1 | Fishing 1 | middle section | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -47,7 +48,7 @@
 | 8 | Wisp Summon | left section | prereq Burning Bug 1 |  | Verified | enemy | ✓ |  |
 | 9 | muckmaggot 1 | middle section | Combat requirements |  | Verified | enemy |  |  |
 | 10 | muckmaggot 2 | unstable platforms | Combat requirements |  | Verified | enemy |  |  |
-| 11 | Fishing Spot 1 — Swamp Sinners High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 11 | Fishing Spot 1 — Swamp Sinners High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

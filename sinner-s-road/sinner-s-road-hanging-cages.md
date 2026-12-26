@@ -66,6 +66,10 @@
 | DRL | Drop to Right Ledge | shack | right ledge | none (falling) |  | Verified | ✓ | important for ER |
 | DRC | DooR Connector | kitchen entrance | behind door | prereq Unlock the Kitchen Deadbolt IN Sinner's Road Chef's Kitchen |  | Verified | ✓ | important for ER |
 | DRC | DooR Connector | behind door | kitchen entrance | prereq Unlock the Kitchen Deadbolt IN Sinner's Road Chef's Kitchen |  | Verified | ✓ | important for ER |
+| F1 | Fishin 1 | lower entry | Fishing Spot 2 | None |  | Verified |  |  |
+| F2 | Fishing 2 | lower platform | Fishing Spot 2 | None |  | Verified |  |  |
+| F3 | Fishing 3 | kitchen entrance | Fishing Spot 1 | None |  | Verified |  |  |
+| F4 | Fishing 4 | lower platform | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -88,8 +92,8 @@
 | 15 | muckmaggot 1 | lower entry | Combat requirements |  | Verified | enemy |  |  |
 | 16 | muckmaggot 2 | lower platform | Combat requirements |  | Verified | enemy |  |  |
 | 17 | muckmaggot 3 | kitchen entrance | Combat requirements |  | Verified | enemy |  |  |
-| 18 | Fishing Spot 1 — Swamp Sinners Mid | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 19 | Fishing Spot 2 — Swamp Sinners Mid | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 18 | Fishing Spot 1 — Swamp Sinners Mid | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 19 | Fishing Spot 2 — Swamp Sinners Mid | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

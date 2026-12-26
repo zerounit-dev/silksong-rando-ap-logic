@@ -55,6 +55,10 @@
 | 17 | Beastfly 8 | gauntlet | zilch |  | Verified | enemy | ✓ |  |
 | 18 | Beastfly 9 | gauntlet | nothing |  | Verified | enemy | ✓ |  |
 
+## Notes
+
+you can fish out of bounds in this room (Lava group)
+
 ## Room Images
 
 ### Connections

@@ -31,7 +31,7 @@
 | 1 | silkspeed anklets | entrance | run  OR ( proficient movement AND ( architect slash right OR easy [ hunter, beast ] pogo ) ) |  | Verified | collectible | ✓ |  |
 | 2 | relic rune harp weavenest cindril | secret room | none |  | Verified | collectible | ✓ |  |
 | 3 | map of paths away from pharloom | secret room | none |  | Verified | lore | ✓ |  |
-| 4 | secret room lock | entrance | run AND silkspeed anklets AND flea brew |  | Verified | lock | ✓ |  |
+| 4 | secret room lock | entrance | run  AND silkspeed anklets  AND flea brew speed |  | Verified | lock | ✓ | "flea brew speed" for the only intended use of flea brew in logic. ensures this is available for logic without flea brew skips enabled |
 | 5 | weavenest cindril bench | entrance | none |  | Verified | bench | ✓ |  |
 | 6 | Weaver Servitor Broken (1) 1 | secret room | none |  | Verified | enemy | ✓ |  |
 | 7 | Servitor Ignim 1 | entrance | none |  | Verified | enemy | ✓ |  |

@@ -65,6 +65,8 @@
 | HRP | halfway right to plat | halfway plat | halfway right | medium reaper pogo AND medium damage boost 2 |  | Verified | ✓ | syntax intentionally doesn't include ways that can be reached by HUR & HP - Hutyrix 12/4 |
 | SSR | silk soar right | halfway right | mid right | none (non-crest-dependent bile sac pogoing) |  | Verified | ✓ |  |
 | SSR | silk soar right | mid right | halfway right | easy silk soar cancel AND ((easy damage boost 2 AND (ledge grab right OR cling grip right)) OR easy beast pogo OR medium [hunter,reaper] pogo OR dash right OR clawline right OR drifters OR faydown OR sharpdart) |  | Verified | ✓ |  |
+| GF1 | go fish 1 | low left | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | low right | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -80,7 +82,7 @@
 | 8 | Miremite 3 | second plat up | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 9 | muckmaggot 1 | low left | Combat requirements |  | Verified | enemy |  |  |
 | 10 | muckmaggot 2 | low right | Combat requirements |  | Verified | enemy |  |  |
-| 11 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 11 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

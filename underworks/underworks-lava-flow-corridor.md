@@ -29,6 +29,8 @@
 | EL | Exit Lift | Right Exit | Right Exit Hangoff | Faydown Cloak OR Cling Grip Right OR (Medium Scuttlebrace AND (Cling Grip Left OR Ledge Grab Left)) |  | Verified | ✓ |  |
 | EL | Exit Lift | Right Exit Hangoff | Right Exit | none (falling) |  | Verified | ✓ |  |
 | HJ | Hangoff Jump | Main | Right Exit Hangoff | Cling Grip Left AND (Clawline Right OR Sharpdart OR (Easy Beast Needle Strike AND (Dash Right OR Drifter's Cloak)) OR (Easy Architect Needle Strike AND Dash Right AND (Ledge Grab Right OR Cling Grip Right)) OR (Medium Architect Needle Strike AND Drifter's cloak) OR (Easy Shaman Pogo AND (Ledge Grab Right OR Cling Grip Right) AND (Dash Right OR Drifter's Cloak)) OR (Easy Shaman Pogo AND Drifter's Cloak AND Dash Right)) |  | Verified | ✓ | Redudant Inverse, Shared Connections with Jump |
+| F1 | Fishing 1 | Main | Fishing Spot 1 | None |  | Verified |  |  |
+| F2 | Fishing 2 | Right Exit | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -39,7 +41,7 @@
 | 3 | Cogwork Hauler 1 | Main | none |  | Verified | enemy | ✓ |  |
 | 4 | Cogwork Hauler 2 | Right Exit | none |  | Verified | enemy | ✓ |  |
 | 5 | Underscrub 1 | Main | none |  | Verified | enemy | ✓ |  |
-| 6 | Fishing Spot 1 — Lava Cauldron | Fishing Spot 1 | go lava fishing |  |  | reelbugs | ✓ |  |
+| 6 | Fishing Spot 1 — Lava Cauldron | Fishing Spot 1 | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

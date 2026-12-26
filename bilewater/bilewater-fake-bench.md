@@ -24,10 +24,11 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| fa | the fall | upper | fall | swim |  | Verified | ✓ |  |
-| fa | the fall | fall | upper | invalid |  | Verified | ✓ | Going back up to upper is impossible. One way connection. |
-| sw | swim out | fall | lower | swim |  | Verified | ✓ |  |
-| sw | swim out | lower | fall | swim |  | Verified | ✓ |  |
+| FA | the fall | upper | fall | swim |  | Verified | ✓ |  |
+| FA | the fall | fall | upper | invalid |  | Verified | ✓ | Going back up to upper is impossible. One way connection. |
+| SW | swim out | fall | lower | swim |  | Verified | ✓ |  |
+| SW | swim out | lower | fall | swim |  | Verified | ✓ |  |
+| GF | go fish | lower | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -39,7 +40,7 @@
 | 4 | Mothleaf Lagnia 3 | fall | Attack Up OR Activate Fake Bench collapser |  | Verified | enemy | ✓ |  |
 | 5 | muckmaggot 1 | fall | Combat requirements |  | Verified | enemy |  |  |
 | 6 | muckmaggot 2 | lower | Combat requirements |  | Verified | enemy |  |  |
-| 7 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 7 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

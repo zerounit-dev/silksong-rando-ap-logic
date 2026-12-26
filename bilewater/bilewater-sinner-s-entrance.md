@@ -44,6 +44,11 @@
 | RTM | right to top mid | top mid plat | right quarter | faydown cloak OR (drifter's cloak AND proficient movement) OR (drifter's cloak AND ledge grab right) OR run right OR clawline right OR sharpdart OR easy scuttlebrace |  | Verified | ✓ |  |
 | MTM | mid to top mid | middle quarter | top mid plat | (faydown cloak AND cling grip left) OR (silk soar AND (dash right OR clawline right OR sharpdart OR easy beast pogo OR faydown cloak OR drifter's cloak)) OR (medium scuttlebrace AND proficient movement (attack down when on the platform, or attack up with beast)) |  | Verified | ✓ |  |
 | MTM | mid to top mid | top mid plat | middle quarter | none |  | Verified | ✓ |  |
+| GF1 | go fish 1 | left quarter | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | middle quarter | Fishing Spot 4 | none (fishing) |  | Verified | ✓ |  |
+| GF3 | go fish 3 | middle quarter | Fishing Spot 3 | none (fishing) |  | Verified | ✓ |  |
+| GF4 | go fish 4 | right quarter | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF5 | go fish 5 | right door | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -59,10 +64,10 @@
 | 8 | Void Mass 1 | middle quarter | Black Thread World Spawn AND ((Faydown cloak AND (ledge grab right OR scuttlebrace)) OR silk soar OR cling grip right) |  | Verified | enemy | ✓ |  |
 | 9 | muckmaggot 1 | left quarter | Combat requirements |  | Verified | enemy |  |  |
 | 10 | muckmaggot 2 | right door | Combat requirements |  | Verified | enemy |  |  |
-| 11 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 12 | Fishing Spot 2 — Swamp Bilewater Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 13 | Fishing Spot 3 — Swamp Bilewater Low | Fishing Spot 3 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 14 | Fishing Spot 4 — Swamp Bilewater Low | Fishing Spot 4 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 11 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 12 | Fishing Spot 2 — Swamp Bilewater Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 13 | Fishing Spot 3 — Swamp Bilewater Low | Fishing Spot 3 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 14 | Fishing Spot 4 — Swamp Bilewater Low | Fishing Spot 4 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

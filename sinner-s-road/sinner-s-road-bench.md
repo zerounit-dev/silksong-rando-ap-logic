@@ -18,7 +18,6 @@
 | S8 | rosary plat | ✓ |
 | S9 | Fishing Spot 1 | ✓ |
 | S10 | Fishing Spot 2 | ✓ |
-| S11 | Fishing Spot 3 | ✓ |
 
 ## Room Transitions
 
@@ -42,6 +41,10 @@
 | BR | bench to rosaries | bench | rosary plat | (faydown AND (ledge grab right OR cling grip right)) OR (activate Sinner's - Bench full up AND easy [hunter,wanderer,reaper,beast,architect,witch,shaman] pogo AND (clawline right x 2 OR (dash right AND sharpdart) OR ((faydown OR dash right) AND drifters) OR easy [longpin,pimpillo,straight pin,threefold pin,sting shard, throwing ring,conchcutter] use)) OR easy shaman charge OR easy curveclaw use |  | Verified | ✓ | needed for rosary snipe |
 | e1 | end to spike hall | end | spike hall 1 | ((faydown AND (cling grip either OR easy scuttlebrace)) OR (clawline left AND (cling grip left OR easy scuttlebrace)) OR ((swim OR clawline left) AND silksoar AND (faydown OR cling grip left OR ledge grab left))) AND clear Sinner's - Spike hell end wall |  | Verified | ✓ |  |
 | b1 | going to fix the bench | spike hall 1 | bench | clear Sinner's - Bench wall |  | Verified | ✓ |  |
+| F1 | Fishing 1 | door | Fishing Spot 2 | None |  | Verified |  |  |
+| F2 | Fishing 2 | bench | Fishing Spot 2 | None |  | Verified |  |  |
+| F3 | Fishing 3 | spike hall 4 | Fishing Spot 1 | None |  | Verified |  |  |
+| F4 | Fishing 4 | end | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -55,9 +58,8 @@
 | 6 | Sinner's - Spike hell end wall | end | break wall up |  | Verified | blockade | ✓ |  |
 | 7 | Sinner's - Bench wall | bench | break wall left |  | Verified | blockade | ✓ |  |
 | 8 | muckmaggot | door | Combat requirements |  | Verified | enemy |  |  |
-| 9 | Fishing Spot 1 — Swamp Sinners Mid | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 10 | Fishing Spot 2 — Swamp Sinners Mid | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 11 | Fishing Spot 3 — Swamp Sinners Mid | Fishing Spot 3 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 9 | Fishing Spot 1 — Swamp Sinners Mid | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 10 | Fishing Spot 2 — Swamp Sinners Mid | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

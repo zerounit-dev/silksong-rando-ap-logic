@@ -47,6 +47,8 @@
 | FSP | floor to small plat | small plat | floor | none |  | Verified | ✓ |  |
 | SPM | small plat to middle | small plat | middle | (cling grip left AND (sharpdart OR clawline left OR drifter's OR faydown OR run)) OR (cling grip right AND faydown) |  | Verified | ✓ |  |
 | SPM | small plat to middle | middle | small plat | none |  | Verified | ✓ |  |
+| GF1 | go fish 1 | floor | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | nest | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -57,9 +59,9 @@
 | 3 | Swamp Squit 3 | floor | none |  | Verified | enemy | ✓ |  |
 | 4 | Miremite 1 | middle | none |  | Verified | enemy | ✓ |  |
 | 5 | Miremite 2 | middle | none |  | Verified | enemy | ✓ |  |
-| 6 | muckmaggot 1 | floor | Combat requirements |  | Verified | enemy |  |  |
-| 7 | muckmaggot 2 | nest | Combat requirements |  | Verified | enemy |  |  |
-| 8 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 6 | Muckmaggot 1 | floor | Combat requirements |  | Verified | enemy |  |  |
+| 7 | Muckmaggot 2 | nest | Combat requirements |  | Verified | enemy |  |  |
+| 8 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

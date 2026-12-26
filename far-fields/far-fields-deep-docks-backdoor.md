@@ -28,7 +28,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LG1 | ledge grab 1 | Fields Docks Rise | Fields Border | ledge grab right OR cling grip right OR silk soar  OR faydown cloak  OR easy shaman pogo OR easy scuttlebrace OR (easy beast pogo AND medium [flea brew, rune rage, thread storm, air bind] stall x 2) |  | Verified | ✓ |  |
+| LG1 | ledge grab 1 | Fields Docks Rise | Fields Border | ledge grab right OR cling grip right OR silk soar  OR faydown cloak  OR easy [seafarer,shaman] pogo OR easy scuttlebrace OR (easy beast pogo AND medium [flea brew, rune rage, thread storm, air bind] stall x 2) |  | Verified | ✓ |  |
 | LG1 | ledge grab 1 | Fields Border | Fields Docks Rise | none (falling) |  | Verified | ✓ |  |
 | LG2 | ledge grab 2 | Fields Border | Warder's Rest | ledge grab left OR silk soar  OR faydown cloak OR cling grip either OR easy scuttlebrace |  | Verified | ✓ |  |
 | LG2 | ledge grab 2 | Warder's Rest | Fields Border | none (falling) |  | Verified | ✓ |  |

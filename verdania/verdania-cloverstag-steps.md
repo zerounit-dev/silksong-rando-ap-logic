@@ -58,6 +58,10 @@
 | STT | Steps To Top | Top Exit | Upper Cloverstag Steps | None |  | Verified | ✓ |  |
 | HSW | Hidden Stag Wall | Cloverstag Wall | Hidden Room | Prereq cloverstag wall |  | Verified | ✓ |  |
 | HSW | Hidden Stag Wall | Hidden Room | Cloverstag Wall | prereq cloverstag wall |  | Verified | ✓ |  |
+| GF1 | go fish 1 | Ground Level Left | Fishing Spot 3 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | Ground Level Left | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
+| GF3 | go fish 3 | Ground Level Right | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF4 | go fish 4 | Hidden Room | Fishing Spot 4 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -82,10 +86,10 @@
 | 17 | Nuphar 4 | Hidden Room | None |  | Verified | enemy | ✓ | think this one is scripted not to be hostile |
 | 18 | Leaf Glider 1 | Ground Level Right | None |  | Verified | enemy | ✓ |  |
 | 19 | Leaf Glider 2 | Ground Level Right | None |  | Verified | enemy | ✓ |  |
-| 20 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 21 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 22 | Fishing Spot 3 — Verdania | Fishing Spot 3 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 23 | Fishing Spot 4 — Verdania | Fishing Spot 4 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 20 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 21 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 22 | Fishing Spot 3 — Verdania | Fishing Spot 3 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 23 | Fishing Spot 4 — Verdania | Fishing Spot 4 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

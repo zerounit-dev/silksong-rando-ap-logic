@@ -24,7 +24,7 @@
 | R | right1 | Right Transition | [Verdania Right Side Tall Room (Clover_03)](verdania-right-side-tall-room.md) | UL | None |  | Verified | ✓ |  |
 | D | door1 | The door | [Clover Dancers (Clover_10)](clover-dancers.md) | L | ( get 5 Verdania Shards AND Prereq Palestag IN Palestag ) OR ( Get 12 verdania shards ) |  | Verified | ✓ |  |
 | UL | left1 | Ledge Transition | [Verdania Kindanir Egg Room (Clover_11)](verdania-kindanir-egg-room.md) | R | None |  | Verified | ✓ |  |
-| LL | left2 | Left Arena | [Verdania Left Side Tall Room (Clover_05c)](verdania-left-side-tall-room.md) | MR | None |  | Verified | ✓ |  |
+| LL | left2 | Left Arena | [Verdania Left Side Tall Room (Clover_05c)](verdania-left-side-tall-room.md) | MR | None | TODO | Verified | ✓ | does this exit force you to complete the gauntlet? matters for ER/soul rando - hero, 12/25 |
 
 ## Subroom Connections
 
@@ -40,6 +40,9 @@
 | LB | Lower BUlbing | Ledge Transition | Centre Bulb | None |  | Verified | ✓ |  |
 | UB | Upper Bulbing | Centre Bulb | The door | Silk Soar OR ( Faydown Cloak AND Cling Grip both ) |  | Verified | ✓ |  |
 | UB | Upper Bulbing | The door | Centre Bulb | None |  | Verified | ✓ |  |
+| GF1 | go fish 1 | Left Arena | Fishing Spot 2 | defeat Verdanir Arena |  | Verified | ✓ |  |
+| GF2 | go fish 2 | Right Transition | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF3 | go fish 3 | Centre Bulb | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -64,8 +67,8 @@
 | 17 | Pendra 1 | Left Arena | None |  | Verified | enemy | ✓ |  |
 | 18 | Pendra 2 | Centre Bulb | None |  | Verified | enemy | ✓ |  |
 | 19 | Escalion 3 | Lilypads | None |  | Verified | enemy | ✓ |  |
-| 20 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 21 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 20 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 21 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

@@ -39,6 +39,10 @@
 | LPF | left plat to flea | flea hall plat | left platform | none |  | Verified | ✓ | falling |
 | UPF | upper plat to flea | upper door plat | flea hall plat | cling grip left OR scuttlebrace OR ((ledge grab left OR clawline left) AND faydown) |  | Verified | ✓ | added clawline + faydown |
 | UPF | upper plat to flea | flea hall plat | upper door plat | drifter's cloak OR faydown cloak OR run OR dash right OR clawline right x 3 OR sharpdart x 3 OR scuttlebrace |  | Verified | ✓ |  |
+| F1 | Fishing 1 | right platform | Fishing Spot 1 | None |  | Verified |  |  |
+| F2 | Fishing 2 | middle platform | Fishing Spot 1 | None |  | Verified |  |  |
+| F3 | Fishing 3 | left platform | Fishing Spot 1 | None |  | Verified |  |  |
+| F4 | Fishing 4 | flea hall plat | Fishing Spot 2 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -49,8 +53,8 @@
 | 3 | muckmaggot 2 | middle platform | Combat requirements |  | Verified | enemy |  |  |
 | 4 | muckmaggot 3 | right platform | Combat requirements |  | Verified | enemy |  |  |
 | 5 | muckmaggot 4 | left platform | Combat requirements |  | Verified | enemy |  |  |
-| 6 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 7 | Fishing Spot 2 — Swamp Bilewater Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 6 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 7 | Fishing Spot 2 — Swamp Bilewater Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

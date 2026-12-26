@@ -26,6 +26,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | V1 | vertical 1 | lower area | upper area | clawline right OR cling grip right OR ledge grab right OR faydown cloak OR drifter's cloak OR dash right OR easy beast pogo |  | Verified | ✓ | converted get kidnapped into subroom connection to simplify kidnapping requirements |
 | V1 | vertical 1 | upper area | lower area | none (falling) |  | Verified | ✓ |  |
+| GF1 | go fish 1 | lower area | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | lower area | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -36,8 +38,8 @@
 | 3 | Stilkin 1 | upper area | act 3 |  | Verified | enemy | ✓ |  |
 | 4 | Miremite 1 | lower area | none |  | Verified | enemy | ✓ |  |
 | 5 | muckmaggot | lower area | Combat requirements |  | Verified | enemy |  |  |
-| 6 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 7 | Fishing Spot 2 — Swamp Bilewater Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 6 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 7 | Fishing Spot 2 — Swamp Bilewater Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

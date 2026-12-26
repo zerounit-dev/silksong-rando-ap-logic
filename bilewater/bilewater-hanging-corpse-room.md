@@ -31,6 +31,8 @@
 | TR | top to right | right | top wall | (faydown cloak AND (clawline left OR (sharpdart AND proficient movement)))  OR  (drifter's cloak AND (dash left OR clawline left OR sharpdart))  OR  clawline left x 2 OR (sharpdart AND dash right AND ledge grab right) |  | Verified | ✓ |  |
 | RL | right to left | right | left | drifter's cloak OR (clawline left AND (proficient movement OR swim)) OR ((sharpdart OR faydown cloak) AND dash left) |  | Verified | ✓ | clawline right x 3 AND cling grip right AND easy pogo off miremite |
 | RL | right to left | left | right | invalid |  | Verified | ✓ |  |
+| GF1 | go fish 1 | left | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | left | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -39,9 +41,9 @@
 | 1 | Stilkin Trapper 1 | left | invalid |  | Verified | enemy | ✓ | swampMuckmanTallInvades == true  Spawn conditions: swampMuckmanTallInvades=true |
 | 2 | Miremite 1 | top wall | none |  | Verified | enemy | ✓ |  |
 | 3 | Miremite 2 | left | none |  | Verified | enemy | ✓ |  |
-| 4 | muckmaggot | left | Combat requirements |  | Verified | enemy |  |  |
-| 5 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 6 | Fishing Spot 2 — Swamp Bilewater High | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 4 | Muckmaggot | left | Combat requirements |  | Verified | enemy |  |  |
+| 5 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 6 | Fishing Spot 2 — Swamp Bilewater High | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

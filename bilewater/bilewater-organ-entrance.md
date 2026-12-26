@@ -39,6 +39,8 @@
 | BWR | Break wall (from) right | left | wall | break wall either |  | Verified | ✓ |  |
 | BWC | Break wall Connector | behind wall | left | prereq Bilewater Mist Entrance Wall |  | Verified | ✓ |  |
 | BWC | Break wall Connector | left | behind wall | prereq Bilewater Mist Entrance Wall |  | Verified | ✓ |  |
+| F1 | left fish | left | Fishing Spot 1 | None |  | Verified |  |  |
+| F2 | Not left Fish | lower right | Fishing Spot 1 | NOne |  | Verified |  |  |
 
 ## Check Locations
 
@@ -51,7 +53,7 @@
 | 5 | Miremite 2 | up right | none |  | Verified | enemy | ✓ |  |
 | 6 | muckmaggot 1 | lower right | Combat requirements |  | Verified | enemy |  |  |
 | 7 | muckmaggot 2 | left | Combat requirements |  | Verified | enemy |  |  |
-| 8 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 8 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

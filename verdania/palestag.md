@@ -25,6 +25,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TW | THE WALL | Top Right | Arena | None |  | Verified | ✓ |  |
 | TW | THE WALL | Arena | Top Right | prereq palestag AND ( Faydown Cloak OR Cling Grip Right OR Ledge Grab Right ) |  | Verified | ✓ |  |
+| GF1 | go fish 1 | Arena | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | Top Right | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -38,7 +40,7 @@
 | 6 | Palestag | Arena | Combat Requirements |  | Verified | boss | ✓ | Spawn conditions: defeatedWhiteCloverstag=false |
 | 7 | Nuphar 1 | Arena | Invalid |  | Verified | enemy | ✓ | never killable  Disabled; no activation found. |
 | 8 | Nuphar 2 | Arena | invalid |  | Verified | enemy | ✓ | never killable  Disabled; no activation found. |
-| 9 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 9 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

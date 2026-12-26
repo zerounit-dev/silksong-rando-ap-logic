@@ -44,12 +44,15 @@
 | ULT | upper left to top | up left door platform | upper platform | (faydown cloak AND (cling grip left OR medium scuttlebrace OR (scuttlebrace AND (drifter's cloak OR easy beast pogo OR clawline right OR sharpdart)) OR hard pogo off swamp squit))  OR (drifters AND (medium shaman scuttle slide OR (cling grip left AND medium shaman pogo))) |  | Verified | ✓ |  |
 | ULT | upper left to top | upper platform | up left door platform | drifter's cloak OR faydown cloak OR clawline left OR sharpdart |  | Verified | ✓ |  |
 | DRP | drop | up left door platform | low left platform | drifters OR faydown OR  (swim AND (dash right OR clawline right)) OR  (proficient movement   AND (swim OR clawline left OR dash left OR scuttlebrace OR flea brew OR sharpdart OR easy [beast,architect] pogo OR easy [voltvessels,plasmium] stall 2 OR easy flintslate stall 3 OR hard [thread storm,parry,pale nails] stall 2 OR (ledge grab left AND (easy hunter pogo OR easy naked pogo)))) |  | Verified | ✓ |  |
-| TS1 | Trapper Soup 1 | low left platform | trapper soup | swim OR faydown OR drifters OR clawline right OR dash right |  |  |  | Not sure if you have to reach rightmost bileplatform |
-| TS2 | Trapper Soup 2 | low right door platform | trapper soup | swim OR (cling grip right AND faydown cloak) OR (easy [hunter,wanderer] voltwater pogo AND faydown) OR (medium voltvessels stall x 2 AND faydown) OR (faydown AND medium beast pogo) |  |  |  | Not sure if you have to reach leftmost bileplatform |
-| TS3 | Trapper Soup acc 3 | up left door platform | trapper soup | proficient movement OR drifters OR faydown OR dash right OR clawline right |  | Verified |  |  |
-| TS4 | Trapper Soup acc 4 | upper platform | trapper soup | none |  | Verified |  |  |
-| TS1 | Trapper Soup 1 | trapper soup | low left platform | swim |  |  |  | Only items that can reach both lower platforms |
-| TS2 | Trapper Soup 2 | trapper soup | low right door platform | swim |  |  |  | Only items that can reach both lower platforms |
+| TS1 | Trapper Soup 1 | low left platform | trapper soup | swim OR faydown OR drifters OR clawline right OR dash right |  |  | ✓ | Not sure if you have to reach rightmost bileplatform |
+| TS2 | Trapper Soup 2 | low right door platform | trapper soup | swim OR (cling grip right AND faydown cloak) OR (easy [hunter,wanderer] voltwater pogo AND faydown) OR (medium voltvessels stall x 2 AND faydown) OR (faydown AND medium beast pogo) |  |  | ✓ | Not sure if you have to reach leftmost bileplatform |
+| TS3 | Trapper Soup acc 3 | up left door platform | trapper soup | proficient movement OR drifters OR faydown OR dash right OR clawline right |  | Verified | ✓ |  |
+| TS4 | Trapper Soup acc 4 | upper platform | trapper soup | none |  | Verified | ✓ |  |
+| TS1 | Trapper Soup 1 | trapper soup | low left platform | swim | TODO | Verified | ✓ | Only items that can reach both lower platforms |
+| TS2 | Trapper Soup 2 | trapper soup | low right door platform | swim | TODO | Verified | ✓ | Only items that can reach both lower platforms |
+| GF1 | go fish 1 | low left platform | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | trapper soup | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF3 | go fish 3 | low right door platform | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -74,10 +77,10 @@
 | 17 | Swamp Squit 1 | trapper soup | invalid (spawner) |  | Verified | enemy |  |  |
 | 18 | Swamp Squit 2 | trapper soup | invalid (spawner) |  | Verified | enemy | ✓ |  |
 | 19 | Swamp Squit 3 | up left door platform | invalid (spawner) |  | Verified | enemy | ✓ |  |
-| 20 | muckmaggot 1 | low left platform | Combat requirements |  | Verified | enemy |  |  |
-| 21 | muckmaggot 2 | trapper soup | Combat requirements |  | Verified | enemy |  |  |
-| 22 | muckmaggot 3 | low right door platform | Combat requirements |  | Verified | enemy |  |  |
-| 23 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 20 | Muckmaggot 1 | low left platform | Combat requirements |  | Verified | enemy |  |  |
+| 21 | Muckmaggot 2 | trapper soup | Combat requirements |  | Verified | enemy |  |  |
+| 22 | Muckmaggot 3 | low right door platform | Combat requirements |  | Verified | enemy |  |  |
+| 23 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

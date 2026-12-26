@@ -70,6 +70,8 @@
 | GJE | GBJ Escape | Mid Right Entrance | GBJ | None (Falling) |  | Verified | ✓ |  |
 | BR | Break Room | Lower Central Shaft | Worker's Hub | None (Falling) |  | Verified | ✓ |  |
 | BR | Break Room | Worker's Hub | Lower Central Shaft | Faydown Cloak  OR Cling Grip Either OR Easy Scuttlebrace OR Silk Soar |  | Verified | ✓ |  |
+| F1 | Fishing | Bottom Left Entrance | Fishing Spot 1 | None |  | Verified |  |  |
+| F4 | Boiling fishing | Bottom Right Entrance | Fishing Spot 1 | None |  | Verified |  | there was 2 more here but the floor to hot |
 
 ## Check Locations
 
@@ -89,7 +91,7 @@
 | 12 | Cogwork Hauler 2 | Bottom Right Entrance | none |  | Verified | enemy | ✓ |  |
 | 13 | Cogwork Underfly 10 | Upper Central Shaft | none |  | Verified | enemy | ✓ |  |
 | 14 | Underscrub 1 | Worker's Hub | none |  | Verified | enemy | ✓ |  |
-| 15 | Fishing Spot 1 — Lava Cauldron | Fishing Spot 1 | go lava fishing |  |  | reelbugs | ✓ |  |
+| 15 | Fishing Spot 1 — Lava Cauldron | Fishing Spot 1 | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

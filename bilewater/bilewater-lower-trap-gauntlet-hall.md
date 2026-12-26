@@ -59,6 +59,15 @@
 | MT | mid to top | top plat | mid top | none (falling) |  | Verified | ✓ |  |
 | MR | mid to right | mid top | right door plat | swim OR (clawline right AND (faydown OR drifters OR sharpdart)) OR medium shaman scuttle slide OR (clawline right AND sharpdart) OR medium hunter voltwater pogo 2 OR medium wanderer voltwater pogo 3 OR ((clawline right 2 OR sharpdart 2) AND (ledge grab right OR medium [air bind,thread storm,parry,rune rage,pale nails,flintslate,flea brew,plasmium] stall)) OR (clawline right 2 AND proficient movement) |  | Verified | ✓ |  |
 | MR | mid to right | right door plat | mid top | swim OR (clawline left AND (faydown OR drifters  OR sharpdart OR easy beast pogo)) OR ((clawline left x 2 OR sharpdart 2)AND (ledge grab left OR cling grip left OR medium shaman pogo OR medium [air bind,thread storm,parry,rune rage,pale nails,flintslate,flea brew,plasmium] stall)) OR (ledge grab left AND drifters AND (easy shaman pogo OR easy [voltvessels,plasmium,flea brew] stall)) |  | Verified | ✓ |  |
+| GF1 | go fish 1 | left door plat | Fishing Spot 8 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | up left plat | Fishing Spot 8 | none (fishing) |  | Verified | ✓ |  |
+| GF3 | go fish 3 | low hall | Fishing Spot 4 | none (fishing) |  | Verified | ✓ |  |
+| GF4 | go fish 4 | low hall | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
+| GF5 | go fish 5 | flea room | Fishing Spot 7 | none (fishing) |  | Verified | ✓ |  |
+| GF6 | go fish 6 | below flea | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF7 | go fish 7 | below flea | Fishing Spot 6 | invalid (fishing) |  | Verified | ✓ | pretty sure you can't fish in this pool |
+| GF8 | go fish 8 | bottom right | Fishing Spot 3 | none (fishing) |  | Verified | ✓ |  |
+| GF9 | go fish 9 | right door plat | Fishing Spot 5 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -74,14 +83,14 @@
 | 8 | muckmaggot 1 | right door plat | Combat requirements |  | Verified | enemy |  |  |
 | 9 | muckmaggot 2 | left door plat | Combat requirements |  | Verified | enemy |  |  |
 | 10 | muckmaggot 3 | bottom right | Combat requirements |  | Verified | enemy |  |  |
-| 11 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 12 | Fishing Spot 2 — Swamp Bilewater High | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 13 | Fishing Spot 3 — Swamp Bilewater High | Fishing Spot 3 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 14 | Fishing Spot 4 — Swamp Bilewater High | Fishing Spot 4 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 15 | Fishing Spot 5 — Swamp Bilewater High | Fishing Spot 5 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 16 | Fishing Spot 6 — Swamp Bilewater High | Fishing Spot 6 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 17 | Fishing Spot 7 — Swamp Bilewater High | Fishing Spot 7 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 18 | Fishing Spot 8 — Swamp Bilewater High | Fishing Spot 8 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 11 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 12 | Fishing Spot 2 — Swamp Bilewater High | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 13 | Fishing Spot 3 — Swamp Bilewater High | Fishing Spot 3 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 14 | Fishing Spot 4 — Swamp Bilewater High | Fishing Spot 4 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 15 | Fishing Spot 5 — Swamp Bilewater High | Fishing Spot 5 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 16 | Fishing Spot 6 — Swamp Bilewater High | Fishing Spot 6 | ( go fishing OR go plasmium fishing ) AND invalid |  | Verified | reelbugs | ✓ | pretty sure you can't fish in this pool - hero, 12/25 |
+| 17 | Fishing Spot 7 — Swamp Bilewater High | Fishing Spot 7 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 18 | Fishing Spot 8 — Swamp Bilewater High | Fishing Spot 8 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Notes
 

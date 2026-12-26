@@ -23,7 +23,7 @@
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | WR | Whole Room | Left Exit | Right Exit | Clawline Right AND ( Drifters Cloak OR easy Shaman Crest pogo ) AND ( Cling grip either OR Silk Soar ) |  | Verified | ✓ |  |
-| WR | Whole Room | Right Exit | Left Exit | Cling grip both AND ( Clawline left OR ( Faydown Cloak AND ( Dash left OR Sharpdart OR Drifters Cloak ) ) ) |  | Verified | ✓ |  |
+| WR | Whole Room | Right Exit | Left Exit | ( Cling grip both AND ( Clawline left OR ( Faydown Cloak AND ( Dash left OR Sharpdart OR Drifters Cloak ) ) ) ) OR ( medium shaman scuttle slide AND medium shaman pogo AND medium pogo off pokenabbin  AND medium damage boost x 3 AND elite ball knowledge ) |  | Verified | ✓ |  |
 
 ## Check Locations
 

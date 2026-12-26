@@ -35,7 +35,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SF | spike float | Windstream Passage | Thorn Gust Cavern | (cling grip right AND drifter's cloak ) OR (silk soar AND drifter's cloak ) |  | Verified | ✓ | exit silk soar early and land on platform |
+| SF | spike float | Windstream Passage | Thorn Gust Cavern | (cling grip right AND drifter's cloak ) |  | Verified | ✓ | exit silk soar early and land on platform - Silk soar into the thorn cave appears to now be blocked as of SoS patch. Removed as an option. - Cry 12/25 |
 | SF | spike float | Thorn Gust Cavern | Windstream Passage | none (falling) |  | Verified | ✓ | can barely ledge grab by falling to jump down |
 | BG | bell bench gate | Dock Fields Bell Entrance | Dock Fields Bell Crossing Shrine | none (switch is on this side) |  | Verified | ✓ |  |
 | BG | bell bench gate | Dock Fields Bell Crossing Shrine | Dock Fields Bell Entrance | activate Far Fields - Deep Docks Loopback - Bell Gate Switch |  | Verified | ✓ |  |

@@ -33,6 +33,7 @@
 | QP1 | Quick platforming 1 | Button UR | Button LR | None |  | Verified | ✓ |  |
 | QP2 | Quick Platforming 2 | Button LR | Button L | ( Silk Soar OR Cling Grip Right ) AND ( Faydown Cloak AND Clawline Left AND ( Drifters Cloak OR Clawline Right ) ) |  | Verified | ✓ |  |
 | QP2 | Quick Platforming 2 | Button L | Button LR | Drifters Cloak OR Clawline Right OR Easy Beast Crest Pogo OR Faydown Cloak OR Sharpdart |  | Verified | ✓ |  |
+| GF1 | go fish 1 | Entrance | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -57,7 +58,7 @@
 | 17 | Leaf Glider 4 | Button LR | None |  | Verified | enemy | ✓ |  |
 | 18 | Leaf Glider 5 | Entrance | None |  | Verified | enemy | ✓ |  |
 | 19 | Leaf Glider 6 | Button LR | None |  | Verified | enemy | ✓ |  |
-| 20 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 20 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

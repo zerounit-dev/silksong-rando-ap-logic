@@ -31,17 +31,18 @@ What a fool.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | pp | pond and platform | pond | platform | (swim AND ( cling grip either OR ledge grab right OR faydown cloak OR easy scuttlebrace)) OR (proficient movement AND ((clawline right OR sharpdart) AND faydown cloak AND ledge grab right))  OR (proficient movement AND drifters AND (clawline right x 1 OR sharpdart x 1) AND cling grip right) |  | Verified | ✓ | Platform was moved, not relevant for this part of logic |
 | pp | pond and platform | platform | pond | swim AND (cling grip either OR easy scuttlebrace OR faydown OR ((easy beast heal stall OR easy shaman pogo) AND ledge grab left)) |  | Verified | ✓ | old syntax: swim   silk soar x 1 could work in most ER cases, but not without it, so I guess i won't write it. -Hutyrix, 11/23 |
+| F | Feesh | platform | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 2 | Shard Bundle | Fishing Spot 1 | go fishing OR go plasmium fishing | TODO | Needs verification | collectible |  |  |
+| 1 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 2 | Shard Bundle | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | collectible |  |  |
 | 3 | Mothleaf Lagnia 1 | pond | none |  | Verified | enemy | ✓ |  |
 | 4 | Mothleaf Lagnia 2 | pond | none |  | Verified | enemy | ✓ |  |
 | 5 | Mothleaf Lagnia 3 | pond | none |  | Verified | enemy | ✓ |  |
-| 6 | myckmaggot 1 | pond | Combat requirements |  | Verified | enemy |  |  |
+| 6 | muckmaggot 1 | pond | Combat requirements |  | Verified | enemy |  |  |
 | 7 | muckmaggot 2 | platform | Combat requirements |  | Verified | enemy |  |  |
 
 ## Room Images

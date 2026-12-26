@@ -29,6 +29,9 @@
 | LA | left to arena | arena | left of arena | none |  | Verified | ✓ |  |
 | RA | right to arena | right of arena | arena | clawline left OR sharpdart OR drifter's cloak OR sharpdart OR run |  | Verified | ✓ |  |
 | RA | right to arena | arena | right of arena | clawline right OR sharpdart OR drifter's cloak OR sharpdart OR run |  | Verified | ✓ |  |
+| GFR | go fish right | right of arena | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GFC | go fish center | arena | Fishing Spot 1 | defeat Boss: Groal the Great |  | Verified | ✓ |  |
+| GFL | go fish left | left of arena | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -56,7 +59,7 @@
 | 20 | muckmaggot 1 | arena | Combat requirements |  | Verified | enemy |  |  |
 | 21 | muckmaggot 2 | left of arena | Combat requirements |  | Verified | enemy |  |  |
 | 22 | muckmaggot 3 | right of arena | Combat requirements |  | Verified | enemy |  |  |
-| 23 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 23 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

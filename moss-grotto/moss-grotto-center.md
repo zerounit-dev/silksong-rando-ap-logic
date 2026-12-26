@@ -63,9 +63,9 @@
 | 4 | moss grotto rosary chest | side room | none |  | Verified | collectible | ✓ |  |
 | 5 | mossmir access | side room | none |  | Verified | logic-point |  |  |
 | 6 | moss grotto vanilla spawn | rock bottom | none (see [Vanilla Start Guide](https://youtu.be/dQw4w9WgXcQ)) OR think OR git gud |  | Verified | start |  | choose wisely |
-| 7 | Mossmir 1 | side room | None |  | Verified | enemy | ✓ |  |
-| 8 | Mossmir 2 | side room | None |  | Verified | enemy | ✓ |  |
-| 9 | Marrowmaw 1 | rock bottom | Normal World AND (ledge grab right OR faydown cloak OR silk soar OR cling grip right OR easy scuttlebrace OR rosary pogo OR (elite ball knowledge AND easy pogo off mossmir AND prereq mossmir access)   OR (elite ball knowledge AND attack up AND (medium [threefold pin,sting shard,curveclaw,throwing ring,pimpillo,saltpillo,underworks silkshot] use OR hard conchcutter use))) |  | Verified | enemy | ✓ | Aggroable without movement. Only used in enemy soul rando. 100% sure it should be in rock bottom subroom. |
+| 7 | Mossmir 1 | side room | Soul of Mossmir |  | Verified | enemy | ✓ |  |
+| 8 | Mossmir 2 | side room | Soul of Mossmir |  | Verified | enemy | ✓ |  |
+| 9 | Marrowmaw 1 | rock bottom | Soul of Marrowmaw AND Normal World AND (ledge grab right OR faydown cloak OR silk soar OR cling grip right OR easy scuttlebrace OR rosary pogo OR (elite ball knowledge AND easy pogo off mossmir AND prereq mossmir access)   OR (elite ball knowledge AND attack up AND (medium [threefold pin,sting shard,curveclaw,throwing ring,pimpillo,saltpillo,underworks silkshot] use OR hard conchcutter use))) |  | Verified | enemy | ✓ | Aggroable without movement. Only used in enemy soul rando. 100% sure it should be in rock bottom subroom. |
 
 ## Notes
 

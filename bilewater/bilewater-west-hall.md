@@ -33,6 +33,11 @@
 | MLR | mid left to mid right | mid right | mid left | faydown OR  (medium silk soar cancel AND clawline left) OR ((cling grip left OR medium scuttlebrace) AND (clawline left OR sharpdart OR dash left OR drifter's cloak OR flea brew OR medium damage boost 2)) OR (medium [hunter,wanderer] voltwater pogo) |  | Verified | ✓ |  |
 | RM | right to mid | mid right | right | faydown cloak OR clawline right OR sharpdart OR drifters OR (easy [hunter, wanderer, witch, architect, shaman] pogo AND (ledge grab right OR cling grip right)) OR (easy [beast, reaper] pogo) OR (medium [hunter,wanderer,witch,shaman] pogo) |  | Verified | ✓ |  |
 | RM | right to mid | right | mid right | none |  | Verified | ✓ | Any pogo works here. |
+| GF1 | go fish 1 | left | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF2 | go fish 2 | mid left | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| GF3 | go fish 3 | mid right | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
+| GF4 | go fish 4 | mid right | Fishing Spot 3 | none (fishing) |  | Verified | ✓ |  |
+| GF5 | go fish 5 | right | Fishing Spot 3 | none (fishing) |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -52,9 +57,9 @@
 | 12 | Stilkin Random Spawn 2 | mid right | none |  | Verified | enemy | ✓ |  |
 | 13 | muckmaggot 1 | right | Combat requirements |  | Verified | enemy |  |  |
 | 14 | muckmaggot 2 | left | Combat requirements |  | Verified | enemy |  |  |
-| 15 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 16 | Fishing Spot 2 — Swamp Bilewater Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 17 | Fishing Spot 3 — Swamp Bilewater Low | Fishing Spot 3 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 15 | Fishing Spot 1 — Swamp Bilewater Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 16 | Fishing Spot 2 — Swamp Bilewater Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 17 | Fishing Spot 3 — Swamp Bilewater Low | Fishing Spot 3 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

@@ -39,6 +39,10 @@
 | LLR | low left to right | low hall right | low hall left | swim OR clawline left OR sharpdart OR drifter's OR scuttlebrace OR (dash left AND (proficient movement OR ledge grab left)) |  | Verified | ✓ |  |
 | TM | tool to mech | tool room | mechanical room | ledge grab right OR faydown OR run OR clawline right OR sharpdart OR scuttlebrace |  | Verified | ✓ |  |
 | TM | tool to mech | mechanical room | tool room | ledge grab left OR faydown OR run OR clawline left OR sharpdart OR scuttlebrace |  | Verified | ✓ |  |
+| F1 | Fishin 1 | left hall | Fishing Spot 2 | None |  | Verified |  |  |
+| F2 | Fishin 2 | low hall right | Fishing Spot 2 | None |  | Verified |  |  |
+| F3 | Fishin 3 | low hall left | Fishing Spot 2 | None |  | Verified |  |  |
+| F4 | Fishin 4 | waterfall | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -51,8 +55,8 @@
 | 5 | Weaver Servitor Broken 1 | low hall right | none |  | Verified | enemy | ✓ |  |
 | 6 | Servitor Ignim 2 | low hall left | none |  | Verified | enemy | ✓ |  |
 | 7 | muckmaggot | left hall | Combat requirements |  | Verified | enemy |  |  |
-| 8 | Fishing Spot 1 — Swamp Bilewater Weavehome Salt | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 9 | Fishing Spot 2 — Swamp Bilewater Weavehome | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 8 | Fishing Spot 1 — Swamp Bilewater Weavehome Salt | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 9 | Fishing Spot 2 — Swamp Bilewater Weavehome | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 
